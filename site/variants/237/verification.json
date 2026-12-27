@@ -1,0 +1,107 @@
+{
+  "id": "237",
+  "features": [
+    "Exhibition",
+    "Object card",
+    "Credit margin",
+    "Licence notes",
+    "Wall label"
+  ],
+  "flow": "Assemble attribution including edits and license for a cropped sample image.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#object",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#credit",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#license",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#caption",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#object",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#credit",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#license",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#caption",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#object",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#credit",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#license",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#caption",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

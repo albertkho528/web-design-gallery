@@ -1,0 +1,76 @@
+{
+  "title": "Stepwell Metrics",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Overview"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Entry comparison"
+    },
+    {
+      "path": "index.html#paths",
+      "label": "Event paths"
+    },
+    {
+      "path": "index.html#cohort",
+      "label": "Late starters"
+    },
+    {
+      "path": "index.html#method",
+      "label": "Method"
+    },
+    {
+      "path": "index.html#brief",
+      "label": "Analysis"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Product funnels",
+  "industry": "Product funnels",
+  "audience": "Product analysts",
+  "style": "Pink descending ribbons",
+  "goal": "Entry comparison",
+  "strengths": "Compare open and closed entry paths and isolate late joiners.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Let analysts see how starting step eligibility changes a funnel.",
+  "intent": "Compare open and closed entry paths and isolate late joiners.",
+  "visual": "Pink descending ribbons / fff3f8 4b1034 88104f ffffff fbc9dc Arial",
+  "layout": "Funnel bands with cohort drilldown and methodology tabs",
+  "interaction": "Compare open and closed entry paths and isolate late joiners.",
+  "task": "Compare open and closed entry paths and isolate late joiners.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://support.google.com/analytics/answer/9327974",
+      "takeaway": "Let analysts see how starting step eligibility changes a funnel."
+    }
+  ],
+  "references": [
+    "https://support.google.com/analytics/answer/9327974"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Funnel bands with cohort drilldown and methodology tabs",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Pink descending ribbons",
+  "id": "240"
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Kerfbox",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Workbench"
+    },
+    {
+      "path": "index.html#nest",
+      "label": "Sheet editor"
+    },
+    {
+      "path": "index.html#parts",
+      "label": "Cut list"
+    },
+    {
+      "path": "index.html#yield",
+      "label": "Yield report"
+    },
+    {
+      "path": "index.html#stock",
+      "label": "Stock room"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Material nesting",
+  "industry": "Material nesting",
+  "audience": "Workshop planners",
+  "style": "Blue graph paper",
+  "goal": "Sheet editor",
+  "strengths": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Show utilization directly in a stock outline.",
+  "intent": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+  "visual": "Blue graph paper / eff6ff 112767 123da2 ffffff c5dcff monospace",
+  "layout": "Dimensioned board beside docked parts bin",
+  "interaction": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+  "task": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://help.autodesk.com/cloudhelp/2024/ENU/PWRS-ReferenceHelp/files/GUID-2EAB73E0-2106-4600-A4E1-4F38B2428B6B.htm",
+      "takeaway": "Show utilization directly in a stock outline."
+    }
+  ],
+  "references": [
+    "https://help.autodesk.com/cloudhelp/2024/ENU/PWRS-ReferenceHelp/files/GUID-2EAB73E0-2106-4600-A4E1-4F38B2428B6B.htm"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Dimensioned board beside docked parts bin",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Blue graph paper",
+  "id": "224"
+}

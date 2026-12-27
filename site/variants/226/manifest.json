@@ -1,0 +1,72 @@
+{
+  "title": "Strata Vault",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Vault"
+    },
+    {
+      "path": "index.html#dates",
+      "label": "Snapshots"
+    },
+    {
+      "path": "index.html#folder",
+      "label": "Studio folder"
+    },
+    {
+      "path": "index.html#restore",
+      "label": "Recovery desk"
+    },
+    {
+      "path": "index.html#files",
+      "label": "Local files"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Backup recovery",
+  "industry": "Backup recovery",
+  "audience": "Studio archivists",
+  "style": "Stacked violet folios",
+  "goal": "Studio folder",
+  "strengths": "Find an older removed file and recover it beside a name collision.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Tie recoverable content to an explicit snapshot date.",
+  "intent": "Find an older removed file and recover it beside a name collision.",
+  "visual": "Stacked violet folios / f8f5ff 332058 503493 ffffff e3ddff Georgia",
+  "layout": "Dated file stack with nested path navigation",
+  "interaction": "Find an older removed file and recover it beside a name collision.",
+  "task": "Find an older removed file and recover it beside a name collision.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://support.apple.com/en-au/guide/mac-help/mh11422/mac",
+      "takeaway": "Tie recoverable content to an explicit snapshot date."
+    }
+  ],
+  "references": [
+    "https://support.apple.com/en-au/guide/mac-help/mh11422/mac"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Dated file stack with nested path navigation",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Stacked violet folios",
+  "id": "226"
+}

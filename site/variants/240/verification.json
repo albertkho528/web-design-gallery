@@ -1,0 +1,123 @@
+{
+  "id": "240",
+  "features": [
+    "Overview",
+    "Entry comparison",
+    "Event paths",
+    "Late starters",
+    "Method",
+    "Analysis"
+  ],
+  "flow": "Compare open and closed entry paths and isolate late joiners.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#paths",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#cohort",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#method",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#paths",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#cohort",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#method",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#paths",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#cohort",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#method",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

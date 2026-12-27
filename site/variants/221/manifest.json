@@ -1,0 +1,72 @@
+{
+  "title": "Tabloom",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Inbox"
+    },
+    {
+      "path": "index.html#schema",
+      "label": "Field map"
+    },
+    {
+      "path": "index.html#rows",
+      "label": "Row inspector"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "Data contract"
+    },
+    {
+      "path": "index.html#batch",
+      "label": "Batch log"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "CSV migration",
+  "industry": "CSV migration",
+  "audience": "Archive operators",
+  "style": "Mint ledger",
+  "goal": "Field map",
+  "strengths": "Map two source columns, isolate a malformed row and import valid records.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Give column mapping a preview of actual source values.",
+  "intent": "Map two source columns, isolate a malformed row and import valid records.",
+  "visual": "Mint ledger / f3faf6 103d34 005c42 ffffff c8f6dd Arial",
+  "layout": "Side index and oversized field connectors",
+  "interaction": "Map two source columns, isolate a malformed row and import valid records.",
+  "task": "Map two source columns, isolate a malformed row and import valid records.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://support.airtable.com/articles/3067164948-csv-import-extension",
+      "takeaway": "Give column mapping a preview of actual source values."
+    }
+  ],
+  "references": [
+    "https://support.airtable.com/articles/3067164948-csv-import-extension"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Side index and oversized field connectors",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Mint ledger",
+  "id": "221"
+}

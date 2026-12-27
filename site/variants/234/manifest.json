@@ -1,0 +1,72 @@
+{
+  "title": "Underveil",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Clubhouse"
+    },
+    {
+      "path": "index.html#thread",
+      "label": "Chapter nine"
+    },
+    {
+      "path": "index.html#mask",
+      "label": "Spoiler tools"
+    },
+    {
+      "path": "index.html#preview",
+      "label": "Reader preview"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Club rules"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Community moderation",
+  "industry": "Community moderation",
+  "audience": "Book clubs",
+  "style": "Purple discussion stream",
+  "goal": "Spoiler tools",
+  "strengths": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Keep spoilers hidden until deliberate reveal.",
+  "intent": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+  "visual": "Purple discussion stream / f5edff 39244e 65348c ffffff e6d3f9 Georgia",
+  "layout": "Forum masthead and quoted passage composer",
+  "interaction": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+  "task": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags",
+      "takeaway": "Keep spoilers hidden until deliberate reveal."
+    }
+  ],
+  "references": [
+    "https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Forum masthead and quoted passage composer",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Purple discussion stream",
+  "id": "234"
+}

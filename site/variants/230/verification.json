@@ -1,0 +1,107 @@
+{
+  "id": "230",
+  "features": [
+    "Orders",
+    "Order lines",
+    "Return policy",
+    "Parcel check",
+    "Packing slip"
+  ],
+  "flow": "Apply window and final-sale exclusions to generate a simulated return slip.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lines",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#policy",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#label",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lines",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#policy",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#label",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lines",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#policy",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#label",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

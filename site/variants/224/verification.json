@@ -1,0 +1,107 @@
+{
+  "id": "224",
+  "features": [
+    "Workbench",
+    "Sheet editor",
+    "Cut list",
+    "Yield report",
+    "Stock room"
+  ],
+  "flow": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#nest",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#parts",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#yield",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#stock",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#nest",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#parts",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#yield",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stock",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#nest",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#parts",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#yield",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stock",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,107 @@
+{
+  "id": "223",
+  "features": [
+    "Screening room",
+    "Timing track",
+    "Frame preview",
+    "Transcript",
+    "Caption proof"
+  ],
+  "flow": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#cut",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#frame",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#script",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#cut",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#frame",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#script",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#cut",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#frame",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#script",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

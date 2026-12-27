@@ -17601,5 +17601,1469 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "keywords": "courses education training learning schools"
+  },
+  {
+    "title": "Tabloom",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Inbox"
+      },
+      {
+        "path": "index.html#schema",
+        "label": "Field map"
+      },
+      {
+        "path": "index.html#rows",
+        "label": "Row inspector"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "Data contract"
+      },
+      {
+        "path": "index.html#batch",
+        "label": "Batch log"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "CSV migration",
+    "industry": "CSV migration",
+    "audience": "Archive operators",
+    "style": "Mint ledger",
+    "goal": "Field map",
+    "strengths": "Map two source columns, isolate a malformed row and import valid records.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Give column mapping a preview of actual source values.",
+    "intent": "Map two source columns, isolate a malformed row and import valid records.",
+    "visual": "Mint ledger / f3faf6 103d34 005c42 ffffff c8f6dd Arial",
+    "layout": "Side index and oversized field connectors",
+    "interaction": "Map two source columns, isolate a malformed row and import valid records.",
+    "task": "Map two source columns, isolate a malformed row and import valid records.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://support.airtable.com/articles/3067164948-csv-import-extension",
+        "takeaway": "Give column mapping a preview of actual source values."
+      }
+    ],
+    "references": [
+      "https://support.airtable.com/articles/3067164948-csv-import-extension"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Side index and oversized field connectors",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Mint ledger",
+    "id": "221",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Pilot Kiln",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Launch deck"
+      },
+      {
+        "path": "index.html#flag",
+        "label": "Exposure"
+      },
+      {
+        "path": "index.html#signals",
+        "label": "Telemetry"
+      },
+      {
+        "path": "index.html#policy",
+        "label": "Stop rule"
+      },
+      {
+        "path": "index.html#journal",
+        "label": "Release journal"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Feature rollout",
+    "industry": "Feature rollout",
+    "audience": "Release managers",
+    "style": "Black and sulfur mission strip",
+    "goal": "Exposure",
+    "strengths": "Increase exposure safely, inspect a failed cohort and roll back.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Visualize a percentage as a stable subset of accounts.",
+    "intent": "Increase exposure safely, inspect a failed cohort and roll back.",
+    "visual": "Black and sulfur mission strip / 131512 f6f8db efff4b 111111 31352b Arial",
+    "layout": "Centered cohort constellation with segmented console tabs",
+    "interaction": "Increase exposure safely, inspect a failed cohort and roll back.",
+    "task": "Increase exposure safely, inspect a failed cohort and roll back.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://launchdarkly.com/docs/home/releases/percentage-rollouts",
+        "takeaway": "Visualize a percentage as a stable subset of accounts."
+      }
+    ],
+    "references": [
+      "https://launchdarkly.com/docs/home/releases/percentage-rollouts"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Centered cohort constellation with segmented console tabs",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Black and sulfur mission strip",
+    "id": "222",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Cutword",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Screening room"
+      },
+      {
+        "path": "index.html#cut",
+        "label": "Timing track"
+      },
+      {
+        "path": "index.html#frame",
+        "label": "Frame preview"
+      },
+      {
+        "path": "index.html#script",
+        "label": "Transcript"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Caption proof"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Caption editing",
+    "industry": "Caption editing",
+    "audience": "Film editors",
+    "style": "Plum cinema",
+    "goal": "Timing track",
+    "strengths": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Keep timed text and frame preview together.",
+    "intent": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+    "visual": "Plum cinema / 211628 fff6eb ffb0d1 231228 462e51 Georgia",
+    "layout": "Widescreen poster with transport rail and cue track",
+    "interaction": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+    "task": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript",
+        "takeaway": "Keep timed text and frame preview together."
+      }
+    ],
+    "references": [
+      "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Widescreen poster with transport rail and cue track",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Plum cinema",
+    "id": "223",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Kerfbox",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Workbench"
+      },
+      {
+        "path": "index.html#nest",
+        "label": "Sheet editor"
+      },
+      {
+        "path": "index.html#parts",
+        "label": "Cut list"
+      },
+      {
+        "path": "index.html#yield",
+        "label": "Yield report"
+      },
+      {
+        "path": "index.html#stock",
+        "label": "Stock room"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Material nesting",
+    "industry": "Material nesting",
+    "audience": "Workshop planners",
+    "style": "Blue graph paper",
+    "goal": "Sheet editor",
+    "strengths": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Show utilization directly in a stock outline.",
+    "intent": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+    "visual": "Blue graph paper / eff6ff 112767 123da2 ffffff c5dcff monospace",
+    "layout": "Dimensioned board beside docked parts bin",
+    "interaction": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+    "task": "Pack blanks in a stock sheet, rotating to avoid overflow and measuring scrap.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/PWRS-ReferenceHelp/files/GUID-2EAB73E0-2106-4600-A4E1-4F38B2428B6B.htm",
+        "takeaway": "Show utilization directly in a stock outline."
+      }
+    ],
+    "references": [
+      "https://help.autodesk.com/cloudhelp/2024/ENU/PWRS-ReferenceHelp/files/GUID-2EAB73E0-2106-4600-A4E1-4F38B2428B6B.htm"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Dimensioned board beside docked parts bin",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Blue graph paper",
+    "id": "224",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Dusklet",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Rooms"
+      },
+      {
+        "path": "index.html#wire",
+        "label": "Lamp rule"
+      },
+      {
+        "path": "index.html#sandbox",
+        "label": "Try a scene"
+      },
+      {
+        "path": "index.html#trace",
+        "label": "Event diary"
+      },
+      {
+        "path": "index.html#logic",
+        "label": "How it works"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Home automation",
+    "industry": "Home automation",
+    "audience": "Lighting designers",
+    "style": "Warm paper lamps",
+    "goal": "Lamp rule",
+    "strengths": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Explain the difference between a triggering event and its condition.",
+    "intent": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+    "visual": "Warm paper lamps / fff4e2 432622 833822 ffffff ffd4af Georgia",
+    "layout": "Room diptych with sentence builder and scene switcher",
+    "interaction": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+    "task": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.home-assistant.io/docs/automation/condition",
+        "takeaway": "Explain the difference between a triggering event and its condition."
+      }
+    ],
+    "references": [
+      "https://www.home-assistant.io/docs/automation/condition"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Room diptych with sentence builder and scene switcher",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Warm paper lamps",
+    "id": "225",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Strata Vault",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Vault"
+      },
+      {
+        "path": "index.html#dates",
+        "label": "Snapshots"
+      },
+      {
+        "path": "index.html#folder",
+        "label": "Studio folder"
+      },
+      {
+        "path": "index.html#restore",
+        "label": "Recovery desk"
+      },
+      {
+        "path": "index.html#files",
+        "label": "Local files"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Backup recovery",
+    "industry": "Backup recovery",
+    "audience": "Studio archivists",
+    "style": "Stacked violet folios",
+    "goal": "Studio folder",
+    "strengths": "Find an older removed file and recover it beside a name collision.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Tie recoverable content to an explicit snapshot date.",
+    "intent": "Find an older removed file and recover it beside a name collision.",
+    "visual": "Stacked violet folios / f8f5ff 332058 503493 ffffff e3ddff Georgia",
+    "layout": "Dated file stack with nested path navigation",
+    "interaction": "Find an older removed file and recover it beside a name collision.",
+    "task": "Find an older removed file and recover it beside a name collision.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://support.apple.com/en-au/guide/mac-help/mh11422/mac",
+        "takeaway": "Tie recoverable content to an explicit snapshot date."
+      }
+    ],
+    "references": [
+      "https://support.apple.com/en-au/guide/mac-help/mh11422/mac"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Dated file stack with nested path navigation",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Stacked violet folios",
+    "id": "226",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Driftplot",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Atlas"
+      },
+      {
+        "path": "index.html#layer",
+        "label": "Spread"
+      },
+      {
+        "path": "index.html#scale",
+        "label": "Map key"
+      },
+      {
+        "path": "index.html#survey",
+        "label": "Point register"
+      },
+      {
+        "path": "index.html#plate",
+        "label": "Saved plate"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Density mapping",
+    "industry": "Density mapping",
+    "audience": "Urban researchers",
+    "style": "Light street atlas",
+    "goal": "Spread",
+    "strengths": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Expose heatmap radius as a visible screen distance.",
+    "intent": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+    "visual": "Light street atlas / eaf3eb 10352d 005b53 ffffff c9dfcf Arial",
+    "layout": "Map canvas with inset layer key and field notes",
+    "interaction": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+    "task": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.mapbox.com/flutter/maps/api/latest/mapbox_maps_flutter/HeatmapLayer/heatmapRadius.html",
+        "takeaway": "Expose heatmap radius as a visible screen distance."
+      }
+    ],
+    "references": [
+      "https://docs.mapbox.com/flutter/maps/api/latest/mapbox_maps_flutter/HeatmapLayer/heatmapRadius.html"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Map canvas with inset layer key and field notes",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Light street atlas",
+    "id": "227",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Pagecoil",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Manual"
+      },
+      {
+        "path": "index.html#endpoint",
+        "label": "GET leaves"
+      },
+      {
+        "path": "index.html#shell",
+        "label": "Run request"
+      },
+      {
+        "path": "index.html#trail",
+        "label": "Response log"
+      },
+      {
+        "path": "index.html#complete",
+        "label": "Local cache"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "API playground",
+    "industry": "API playground",
+    "audience": "Integration developers",
+    "style": "Terminal amber",
+    "goal": "Run request",
+    "strengths": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Surface continuation information next to response rows.",
+    "intent": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+    "visual": "Terminal amber / 171616 ffebca ffbe56 181411 322d28 monospace",
+    "layout": "Command manual with prompt links and response panes",
+    "interaction": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+    "task": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+        "takeaway": "Surface continuation information next to response rows."
+      }
+    ],
+    "references": [
+      "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Command manual with prompt links and response panes",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Terminal amber",
+    "id": "228",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Inkproof",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Cover"
+      },
+      {
+        "path": "index.html#issues",
+        "label": "Findings"
+      },
+      {
+        "path": "index.html#palette",
+        "label": "Token shelf"
+      },
+      {
+        "path": "index.html#math",
+        "label": "Ratio guide"
+      },
+      {
+        "path": "index.html#pass",
+        "label": "Audit note"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Accessibility testing",
+    "industry": "Accessibility testing",
+    "audience": "Interface designers",
+    "style": "Magazine type specimen",
+    "goal": "Token shelf",
+    "strengths": "Repair low-contrast text with computed foreground and background ratios.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Report a numeric contrast ratio for normal text.",
+    "intent": "Repair low-contrast text with computed foreground and background ratios.",
+    "visual": "Magazine type specimen / ffffff 141414 101010 ffffff ffea40 Arial",
+    "layout": "Typographic cover, issue list and token swatch shelf",
+    "interaction": "Repair low-contrast text with computed foreground and background ratios.",
+    "task": "Repair low-contrast text with computed foreground and background ratios.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://webaim.org/resources/contrastchecker//",
+        "takeaway": "Report a numeric contrast ratio for normal text."
+      }
+    ],
+    "references": [
+      "https://webaim.org/resources/contrastchecker//"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Typographic cover, issue list and token swatch shelf",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Magazine type specimen",
+    "id": "229",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Parcel Fold",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Orders"
+      },
+      {
+        "path": "index.html#lines",
+        "label": "Order lines"
+      },
+      {
+        "path": "index.html#policy",
+        "label": "Return policy"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Parcel check"
+      },
+      {
+        "path": "index.html#label",
+        "label": "Packing slip"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Returns software",
+    "industry": "Returns software",
+    "audience": "Retail operations",
+    "style": "Peach shipping label",
+    "goal": "Order lines",
+    "strengths": "Apply window and final-sale exclusions to generate a simulated return slip.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Distinguish date rules from excluded items.",
+    "intent": "Apply window and final-sale exclusions to generate a simulated return slip.",
+    "visual": "Peach shipping label / ffe2cc 47201d 7b2917 ffffff fffaf3 Arial",
+    "layout": "Perforated order ticket and policy sidecar",
+    "interaction": "Apply window and final-sale exclusions to generate a simulated return slip.",
+    "task": "Apply window and final-sale exclusions to generate a simulated return slip.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/return-rules",
+        "takeaway": "Distinguish date rules from excluded items."
+      }
+    ],
+    "references": [
+      "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/return-rules"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Perforated order ticket and policy sidecar",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Peach shipping label",
+    "id": "230",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Unitfall",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Rate ladder"
+      },
+      {
+        "path": "index.html#meter",
+        "label": "Meter lab"
+      },
+      {
+        "path": "index.html#rates",
+        "label": "Price book"
+      },
+      {
+        "path": "index.html#breakdown",
+        "label": "Line items"
+      },
+      {
+        "path": "index.html#quote",
+        "label": "Estimate"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Meter pricing",
+    "industry": "Meter pricing",
+    "audience": "Platform finance teams",
+    "style": "Violet staircase",
+    "goal": "Meter lab",
+    "strengths": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Separate graduated charges from a volume rate.",
+    "intent": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+    "visual": "Violet staircase / edeaff 271562 4622c2 ffffff d5cbff Arial",
+    "layout": "Rate ladder and invoice tear-off",
+    "interaction": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+    "task": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.stripe.com/api/invoices/object",
+        "takeaway": "Separate graduated charges from a volume rate."
+      }
+    ],
+    "references": [
+      "https://docs.stripe.com/api/invoices/object"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Rate ladder and invoice tear-off",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Violet staircase",
+    "id": "231",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Gatherpress",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Press"
+      },
+      {
+        "path": "index.html#count",
+        "label": "Pagination"
+      },
+      {
+        "path": "index.html#sheets",
+        "label": "Printer spreads"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Fold note"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Proof stack"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Print imposition",
+    "industry": "Print imposition",
+    "audience": "Zine publishers",
+    "style": "Red editorial spreads",
+    "goal": "Pagination",
+    "strengths": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Expose imposed printer spreads independently of reading order.",
+    "intent": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+    "visual": "Red editorial spreads / fff6e8 891717 991616 ffffff ffdcca Georgia",
+    "layout": "Book spine index with paired leaves and flip controls",
+    "interaction": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+    "task": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://helpx.adobe.com/indesign/desktop/print/print-booklets/impose-documents-for-booklet-printing.html",
+        "takeaway": "Expose imposed printer spreads independently of reading order."
+      }
+    ],
+    "references": [
+      "https://helpx.adobe.com/indesign/desktop/print/print-booklets/impose-documents-for-booklet-printing.html"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Book spine index with paired leaves and flip controls",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Red editorial spreads",
+    "id": "232",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Fencepost Relay",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Route"
+      },
+      {
+        "path": "index.html#ride",
+        "label": "Replay"
+      },
+      {
+        "path": "index.html#district",
+        "label": "Boundary"
+      },
+      {
+        "path": "index.html#events",
+        "label": "Crossings"
+      },
+      {
+        "path": "index.html#run",
+        "label": "Trip report"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Fleet events",
+    "industry": "Fleet events",
+    "audience": "Dispatch coordinators",
+    "style": "Teal route diagram",
+    "goal": "Replay",
+    "strengths": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Replay simulated positions to explain boundary events.",
+    "intent": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+    "visual": "Teal route diagram / 003b40 e3ffff 87ffd1 003033 14545b Arial",
+    "layout": "Horizontal stop line with station links and checkpoint log",
+    "interaction": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+    "task": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.mapbox.com/help/tutorials/ios-geofencing/",
+        "takeaway": "Replay simulated positions to explain boundary events."
+      }
+    ],
+    "references": [
+      "https://docs.mapbox.com/help/tutorials/ios-geofencing/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Horizontal stop line with station links and checkpoint log",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Teal route diagram",
+    "id": "233",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Underveil",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Clubhouse"
+      },
+      {
+        "path": "index.html#thread",
+        "label": "Chapter nine"
+      },
+      {
+        "path": "index.html#mask",
+        "label": "Spoiler tools"
+      },
+      {
+        "path": "index.html#preview",
+        "label": "Reader preview"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Club rules"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Community moderation",
+    "industry": "Community moderation",
+    "audience": "Book clubs",
+    "style": "Purple discussion stream",
+    "goal": "Spoiler tools",
+    "strengths": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Keep spoilers hidden until deliberate reveal.",
+    "intent": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+    "visual": "Purple discussion stream / f5edff 39244e 65348c ffffff e6d3f9 Georgia",
+    "layout": "Forum masthead and quoted passage composer",
+    "interaction": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+    "task": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags",
+        "takeaway": "Keep spoilers hidden until deliberate reveal."
+      }
+    ],
+    "references": [
+      "https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Forum masthead and quoted passage composer",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Purple discussion stream",
+    "id": "234",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Lobbyloop",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Screens"
+      },
+      {
+        "path": "index.html#channel",
+        "label": "Channel A"
+      },
+      {
+        "path": "index.html#clips",
+        "label": "Media bin"
+      },
+      {
+        "path": "index.html#loop",
+        "label": "Loop preview"
+      },
+      {
+        "path": "index.html#schedule",
+        "label": "Playback"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Display management",
+    "industry": "Display management",
+    "audience": "Venue producers",
+    "style": "Yellow broadcast mosaic",
+    "goal": "Channel A",
+    "strengths": "Fill a short signage loop to an exact runtime with stills and clips.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Make the duration of each playlist item visible.",
+    "intent": "Fill a short signage loop to an exact runtime with stills and clips.",
+    "visual": "Yellow broadcast mosaic / 211e18 fff9ea ffcb33 211e18 3b3731 Arial",
+    "layout": "Screen wall with channel selector and time ruler",
+    "interaction": "Fill a short signage loop to an exact runtime with stills and clips.",
+    "task": "Fill a short signage loop to an exact runtime with stills and clips.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://help.screencloud.com/en/articles/10120006-screencloud-studio-playlists",
+        "takeaway": "Make the duration of each playlist item visible."
+      }
+    ],
+    "references": [
+      "https://help.screencloud.com/en/articles/10120006-screencloud-studio-playlists"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Screen wall with channel selector and time ruler",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Yellow broadcast mosaic",
+    "id": "235",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Podgarden",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Cluster"
+      },
+      {
+        "path": "index.html#stress",
+        "label": "Load bench"
+      },
+      {
+        "path": "index.html#model",
+        "label": "Scaling model"
+      },
+      {
+        "path": "index.html#pool",
+        "label": "Replica pool"
+      },
+      {
+        "path": "index.html#trace",
+        "label": "Scale trace"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Capacity modeling",
+    "industry": "Capacity modeling",
+    "audience": "Cloud operators",
+    "style": "Green cell matrix",
+    "goal": "Load bench",
+    "strengths": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Translate utilization and target into desired replicas.",
+    "intent": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+    "visual": "Green cell matrix / 11291f e9ffe8 a8f074 11291f 234435 monospace",
+    "layout": "Metric header with replica field and load presets",
+    "interaction": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+    "task": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+        "takeaway": "Translate utilization and target into desired replicas."
+      }
+    ],
+    "references": [
+      "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Metric header with replica field and load presets",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Green cell matrix",
+    "id": "236",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Credit Loom",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Exhibition"
+      },
+      {
+        "path": "index.html#object",
+        "label": "Object card"
+      },
+      {
+        "path": "index.html#credit",
+        "label": "Credit margin"
+      },
+      {
+        "path": "index.html#license",
+        "label": "Licence notes"
+      },
+      {
+        "path": "index.html#caption",
+        "label": "Wall label"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Rights metadata",
+    "industry": "Rights metadata",
+    "audience": "Museum editors",
+    "style": "Ochre collection catalogue",
+    "goal": "Credit margin",
+    "strengths": "Assemble attribution including edits and license for a cropped sample image.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Keep attribution and changes visible alongside a work.",
+    "intent": "Assemble attribution including edits and license for a cropped sample image.",
+    "visual": "Ochre collection catalogue / fbefcf 452e1c 653919 ffffff f4d390 Georgia",
+    "layout": "Exhibit plates and annotated credit margin",
+    "interaction": "Assemble attribution including edits and license for a cropped sample image.",
+    "task": "Assemble attribution including edits and license for a cropped sample image.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+        "takeaway": "Keep attribution and changes visible alongside a work."
+      }
+    ],
+    "references": [
+      "https://creativecommons.org/licenses/by/4.0/deed.en"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Exhibit plates and annotated credit margin",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Ochre collection catalogue",
+    "id": "237",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Switchcase",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Library"
+      },
+      {
+        "path": "index.html#matrix",
+        "label": "Variant grid"
+      },
+      {
+        "path": "index.html#inspector",
+        "label": "Inspector"
+      },
+      {
+        "path": "index.html#spec",
+        "label": "Property spec"
+      },
+      {
+        "path": "index.html#set",
+        "label": "Published set"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Component library",
+    "industry": "Component library",
+    "audience": "Design engineers",
+    "style": "Cobalt specimen lab",
+    "goal": "Inspector",
+    "strengths": "Populate missing control states without duplicating property combinations.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Use named properties to identify component variants.",
+    "intent": "Populate missing control states without duplicating property combinations.",
+    "visual": "Cobalt specimen lab / eff2ff 19275c 123bd2 ffffff d5dcff Arial",
+    "layout": "Property matrix with missing cells and inspector",
+    "interaction": "Populate missing control states without duplicating property combinations.",
+    "task": "Populate missing control states without duplicating property combinations.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants",
+        "takeaway": "Use named properties to identify component variants."
+      }
+    ],
+    "references": [
+      "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Property matrix with missing cells and inspector",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Cobalt specimen lab",
+    "id": "238",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Echo Sieve",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Stream"
+      },
+      {
+        "path": "index.html#keys",
+        "label": "Fingerprint"
+      },
+      {
+        "path": "index.html#groups",
+        "label": "Buckets"
+      },
+      {
+        "path": "index.html#fields",
+        "label": "Event schema"
+      },
+      {
+        "path": "index.html#receipt",
+        "label": "Rule record"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Log grouping",
+    "industry": "Log grouping",
+    "audience": "Support engineers",
+    "style": "Copper event tape",
+    "goal": "Fingerprint",
+    "strengths": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Show which identifiers drive grouping.",
+    "intent": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+    "visual": "Copper event tape / 251d1c ffeee3 ffad72 251d1c 47352f monospace",
+    "layout": "Descending event ledger and aggregation pipeline",
+    "interaction": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+    "task": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.sentry.io/concepts/data-management/event-grouping/",
+        "takeaway": "Show which identifiers drive grouping."
+      }
+    ],
+    "references": [
+      "https://docs.sentry.io/concepts/data-management/event-grouping/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Descending event ledger and aggregation pipeline",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Copper event tape",
+    "id": "239",
+    "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "title": "Stepwell Metrics",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Overview"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Entry comparison"
+      },
+      {
+        "path": "index.html#paths",
+        "label": "Event paths"
+      },
+      {
+        "path": "index.html#cohort",
+        "label": "Late starters"
+      },
+      {
+        "path": "index.html#method",
+        "label": "Method"
+      },
+      {
+        "path": "index.html#brief",
+        "label": "Analysis"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Technology & SaaS",
+    "subsector": "Product funnels",
+    "industry": "Product funnels",
+    "audience": "Product analysts",
+    "style": "Pink descending ribbons",
+    "goal": "Entry comparison",
+    "strengths": "Compare open and closed entry paths and isolate late joiners.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Let analysts see how starting step eligibility changes a funnel.",
+    "intent": "Compare open and closed entry paths and isolate late joiners.",
+    "visual": "Pink descending ribbons / fff3f8 4b1034 88104f ffffff fbc9dc Arial",
+    "layout": "Funnel bands with cohort drilldown and methodology tabs",
+    "interaction": "Compare open and closed entry paths and isolate late joiners.",
+    "task": "Compare open and closed entry paths and isolate late joiners.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://support.google.com/analytics/answer/9327974",
+        "takeaway": "Let analysts see how starting step eligibility changes a funnel."
+      }
+    ],
+    "references": [
+      "https://support.google.com/analytics/answer/9327974"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Funnel bands with cohort drilldown and methodology tabs",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Manage work",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Pink descending ribbons",
+    "id": "240",
+    "keywords": "technology software apps SaaS platforms"
   }
 ];

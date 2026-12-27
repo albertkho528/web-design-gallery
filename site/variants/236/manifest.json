@@ -1,0 +1,72 @@
+{
+  "title": "Podgarden",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Cluster"
+    },
+    {
+      "path": "index.html#stress",
+      "label": "Load bench"
+    },
+    {
+      "path": "index.html#model",
+      "label": "Scaling model"
+    },
+    {
+      "path": "index.html#pool",
+      "label": "Replica pool"
+    },
+    {
+      "path": "index.html#trace",
+      "label": "Scale trace"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Capacity modeling",
+  "industry": "Capacity modeling",
+  "audience": "Cloud operators",
+  "style": "Green cell matrix",
+  "goal": "Load bench",
+  "strengths": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Translate utilization and target into desired replicas.",
+  "intent": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "visual": "Green cell matrix / 11291f e9ffe8 a8f074 11291f 234435 monospace",
+  "layout": "Metric header with replica field and load presets",
+  "interaction": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "task": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+      "takeaway": "Translate utilization and target into desired replicas."
+    }
+  ],
+  "references": [
+    "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Metric header with replica field and load presets",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Green cell matrix",
+  "id": "236"
+}

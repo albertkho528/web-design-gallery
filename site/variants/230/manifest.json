@@ -1,0 +1,72 @@
+{
+  "title": "Parcel Fold",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Orders"
+    },
+    {
+      "path": "index.html#lines",
+      "label": "Order lines"
+    },
+    {
+      "path": "index.html#policy",
+      "label": "Return policy"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Parcel check"
+    },
+    {
+      "path": "index.html#label",
+      "label": "Packing slip"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Returns software",
+  "industry": "Returns software",
+  "audience": "Retail operations",
+  "style": "Peach shipping label",
+  "goal": "Order lines",
+  "strengths": "Apply window and final-sale exclusions to generate a simulated return slip.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Distinguish date rules from excluded items.",
+  "intent": "Apply window and final-sale exclusions to generate a simulated return slip.",
+  "visual": "Peach shipping label / ffe2cc 47201d 7b2917 ffffff fffaf3 Arial",
+  "layout": "Perforated order ticket and policy sidecar",
+  "interaction": "Apply window and final-sale exclusions to generate a simulated return slip.",
+  "task": "Apply window and final-sale exclusions to generate a simulated return slip.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/return-rules",
+      "takeaway": "Distinguish date rules from excluded items."
+    }
+  ],
+  "references": [
+    "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/return-rules"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Perforated order ticket and policy sidecar",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Peach shipping label",
+  "id": "230"
+}

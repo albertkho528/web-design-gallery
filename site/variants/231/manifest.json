@@ -1,0 +1,72 @@
+{
+  "title": "Unitfall",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Rate ladder"
+    },
+    {
+      "path": "index.html#meter",
+      "label": "Meter lab"
+    },
+    {
+      "path": "index.html#rates",
+      "label": "Price book"
+    },
+    {
+      "path": "index.html#breakdown",
+      "label": "Line items"
+    },
+    {
+      "path": "index.html#quote",
+      "label": "Estimate"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Meter pricing",
+  "industry": "Meter pricing",
+  "audience": "Platform finance teams",
+  "style": "Violet staircase",
+  "goal": "Meter lab",
+  "strengths": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Separate graduated charges from a volume rate.",
+  "intent": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+  "visual": "Violet staircase / edeaff 271562 4622c2 ffffff d5cbff Arial",
+  "layout": "Rate ladder and invoice tear-off",
+  "interaction": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+  "task": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.stripe.com/api/invoices/object",
+      "takeaway": "Separate graduated charges from a volume rate."
+    }
+  ],
+  "references": [
+    "https://docs.stripe.com/api/invoices/object"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Rate ladder and invoice tear-off",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Violet staircase",
+  "id": "231"
+}

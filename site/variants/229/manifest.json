@@ -1,0 +1,72 @@
+{
+  "title": "Inkproof",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Cover"
+    },
+    {
+      "path": "index.html#issues",
+      "label": "Findings"
+    },
+    {
+      "path": "index.html#palette",
+      "label": "Token shelf"
+    },
+    {
+      "path": "index.html#math",
+      "label": "Ratio guide"
+    },
+    {
+      "path": "index.html#pass",
+      "label": "Audit note"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Accessibility testing",
+  "industry": "Accessibility testing",
+  "audience": "Interface designers",
+  "style": "Magazine type specimen",
+  "goal": "Token shelf",
+  "strengths": "Repair low-contrast text with computed foreground and background ratios.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Report a numeric contrast ratio for normal text.",
+  "intent": "Repair low-contrast text with computed foreground and background ratios.",
+  "visual": "Magazine type specimen / ffffff 141414 101010 ffffff ffea40 Arial",
+  "layout": "Typographic cover, issue list and token swatch shelf",
+  "interaction": "Repair low-contrast text with computed foreground and background ratios.",
+  "task": "Repair low-contrast text with computed foreground and background ratios.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://webaim.org/resources/contrastchecker//",
+      "takeaway": "Report a numeric contrast ratio for normal text."
+    }
+  ],
+  "references": [
+    "https://webaim.org/resources/contrastchecker//"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Typographic cover, issue list and token swatch shelf",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Magazine type specimen",
+  "id": "229"
+}

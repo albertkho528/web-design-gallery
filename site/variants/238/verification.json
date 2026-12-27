@@ -1,0 +1,107 @@
+{
+  "id": "238",
+  "features": [
+    "Library",
+    "Variant grid",
+    "Inspector",
+    "Property spec",
+    "Published set"
+  ],
+  "flow": "Populate missing control states without duplicating property combinations.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#matrix",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#inspector",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#set",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#matrix",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#inspector",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#set",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#matrix",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#inspector",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#set",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

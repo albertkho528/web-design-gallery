@@ -1,0 +1,72 @@
+{
+  "title": "Switchcase",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Library"
+    },
+    {
+      "path": "index.html#matrix",
+      "label": "Variant grid"
+    },
+    {
+      "path": "index.html#inspector",
+      "label": "Inspector"
+    },
+    {
+      "path": "index.html#spec",
+      "label": "Property spec"
+    },
+    {
+      "path": "index.html#set",
+      "label": "Published set"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Component library",
+  "industry": "Component library",
+  "audience": "Design engineers",
+  "style": "Cobalt specimen lab",
+  "goal": "Inspector",
+  "strengths": "Populate missing control states without duplicating property combinations.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Use named properties to identify component variants.",
+  "intent": "Populate missing control states without duplicating property combinations.",
+  "visual": "Cobalt specimen lab / eff2ff 19275c 123bd2 ffffff d5dcff Arial",
+  "layout": "Property matrix with missing cells and inspector",
+  "interaction": "Populate missing control states without duplicating property combinations.",
+  "task": "Populate missing control states without duplicating property combinations.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants",
+      "takeaway": "Use named properties to identify component variants."
+    }
+  ],
+  "references": [
+    "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Property matrix with missing cells and inspector",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Cobalt specimen lab",
+  "id": "238"
+}

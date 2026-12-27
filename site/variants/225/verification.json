@@ -1,0 +1,107 @@
+{
+  "id": "225",
+  "features": [
+    "Rooms",
+    "Lamp rule",
+    "Try a scene",
+    "Event diary",
+    "How it works"
+  ],
+  "flow": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#wire",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sandbox",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#trace",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#logic",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#wire",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sandbox",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#trace",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#logic",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#wire",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sandbox",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#trace",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#logic",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

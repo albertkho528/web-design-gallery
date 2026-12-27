@@ -1,0 +1,72 @@
+{
+  "title": "Fencepost Relay",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Route"
+    },
+    {
+      "path": "index.html#ride",
+      "label": "Replay"
+    },
+    {
+      "path": "index.html#district",
+      "label": "Boundary"
+    },
+    {
+      "path": "index.html#events",
+      "label": "Crossings"
+    },
+    {
+      "path": "index.html#run",
+      "label": "Trip report"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Fleet events",
+  "industry": "Fleet events",
+  "audience": "Dispatch coordinators",
+  "style": "Teal route diagram",
+  "goal": "Replay",
+  "strengths": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Replay simulated positions to explain boundary events.",
+  "intent": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "visual": "Teal route diagram / 003b40 e3ffff 87ffd1 003033 14545b Arial",
+  "layout": "Horizontal stop line with station links and checkpoint log",
+  "interaction": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "task": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.mapbox.com/help/tutorials/ios-geofencing/",
+      "takeaway": "Replay simulated positions to explain boundary events."
+    }
+  ],
+  "references": [
+    "https://docs.mapbox.com/help/tutorials/ios-geofencing/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Horizontal stop line with station links and checkpoint log",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Teal route diagram",
+  "id": "233"
+}

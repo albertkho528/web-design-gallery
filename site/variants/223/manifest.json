@@ -1,0 +1,72 @@
+{
+  "title": "Cutword",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Screening room"
+    },
+    {
+      "path": "index.html#cut",
+      "label": "Timing track"
+    },
+    {
+      "path": "index.html#frame",
+      "label": "Frame preview"
+    },
+    {
+      "path": "index.html#script",
+      "label": "Transcript"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Caption proof"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Caption editing",
+  "industry": "Caption editing",
+  "audience": "Film editors",
+  "style": "Plum cinema",
+  "goal": "Timing track",
+  "strengths": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Keep timed text and frame preview together.",
+  "intent": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "visual": "Plum cinema / 211628 fff6eb ffb0d1 231228 462e51 Georgia",
+  "layout": "Widescreen poster with transport rail and cue track",
+  "interaction": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "task": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript",
+      "takeaway": "Keep timed text and frame preview together."
+    }
+  ],
+  "references": [
+    "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Widescreen poster with transport rail and cue track",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Plum cinema",
+  "id": "223"
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Driftplot",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Atlas"
+    },
+    {
+      "path": "index.html#layer",
+      "label": "Spread"
+    },
+    {
+      "path": "index.html#scale",
+      "label": "Map key"
+    },
+    {
+      "path": "index.html#survey",
+      "label": "Point register"
+    },
+    {
+      "path": "index.html#plate",
+      "label": "Saved plate"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Density mapping",
+  "industry": "Density mapping",
+  "audience": "Urban researchers",
+  "style": "Light street atlas",
+  "goal": "Spread",
+  "strengths": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Expose heatmap radius as a visible screen distance.",
+  "intent": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+  "visual": "Light street atlas / eaf3eb 10352d 005b53 ffffff c9dfcf Arial",
+  "layout": "Map canvas with inset layer key and field notes",
+  "interaction": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+  "task": "Adjust point spread to connect a cluster while preserving an isolated stop.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.mapbox.com/flutter/maps/api/latest/mapbox_maps_flutter/HeatmapLayer/heatmapRadius.html",
+      "takeaway": "Expose heatmap radius as a visible screen distance."
+    }
+  ],
+  "references": [
+    "https://docs.mapbox.com/flutter/maps/api/latest/mapbox_maps_flutter/HeatmapLayer/heatmapRadius.html"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Map canvas with inset layer key and field notes",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Light street atlas",
+  "id": "227"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "236",
+  "features": [
+    "Cluster",
+    "Load bench",
+    "Scaling model",
+    "Replica pool",
+    "Scale trace"
+  ],
+  "flow": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#stress",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#model",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pool",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#trace",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stress",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#model",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pool",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#trace",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stress",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#model",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pool",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#trace",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

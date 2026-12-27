@@ -1,0 +1,72 @@
+{
+  "title": "Pagecoil",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Manual"
+    },
+    {
+      "path": "index.html#endpoint",
+      "label": "GET leaves"
+    },
+    {
+      "path": "index.html#shell",
+      "label": "Run request"
+    },
+    {
+      "path": "index.html#trail",
+      "label": "Response log"
+    },
+    {
+      "path": "index.html#complete",
+      "label": "Local cache"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "API playground",
+  "industry": "API playground",
+  "audience": "Integration developers",
+  "style": "Terminal amber",
+  "goal": "Run request",
+  "strengths": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Surface continuation information next to response rows.",
+  "intent": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+  "visual": "Terminal amber / 171616 ffebca ffbe56 181411 322d28 monospace",
+  "layout": "Command manual with prompt links and response panes",
+  "interaction": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+  "task": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+      "takeaway": "Surface continuation information next to response rows."
+    }
+  ],
+  "references": [
+    "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Command manual with prompt links and response panes",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Terminal amber",
+  "id": "228"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "231",
+  "features": [
+    "Rate ladder",
+    "Meter lab",
+    "Price book",
+    "Line items",
+    "Estimate"
+  ],
+  "flow": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#meter",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rates",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#breakdown",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#quote",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#meter",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rates",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#breakdown",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#quote",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#meter",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rates",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#breakdown",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#quote",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Pilot Kiln",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Launch deck"
+    },
+    {
+      "path": "index.html#flag",
+      "label": "Exposure"
+    },
+    {
+      "path": "index.html#signals",
+      "label": "Telemetry"
+    },
+    {
+      "path": "index.html#policy",
+      "label": "Stop rule"
+    },
+    {
+      "path": "index.html#journal",
+      "label": "Release journal"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Feature rollout",
+  "industry": "Feature rollout",
+  "audience": "Release managers",
+  "style": "Black and sulfur mission strip",
+  "goal": "Exposure",
+  "strengths": "Increase exposure safely, inspect a failed cohort and roll back.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Visualize a percentage as a stable subset of accounts.",
+  "intent": "Increase exposure safely, inspect a failed cohort and roll back.",
+  "visual": "Black and sulfur mission strip / 131512 f6f8db efff4b 111111 31352b Arial",
+  "layout": "Centered cohort constellation with segmented console tabs",
+  "interaction": "Increase exposure safely, inspect a failed cohort and roll back.",
+  "task": "Increase exposure safely, inspect a failed cohort and roll back.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://launchdarkly.com/docs/home/releases/percentage-rollouts",
+      "takeaway": "Visualize a percentage as a stable subset of accounts."
+    }
+  ],
+  "references": [
+    "https://launchdarkly.com/docs/home/releases/percentage-rollouts"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Centered cohort constellation with segmented console tabs",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Black and sulfur mission strip",
+  "id": "222"
+}

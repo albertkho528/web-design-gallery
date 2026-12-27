@@ -1,0 +1,107 @@
+{
+  "id": "233",
+  "features": [
+    "Route",
+    "Replay",
+    "Boundary",
+    "Crossings",
+    "Trip report"
+  ],
+  "flow": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#ride",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#district",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#events",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#run",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#ride",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#district",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#events",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#run",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#ride",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#district",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#events",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#run",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

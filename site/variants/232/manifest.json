@@ -1,0 +1,72 @@
+{
+  "title": "Gatherpress",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Press"
+    },
+    {
+      "path": "index.html#count",
+      "label": "Pagination"
+    },
+    {
+      "path": "index.html#sheets",
+      "label": "Printer spreads"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Fold note"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Proof stack"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Print imposition",
+  "industry": "Print imposition",
+  "audience": "Zine publishers",
+  "style": "Red editorial spreads",
+  "goal": "Pagination",
+  "strengths": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Expose imposed printer spreads independently of reading order.",
+  "intent": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+  "visual": "Red editorial spreads / fff6e8 891717 991616 ffffff ffdcca Georgia",
+  "layout": "Book spine index with paired leaves and flip controls",
+  "interaction": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+  "task": "Pad a booklet to four-page signatures and proof both sides of sheets.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://helpx.adobe.com/indesign/desktop/print/print-booklets/impose-documents-for-booklet-printing.html",
+      "takeaway": "Expose imposed printer spreads independently of reading order."
+    }
+  ],
+  "references": [
+    "https://helpx.adobe.com/indesign/desktop/print/print-booklets/impose-documents-for-booklet-printing.html"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Book spine index with paired leaves and flip controls",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Red editorial spreads",
+  "id": "232"
+}

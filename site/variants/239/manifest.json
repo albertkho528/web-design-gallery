@@ -1,0 +1,72 @@
+{
+  "title": "Echo Sieve",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Stream"
+    },
+    {
+      "path": "index.html#keys",
+      "label": "Fingerprint"
+    },
+    {
+      "path": "index.html#groups",
+      "label": "Buckets"
+    },
+    {
+      "path": "index.html#fields",
+      "label": "Event schema"
+    },
+    {
+      "path": "index.html#receipt",
+      "label": "Rule record"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Log grouping",
+  "industry": "Log grouping",
+  "audience": "Support engineers",
+  "style": "Copper event tape",
+  "goal": "Fingerprint",
+  "strengths": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Show which identifiers drive grouping.",
+  "intent": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+  "visual": "Copper event tape / 251d1c ffeee3 ffad72 251d1c 47352f monospace",
+  "layout": "Descending event ledger and aggregation pipeline",
+  "interaction": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+  "task": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.sentry.io/concepts/data-management/event-grouping/",
+      "takeaway": "Show which identifiers drive grouping."
+    }
+  ],
+  "references": [
+    "https://docs.sentry.io/concepts/data-management/event-grouping/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Descending event ledger and aggregation pipeline",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Copper event tape",
+  "id": "239"
+}

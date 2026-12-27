@@ -1,0 +1,107 @@
+{
+  "id": "239",
+  "features": [
+    "Stream",
+    "Fingerprint",
+    "Buckets",
+    "Event schema",
+    "Rule record"
+  ],
+  "flow": "Collapse noisy render events by stable fields while keeping separate faults apart.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#keys",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#groups",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#fields",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#keys",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#groups",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#fields",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#keys",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#groups",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#fields",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

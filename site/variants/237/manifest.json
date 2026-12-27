@@ -1,0 +1,72 @@
+{
+  "title": "Credit Loom",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Exhibition"
+    },
+    {
+      "path": "index.html#object",
+      "label": "Object card"
+    },
+    {
+      "path": "index.html#credit",
+      "label": "Credit margin"
+    },
+    {
+      "path": "index.html#license",
+      "label": "Licence notes"
+    },
+    {
+      "path": "index.html#caption",
+      "label": "Wall label"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Rights metadata",
+  "industry": "Rights metadata",
+  "audience": "Museum editors",
+  "style": "Ochre collection catalogue",
+  "goal": "Credit margin",
+  "strengths": "Assemble attribution including edits and license for a cropped sample image.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Keep attribution and changes visible alongside a work.",
+  "intent": "Assemble attribution including edits and license for a cropped sample image.",
+  "visual": "Ochre collection catalogue / fbefcf 452e1c 653919 ffffff f4d390 Georgia",
+  "layout": "Exhibit plates and annotated credit margin",
+  "interaction": "Assemble attribution including edits and license for a cropped sample image.",
+  "task": "Assemble attribution including edits and license for a cropped sample image.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+      "takeaway": "Keep attribution and changes visible alongside a work."
+    }
+  ],
+  "references": [
+    "https://creativecommons.org/licenses/by/4.0/deed.en"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Exhibit plates and annotated credit margin",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Ochre collection catalogue",
+  "id": "237"
+}

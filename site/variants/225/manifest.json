@@ -1,0 +1,72 @@
+{
+  "title": "Dusklet",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Rooms"
+    },
+    {
+      "path": "index.html#wire",
+      "label": "Lamp rule"
+    },
+    {
+      "path": "index.html#sandbox",
+      "label": "Try a scene"
+    },
+    {
+      "path": "index.html#trace",
+      "label": "Event diary"
+    },
+    {
+      "path": "index.html#logic",
+      "label": "How it works"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Technology and SaaS",
+  "subsector": "Home automation",
+  "industry": "Home automation",
+  "audience": "Lighting designers",
+  "style": "Warm paper lamps",
+  "goal": "Lamp rule",
+  "strengths": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Explain the difference between a triggering event and its condition.",
+  "intent": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+  "visual": "Warm paper lamps / fff4e2 432622 833822 ffffff ffd4af Georgia",
+  "layout": "Room diptych with sentence builder and scene switcher",
+  "interaction": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+  "task": "Wire a lamp condition, replay daylight and dusk and check the event trace.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.home-assistant.io/docs/automation/condition",
+      "takeaway": "Explain the difference between a triggering event and its condition."
+    }
+  ],
+  "references": [
+    "https://www.home-assistant.io/docs/automation/condition"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Room diptych with sentence builder and scene switcher",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Manage work",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Warm paper lamps",
+  "id": "225"
+}
