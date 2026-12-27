@@ -1,0 +1,67 @@
+{
+  "id": "309",
+  "title": "First Light Stores",
+  "industry": "Warehouse",
+  "subsector": "Warehouse",
+  "audience": "Stock coordinators",
+  "style": "Paper stock ledger",
+  "visualLanguage": "Paper stock ledger",
+  "layout": "Expiry calendar with pull slips",
+  "interaction": "Release the earliest eligible lots until the order is filled",
+  "task": "Release the earliest eligible lots until the order is filled",
+  "goal": "Hold",
+  "intent": "Release the earliest eligible lots until the order is filled",
+  "purpose": "Move people and goods",
+  "strengths": "Release the earliest eligible lots until the order is filled",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Use first-expiry-first-out picking with unavailable lots excluded. Release the earliest eligible lots until the order is filled.",
+  "motion": "Static",
+  "references": [
+    "https://learn.microsoft.com/en-gb/dynamics365/business-central/warehouse-picking-by-fefo"
+  ],
+  "research": [
+    {
+      "url": "https://learn.microsoft.com/en-gb/dynamics365/business-central/warehouse-picking-by-fefo",
+      "takeaway": "Use first-expiry-first-out picking with unavailable lots excluded"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Lots"
+    },
+    {
+      "path": "index.html#hold",
+      "label": "Hold"
+    },
+    {
+      "path": "index.html#pick",
+      "label": "Pick"
+    },
+    {
+      "path": "index.html#slip",
+      "label": "Slip"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Expiry calendar with pull slips",
+  "mobileNotes": "Follow Hold and Pick using the compact navigation. Refuse a later lot while an earlier one remains.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

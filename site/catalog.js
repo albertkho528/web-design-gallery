@@ -23609,5 +23609,1365 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "301",
+    "title": "Pace Loop",
+    "industry": "Bus operations",
+    "subsector": "Bus operations",
+    "audience": "Transit trainees",
+    "style": "Electric cobalt timing dial",
+    "visualLanguage": "Electric cobalt timing dial",
+    "layout": "Clock face and interval strip",
+    "interaction": "Restore even ten-minute headways by retiming two departures",
+    "task": "Restore even ten-minute headways by retiming two departures",
+    "goal": "Dispatch",
+    "intent": "Restore even ten-minute headways by retiming two departures",
+    "purpose": "Move people and goods",
+    "strengths": "Restore even ten-minute headways by retiming two departures",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Use spacing between buses as the operational unit. Restore even ten-minute headways by retiming two departures.",
+    "motion": "Static",
+    "references": [
+      "https://transitmatters.org/blog/mbta-headway-management-22-bus-ashmont-ruggles-dorchester"
+    ],
+    "research": [
+      {
+        "url": "https://transitmatters.org/blog/mbta-headway-management-22-bus-ashmont-ruggles-dorchester",
+        "takeaway": "Use spacing between buses as the operational unit"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Loop"
+      },
+      {
+        "path": "index.html#dispatch",
+        "label": "Dispatch"
+      },
+      {
+        "path": "index.html#waits",
+        "label": "Waits"
+      },
+      {
+        "path": "index.html#service",
+        "label": "Service"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Clock face and interval strip",
+    "mobileNotes": "Follow Dispatch and Waits using the compact navigation. Unequal gaps block the dispatch release.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "302",
+    "title": "Ribbon Claim",
+    "industry": "Airports",
+    "subsector": "Airports",
+    "audience": "Arrival teams",
+    "style": "Warm enamel baggage tags",
+    "visualLanguage": "Warm enamel baggage tags",
+    "layout": "Carousel and perforated claim stub",
+    "interaction": "Trace a missing handoff and pair the right claim stub with a bag",
+    "task": "Trace a missing handoff and pair the right claim stub with a bag",
+    "goal": "Scans",
+    "intent": "Trace a missing handoff and pair the right claim stub with a bag",
+    "purpose": "Move people and goods",
+    "strengths": "Trace a missing handoff and pair the right claim stub with a bag",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Show each custody scan separately. Trace a missing handoff and pair the right claim stub with a bag.",
+    "motion": "Static",
+    "references": [
+      "https://www.iata.org/en/programs/ops-infra/baggage/baggage-tracking"
+    ],
+    "research": [
+      {
+        "url": "https://www.iata.org/en/programs/ops-infra/baggage/baggage-tracking",
+        "takeaway": "Show each custody scan separately"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Belt"
+      },
+      {
+        "path": "index.html#scans",
+        "label": "Scans"
+      },
+      {
+        "path": "index.html#match",
+        "label": "Match"
+      },
+      {
+        "path": "index.html#counter",
+        "label": "Counter"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Carousel and perforated claim stub",
+    "mobileNotes": "Follow Scans and Match using the compact navigation. Reject an incomplete journey or another tag.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "303",
+    "title": "Level by Level",
+    "industry": "Station access",
+    "subsector": "Station access",
+    "audience": "Step-free travellers",
+    "style": "Ink and apricot cutaway",
+    "visualLanguage": "Ink and apricot cutaway",
+    "layout": "Lift shaft and floor index",
+    "interaction": "Find a continuous step-free chain to a level boarding zone",
+    "task": "Find a continuous step-free chain to a level boarding zone",
+    "goal": "Lifts",
+    "intent": "Find a continuous step-free chain to a level boarding zone",
+    "purpose": "Move people and goods",
+    "strengths": "Find a continuous step-free chain to a level boarding zone",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Distinguish access to a platform from access to the vehicle. Find a continuous step-free chain to a level boarding zone.",
+    "motion": "Static",
+    "references": [
+      "https://tfl.gov.uk/api/document/stepfreetubeguidemap1.pdf"
+    ],
+    "research": [
+      {
+        "url": "https://tfl.gov.uk/api/document/stepfreetubeguidemap1.pdf",
+        "takeaway": "Distinguish access to a platform from access to the vehicle"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Floors"
+      },
+      {
+        "path": "index.html#lifts",
+        "label": "Lifts"
+      },
+      {
+        "path": "index.html#platform",
+        "label": "Platform"
+      },
+      {
+        "path": "index.html#access-note",
+        "label": "Access note"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Lift shaft and floor index",
+    "mobileNotes": "Follow Lifts and Platform using the compact navigation. Stairs or a gap break the chain.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "304",
+    "title": "Dock Bloom",
+    "industry": "Bike share",
+    "subsector": "Bike share",
+    "audience": "Neighbourhood riders",
+    "style": "Botanical wheel clusters",
+    "visualLanguage": "Botanical wheel clusters",
+    "layout": "Capacity rosettes and a carried bike",
+    "interaction": "Rebalance three docks one bicycle at a time",
+    "task": "Rebalance three docks one bicycle at a time",
+    "goal": "Pickup",
+    "intent": "Rebalance three docks one bicycle at a time",
+    "purpose": "Move people and goods",
+    "strengths": "Rebalance three docks one bicycle at a time",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Represent surplus and shortage as visible inventory. Rebalance three docks one bicycle at a time.",
+    "motion": "Static",
+    "references": [
+      "https://help.citibikenyc.com/hc/en-us/articles/50459504843149-Bike-Angels"
+    ],
+    "research": [
+      {
+        "url": "https://help.citibikenyc.com/hc/en-us/articles/50459504843149-Bike-Angels",
+        "takeaway": "Represent surplus and shortage as visible inventory"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Square"
+      },
+      {
+        "path": "index.html#pickup",
+        "label": "Pickup"
+      },
+      {
+        "path": "index.html#return",
+        "label": "Return"
+      },
+      {
+        "path": "index.html#balance",
+        "label": "Balance"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Capacity rosettes and a carried bike",
+    "mobileNotes": "Follow Pickup and Return using the compact navigation. Prevent empty pickups and full returns.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "305",
+    "title": "Coach Letters",
+    "industry": "Passenger rail",
+    "subsector": "Passenger rail",
+    "audience": "Occasional riders",
+    "style": "Maroon railway stationery",
+    "visualLanguage": "Maroon railway stationery",
+    "layout": "Reversible coach strip with platform letters",
+    "interaction": "Locate a quiet coach after a train changes direction",
+    "task": "Locate a quiet coach after a train changes direction",
+    "goal": "Facilities",
+    "intent": "Locate a quiet coach after a train changes direction",
+    "purpose": "Move people and goods",
+    "strengths": "Locate a quiet coach after a train changes direction",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Record onboard facilities as attributes of individual coaches. Locate a quiet coach after a train changes direction.",
+    "motion": "Static",
+    "references": [
+      "https://www.nationalrail.co.uk/on-the-train/quiet-coaches/"
+    ],
+    "research": [
+      {
+        "url": "https://www.nationalrail.co.uk/on-the-train/quiet-coaches/",
+        "takeaway": "Record onboard facilities as attributes of individual coaches"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Formation"
+      },
+      {
+        "path": "index.html#facilities",
+        "label": "Facilities"
+      },
+      {
+        "path": "index.html#platform",
+        "label": "Platform"
+      },
+      {
+        "path": "index.html#boarding",
+        "label": "Boarding"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Reversible coach strip with platform letters",
+    "mobileNotes": "Follow Facilities and Platform using the compact navigation. A loud coach or wrong marker blocks boarding.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "306",
+    "title": "Lift Bay",
+    "industry": "Port logistics",
+    "subsector": "Port logistics",
+    "audience": "Yard planners",
+    "style": "Orange gantry elevation",
+    "visualLanguage": "Orange gantry elevation",
+    "layout": "Container columns and move register",
+    "interaction": "Uncover an outbound unit with top-only moves and limited stack space",
+    "task": "Uncover an outbound unit with top-only moves and limited stack space",
+    "goal": "Crane",
+    "intent": "Uncover an outbound unit with top-only moves and limited stack space",
+    "purpose": "Move people and goods",
+    "strengths": "Uncover an outbound unit with top-only moves and limited stack space",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Model separate yard stacks and crane movements. Uncover an outbound unit with top-only moves and limited stack space.",
+    "motion": "Static",
+    "references": [
+      "https://www2.apmterminals.com/en/maasvlakte/modalities/yard"
+    ],
+    "research": [
+      {
+        "url": "https://www2.apmterminals.com/en/maasvlakte/modalities/yard",
+        "takeaway": "Model separate yard stacks and crane movements"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Yard"
+      },
+      {
+        "path": "index.html#crane",
+        "label": "Crane"
+      },
+      {
+        "path": "index.html#gate",
+        "label": "Gate"
+      },
+      {
+        "path": "index.html#moves",
+        "label": "Moves"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Container columns and move register",
+    "mobileNotes": "Follow Crane and Gate using the compact navigation. Refuse a blocked gate pull or excess stack height.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "307",
+    "title": "Trace Blue",
+    "industry": "Cold freight",
+    "subsector": "Cold freight",
+    "audience": "Logistics analysts",
+    "style": "Technical dark strip chart",
+    "visualLanguage": "Technical dark strip chart",
+    "layout": "Telemetry graph with marked sample spans",
+    "interaction": "Bracket consecutive out-of-band readings on a shipment trace",
+    "task": "Bracket consecutive out-of-band readings on a shipment trace",
+    "goal": "Inspect",
+    "intent": "Bracket consecutive out-of-band readings on a shipment trace",
+    "purpose": "Move people and goods",
+    "strengths": "Bracket consecutive out-of-band readings on a shipment trace",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Separate historical temperature data from the selected period. Bracket consecutive out-of-band readings on a shipment trace.",
+    "motion": "Static",
+    "references": [
+      "https://www.maersk.com/digital-services/captain-peter"
+    ],
+    "research": [
+      {
+        "url": "https://www.maersk.com/digital-services/captain-peter",
+        "takeaway": "Separate historical temperature data from the selected period"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Trace"
+      },
+      {
+        "path": "index.html#inspect",
+        "label": "Inspect"
+      },
+      {
+        "path": "index.html#window",
+        "label": "Window"
+      },
+      {
+        "path": "index.html#exception",
+        "label": "Exception"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Telemetry graph with marked sample spans",
+    "mobileNotes": "Follow Inspect and Window using the compact navigation. Require the entire excursion without neighbouring samples.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "308",
+    "title": "Postal Kite",
+    "industry": "Mail processing",
+    "subsector": "Mail processing",
+    "audience": "Sorting apprentices",
+    "style": "Graphic postal overprints",
+    "visualLanguage": "Graphic postal overprints",
+    "layout": "Conveyor queue with marked missorts",
+    "interaction": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+    "task": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+    "goal": "Sort",
+    "intent": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+    "purpose": "Move people and goods",
+    "strengths": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Follow the relationship between sorting machinery and destination bins. Sort coded mail by prefix and recover a damaged destination using its postmark.",
+    "motion": "Static",
+    "references": [
+      "https://news.usps.com/2021/12/08/new-sorters/"
+    ],
+    "research": [
+      {
+        "url": "https://news.usps.com/2021/12/08/new-sorters/",
+        "takeaway": "Follow the relationship between sorting machinery and destination bins"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Queue"
+      },
+      {
+        "path": "index.html#sort",
+        "label": "Sort"
+      },
+      {
+        "path": "index.html#exceptions",
+        "label": "Exceptions"
+      },
+      {
+        "path": "index.html#pouches",
+        "label": "Pouches"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Conveyor queue with marked missorts",
+    "mobileNotes": "Follow Sort and Exceptions using the compact navigation. Hold an unreadable piece until inspected.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "309",
+    "title": "First Light Stores",
+    "industry": "Warehouse",
+    "subsector": "Warehouse",
+    "audience": "Stock coordinators",
+    "style": "Paper stock ledger",
+    "visualLanguage": "Paper stock ledger",
+    "layout": "Expiry calendar with pull slips",
+    "interaction": "Release the earliest eligible lots until the order is filled",
+    "task": "Release the earliest eligible lots until the order is filled",
+    "goal": "Hold",
+    "intent": "Release the earliest eligible lots until the order is filled",
+    "purpose": "Move people and goods",
+    "strengths": "Release the earliest eligible lots until the order is filled",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Use first-expiry-first-out picking with unavailable lots excluded. Release the earliest eligible lots until the order is filled.",
+    "motion": "Static",
+    "references": [
+      "https://learn.microsoft.com/en-gb/dynamics365/business-central/warehouse-picking-by-fefo"
+    ],
+    "research": [
+      {
+        "url": "https://learn.microsoft.com/en-gb/dynamics365/business-central/warehouse-picking-by-fefo",
+        "takeaway": "Use first-expiry-first-out picking with unavailable lots excluded"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Lots"
+      },
+      {
+        "path": "index.html#hold",
+        "label": "Hold"
+      },
+      {
+        "path": "index.html#pick",
+        "label": "Pick"
+      },
+      {
+        "path": "index.html#slip",
+        "label": "Slip"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Expiry calendar with pull slips",
+    "mobileNotes": "Follow Hold and Pick using the compact navigation. Refuse a later lot while an earlier one remains.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "310",
+    "title": "Pocket Wall",
+    "industry": "Parcel network",
+    "subsector": "Parcel network",
+    "audience": "Collection staff",
+    "style": "Modular locker facade",
+    "visualLanguage": "Modular locker facade",
+    "layout": "Compartment doors and size key",
+    "interaction": "Allocate all three parcels while reserving the only deep locker for the largest",
+    "task": "Allocate all three parcels while reserving the only deep locker for the largest",
+    "goal": "Parcels",
+    "intent": "Allocate all three parcels while reserving the only deep locker for the largest",
+    "purpose": "Move people and goods",
+    "strengths": "Allocate all three parcels while reserving the only deep locker for the largest",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Make changing compartment size reversible before closing. Allocate all three parcels while reserving the only deep locker for the largest.",
+    "motion": "Static",
+    "references": [
+      "https://inpost.co.uk/parcel-lockers/sizes"
+    ],
+    "research": [
+      {
+        "url": "https://inpost.co.uk/parcel-lockers/sizes",
+        "takeaway": "Make changing compartment size reversible before closing"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Wall"
+      },
+      {
+        "path": "index.html#parcels",
+        "label": "Parcels"
+      },
+      {
+        "path": "index.html#doors",
+        "label": "Doors"
+      },
+      {
+        "path": "index.html#manifest",
+        "label": "Manifest"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Compartment doors and size key",
+    "mobileNotes": "Follow Parcels and Doors using the compact navigation. Expose wrong-size and occupied-door conflicts.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "311",
+    "title": "Branch Stamps",
+    "industry": "Rail tourism",
+    "subsector": "Rail tourism",
+    "audience": "Day visitors",
+    "style": "Two-colour stamp book",
+    "visualLanguage": "Two-colour stamp book",
+    "layout": "Open passport with station impressions",
+    "interaction": "Collect three station marks before their counters close on a branching railway",
+    "task": "Collect three station marks before their counters close on a branching railway",
+    "goal": "Branch",
+    "intent": "Collect three station marks before their counters close on a branching railway",
+    "purpose": "Move people and goods",
+    "strengths": "Collect three station marks before their counters close on a branching railway",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Use stamp locations and opening times as collection rules. Collect three station marks before their counters close on a branching railway.",
+    "motion": "Static",
+    "references": [
+      "https://asset.japan.travel/image/upload/v1689815226/pdf/East_Japan_Railway_Company_20230718.pdf#page=2"
+    ],
+    "research": [
+      {
+        "url": "https://asset.japan.travel/image/upload/v1689815226/pdf/East_Japan_Railway_Company_20230718.pdf#page=2",
+        "takeaway": "Use stamp locations and opening times as collection rules"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Passport"
+      },
+      {
+        "path": "index.html#branch",
+        "label": "Branch"
+      },
+      {
+        "path": "index.html#hours",
+        "label": "Hours"
+      },
+      {
+        "path": "index.html#imprints",
+        "label": "Imprints"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Open passport with station impressions",
+    "mobileNotes": "Follow Branch and Hours using the compact navigation. A late arrival needs a rewind.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "312",
+    "title": "Ridgeline Reader",
+    "industry": "Local guide",
+    "subsector": "Local guide",
+    "audience": "Lookout visitors",
+    "style": "Panoramic woodcut",
+    "visualLanguage": "Panoramic woodcut",
+    "layout": "Wrapped horizon and compass sight",
+    "interaction": "Identify three distant landmarks from the bearings of a rotating sight",
+    "task": "Identify three distant landmarks from the bearings of a rotating sight",
+    "goal": "Scope",
+    "intent": "Identify three distant landmarks from the bearings of a rotating sight",
+    "purpose": "Move people and goods",
+    "strengths": "Identify three distant landmarks from the bearings of a rotating sight",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Pair a ground-level view with an orientation key. Identify three distant landmarks from the bearings of a rotating sight.",
+    "motion": "Static",
+    "references": [
+      "https://www.nps.gov/places/fairyland-orientation-wayside.htm"
+    ],
+    "research": [
+      {
+        "url": "https://www.nps.gov/places/fairyland-orientation-wayside.htm",
+        "takeaway": "Pair a ground-level view with an orientation key"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Overlook"
+      },
+      {
+        "path": "index.html#scope",
+        "label": "Scope"
+      },
+      {
+        "path": "index.html#index",
+        "label": "Index"
+      },
+      {
+        "path": "index.html#field-key",
+        "label": "Field key"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Wrapped horizon and compass sight",
+    "mobileNotes": "Follow Scope and Index using the compact navigation. A mismatched sighting must be corrected.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "313",
+    "title": "Two Cases",
+    "industry": "Baggage",
+    "subsector": "Baggage",
+    "audience": "Families",
+    "style": "Soft luggage illustration",
+    "visualLanguage": "Soft luggage illustration",
+    "layout": "Two open suitcases with object pockets",
+    "interaction": "Redistribute indivisible belongings to meet two independent bag limits",
+    "task": "Redistribute indivisible belongings to meet two independent bag limits",
+    "goal": "Scales",
+    "intent": "Redistribute indivisible belongings to meet two independent bag limits",
+    "purpose": "Move people and goods",
+    "strengths": "Redistribute indivisible belongings to meet two independent bag limits",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Separate per-bag allowance from a combined total. Redistribute indivisible belongings to meet two independent bag limits.",
+    "motion": "Static",
+    "references": [
+      "https://www.britishairways.com/content/en/gr/information/help/faq/baggage/combine-baggage-allowance"
+    ],
+    "research": [
+      {
+        "url": "https://www.britishairways.com/content/en/gr/information/help/faq/baggage/combine-baggage-allowance",
+        "takeaway": "Separate per-bag allowance from a combined total"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Packing"
+      },
+      {
+        "path": "index.html#scales",
+        "label": "Scales"
+      },
+      {
+        "path": "index.html#transfer",
+        "label": "Transfer"
+      },
+      {
+        "path": "index.html#tags",
+        "label": "Tags"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Two open suitcases with object pockets",
+    "mobileNotes": "Follow Scales and Transfer using the compact navigation. One overweight bag invalidates the pair.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "314",
+    "title": "Day Ticket Lab",
+    "industry": "Urban fares",
+    "subsector": "Urban fares",
+    "audience": "Transit learners",
+    "style": "Thermal roll with ink stamps",
+    "visualLanguage": "Thermal roll with ink stamps",
+    "layout": "Single receipt and cap meter",
+    "interaction": "Complete tap pairs and find the trip on which a daily cap first applies",
+    "task": "Complete tap pairs and find the trip on which a daily cap first applies",
+    "goal": "Tap",
+    "intent": "Complete tap pairs and find the trip on which a daily cap first applies",
+    "purpose": "Move people and goods",
+    "strengths": "Complete tap pairs and find the trip on which a daily cap first applies",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Show the fare limit in the context of successive trips. Complete tap pairs and find the trip on which a daily cap first applies.",
+    "motion": "Static",
+    "references": [
+      "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+    ],
+    "research": [
+      {
+        "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+        "takeaway": "Show the fare limit in the context of successive trips"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Wallet"
+      },
+      {
+        "path": "index.html#tap",
+        "label": "Tap"
+      },
+      {
+        "path": "index.html#policy",
+        "label": "Policy"
+      },
+      {
+        "path": "index.html#receipt",
+        "label": "Receipt"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Single receipt and cap meter",
+    "mobileNotes": "Follow Tap and Policy using the compact navigation. An unmatched tap prevents reconciliation.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "315",
+    "title": "Elsewhen",
+    "industry": "Travel planning",
+    "subsector": "Travel planning",
+    "audience": "Long-haul passengers",
+    "style": "Sun and moon diptych",
+    "visualLanguage": "Sun and moon diptych",
+    "layout": "Dual clocks and date ribbon",
+    "interaction": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "task": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "goal": "Flight",
+    "intent": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "purpose": "Move people and goods",
+    "strengths": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Distinguish elapsed travel from local clock labels. Resolve an eastbound date change and mark the correct local arrival day and hour.",
+    "motion": "Static",
+    "references": [
+      "https://www.timeanddate.com/time/dateline.html"
+    ],
+    "research": [
+      {
+        "url": "https://www.timeanddate.com/time/dateline.html",
+        "takeaway": "Distinguish elapsed travel from local clock labels"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Clocks"
+      },
+      {
+        "path": "index.html#flight",
+        "label": "Flight"
+      },
+      {
+        "path": "index.html#calendar",
+        "label": "Calendar"
+      },
+      {
+        "path": "index.html#postcard",
+        "label": "Postcard"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Dual clocks and date ribbon",
+    "mobileNotes": "Follow Flight and Calendar using the compact navigation. An incorrect local date or hour must be revised.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "316",
+    "title": "Motor Folio",
+    "industry": "Fleet management",
+    "subsector": "Fleet management",
+    "audience": "Depot planners",
+    "style": "Graphite workshop register",
+    "visualLanguage": "Graphite workshop register",
+    "layout": "Odometer index and dated job cards",
+    "interaction": "Identify vehicles due by distance or time and sequence only those service jobs",
+    "task": "Identify vehicles due by distance or time and sequence only those service jobs",
+    "goal": "Intervals",
+    "intent": "Identify vehicles due by distance or time and sequence only those service jobs",
+    "purpose": "Move people and goods",
+    "strengths": "Identify vehicles due by distance or time and sequence only those service jobs",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Test independent maintenance triggers for each asset. Identify vehicles due by distance or time and sequence only those service jobs.",
+    "motion": "Static",
+    "references": [
+      "https://support.geotab.com/help/mygeotab/maintenance-and-diagnostics/work-order-management/maintenance-schedules"
+    ],
+    "research": [
+      {
+        "url": "https://support.geotab.com/help/mygeotab/maintenance-and-diagnostics/work-order-management/maintenance-schedules",
+        "takeaway": "Test independent maintenance triggers for each asset"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Fleet"
+      },
+      {
+        "path": "index.html#intervals",
+        "label": "Intervals"
+      },
+      {
+        "path": "index.html#workshop",
+        "label": "Workshop"
+      },
+      {
+        "path": "index.html#release",
+        "label": "Release"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Odometer index and dated job cards",
+    "mobileNotes": "Follow Intervals and Workshop using the compact navigation. Flag premature jobs and missing overdue vehicles.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "317",
+    "title": "Calm Carriage",
+    "industry": "Rail discovery",
+    "subsector": "Rail discovery",
+    "audience": "Sensory-conscious commuters",
+    "style": "Lavender woven heat map",
+    "visualLanguage": "Lavender woven heat map",
+    "layout": "Load by segment with row and column readings",
+    "interaction": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+    "task": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+    "goal": "Segments",
+    "intent": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+    "purpose": "Move people and goods",
+    "strengths": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Distinguish expected train crowding by departure. Compare crowding across a chosen segment and find the quietest departure under a deadline.",
+    "motion": "Static",
+    "references": [
+      "https://www.ns.nl/en/travel/how-to-travel-by-train/calmer-travel"
+    ],
+    "research": [
+      {
+        "url": "https://www.ns.nl/en/travel/how-to-travel-by-train/calmer-travel",
+        "takeaway": "Distinguish expected train crowding by departure"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Crowding"
+      },
+      {
+        "path": "index.html#segments",
+        "label": "Segments"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Compare"
+      },
+      {
+        "path": "index.html#journey",
+        "label": "Journey"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Load by segment with row and column readings",
+    "mobileNotes": "Follow Segments and Compare using the compact navigation. A late or busier alternative cannot win.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "318",
+    "title": "Water Stair",
+    "industry": "Canal heritage",
+    "subsector": "Canal heritage",
+    "audience": "Museum learners",
+    "style": "Layered blue section drawing",
+    "visualLanguage": "Layered blue section drawing",
+    "layout": "Hydraulic chamber and sequence log",
+    "interaction": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "task": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "goal": "Gates",
+    "intent": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "purpose": "Move people and goods",
+    "strengths": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Use the chamber as the variable linking the two waterways. Move a model boat through two water levels while maintaining equal levels at each open gate.",
+    "motion": "Static",
+    "references": [
+      "https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work"
+    ],
+    "research": [
+      {
+        "url": "https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work",
+        "takeaway": "Use the chamber as the variable linking the two waterways"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Model"
+      },
+      {
+        "path": "index.html#gates",
+        "label": "Gates"
+      },
+      {
+        "path": "index.html#water",
+        "label": "Water"
+      },
+      {
+        "path": "index.html#passage",
+        "label": "Passage"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Hydraulic chamber and sequence log",
+    "mobileNotes": "Follow Gates and Water using the compact navigation. Reject a gate opening across unequal water levels.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "319",
+    "title": "Line Finder",
+    "industry": "Bus directory",
+    "subsector": "Bus directory",
+    "audience": "Transit visitors",
+    "style": "Municipal route typography",
+    "visualLanguage": "Municipal route typography",
+    "layout": "Alphabetical stop index and service matrix",
+    "interaction": "Intersect stop service lists with a day filter and verify a direct line",
+    "task": "Intersect stop service lists with a day filter and verify a direct line",
+    "goal": "Lines",
+    "intent": "Intersect stop service lists with a day filter and verify a direct line",
+    "purpose": "Move people and goods",
+    "strengths": "Intersect stop service lists with a day filter and verify a direct line",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Keep route maps and service days alongside stop listings. Intersect stop service lists with a day filter and verify a direct line.",
+    "motion": "Static",
+    "references": [
+      "https://trimet.org/schedules/"
+    ],
+    "research": [
+      {
+        "url": "https://trimet.org/schedules/",
+        "takeaway": "Keep route maps and service days alongside stop listings"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Stops"
+      },
+      {
+        "path": "index.html#lines",
+        "label": "Lines"
+      },
+      {
+        "path": "index.html#days",
+        "label": "Days"
+      },
+      {
+        "path": "index.html#connection",
+        "label": "Connection"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Alphabetical stop index and service matrix",
+    "mobileNotes": "Follow Lines and Days using the compact navigation. A missing service day needs a different route.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "320",
+    "title": "Window Seat Atlas",
+    "industry": "Scenic rail",
+    "subsector": "Scenic rail",
+    "audience": "Rail tourists",
+    "style": "Alpine travel lithographs",
+    "visualLanguage": "Alpine travel lithographs",
+    "layout": "Panorama windows and direction strip",
+    "interaction": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "task": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "goal": "Landmarks",
+    "intent": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "purpose": "Move people and goods",
+    "strengths": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+    "rationale": "Tell the rail journey through ordered landmarks. Choose a side for each scenic section and restore the correct sequence on reversal.",
+    "motion": "Static",
+    "references": [
+      "https://glacierexpress.ch/en/route"
+    ],
+    "research": [
+      {
+        "url": "https://glacierexpress.ch/en/route",
+        "takeaway": "Tell the rail journey through ordered landmarks"
+      }
+    ],
+    "collection": "Business collections",
+    "sector": "Transport, logistics & travel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "scope": "Full website",
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Windows"
+      },
+      {
+        "path": "index.html#landmarks",
+        "label": "Landmarks"
+      },
+      {
+        "path": "index.html#direction",
+        "label": "Direction"
+      },
+      {
+        "path": "index.html#album",
+        "label": "Album"
+      }
+    ],
+    "density": "Medium",
+    "desktopNotes": "Panorama windows and direction strip",
+    "mobileNotes": "Follow Landmarks and Direction using the compact navigation. Wrong-side marks must be realigned.",
+    "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
+    "keywords": "transport travel logistics freight tourism delivery"
   }
 ];

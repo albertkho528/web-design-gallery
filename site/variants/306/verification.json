@@ -1,0 +1,116 @@
+{
+  "id": "306",
+  "features": [
+    "Uncover an outbound unit with top-only moves and limited stack space",
+    "Yard",
+    "Crane",
+    "Gate",
+    "Moves"
+  ],
+  "flow": "Uncover an outbound unit with top-only moves and limited stack space",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#crane",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#gate",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#moves",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#crane",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#gate",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#moves",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#crane",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#gate",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#moves",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#crane",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#gate",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#moves",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

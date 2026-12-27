@@ -1,0 +1,67 @@
+{
+  "id": "311",
+  "title": "Branch Stamps",
+  "industry": "Rail tourism",
+  "subsector": "Rail tourism",
+  "audience": "Day visitors",
+  "style": "Two-colour stamp book",
+  "visualLanguage": "Two-colour stamp book",
+  "layout": "Open passport with station impressions",
+  "interaction": "Collect three station marks before their counters close on a branching railway",
+  "task": "Collect three station marks before their counters close on a branching railway",
+  "goal": "Branch",
+  "intent": "Collect three station marks before their counters close on a branching railway",
+  "purpose": "Move people and goods",
+  "strengths": "Collect three station marks before their counters close on a branching railway",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Use stamp locations and opening times as collection rules. Collect three station marks before their counters close on a branching railway.",
+  "motion": "Static",
+  "references": [
+    "https://asset.japan.travel/image/upload/v1689815226/pdf/East_Japan_Railway_Company_20230718.pdf#page=2"
+  ],
+  "research": [
+    {
+      "url": "https://asset.japan.travel/image/upload/v1689815226/pdf/East_Japan_Railway_Company_20230718.pdf#page=2",
+      "takeaway": "Use stamp locations and opening times as collection rules"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Passport"
+    },
+    {
+      "path": "index.html#branch",
+      "label": "Branch"
+    },
+    {
+      "path": "index.html#hours",
+      "label": "Hours"
+    },
+    {
+      "path": "index.html#imprints",
+      "label": "Imprints"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Open passport with station impressions",
+  "mobileNotes": "Follow Branch and Hours using the compact navigation. A late arrival needs a rewind.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

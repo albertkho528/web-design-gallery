@@ -1,0 +1,67 @@
+{
+  "id": "318",
+  "title": "Water Stair",
+  "industry": "Canal heritage",
+  "subsector": "Canal heritage",
+  "audience": "Museum learners",
+  "style": "Layered blue section drawing",
+  "visualLanguage": "Layered blue section drawing",
+  "layout": "Hydraulic chamber and sequence log",
+  "interaction": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "task": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "goal": "Gates",
+  "intent": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "purpose": "Move people and goods",
+  "strengths": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Use the chamber as the variable linking the two waterways. Move a model boat through two water levels while maintaining equal levels at each open gate.",
+  "motion": "Static",
+  "references": [
+    "https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work"
+  ],
+  "research": [
+    {
+      "url": "https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work",
+      "takeaway": "Use the chamber as the variable linking the two waterways"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Model"
+    },
+    {
+      "path": "index.html#gates",
+      "label": "Gates"
+    },
+    {
+      "path": "index.html#water",
+      "label": "Water"
+    },
+    {
+      "path": "index.html#passage",
+      "label": "Passage"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Hydraulic chamber and sequence log",
+  "mobileNotes": "Follow Gates and Water using the compact navigation. Reject a gate opening across unequal water levels.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

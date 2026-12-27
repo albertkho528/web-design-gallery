@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Elsewhen · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#f8db94;--fg:#29194d}header{border:0}header strong{font:italic 48px Georgia}nav a[aria-current]{border:0;background:#29194d;color:#fff;border-radius:30px;padding:10px}main{padding:0;text-align:center}h1{font:normal clamp(40px,6vw,104px)/1 Georgia}.dial{display:grid;grid-template-columns:1fr 1fr}.dial section{padding:30px 8px}.dial section+section{background:#29194d;color:#ffd990}.dial svg{height:clamp(120px,23vw,380px)}h2{font:normal clamp(23px,3.5vw,68px) Georgia}.dial p,p,.error{margin:16px auto}.ribbon{padding:24px 6%;background:#fff5e5}button{border-radius:30px}footer{border:none}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Elsewhen</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Elsewhen</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "flight", "calendar", "postcard"],labels=["Clocks", "Flight", "Calendar", "Postcard"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-315.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Elsewhen · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const init=()=>({t:0,d:-1,h:-1})
+function act(a,i){s[a[0]]=i;if(a[0]==='t')s.h=s.d=-1}
+function render(){
+ let hr=[7,15,22][s.t],end=hr+9-22,day=Number(end>=0),hour=(end+24)%24
+ let clock=(t,k)=>svg(C(140,140,130,k?'#493879':'#ffb349')+rep(12,i=>`<g transform="rotate(${30*i},140,140)">${R(138,16,4,12,'currentColor')}</g>`)+(k?C(90,104,27,'#ffe4a3')+C(100,95,24,'#493879'):C(90,104,28,'#e76f40'))+`<g transform="rotate(${30*t},140,140)">${R(135,64,10,83,'currentColor',5)}</g>`+R(137,37,6,106,'currentColor',4)+C(140,140,9,'currentColor'),280,280)
+ let days=['Monday','Tuesday'],hours=[2,9,18,22]
+ let ans=(days[s.d]||'Date?')+' · '+(s.h<0?'Time?':fmt(hours[s.h]*60))
+ return `<h1>${['Across the date line','Leave on Tuesday','Mark the landing','One day away'][r]}</h1><div class="dial"><section><h2>East Bay +12</h2>${clock(hr,0)}<p>Tue · ${fmt(hr*60)}</p></section><section><h2>West Isle −10</h2>${clock((hr+2)%24,1)}<p>At takeoff · ${hr===22?'Tue':'Mon'} ${fmt((hr+2)*60)}</p></section></div><div class="ribbon">`+[
+ `<p>These clocks show one instant, 22 hours apart. Fly east for nine hours. Will you land before you left on the calendar?</p>${A(1,'Find a departure')}`,
+ `${group([7,15,22].map(x=>fmt(60*x)),'t',s.t)}<p>All three flights take nine hours. Choosing a departure clears any previous prediction.</p>${A(2)}`,
+ `<p>Count nine hours from the West Isle clock above. Advance a date at midnight.</p>${group(days,'d',s.d)}<br>${group(hours.map(x=>fmt(60*x)),'h',s.h)}<p>${ans}</p>${A(3,'Check my postcard')}`,
+ s.d!==day||hours[s.h]!==hour?bad(ans+' — Recheck '+(s.d!==day?'the arrival day':'the local hour')+'.',2):`<h2>Arrived ${ans}</h2><p>Tuesday ${fmt(hr*60)} + 9 hours airborne − 22 hours of clock adjustment. Your arrival is 13 hours earlier by the local calendar.</p>${B('print','Print postcard')}`][r]+'</div>'
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Elsewhen · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

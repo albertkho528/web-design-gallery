@@ -1,0 +1,67 @@
+{
+  "id": "313",
+  "title": "Two Cases",
+  "industry": "Baggage",
+  "subsector": "Baggage",
+  "audience": "Families",
+  "style": "Soft luggage illustration",
+  "visualLanguage": "Soft luggage illustration",
+  "layout": "Two open suitcases with object pockets",
+  "interaction": "Redistribute indivisible belongings to meet two independent bag limits",
+  "task": "Redistribute indivisible belongings to meet two independent bag limits",
+  "goal": "Scales",
+  "intent": "Redistribute indivisible belongings to meet two independent bag limits",
+  "purpose": "Move people and goods",
+  "strengths": "Redistribute indivisible belongings to meet two independent bag limits",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Separate per-bag allowance from a combined total. Redistribute indivisible belongings to meet two independent bag limits.",
+  "motion": "Static",
+  "references": [
+    "https://www.britishairways.com/content/en/gr/information/help/faq/baggage/combine-baggage-allowance"
+  ],
+  "research": [
+    {
+      "url": "https://www.britishairways.com/content/en/gr/information/help/faq/baggage/combine-baggage-allowance",
+      "takeaway": "Separate per-bag allowance from a combined total"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Packing"
+    },
+    {
+      "path": "index.html#scales",
+      "label": "Scales"
+    },
+    {
+      "path": "index.html#transfer",
+      "label": "Transfer"
+    },
+    {
+      "path": "index.html#tags",
+      "label": "Tags"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Two open suitcases with object pockets",
+  "mobileNotes": "Follow Scales and Transfer using the compact navigation. One overweight bag invalidates the pair.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

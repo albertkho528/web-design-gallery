@@ -1,0 +1,116 @@
+{
+  "id": "318",
+  "features": [
+    "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "Model",
+    "Gates",
+    "Water",
+    "Passage"
+  ],
+  "flow": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#gates",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#water",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#passage",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#gates",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#water",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#passage",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#gates",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#water",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#passage",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#gates",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#water",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#passage",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

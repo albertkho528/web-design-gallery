@@ -1,0 +1,67 @@
+{
+  "id": "316",
+  "title": "Motor Folio",
+  "industry": "Fleet management",
+  "subsector": "Fleet management",
+  "audience": "Depot planners",
+  "style": "Graphite workshop register",
+  "visualLanguage": "Graphite workshop register",
+  "layout": "Odometer index and dated job cards",
+  "interaction": "Identify vehicles due by distance or time and sequence only those service jobs",
+  "task": "Identify vehicles due by distance or time and sequence only those service jobs",
+  "goal": "Intervals",
+  "intent": "Identify vehicles due by distance or time and sequence only those service jobs",
+  "purpose": "Move people and goods",
+  "strengths": "Identify vehicles due by distance or time and sequence only those service jobs",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Test independent maintenance triggers for each asset. Identify vehicles due by distance or time and sequence only those service jobs.",
+  "motion": "Static",
+  "references": [
+    "https://support.geotab.com/help/mygeotab/maintenance-and-diagnostics/work-order-management/maintenance-schedules"
+  ],
+  "research": [
+    {
+      "url": "https://support.geotab.com/help/mygeotab/maintenance-and-diagnostics/work-order-management/maintenance-schedules",
+      "takeaway": "Test independent maintenance triggers for each asset"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Fleet"
+    },
+    {
+      "path": "index.html#intervals",
+      "label": "Intervals"
+    },
+    {
+      "path": "index.html#workshop",
+      "label": "Workshop"
+    },
+    {
+      "path": "index.html#release",
+      "label": "Release"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Odometer index and dated job cards",
+  "mobileNotes": "Follow Intervals and Workshop using the compact navigation. Flag premature jobs and missing overdue vehicles.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

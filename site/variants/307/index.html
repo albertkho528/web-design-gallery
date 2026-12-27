@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Trace Blue · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#071a29;--fg:#dff6ff}:root{font:17px monospace}header{border:none;background:#112f47;margin:0;padding:16px 4%}header strong{color:#7ee3ff}nav{background:#061721;border-radius:18px;padding:6px}nav a[aria-current]{background:#a7edff;color:#071a29;border-radius:12px}h1{font:normal clamp(32px,5vw,80px) Arial;letter-spacing:-.05em}.panel{background:#10344a;padding:20px}.panel svg{max-height:42vh}.readings{display:flex;gap:6px;flex-wrap:wrap}.readings button{padding:12px;flex:1}main select{font-size:21px}section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}.kpi{color:#ffc760;font-size:32px}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Trace Blue</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Trace Blue</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "inspect", "window", "exception"],labels=["Trace", "Inspect", "Window", "Exception"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-307.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Trace Blue · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const temp=[3,4,3,7,9,8,5,4],init=()=>({a:2,b:4,i:0})
+function act(a,i){s[a[0]]=i}
+function render(){
+ const values=temp.map((v,i)=>fmt(480+15*i)),pos=i=>70+i*113,y=v=>280-23*v
+ let chart=svg(rep(5,i=>P(`M50 ${y(i*2)}H900`,'none','#477284')+T(20,y(i*2)+7,i*2,21,'white'))+R(pos(s.a)-18,24,Math.max(0,pos(s.b)-pos(s.a)+36),246,'#ffffff18')+P(`M50 ${y(6)}H900`,'none','#ffc760',4)+P('M'+temp.map((v,i)=>`${pos(i)} ${y(v)}`).join(' '),'none','#75dff7',5)+temp.map((v,i)=>C(pos(i),y(v),i===s.i?14:9,v>6?'#ffc760':'#a7edff')+T(pos(i),318,values[i],22,'white')).join(''),930,330,'Quarter-hour samples in °C: '+temp)
+ return `<section><h1>${['Container 28','Probe history','Mark the excursion','Exception report'][r]}</h1><b class="kpi">Peak 9 °C</b></section><div class="panel">${chart}<p>08:00–09:45 · Set line 6 °C · Simulated sensor data</p></div>`+[
+ `<section><p>Find the consecutive readings strictly above the amber line. The shaded band is the current selection. This exercise makes no cargo safety assessment.</p>${A(1,'Read samples →')}</section>`,
+ `<div class="readings">${group(values,'i',s.i)}</div><h2>${values[s.i]} / ${temp[s.i]} °C</h2><p>${temp[s.i]>6?'Above':'Within'} the fictional limit. The next sensor check is ${values[s.i+1]||'outside this trace'}.</p>${A(2)}`,
+ ['a','b'].map((k,j)=>`<p>${j?'Last':'First'} sample / ${values[s[k]]}</p><div class="readings">${group(values,k,s[k])}</div>`).join('')+A(3,'Check marked window'),
+ s.a!==3||s.b!==5?bad(s.b<s.a?'End precedes start.':'Selection must contain all three high samples only.',2):`<h2>Excursion isolated</h2><p>08:45–09:15 / 30 minutes between first and last high readings. Samples 7, 9 and 8 °C. Next reading 5 °C at 09:30. Conditions between samples remain unknown.</p>`][r]
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Trace Blue · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

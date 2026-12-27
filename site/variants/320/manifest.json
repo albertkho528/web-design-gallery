@@ -1,0 +1,67 @@
+{
+  "id": "320",
+  "title": "Window Seat Atlas",
+  "industry": "Scenic rail",
+  "subsector": "Scenic rail",
+  "audience": "Rail tourists",
+  "style": "Alpine travel lithographs",
+  "visualLanguage": "Alpine travel lithographs",
+  "layout": "Panorama windows and direction strip",
+  "interaction": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "task": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "goal": "Landmarks",
+  "intent": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "purpose": "Move people and goods",
+  "strengths": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Tell the rail journey through ordered landmarks. Choose a side for each scenic section and restore the correct sequence on reversal.",
+  "motion": "Static",
+  "references": [
+    "https://glacierexpress.ch/en/route"
+  ],
+  "research": [
+    {
+      "url": "https://glacierexpress.ch/en/route",
+      "takeaway": "Tell the rail journey through ordered landmarks"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Windows"
+    },
+    {
+      "path": "index.html#landmarks",
+      "label": "Landmarks"
+    },
+    {
+      "path": "index.html#direction",
+      "label": "Direction"
+    },
+    {
+      "path": "index.html#album",
+      "label": "Album"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Panorama windows and direction strip",
+  "mobileNotes": "Follow Landmarks and Direction using the compact navigation. Wrong-side marks must be realigned.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

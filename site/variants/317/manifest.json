@@ -1,0 +1,67 @@
+{
+  "id": "317",
+  "title": "Calm Carriage",
+  "industry": "Rail discovery",
+  "subsector": "Rail discovery",
+  "audience": "Sensory-conscious commuters",
+  "style": "Lavender woven heat map",
+  "visualLanguage": "Lavender woven heat map",
+  "layout": "Load by segment with row and column readings",
+  "interaction": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+  "task": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+  "goal": "Segments",
+  "intent": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+  "purpose": "Move people and goods",
+  "strengths": "Compare crowding across a chosen segment and find the quietest departure under a deadline",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Distinguish expected train crowding by departure. Compare crowding across a chosen segment and find the quietest departure under a deadline.",
+  "motion": "Static",
+  "references": [
+    "https://www.ns.nl/en/travel/how-to-travel-by-train/calmer-travel"
+  ],
+  "research": [
+    {
+      "url": "https://www.ns.nl/en/travel/how-to-travel-by-train/calmer-travel",
+      "takeaway": "Distinguish expected train crowding by departure"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Crowding"
+    },
+    {
+      "path": "index.html#segments",
+      "label": "Segments"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Compare"
+    },
+    {
+      "path": "index.html#journey",
+      "label": "Journey"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Load by segment with row and column readings",
+  "mobileNotes": "Follow Segments and Compare using the compact navigation. A late or busier alternative cannot win.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

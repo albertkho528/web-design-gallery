@@ -1,0 +1,116 @@
+{
+  "id": "308",
+  "features": [
+    "Sort coded mail by prefix and recover a damaged destination using its postmark",
+    "Queue",
+    "Sort",
+    "Exceptions",
+    "Pouches"
+  ],
+  "flow": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#exceptions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pouches",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#exceptions",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pouches",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#exceptions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pouches",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#exceptions",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#pouches",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

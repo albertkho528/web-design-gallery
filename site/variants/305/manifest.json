@@ -1,0 +1,67 @@
+{
+  "id": "305",
+  "title": "Coach Letters",
+  "industry": "Passenger rail",
+  "subsector": "Passenger rail",
+  "audience": "Occasional riders",
+  "style": "Maroon railway stationery",
+  "visualLanguage": "Maroon railway stationery",
+  "layout": "Reversible coach strip with platform letters",
+  "interaction": "Locate a quiet coach after a train changes direction",
+  "task": "Locate a quiet coach after a train changes direction",
+  "goal": "Facilities",
+  "intent": "Locate a quiet coach after a train changes direction",
+  "purpose": "Move people and goods",
+  "strengths": "Locate a quiet coach after a train changes direction",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Record onboard facilities as attributes of individual coaches. Locate a quiet coach after a train changes direction.",
+  "motion": "Static",
+  "references": [
+    "https://www.nationalrail.co.uk/on-the-train/quiet-coaches/"
+  ],
+  "research": [
+    {
+      "url": "https://www.nationalrail.co.uk/on-the-train/quiet-coaches/",
+      "takeaway": "Record onboard facilities as attributes of individual coaches"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Formation"
+    },
+    {
+      "path": "index.html#facilities",
+      "label": "Facilities"
+    },
+    {
+      "path": "index.html#platform",
+      "label": "Platform"
+    },
+    {
+      "path": "index.html#boarding",
+      "label": "Boarding"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Reversible coach strip with platform letters",
+  "mobileNotes": "Follow Facilities and Platform using the compact navigation. A loud coach or wrong marker blocks boarding.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

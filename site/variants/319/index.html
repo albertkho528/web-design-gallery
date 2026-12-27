@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Line Finder · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#fffdf6;--fg:#0f3063}header{margin:0;display:block;border:0}header .brand{background:#ffcd1d;padding:14px 5%;display:flex;align-items:center;gap:10px}header strong{font-size:clamp(36px,5vw,74px);font-weight:900}nav{display:grid;grid-template-columns:repeat(4,1fr);background:#0f3063;color:#fff;gap:0}header nav a[aria-current]{border:0;background:#dff2fa;color:#0f3063}main{display:grid;grid-template-columns:repeat(2,1fr);gap:0 5%;min-height:60vh}main section{grid-column:1/-1}h1{font-size:clamp(36px,4vw,64px)}.stop{border-top:2px solid;display:flex;align-items:center;justify-content:space-between;padding:16px 0}.stop b{font-size:clamp(22px,2.2vw,42px)}.badge{border-radius:50%;display:inline-grid;place-items:center;width:44px;height:44px;color:white;margin:2px;font-weight:bold}button{font-weight:bold}button[aria-pressed=true]{background:#ffcd1d;color:#0f3063} @media(max-width:700px){main{display:block}header nav{gap:0}header nav a{font-size:13px}td,th{padding:10px 2px}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Line Finder</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Line Finder</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "lines", "days", "connection"],labels=["Stops", "Lines", "Days", "Connection"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-319.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Line Finder · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const init=()=>({a:0,b:3,t:-1,d:0})
+const stops=['Arcade','Beach','Crown','Dock','Exhibit','Fort'],lines=[[0,1,3],[1,2,4],[0,2,3,5],[2,4,5]],days=[[1,1,0],[1,1,1],[0,1,1],[1,0,0]],names=['Mon–Fri','Sat','Sun'],nums=[6,18,21,44]
+function act(a,i){s[a[0]]=i;if(['a','b'].includes(a[0]))s.t=-1}
+function render(){
+ let badge=j=>`<span class="badge" style="background:${['#0f3063','#a42922','#006345','#673585'][j]}">${nums[j]}</span>`,both=row=>row.includes(s.a)&&row.includes(s.b)
+ let pair=stops[s.a]+' → '+stops[s.b],route=lines[s.t]||[],from=route.indexOf(s.a),to=route.indexOf(s.b),list=route.slice(Math.min(from,to),Math.max(from,to)+1)
+ if(from>to)list.reverse()
+ return `<section><h1>${['A–F / Stop directory',pair,'Service calendar','Direct connection'][r]}</h1><p>${['Choose a start and an end. Circles show all routes at the stop. All services run in both directions.','Find one line serving both stops. The list shows every stop in order.','A dot means service runs. A dash means no service.',pair+' · '+names[s.d]][r]}</p></section>`+[
+ rep(6,i=>`<div class="stop"><div><b>${stops[i]}</b><br>${rep(4,j=>lines[j].includes(i)?badge(j):'')}</div><div>${B('a'+i,'From',i===s.a)}${B('b'+i,'To',i===s.b)}</div></div>`)+`<section>${pair} / ${A(1,'Compare lines')}</section>`,
+ rep(4,j=>`<div class="stop"><div>${badge(j)}<p>${lines[j].map(v=>stops[v]).join(' — ')}</p></div>${B('t'+j,'Line '+nums[j],s.t===j)}</div>`)+`<section>${A(2)}</section>`,
+ `<section>${group(names,'d',s.d)}<table><tr><th>Line</th>${names.map(x=>`<th>${x}</th>`).join('')}</tr>${rep(4,j=>`<tr><th>${badge(j)}${s.t===j?' ✓':''}</th>${days[j].map(x=>`<td>${x?'Yes ●':'—'}</td>`).join('')}</tr>`)}</table>${A(3,'Check service')}</section>`,
+ s.a===s.b?bad('Choose two different stops.',0):!lines.some(both)?bad('No direct service. Change one end.',0):!both(route)?bad('Select a line serving both stops.',1):!days[s.t][s.d]?bad('No service that day. Change day or choose another line.',2)+A(1):`<div>${badge(s.t)}<h2>Direct ride · ${list.length-1} hops</h2>${B('print','Print stop list')}</div><ol>${list.map(i=>`<li>${stops[i]}<hr></li>`).join('')}</ol>`][r]
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Line Finder · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

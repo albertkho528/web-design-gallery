@@ -1,0 +1,67 @@
+{
+  "id": "310",
+  "title": "Pocket Wall",
+  "industry": "Parcel network",
+  "subsector": "Parcel network",
+  "audience": "Collection staff",
+  "style": "Modular locker facade",
+  "visualLanguage": "Modular locker facade",
+  "layout": "Compartment doors and size key",
+  "interaction": "Allocate all three parcels while reserving the only deep locker for the largest",
+  "task": "Allocate all three parcels while reserving the only deep locker for the largest",
+  "goal": "Parcels",
+  "intent": "Allocate all three parcels while reserving the only deep locker for the largest",
+  "purpose": "Move people and goods",
+  "strengths": "Allocate all three parcels while reserving the only deep locker for the largest",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Make changing compartment size reversible before closing. Allocate all three parcels while reserving the only deep locker for the largest.",
+  "motion": "Static",
+  "references": [
+    "https://inpost.co.uk/parcel-lockers/sizes"
+  ],
+  "research": [
+    {
+      "url": "https://inpost.co.uk/parcel-lockers/sizes",
+      "takeaway": "Make changing compartment size reversible before closing"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Wall"
+    },
+    {
+      "path": "index.html#parcels",
+      "label": "Parcels"
+    },
+    {
+      "path": "index.html#doors",
+      "label": "Doors"
+    },
+    {
+      "path": "index.html#manifest",
+      "label": "Manifest"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Compartment doors and size key",
+  "mobileNotes": "Follow Parcels and Doors using the compact navigation. Expose wrong-size and occupied-door conflicts.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

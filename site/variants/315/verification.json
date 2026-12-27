@@ -1,0 +1,116 @@
+{
+  "id": "315",
+  "features": [
+    "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "Clocks",
+    "Flight",
+    "Calendar",
+    "Postcard"
+  ],
+  "flow": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#flight",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#calendar",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcard",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#flight",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#calendar",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcard",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#flight",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#calendar",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcard",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#flight",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#calendar",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcard",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

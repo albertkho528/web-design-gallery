@@ -1,0 +1,67 @@
+{
+  "id": "302",
+  "title": "Ribbon Claim",
+  "industry": "Airports",
+  "subsector": "Airports",
+  "audience": "Arrival teams",
+  "style": "Warm enamel baggage tags",
+  "visualLanguage": "Warm enamel baggage tags",
+  "layout": "Carousel and perforated claim stub",
+  "interaction": "Trace a missing handoff and pair the right claim stub with a bag",
+  "task": "Trace a missing handoff and pair the right claim stub with a bag",
+  "goal": "Scans",
+  "intent": "Trace a missing handoff and pair the right claim stub with a bag",
+  "purpose": "Move people and goods",
+  "strengths": "Trace a missing handoff and pair the right claim stub with a bag",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Show each custody scan separately. Trace a missing handoff and pair the right claim stub with a bag.",
+  "motion": "Static",
+  "references": [
+    "https://www.iata.org/en/programs/ops-infra/baggage/baggage-tracking"
+  ],
+  "research": [
+    {
+      "url": "https://www.iata.org/en/programs/ops-infra/baggage/baggage-tracking",
+      "takeaway": "Show each custody scan separately"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Belt"
+    },
+    {
+      "path": "index.html#scans",
+      "label": "Scans"
+    },
+    {
+      "path": "index.html#match",
+      "label": "Match"
+    },
+    {
+      "path": "index.html#counter",
+      "label": "Counter"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Carousel and perforated claim stub",
+  "mobileNotes": "Follow Scans and Match using the compact navigation. Reject an incomplete journey or another tag.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

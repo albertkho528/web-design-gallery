@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Ridgeline Reader · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#f2ebd5;--fg:#283a32}header strong{font:italic 37px Georgia}header{border:0}main{padding-top:0}figure{background:#34544d;color:#fff4db}figure svg{max-height:none}figcaption{display:flex;justify-content:space-between;padding:12px 3%;font:16px monospace;gap:12px}section{display:grid;grid-template-columns:39% 1fr;gap:5vw;margin-top:28px}h1{font:normal clamp(36px,4.6vw,78px)/1 Georgia}button{border-radius:32px}article{font:21px Georgia;padding:18px 0;border-top:1px solid}@media(max-width:680px){section{display:block}figure svg{height:240px}figcaption{font-size:13px}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Ridgeline Reader</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Ridgeline Reader</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "scope", "index", "field-key"],labels=["Overlook", "Scope", "Index", "Field key"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-312.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Ridgeline Reader · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const init=()=>({x:0,v:[],msg:''}),land=['Twin teeth','Lookout','Pale arch'],bear=[2,5,9]
+function act(a,i){
+ if(a==='undo'){s.v.pop();s.msg='Last mark cleared'}else if(a[0]==='m'){s.x=(s.x+12+i)%12;s.msg=''}
+ else if(s.x!==bear[i])s.msg='Silhouette mismatch. Try a different bearing.'
+ else{s.v=[...new Set([...s.v,i])];s.msg=land[i]+' recorded'}
+ return s.msg||s.x*30+' degrees'
+}
+function render(){
+ let marks=['M-78 230L-22 84L0 145L34 73L99 230','M-11 220V110H-32V82H32V110H12V220','M-100 213Q-19 20 108 213L53 210Q0 113 -48 213']
+ let art=R(0,0,1100,350,'#f4c68e')+C(874,110,75,'#fff6c9')+P('M0 130L124 174L306 99L467 166L638 103L759 186L988 119L1100 165V350H0Z','#a39a79')+marks.map((d,i)=>`<path transform="translate(${550+((bear[i]-s.x+18)%12-6)*165} 0)" d="${d}" fill="#335853"/>`).join('')+P('M0 171Q242 253 550 203T1100 194V350H0Z','#335853')+rep(55,j=>P(`M${j*20} 300l14 -${25+42*Math.abs(Math.sin(j))} 14 76Z`,'#1c3731'))+R(0,287,1100,63,'#1c3731')+rep(7,j=>T(550+(j-3)*165,325,(s.x+j+9)%12*30+'°',24,'#fff5d5'))+P('M550 10V269M505 150H595','none','#fff',4)
+ let data=land.map((x,i)=>`<article>${x} / ${bear[i]*30}° · ${['Two high points above the trees','Square roof on a single shaft','A light gap under stone'][i]}</article>`).join('')
+ return `<figure>${svg(art,1100,350,'View at '+s.x*30+' degrees','').replace('<svg','<svg preserveAspectRatio="xMidYMid slice"')}<figcaption><span>WHITE CROSSHAIR / ${s.x*30}°</span>${s.v.length} sightings</figcaption></figure><section><h1>${['Read the horizon','Take a sight','Ridge index','Your field key'][r]}</h1><div>`+[
+ `<p>Identify three silhouettes in a full turn. Read their bearings in the index. In the scope, centre one on the crosshair and choose its name.</p>${A(1,'Open scope →')}`,
+ `<div>${B('m-1','−30°')+B('m1','+30°')}</div><p>${['A double point','A square roof','An arch'][bear.indexOf(s.x)]||'No feature centred'} · ${s.x*30}°</p>${land.map((x,i)=>B('p'+i,x)).join('')}${B('undo','Undo sight')}<p role="status">${s.msg}</p>`,
+ data+A(1,'Return to the scope'),
+ s.v.length<3?bad('Unidentified: '+land.filter((x,i)=>!s.v.includes(i)).join(', '),1):'<h2>Horizon complete</h2>'+data+B('print','Print field key')][r]+'</div></section>'
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Ridgeline Reader · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

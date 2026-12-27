@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Motor Folio · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#23262b;--fg:#f1f2f4}body{background:linear-gradient(106deg,#35393f,#1e1e1e)}header{margin:0;padding:20px 4%;background:#17191b;border-bottom:4px solid #e0f963}header strong,h1,h2{font-weight:900;font-style:italic;text-transform:uppercase}nav a[aria-current]{color:#e0f963}main{display:grid;grid-template-columns:1fr 2fr;gap:4vw}h1{font-size:clamp(35px,4.7vw,86px)}.unit{display:grid;align-items:center;grid-template-columns:1fr 2fr 1fr;gap:14px;border-top:2px solid #787d80;padding:22px 0}.unit strong{font-size:36px;color:#e0f963}.num{background:#141517;display:inline-block;border-right:1px solid #555;font:clamp(19px,2.8vw,55px) monospace;padding:0 .12em;box-shadow:0 2px #999}.unit button{grid-column:2/4}.sheet{background:#e0f963;color:#141517;padding:24px}.sheet button{border-width:2px}aside{border-left:4px solid #e0f963;padding:16px} @media(max-width:850px){main{display:block}aside{margin-bottom:20px}.unit strong{font-size:24px}.unit{gap:5px}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Motor Folio</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Motor Folio</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "intervals", "workshop", "release"],labels=["Fleet", "Intervals", "Workshop", "Release"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-316.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Motor Folio · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const init=()=>({q:[]}),units=['M12','A40','G17','J62'],km=[7200,5100,6050,4120],months=[8,12,11,9]
+function act(a,i){if(a==='undo')s.q.pop();else if(s.q.includes(i))s.q.splice(s.q.indexOf(i),1);else s.q.push(i)}
+function render(){
+ let reason=i=>km[i]>=6000?'Mileage':months[i]>=12?'Annual':'Early'
+ let missing=[0,1,2].filter(i=>!s.q.includes(i)).map(i=>units[i])
+ let queue=s.q.map(i=>units[i]).join(' → ')||'Bay empty'
+ let list=rep(4,i=>`<div class="unit"><strong>${units[i]}</strong><div>${String(km[i]).padStart(5,'0').split('').map(x=>`<span class="num">${x}</span>`).join('')} km</div><span>${months[i]} mo.</span>${r===1?`<b>${reason(i)}</b><div>${Math.max(0,6000-km[i])} km left</div><div>${12-months[i]} mo. left</div>`:r===2?B('q'+i,s.q.includes(i)?'Remove '+units[i]:'Queue '+units[i],s.q.includes(i)):''}</div>`)
+ return `<aside><h1>${['Bay 04','Due now','Job order','Day sheet'][r]}</h1><p>${['Four vans. One workshop. Read the distance and time since each last service, then make a morning schedule.','Use whichever comes first, 6,000 km or 12 months. Zero remaining on either measure means due.','Queue every due van in your preferred order. Allow one hour each, starting at 08:00.','Check each work order against the test intervals. Only due vans can enter the bay.'][r]}</p>${r<3?A(r+1):A(2)}${r>=2?`<hr>${queue}`:''}</aside><section>${r===3?s.q.includes(3)?bad('J62 is early. Remove it.',2):missing.length?bad('Outstanding work: '+missing.join(', '),2):`<div class="sheet"><h2>Work orders issued</h2>${s.q.map((v,i)=>`<hr><h3>${fmt(480+60*i)} / ${units[v]}</h3>${reason(v)} trigger · ${km[v]} km · ${months[v]} months`).join('')}<hr>${B('print','Print job cards')}</div>`:list+(r===2?B('undo','Undo last addition')+' '+A(3):'')}</section>`
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Motor Folio · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

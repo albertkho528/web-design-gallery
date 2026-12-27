@@ -1,0 +1,67 @@
+{
+  "id": "308",
+  "title": "Postal Kite",
+  "industry": "Mail processing",
+  "subsector": "Mail processing",
+  "audience": "Sorting apprentices",
+  "style": "Graphic postal overprints",
+  "visualLanguage": "Graphic postal overprints",
+  "layout": "Conveyor queue with marked missorts",
+  "interaction": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+  "task": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+  "goal": "Sort",
+  "intent": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+  "purpose": "Move people and goods",
+  "strengths": "Sort coded mail by prefix and recover a damaged destination using its postmark",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Follow the relationship between sorting machinery and destination bins. Sort coded mail by prefix and recover a damaged destination using its postmark.",
+  "motion": "Static",
+  "references": [
+    "https://news.usps.com/2021/12/08/new-sorters/"
+  ],
+  "research": [
+    {
+      "url": "https://news.usps.com/2021/12/08/new-sorters/",
+      "takeaway": "Follow the relationship between sorting machinery and destination bins"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Queue"
+    },
+    {
+      "path": "index.html#sort",
+      "label": "Sort"
+    },
+    {
+      "path": "index.html#exceptions",
+      "label": "Exceptions"
+    },
+    {
+      "path": "index.html#pouches",
+      "label": "Pouches"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Conveyor queue with marked missorts",
+  "mobileNotes": "Follow Sort and Exceptions using the compact navigation. Hold an unreadable piece until inspected.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

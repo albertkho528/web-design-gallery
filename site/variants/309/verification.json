@@ -1,0 +1,116 @@
+{
+  "id": "309",
+  "features": [
+    "Release the earliest eligible lots until the order is filled",
+    "Lots",
+    "Hold",
+    "Pick",
+    "Slip"
+  ],
+  "flow": "Release the earliest eligible lots until the order is filled",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#hold",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pick",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#slip",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#hold",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pick",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#slip",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#hold",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pick",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#slip",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#hold",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#pick",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#slip",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

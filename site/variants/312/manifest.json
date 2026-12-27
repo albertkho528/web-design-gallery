@@ -1,0 +1,67 @@
+{
+  "id": "312",
+  "title": "Ridgeline Reader",
+  "industry": "Local guide",
+  "subsector": "Local guide",
+  "audience": "Lookout visitors",
+  "style": "Panoramic woodcut",
+  "visualLanguage": "Panoramic woodcut",
+  "layout": "Wrapped horizon and compass sight",
+  "interaction": "Identify three distant landmarks from the bearings of a rotating sight",
+  "task": "Identify three distant landmarks from the bearings of a rotating sight",
+  "goal": "Scope",
+  "intent": "Identify three distant landmarks from the bearings of a rotating sight",
+  "purpose": "Move people and goods",
+  "strengths": "Identify three distant landmarks from the bearings of a rotating sight",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Pair a ground-level view with an orientation key. Identify three distant landmarks from the bearings of a rotating sight.",
+  "motion": "Static",
+  "references": [
+    "https://www.nps.gov/places/fairyland-orientation-wayside.htm"
+  ],
+  "research": [
+    {
+      "url": "https://www.nps.gov/places/fairyland-orientation-wayside.htm",
+      "takeaway": "Pair a ground-level view with an orientation key"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Overlook"
+    },
+    {
+      "path": "index.html#scope",
+      "label": "Scope"
+    },
+    {
+      "path": "index.html#index",
+      "label": "Index"
+    },
+    {
+      "path": "index.html#field-key",
+      "label": "Field key"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Wrapped horizon and compass sight",
+  "mobileNotes": "Follow Scope and Index using the compact navigation. A mismatched sighting must be corrected.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

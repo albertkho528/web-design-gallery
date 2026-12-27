@@ -1,0 +1,67 @@
+{
+  "id": "314",
+  "title": "Day Ticket Lab",
+  "industry": "Urban fares",
+  "subsector": "Urban fares",
+  "audience": "Transit learners",
+  "style": "Thermal roll with ink stamps",
+  "visualLanguage": "Thermal roll with ink stamps",
+  "layout": "Single receipt and cap meter",
+  "interaction": "Complete tap pairs and find the trip on which a daily cap first applies",
+  "task": "Complete tap pairs and find the trip on which a daily cap first applies",
+  "goal": "Tap",
+  "intent": "Complete tap pairs and find the trip on which a daily cap first applies",
+  "purpose": "Move people and goods",
+  "strengths": "Complete tap pairs and find the trip on which a daily cap first applies",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Show the fare limit in the context of successive trips. Complete tap pairs and find the trip on which a daily cap first applies.",
+  "motion": "Static",
+  "references": [
+    "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+  ],
+  "research": [
+    {
+      "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "takeaway": "Show the fare limit in the context of successive trips"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Wallet"
+    },
+    {
+      "path": "index.html#tap",
+      "label": "Tap"
+    },
+    {
+      "path": "index.html#policy",
+      "label": "Policy"
+    },
+    {
+      "path": "index.html#receipt",
+      "label": "Receipt"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Single receipt and cap meter",
+  "mobileNotes": "Follow Tap and Policy using the compact navigation. An unmatched tap prevents reconciliation.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

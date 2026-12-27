@@ -1,0 +1,67 @@
+{
+  "id": "304",
+  "title": "Dock Bloom",
+  "industry": "Bike share",
+  "subsector": "Bike share",
+  "audience": "Neighbourhood riders",
+  "style": "Botanical wheel clusters",
+  "visualLanguage": "Botanical wheel clusters",
+  "layout": "Capacity rosettes and a carried bike",
+  "interaction": "Rebalance three docks one bicycle at a time",
+  "task": "Rebalance three docks one bicycle at a time",
+  "goal": "Pickup",
+  "intent": "Rebalance three docks one bicycle at a time",
+  "purpose": "Move people and goods",
+  "strengths": "Rebalance three docks one bicycle at a time",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Represent surplus and shortage as visible inventory. Rebalance three docks one bicycle at a time.",
+  "motion": "Static",
+  "references": [
+    "https://help.citibikenyc.com/hc/en-us/articles/50459504843149-Bike-Angels"
+  ],
+  "research": [
+    {
+      "url": "https://help.citibikenyc.com/hc/en-us/articles/50459504843149-Bike-Angels",
+      "takeaway": "Represent surplus and shortage as visible inventory"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Square"
+    },
+    {
+      "path": "index.html#pickup",
+      "label": "Pickup"
+    },
+    {
+      "path": "index.html#return",
+      "label": "Return"
+    },
+    {
+      "path": "index.html#balance",
+      "label": "Balance"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Capacity rosettes and a carried bike",
+  "mobileNotes": "Follow Pickup and Return using the compact navigation. Prevent empty pickups and full returns.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

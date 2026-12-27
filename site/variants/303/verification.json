@@ -1,0 +1,116 @@
+{
+  "id": "303",
+  "features": [
+    "Find a continuous step-free chain to a level boarding zone",
+    "Floors",
+    "Lifts",
+    "Platform",
+    "Access note"
+  ],
+  "flow": "Find a continuous step-free chain to a level boarding zone",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lifts",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#access-note",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lifts",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#access-note",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lifts",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#access-note",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#lifts",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#access-note",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

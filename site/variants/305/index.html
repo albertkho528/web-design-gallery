@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Coach Letters · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#fbf4e3;--fg:#541531}header{display:block;border-block:4px double;text-align:center;margin-top:16px}header nav{justify-content:space-evenly}header strong{font:32px Georgia;letter-spacing:.15em;text-transform:uppercase}main{padding-top:2vw}h1{font:normal clamp(38px,5vw,86px) Georgia}.platform{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;border-bottom:8px double;padding-bottom:18px}.platform div{text-align:center}.platform b{font:26px Georgia}.ticket{border:1px solid;padding:28px;box-shadow:6px 6px #a9814d;max-width:650px}article{display:grid;grid-template-columns:20% 1fr auto;align-items:center;border-top:1px solid;padding:12px}main .row{margin-top:24px}@media(max-width:620px){header strong{font-size:22px}.brand{justify-content:center}.platform button{padding:5px}article{grid-template-columns:1fr 1fr}article p{grid-column:1/-1}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Coach Letters</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Coach Letters</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "facilities", "platform", "boarding"],labels=["Formation", "Facilities", "Platform", "Boarding"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-305.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Coach Letters · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const init=()=>({dir:0,c:-1,z:-1}),feature=['Cycles','Café','Quiet','Family'],zones=['A','B','C','D']
+function act(a,i){if(a==='reverse')s.dir^=1;else s[a[0]]=i}
+function render(){
+ let {dir,c,z}=s,order=dir?[3,2,1,0]:[0,1,2,3],p=order.indexOf(c)
+ let train=`<div class="platform">${order.map((k,j)=>`<div><b>${zones[j]}</b>${svg(R(4,30,220,98,k===c?'#99364b':'#541531',14)+rep(4,l=>R(16+l*48,45,34,30,'#fce3a3',4))+T(115,112,'0'+(k+1),32,'white')+C(42,130,13,'black')+C(190,130,13,'black'),230,145)}${r===2?B('z'+j,zones[j],z===j):feature[k]}</div>`).join('')}</div><div class="row">${B('reverse','Reverse train')} ${dir?'← Bay-bound':'Hill-bound →'}</div>`
+ return [
+ `<h1>Where is the quiet coach?</h1>${train}<p>On the 16:25 local, coaches turn with the train. The painted letters stay on the platform. Find the coach without calls and match its door to a letter.</p>${A(1,'Check the carriage guide')}`,
+ `<h1>Four carriages</h1>`+feature.map((v,j)=>`<article><b>0${j+1} · ${v}</b><p>${['Space near luggage racks. Rolling equipment may make noise.','Refreshment counter with standing tables.','Reading area. Put devices on silent and take calls elsewhere.','Tables and play space for travelling together.'][j]}</p>${B('c'+j,'Coach '+(j+1),j===c)}</article>`).join('')+A(2),
+ `<h1>Choose a zone</h1>${train}<p>${c===-1?'No coach chosen':feature[c]+' · Coach '+(c+1)} / Current letter ${zones[z]||'—'}</p>${A(3,'Check the match')}`,
+ c!==2?bad('Choose the quiet carriage first.',1):z!==p?bad('Zone mismatch. Read the fixed letters again.',2):`<div class="ticket"><small>BOARDING PRACTICE · NO ADMISSION</small><h1>Zone ${zones[z]} / 03</h1><p>16:25 · ${dir?'Bay':'Hill'} · Quiet carriage</p>Follow the fixed platform letters to the third coach.</div>${train}`][r]
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Coach Letters · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

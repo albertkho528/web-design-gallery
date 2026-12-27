@@ -1,0 +1,67 @@
+{
+  "id": "301",
+  "title": "Pace Loop",
+  "industry": "Bus operations",
+  "subsector": "Bus operations",
+  "audience": "Transit trainees",
+  "style": "Electric cobalt timing dial",
+  "visualLanguage": "Electric cobalt timing dial",
+  "layout": "Clock face and interval strip",
+  "interaction": "Restore even ten-minute headways by retiming two departures",
+  "task": "Restore even ten-minute headways by retiming two departures",
+  "goal": "Dispatch",
+  "intent": "Restore even ten-minute headways by retiming two departures",
+  "purpose": "Move people and goods",
+  "strengths": "Restore even ten-minute headways by retiming two departures",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Use spacing between buses as the operational unit. Restore even ten-minute headways by retiming two departures.",
+  "motion": "Static",
+  "references": [
+    "https://transitmatters.org/blog/mbta-headway-management-22-bus-ashmont-ruggles-dorchester"
+  ],
+  "research": [
+    {
+      "url": "https://transitmatters.org/blog/mbta-headway-management-22-bus-ashmont-ruggles-dorchester",
+      "takeaway": "Use spacing between buses as the operational unit"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Loop"
+    },
+    {
+      "path": "index.html#dispatch",
+      "label": "Dispatch"
+    },
+    {
+      "path": "index.html#waits",
+      "label": "Waits"
+    },
+    {
+      "path": "index.html#service",
+      "label": "Service"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Clock face and interval strip",
+  "mobileNotes": "Follow Dispatch and Waits using the compact navigation. Unequal gaps block the dispatch release.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

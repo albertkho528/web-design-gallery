@@ -1,0 +1,67 @@
+{
+  "id": "306",
+  "title": "Lift Bay",
+  "industry": "Port logistics",
+  "subsector": "Port logistics",
+  "audience": "Yard planners",
+  "style": "Orange gantry elevation",
+  "visualLanguage": "Orange gantry elevation",
+  "layout": "Container columns and move register",
+  "interaction": "Uncover an outbound unit with top-only moves and limited stack space",
+  "task": "Uncover an outbound unit with top-only moves and limited stack space",
+  "goal": "Crane",
+  "intent": "Uncover an outbound unit with top-only moves and limited stack space",
+  "purpose": "Move people and goods",
+  "strengths": "Uncover an outbound unit with top-only moves and limited stack space",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Model separate yard stacks and crane movements. Uncover an outbound unit with top-only moves and limited stack space.",
+  "motion": "Static",
+  "references": [
+    "https://www2.apmterminals.com/en/maasvlakte/modalities/yard"
+  ],
+  "research": [
+    {
+      "url": "https://www2.apmterminals.com/en/maasvlakte/modalities/yard",
+      "takeaway": "Model separate yard stacks and crane movements"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Yard"
+    },
+    {
+      "path": "index.html#crane",
+      "label": "Crane"
+    },
+    {
+      "path": "index.html#gate",
+      "label": "Gate"
+    },
+    {
+      "path": "index.html#moves",
+      "label": "Moves"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Container columns and move register",
+  "mobileNotes": "Follow Crane and Gate using the compact navigation. Refuse a blocked gate pull or excess stack height.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "305",
+  "features": [
+    "Locate a quiet coach after a train changes direction",
+    "Formation",
+    "Facilities",
+    "Platform",
+    "Boarding"
+  ],
+  "flow": "Locate a quiet coach after a train changes direction",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#facilities",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#boarding",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#facilities",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#boarding",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#facilities",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#boarding",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#facilities",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#platform",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#boarding",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

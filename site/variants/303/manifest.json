@@ -1,0 +1,67 @@
+{
+  "id": "303",
+  "title": "Level by Level",
+  "industry": "Station access",
+  "subsector": "Station access",
+  "audience": "Step-free travellers",
+  "style": "Ink and apricot cutaway",
+  "visualLanguage": "Ink and apricot cutaway",
+  "layout": "Lift shaft and floor index",
+  "interaction": "Find a continuous step-free chain to a level boarding zone",
+  "task": "Find a continuous step-free chain to a level boarding zone",
+  "goal": "Lifts",
+  "intent": "Find a continuous step-free chain to a level boarding zone",
+  "purpose": "Move people and goods",
+  "strengths": "Find a continuous step-free chain to a level boarding zone",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Distinguish access to a platform from access to the vehicle. Find a continuous step-free chain to a level boarding zone.",
+  "motion": "Static",
+  "references": [
+    "https://tfl.gov.uk/api/document/stepfreetubeguidemap1.pdf"
+  ],
+  "research": [
+    {
+      "url": "https://tfl.gov.uk/api/document/stepfreetubeguidemap1.pdf",
+      "takeaway": "Distinguish access to a platform from access to the vehicle"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Floors"
+    },
+    {
+      "path": "index.html#lifts",
+      "label": "Lifts"
+    },
+    {
+      "path": "index.html#platform",
+      "label": "Platform"
+    },
+    {
+      "path": "index.html#access-note",
+      "label": "Access note"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Lift shaft and floor index",
+  "mobileNotes": "Follow Lifts and Platform using the compact navigation. Stairs or a gap break the chain.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

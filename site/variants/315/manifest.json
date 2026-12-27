@@ -1,0 +1,67 @@
+{
+  "id": "315",
+  "title": "Elsewhen",
+  "industry": "Travel planning",
+  "subsector": "Travel planning",
+  "audience": "Long-haul passengers",
+  "style": "Sun and moon diptych",
+  "visualLanguage": "Sun and moon diptych",
+  "layout": "Dual clocks and date ribbon",
+  "interaction": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "task": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "goal": "Flight",
+  "intent": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "purpose": "Move people and goods",
+  "strengths": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Distinguish elapsed travel from local clock labels. Resolve an eastbound date change and mark the correct local arrival day and hour.",
+  "motion": "Static",
+  "references": [
+    "https://www.timeanddate.com/time/dateline.html"
+  ],
+  "research": [
+    {
+      "url": "https://www.timeanddate.com/time/dateline.html",
+      "takeaway": "Distinguish elapsed travel from local clock labels"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Clocks"
+    },
+    {
+      "path": "index.html#flight",
+      "label": "Flight"
+    },
+    {
+      "path": "index.html#calendar",
+      "label": "Calendar"
+    },
+    {
+      "path": "index.html#postcard",
+      "label": "Postcard"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Dual clocks and date ribbon",
+  "mobileNotes": "Follow Flight and Calendar using the compact navigation. An incorrect local date or hour must be revised.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

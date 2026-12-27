@@ -1,0 +1,116 @@
+{
+  "id": "316",
+  "features": [
+    "Identify vehicles due by distance or time and sequence only those service jobs",
+    "Fleet",
+    "Intervals",
+    "Workshop",
+    "Release"
+  ],
+  "flow": "Identify vehicles due by distance or time and sequence only those service jobs",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#workshop",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#release",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#workshop",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#release",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#workshop",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#release",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#workshop",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#release",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

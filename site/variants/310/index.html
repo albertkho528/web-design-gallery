@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Pocket Wall · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weight:bold}main{overflow-wrap:anywhere}header nav a{font-size:16px} @media(max-width:710px){header nav a{font-size:14px}nav{gap:2px 13px}}
+:root{--bg:#fff8f3;--fg:#2a1246}header{border:0;padding:20px 4%;margin:0;background:#341950;color:#ffe4d3}header strong{letter-spacing:-.06em;font-size:34px}header a[aria-current]{background:#ffc5ac;color:#2a1246;border-radius:24px}main{display:grid;grid-template-columns:40% 1fr;gap:6vw;align-items:center}.wall{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(82px,8vw));gap:6px;border:12px solid #311750;border-radius:16px;background:#311750;box-shadow:0 12px #ac91c7}.wall button{margin:0;border:0;border-radius:6px;background:#ffc4ad;color:#29104c;text-align:left;display:block;font:700 22px Arial}.wall button:first-child{grid-column:1/-1}.wall button:last-child{grid-column:2;grid-row:2/4}.wall button[aria-pressed=true]{background:#b8e6d6}.screen{background:#e0ccff;display:grid;place-content:center;text-align:center}section button{border-radius:16px;text-align:left}h1{font-size:clamp(40px,5vw,81px)}article{padding:15px 0;border-bottom:1px solid}@media(max-width:700px){main{display:flex;flex-direction:column;gap:42px}.wall{width:100%;grid-template-rows:repeat(3,68px)}.wall button{font-size:17px;padding:4px 10px}section{width:100%}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Pocket Wall</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><small>Pocket Wall</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=["home", "parcels", "doors", "manifest"],labels=["Wall", "Parcels", "Doors", "Manifest"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-310.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Pocket Wall · Fictional demo\n'+text)}">${label}</a>`
+const seq=(x,i)=>x.split('|')[i],fmt=n=>String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+const T=(x,y,v,size=22,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${size}">${v}</text>`
+const P=(d,f='none',c='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
+const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
+const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
+let r=0,s
+
+const init=()=>({j:0,door:[-1,-1,-1],msg:''}),packs=['Folio','Tube','Boots'],size=[3,9,16],depth=[5,10,20]
+function act(a,i){
+ if(a[0]==='p'){s.j=i;s.msg='Selected '+packs[i]}
+ else if(s.door[i]!==-1){s.j=s.door[i];s.door[i]=-1;s.msg='Retrieved '+packs[s.j]}
+ else if(size[s.j]>depth[i])s.msg='Too shallow. Try a deeper door.'
+ else{s.door=s.door.map(x=>x===s.j?-1:x);s.door[i]=s.j;s.msg=packs[s.j]+' stored'}
+ return s.msg
+}
+function render(){
+ let n=s.door.filter(x=>x>=0).length,door=i=>B('d'+i,`0${i+1} · ${depth[i]} cm<br><small>${packs[s.door[i]]||'Free'}</small>`,s.door[i]>=0)
+ return `<div class="wall">${door(0)}<div class="screen">BAY 9<br>${n} / 3 full</div>${door(1)+door(2)}</div><section><h1>${['Make room.','Parcel tray','Choose a door','Bay manifest'][r]}</h1>`+[
+ `<p>Three parcels, three different depths. Store them all, leaving the deep door for the bulkiest parcel. Try a door to place the folio.</p>${A(1,'Open parcel tray →')}`,
+ `<div class="stack">${group(packs.map((v,j)=>v+' / '+size[j]+' cm · '+(s.door.includes(j)?'stored':'loose')),'p',s.j)}</div><p>Select a parcel and press any empty door on the wall.</p>${A(2)}`,
+ `<p>In hand / ${packs[s.j]} · needs ${size[s.j]} cm depth. Each door holds one item. Tap a full door to retrieve it. A stored parcel moves when assigned to a free door.</p>${group(packs,'p',s.j)}<hr>${A(3,'Check manifest')}`,
+ (n<3?bad('Still loose: '+packs.filter((v,i)=>!s.door.includes(i)).join(', '),2):'<h2>All three fit</h2>')+s.door.map((k,i)=>`<article>0${i+1} / ${k<0?'Free':packs[k]+' · '+(depth[i]-size[k])+' cm spare'}</article>`).join('')][r]+`<p role="status">${s.msg||'Selected · Folio'}</p></section>`
+}
+
+
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Pocket Wall · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+</script></body></html>

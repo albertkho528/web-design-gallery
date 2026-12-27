@@ -1,0 +1,116 @@
+{
+  "id": "313",
+  "features": [
+    "Redistribute indivisible belongings to meet two independent bag limits",
+    "Packing",
+    "Scales",
+    "Transfer",
+    "Tags"
+  ],
+  "flow": "Redistribute indivisible belongings to meet two independent bag limits",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#scales",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#transfer",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#tags",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#scales",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#transfer",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#tags",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#scales",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#transfer",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#tags",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#scales",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#transfer",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#tags",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

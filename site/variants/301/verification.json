@@ -1,0 +1,116 @@
+{
+  "id": "301",
+  "features": [
+    "Restore even ten-minute headways by retiming two departures",
+    "Loop",
+    "Dispatch",
+    "Waits",
+    "Service"
+  ],
+  "flow": "Restore even ten-minute headways by retiming two departures",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#waits",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#service",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#waits",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#service",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#waits",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#service",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#waits",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#service",
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

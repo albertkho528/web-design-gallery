@@ -1,0 +1,67 @@
+{
+  "id": "307",
+  "title": "Trace Blue",
+  "industry": "Cold freight",
+  "subsector": "Cold freight",
+  "audience": "Logistics analysts",
+  "style": "Technical dark strip chart",
+  "visualLanguage": "Technical dark strip chart",
+  "layout": "Telemetry graph with marked sample spans",
+  "interaction": "Bracket consecutive out-of-band readings on a shipment trace",
+  "task": "Bracket consecutive out-of-band readings on a shipment trace",
+  "goal": "Inspect",
+  "intent": "Bracket consecutive out-of-band readings on a shipment trace",
+  "purpose": "Move people and goods",
+  "strengths": "Bracket consecutive out-of-band readings on a shipment trace",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Separate historical temperature data from the selected period. Bracket consecutive out-of-band readings on a shipment trace.",
+  "motion": "Static",
+  "references": [
+    "https://www.maersk.com/digital-services/captain-peter"
+  ],
+  "research": [
+    {
+      "url": "https://www.maersk.com/digital-services/captain-peter",
+      "takeaway": "Separate historical temperature data from the selected period"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Trace"
+    },
+    {
+      "path": "index.html#inspect",
+      "label": "Inspect"
+    },
+    {
+      "path": "index.html#window",
+      "label": "Window"
+    },
+    {
+      "path": "index.html#exception",
+      "label": "Exception"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Telemetry graph with marked sample spans",
+  "mobileNotes": "Follow Inspect and Window using the compact navigation. Require the entire excursion without neighbouring samples.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "319",
+  "title": "Line Finder",
+  "industry": "Bus directory",
+  "subsector": "Bus directory",
+  "audience": "Transit visitors",
+  "style": "Municipal route typography",
+  "visualLanguage": "Municipal route typography",
+  "layout": "Alphabetical stop index and service matrix",
+  "interaction": "Intersect stop service lists with a day filter and verify a direct line",
+  "task": "Intersect stop service lists with a day filter and verify a direct line",
+  "goal": "Lines",
+  "intent": "Intersect stop service lists with a day filter and verify a direct line",
+  "purpose": "Move people and goods",
+  "strengths": "Intersect stop service lists with a day filter and verify a direct line",
+  "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
+  "rationale": "Keep route maps and service days alongside stop listings. Intersect stop service lists with a day filter and verify a direct line.",
+  "motion": "Static",
+  "references": [
+    "https://trimet.org/schedules/"
+  ],
+  "research": [
+    {
+      "url": "https://trimet.org/schedules/",
+      "takeaway": "Keep route maps and service days alongside stop listings"
+    }
+  ],
+  "collection": "Business collections",
+  "sector": "Transport, logistics and travel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "scope": "Full website",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Stops"
+    },
+    {
+      "path": "index.html#lines",
+      "label": "Lines"
+    },
+    {
+      "path": "index.html#days",
+      "label": "Days"
+    },
+    {
+      "path": "index.html#connection",
+      "label": "Connection"
+    }
+  ],
+  "density": "Medium",
+  "desktopNotes": "Alphabetical stop index and service matrix",
+  "mobileNotes": "Follow Lines and Days using the compact navigation. A missing service day needs a different route.",
+  "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
+}
