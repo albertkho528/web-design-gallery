@@ -3,15 +3,15 @@
   "title": "Pocket Index",
   "audience": "Small businesses",
   "style": "Bento",
-  "strengths": "Topic filters · All project types visible together",
+  "strengths": "Project shelves · Review queue",
   "tradeoffs": "Less space for long summaries",
-  "rationale": "Generate a project-specific review check from a visitor goal.",
+  "rationale": "Pin projects across shelves, reorder the queue and attach a prompt to each printable review card.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Technology",
   "layout": "Grid",
-  "interaction": "Filtering",
+  "interaction": "Review queue",
   "density": "Medium",
   "motion": "Subtle",
   "mobileNotes": "Tiles reflow into a narrow grid",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Grid with filtering",
+  "desktopNotes": "Project shelves · Review queue",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Graphic Bento with oversized symbols",
@@ -31,7 +31,8 @@
     "https://www.pentagram.com/work",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -48,11 +49,11 @@
       "path": "web-shelf.html"
     },
     {
-      "label": "Pick a project",
+      "label": "Queue",
       "path": "pick-a-project.html"
     },
     {
-      "label": "Review",
+      "label": "Print cards",
       "path": "review.html"
     }
   ],
@@ -63,5 +64,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Generate a project-specific review check from a visitor goal."
+  "task": "Pin projects across shelves, reorder the queue and attach a prompt to each printable review card."
 }

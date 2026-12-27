@@ -1,11 +1,36 @@
 {
   "id": "09",
   "features": [
-    "Finance and web filters plus project detail dialogs",
-    "Generate a project-specific review check from a visitor goal."
+    "Project shelves",
+    "Review queue"
   ],
-  "flow": "Generate a project-specific review check from a visitor goal.",
+  "flow": "Pin projects across shelves, reorder the queue and attach a prompt to each printable review card.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "finance-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "web-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "pick-a-project.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "review.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "review.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "finance-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "web-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "pick-a-project.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "review.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

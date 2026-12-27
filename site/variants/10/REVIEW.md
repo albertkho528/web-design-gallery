@@ -1,32 +1,40 @@
 # 10 · Working Drawing
-  
-Drawing layer control and spacing slider. Compute track widths and draw a scaled example with margins and gutters.
 
-## Routes
+A scaled drawing and its table share one track calculation. Inspect faces, gutters and exterior margins at narrow and wide widths. 05’s graph accumulates charges over transaction order.
 
-- [Drawing](index.html)
-- [Layer key](layer-key.html)
-- [Grid specs](grid-specs.html)
-- [Size a grid](size-a-grid.html)
-- [Dimensions](dimensions.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [Plan](index.html)
+2. [Layers](layer-key.html)
+3. [Arithmetic](grid-specs.html)
+4. [Size a grid](size-a-grid.html)
+5. [Drawing](dimensions.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[IBM](https://www.ibm.com/design/language/2x-grid/) — Use a visible modular construction and teach the relationship between columns, gutters and outside margins.
+Reject 13 tracks. At 320 px, 64 px margins and 12 tracks, inspect equal margins and 1.33 px widths. Change the canvas to 2000 px.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+MDN grid terminology guided the distinction between a track, a gutter and the outer margins.
 
-```
-10 1440 PASS
-10 390 PASS
-10 320 PASS
-10 820 PASS
-```
+- https://www.ibm.com/design/language/2x-grid/
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 08, 21, 240, 299
+
+Interior candidates — 04, 17, 189, 62
+
+The drafting area, dimension table and side inspector expose track geometry together. 04 emphasizes location. 17 is an article, while 189 presents a seating choice.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

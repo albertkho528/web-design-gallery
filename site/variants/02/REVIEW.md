@@ -1,32 +1,39 @@
 # 02 · The Finance Journal
-  
-Full and partial recovery controls. Adjust holding size and recovery to calculate cash and loss against purchase price.
 
-## Routes
+A dated paper trail pairs the original price and promised amount with the reader’s reissued figures. The article embeds definitions and the edited settlement. 08 instead moves receipts on a five-day operating calendar.
 
-- [Front page](index.html)
-- [Money desk](money-desk.html)
-- [Glossary](glossary.html)
-- [Calculator](calculator.html)
-- [Statement](statement.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [Front page](index.html)
+2. [Money desk](money-desk.html)
+3. [Glossary](glossary.html)
+4. [Invoice](calculator.html)
+5. [Edition](statement.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[Pudding](https://pudding.cool/) — Follow the illustrated financial lead with a glossary and a hands-on calculation.
+Reject 25 promises. At seven promises and 70.25% recovery the net is −$20,254.36. Revisit the article, then change recovery to 100%.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+The Pudding inspired an illustrated story whose reader changes a variable in context.
 
-```
-02 1440 PASS
-02 390 PASS
-02 320 PASS
-02 820 PASS
-```
+- https://pudding.cool/
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 05, 28, 178, 165
+
+Interior candidates — 01, 15, 123, 64
+
+The clipping is embedded in a dated report with a masthead, glossary and cash annotations. 01 is a continuous methods reader. 15 shows a package beside a builder, 123 a tiled board.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

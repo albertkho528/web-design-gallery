@@ -1,11 +1,36 @@
 {
   "id": "07",
   "features": [
-    "Numeric file switching",
-    "Match claims to evidence and review the reason for a pass or mismatch."
+    "File explorer",
+    "Check transcript"
   ],
-  "flow": "Match claims to evidence and review the reason for a pass or mismatch.",
+  "flow": "Trace a claim to its input file, identify a conflicting test output and rerun the corrected check.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "research-md.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "build-md.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "run-check.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "log.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "log.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "research-md.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "build-md.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "run-check.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "log.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

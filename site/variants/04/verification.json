@@ -1,11 +1,36 @@
 {
   "id": "04",
   "features": [
-    "Map and list switching",
-    "Choose departure and duration to build an ordered tour with linked reading stops."
+    "Mapped route",
+    "Skip and restore"
   ],
-  "flow": "Choose departure and duration to build an ordered tour with linked reading stops.",
+  "flow": "Select and skip map stops, recalculate the remaining minutes and revisit details from the itinerary.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "north-route.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "south-route.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "plan-a-tour.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "itinerary.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "itinerary.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "north-route.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "south-route.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "plan-a-tour.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "itinerary.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

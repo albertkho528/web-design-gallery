@@ -3,15 +3,15 @@
   "title": "Iris Studio",
   "audience": "Founders",
   "style": "Glass",
-  "strengths": "Project dock · Adjustable sculpture",
+  "strengths": "Live application canvas · Contrast check",
   "tradeoffs": "Project details require a click",
-  "rationale": "Pair purpose with a three-swatch color direction and hex values.",
+  "rationale": "Apply a four-color palette to a canvas, correct low contrast and export the applied type and colors as CSS.",
   "goal": "Introduce yourself",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Technology",
   "layout": "Split feature",
-  "interaction": "Project switcher",
+  "interaction": "Contrast check",
   "density": "Low",
   "motion": "Subtle",
   "mobileNotes": "Controls and artwork stack vertically",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Split feature with project switcher",
+  "desktopNotes": "Live application canvas · Contrast check",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Translucent glass and spectral line art",
@@ -31,7 +31,9 @@
     "https://www.pentagram.com/work",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/06"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/06",
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -40,19 +42,19 @@
       "path": "index.html"
     },
     {
-      "label": "Selected builds",
+      "label": "Application",
       "path": "selected-builds.html"
     },
     {
-      "label": "Objects",
+      "label": "Type",
       "path": "objects.html"
     },
     {
-      "label": "Art direction",
+      "label": "Colors",
       "path": "art-direction.html"
     },
     {
-      "label": "Brief",
+      "label": "Proof",
       "path": "brief.html"
     }
   ],
@@ -62,6 +64,6 @@
     "interior": "thumb-interior.webp"
   },
   "interior": "interior-desktop.png",
-  "interiorRoute": 1,
-  "task": "Pair purpose with a three-swatch color direction and hex values."
+  "interiorRoute": 3,
+  "task": "Apply a four-color palette to a canvas, correct low contrast and export the applied type and colors as CSS."
 }

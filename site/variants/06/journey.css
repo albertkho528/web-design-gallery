@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+body.book{margin:auto;padding:0 4vw;max-width:1560px;font:17px/1.55 Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.book h1,.book h2,.work h1,.work h2,.work h3{line-height:1.05;letter-spacing:-.04em;margin:0 0 .55em;overflow-wrap:anywhere}
+.book h1,.work h1{font-size:clamp(2rem,5vw,5.4rem)}
+.book h2,.work h2{font-size:clamp(1.45rem,2.6vw,2.8rem)}
+.work p{margin:.7em 0;max-width:64ch}.work small,.book small{font:600 .82rem/1.45 monospace;letter-spacing:.04em}
+.book a,.work a,.work button,.book button,.work input,.work select,.utility a,.utility button{color:inherit;font:inherit}
+.book a,.work a,.utility a{text-underline-offset:4px}
+.work button,.work input,.work select,.book button,.utility button{background:var(--bg);color:var(--ink);border:1px solid;border-radius:var(--radius,2px);min-height:44px;padding:.55em .8em;cursor:pointer;max-width:100%;white-space:normal}
+.work label{display:block;font-size:1rem;margin:12px 0}
+.work input,.work select{display:block;width:100%;margin-top:6px;font-size:1rem}
+.work button[aria-pressed=true],.work button.primary,.work .primary,.book .pages a[aria-current]{background:var(--accent);color:var(--op);border-color:var(--accent)}
+.work a.primary,.work a.jump{display:inline-block;padding:.7em 1em;border-radius:var(--radius,2px);min-height:44px;text-decoration:none;font-weight:bold}
+.work a.jump{border:1px solid}
+.work,.utility,.pages{overflow-wrap:anywhere}
+.work *{min-width:0}
+.work svg{display:block;width:100%;height:auto}
+.work table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.work td,.work th{padding:12px 5px;border-bottom:1px solid var(--line)}
+.work summary{cursor:pointer;padding:14px 0}
+.book :focus-visible,.work :focus-visible,.utility :focus-visible{outline:3px solid var(--ink);outline-offset:4px;box-shadow:0 0 0 4px var(--bg)}
+.book .skip{position:absolute;top:-400px;background:var(--bg);z-index:20;padding:1em}
+.book .skip:focus{top:0}
+.book .pages,.utility,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.book .pages{border-bottom:1px solid var(--line);margin-bottom:3vw;padding:14px 0;gap:6px;font-size:.92rem}
+.book .pages a,.utility a{display:inline-flex;align-items:center;padding:8px 12px;min-height:44px}
+.book .pages a:first-child{margin-right:auto;font-weight:bold}
+.work{padding:2vw 0}
+body:not(.book) .work,body:not(.book) .utility{width:min(92%,1200px);margin:auto}
+.utility{border-top:1px solid var(--line);padding:26px 0;margin-top:5vw;font:14px/1.45 Arial,sans-serif}
+.utility span{max-width:57ch;margin-right:auto}
+#alert:not(:empty),#info:not(:empty){padding:14px;border-left:5px solid var(--accent);background:var(--bg);color:var(--ink);margin:10px auto;max-width:74ch}
+#alert:empty,#info:empty{margin:0}
+#alert:not(:empty){background:#fff0cf;color:#50210b;border-color:#b34212}
+body{--line:color-mix(in srgb,var(--ink) 32%,transparent)}
+@media(max-width:600px){.book .pages{gap:1px}.book .pages a{padding:6px 9px}.work table{font-size:.87rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body.book{--ink:#211644;--bg:#f7f4ff;--accent:#4311ac;--op:white;--radius:26px;background:radial-gradient(ellipse at 80% 10%,#beffff,transparent 47%),linear-gradient(155deg,#f2f5ff,#d4bcff 65%,#ffbad1);min-height:100vh}
+.book h1{font:normal clamp(2.3rem,4vw,4.5rem) Georgia;letter-spacing:-.055em}
+.book .pages a{border-radius:40px}
+.studio{display:grid;grid-template-columns:310px 1fr;gap:3vw;align-items:center}
+.studio aside,.quality{border-radius:26px;padding:24px;background:#ffffffac;border:1px solid white;margin:16px 0}
+.studio aside button{margin:4px 0}
+.sample{border-radius:12px;box-shadow:0 24px 44px #76389b2b;padding:4vw;min-height:390px;overflow:hidden}
+.sample h2{font-size:clamp(2rem,5vw,6rem);font-weight:400;margin-top:32px}
+.sample svg{float:right;width:37%;filter:drop-shadow(0 6px 12px #7f45c233)}
+.sample button{margin-top:24px}
+.pair{display:flex;align-items:center;gap:8px}
+.pair i{width:42px;height:40px;border-radius:50%;border:1px solid}
+.pair input{width:70%;margin:0}
+@media(max-width:780px){.studio{display:flex;flex-direction:column-reverse;align-items:stretch}.sample{min-height:0;padding:22px}.quality{padding:12px}}
+.book .pages{background:#ffffff69;border:1px solid white;border-radius:28px;margin-top:2vw;padding:9px 12px;justify-content:center;box-shadow:0 16px 32px #773c9015}
+.book .pages a:first-child{font:1.42rem Georgia}.book .pages a:not(:first-child){font-weight:600}

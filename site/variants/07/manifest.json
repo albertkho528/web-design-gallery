@@ -3,15 +3,15 @@
   "title": "Signal Shell",
   "audience": "Recruiters",
   "style": "Terminal",
-  "strengths": "Fast project switching · Inline case notes",
+  "strengths": "File explorer · Check transcript",
   "tradeoffs": "Command-line styling may feel specialized",
-  "rationale": "Match claims to evidence and review the reason for a pass or mismatch.",
+  "rationale": "Trace a claim to its input file, identify a conflicting test output and rerun the corrected check.",
   "goal": "Explain research",
   "desktop": "desktop.png",
   "purpose": "Research",
   "industry": "Finance",
   "layout": "Workspace",
-  "interaction": "File switcher",
+  "interaction": "Check transcript",
   "density": "High",
   "motion": "Subtle",
   "mobileNotes": "The file list moves above the notes",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Workspace with file switcher",
+  "desktopNotes": "File explorer · Check transcript",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Dark terminal with a keyboard-driven file list",
@@ -31,7 +31,9 @@
     "https://primer.style/product/components/tree-view/",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/07"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/07",
+    "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -40,15 +42,15 @@
       "path": "index.html"
     },
     {
-      "label": "research.md",
+      "label": "inputs",
       "path": "research-md.html"
     },
     {
-      "label": "build.md",
+      "label": "tests",
       "path": "build-md.html"
     },
     {
-      "label": "run check",
+      "label": "run",
       "path": "run-check.html"
     },
     {
@@ -62,6 +64,6 @@
     "interior": "thumb-interior.webp"
   },
   "interior": "interior-desktop.png",
-  "interiorRoute": 1,
-  "task": "Match claims to evidence and review the reason for a pass or mismatch."
+  "interiorRoute": 3,
+  "task": "Trace a claim to its input file, identify a conflicting test output and rerun the corrected check."
 }

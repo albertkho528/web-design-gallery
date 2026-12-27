@@ -1,32 +1,39 @@
 # 01 · Working papers
-  
-Original file picker and margin note. Pair a finding with a seminar prompt to file a qualified interpretation.
 
-## Routes
+A claim is the unit of reading. Numbered annotations in a continuous article open that exact assumption or excerpt. Unlike 03’s multi-case list, the export binds one estimate, interpretation, limitation and question.
 
-- [Contents](index.html)
-- [Methods](methods.html)
-- [Findings](findings.html)
-- [Annotate](annotate.html)
-- [Notes](notes.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [Folio](index.html)
+2. [Methods](methods.html)
+3. [Reader](findings.html)
+4. [Annotate](annotate.html)
+5. [Notes](notes.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[WAI](https://www.w3.org/WAI/tutorials/forms/multi-page/) — Group the finding and discussion question separately. Give the completed note its own heading and edit path.
+Choose section 2, inspect its method, then annotate it. Block a missing lens. Change baseline to scope and compare the notes.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+WAI form guidance informed the alert that returns the reader to the missing question.
 
-```
-01 1440 PASS
-01 390 PASS
-01 320 PASS
-01 820 PASS
-```
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://www.w3.org/WAI/tutorials/forms/notifications/
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 10, 13, 68, 77
+
+Interior candidates — 03, 30, 190, 178
+
+The serif text runs in consecutive numbered sections with adjacent evidence, while 03 opens one case from a horizontal role index. The chapter rail in 30 and selection table in 190 answer other questions.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

@@ -44,9 +44,12 @@ function render(){
  form.onsubmit=e=>{
  e.preventDefault();
  const data=new FormData(form);
- const hash='#'+fields.map((_,i)=>Number(data.get('q'+i))).join(',');
- try{history.replaceState(history.state,'',hash)}catch{}
- location.href=paths[4]+hash;
+ const saved='#'+fields.map((_,i)=>Number(data.get('q'+i))).join(',');
+ try{history.replaceState(history.state,'',saved)}catch{
+ let notice=document.getElementById('warning');
+ if(!notice){notice=document.createElement('p');notice.id='warning';notice.role='alert';form.append(notice)}
+ notice.textContent='Address could not be saved. Your answers remain on this page.';return}
+ location.href=paths[4]+saved;
  };
  return;
  }

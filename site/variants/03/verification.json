@@ -1,11 +1,36 @@
 {
   "id": "03",
   "features": [
-    "Original project disclosures",
-    "Combine a project-specific question and follow-up into an unsent note."
+    "Responsibility index",
+    "Case collection"
   ],
-  "flow": "Combine a project-specific question and follow-up into an unsent note.",
+  "flow": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "web-work.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "finance.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "conversation.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "draft.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "draft.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "web-work.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "finance.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "conversation.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "draft.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

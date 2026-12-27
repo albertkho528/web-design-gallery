@@ -281,11 +281,15 @@ function jump(i,link=true,state=""){
   if(location.protocol!=='file:')target.pathname=target.pathname.replace(/\/index\.html$/, '/');
   // Retain allowlisted demo choices inside this preview only. Never add
   // temporary draft state to the public route or the brief.
-  if(+current.id>=11 && +current.id<=20){
+  if(+current.id<=20 && !state){
     try{
       const active=new URL(frame.contentWindow.location.href);
       if(active.origin===target.origin && active.pathname.startsWith(new URL(path(current),location.href).pathname)
-         && active.hash.startsWith('#choices='))target.hash=active.hash;
+         && !target.hash){
+        if(+current.id>=11 && active.hash.startsWith('#choices='))target.hash=active.hash;
+        // Each research study validates these fields before rendering.
+        if(+current.id<=10 && /^#![a-z0-9.=&%_+-]{1,512}$/i.test(active.hash))target.hash=active.hash;
+      }
     }catch{/* A local file can have an opaque origin. */}
   }
   frame.src=target.href;

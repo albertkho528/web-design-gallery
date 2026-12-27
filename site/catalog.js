@@ -5,14 +5,14 @@ const catalog = [
     "audience": "Researchers",
     "style": "Editorial",
     "goal": "Explain research",
-    "strengths": "Clear evidence and context",
+    "strengths": "Continuous annotated reader · Finding anchors",
     "tradeoffs": "Longer reading time",
-    "rationale": "Pair a finding with a seminar prompt to file a qualified interpretation.",
+    "rationale": "Link a specific forecast finding to its method and export a seminar note with its caveat.",
     "desktop": "desktop.png",
     "purpose": "Research",
     "industry": "Finance",
     "layout": "Three columns",
-    "interaction": "File switcher",
+    "interaction": "Finding anchors",
     "density": "Medium",
     "motion": "Static",
     "mobileNotes": "The contents move above the article",
@@ -23,7 +23,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Three columns with file switcher",
+    "desktopNotes": "Continuous annotated reader · Finding anchors",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Editorial",
@@ -31,12 +31,14 @@ const catalog = [
     "references": [
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01",
+      "https://www.w3.org/WAI/tutorials/forms/notifications/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
       {
-        "label": "Contents",
+        "label": "Folio",
         "path": "index.html"
       },
       {
@@ -44,7 +46,7 @@ const catalog = [
         "path": "methods.html"
       },
       {
-        "label": "Findings",
+        "label": "Reader",
         "path": "findings.html"
       },
       {
@@ -62,8 +64,8 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "interior": "interior-desktop.png",
-    "interiorRoute": 1,
-    "task": "Pair a finding with a seminar prompt to file a qualified interpretation.",
+    "interiorRoute": 2,
+    "task": "Link a specific forecast finding to its method and export a seminar note with its caveat.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -73,14 +75,14 @@ const catalog = [
     "audience": "Students",
     "style": "Illustrated",
     "goal": "Teach a concept",
-    "strengths": "Hands-on lending example",
+    "strengths": "Dated invoice timeline · Live clipping",
     "tradeoffs": "Other work sits below the lead",
-    "rationale": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
+    "rationale": "Reprice a fictional invoice and read the revised settlement alongside the original article.",
     "desktop": "desktop.png",
     "purpose": "Education",
     "industry": "Finance",
     "layout": "Split feature",
-    "interaction": "Scenario",
+    "interaction": "Live clipping",
     "density": "Medium",
     "motion": "Static",
     "mobileNotes": "The illustration leads into stacked choices",
@@ -91,7 +93,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Split feature with scenario",
+    "desktopNotes": "Dated invoice timeline · Live clipping",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Illustrated",
@@ -100,7 +102,8 @@ const catalog = [
       "https://pudding.cool/",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -117,11 +120,11 @@ const catalog = [
         "path": "glossary.html"
       },
       {
-        "label": "Calculator",
+        "label": "Invoice",
         "path": "calculator.html"
       },
       {
-        "label": "Statement",
+        "label": "Edition",
         "path": "statement.html"
       }
     ],
@@ -132,7 +135,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
+    "task": "Reprice a fictional invoice and read the revised settlement alongside the original article.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -142,14 +145,14 @@ const catalog = [
     "audience": "Recruiters",
     "style": "Minimal",
     "goal": "Introduce yourself",
-    "strengths": "Fast introduction and optional detail",
+    "strengths": "Responsibility index · Case collection",
     "tradeoffs": "Project evidence starts collapsed",
-    "rationale": "Combine a project-specific question and follow-up into an unsent note.",
+    "rationale": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Professional services",
     "layout": "Index",
-    "interaction": "Disclosure",
+    "interaction": "Case collection",
     "density": "Low",
     "motion": "Static",
     "mobileNotes": "The mark moves above the introduction",
@@ -160,7 +163,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Index with disclosure",
+    "desktopNotes": "Responsibility index · Case collection",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Minimal",
@@ -169,7 +172,8 @@ const catalog = [
       "https://www.pentagram.com/work",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -178,15 +182,15 @@ const catalog = [
         "path": "index.html"
       },
       {
-        "label": "Web work",
+        "label": "Web cases",
         "path": "web-work.html"
       },
       {
-        "label": "Finance",
+        "label": "Finance cases",
         "path": "finance.html"
       },
       {
-        "label": "Conversation",
+        "label": "Outline",
         "path": "conversation.html"
       },
       {
@@ -201,7 +205,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Combine a project-specific question and follow-up into an unsent note.",
+    "task": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -211,14 +215,14 @@ const catalog = [
     "audience": "Explorers",
     "style": "Playful",
     "goal": "Explore projects",
-    "strengths": "Spatial browsing with a list alternative",
+    "strengths": "Mapped route · Skip and restore",
     "tradeoffs": "Less direct for linear reading",
-    "rationale": "Choose departure and duration to build an ordered tour with linked reading stops.",
+    "rationale": "Select and skip map stops, recalculate the remaining minutes and revisit details from the itinerary.",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Technology",
     "layout": "Map",
-    "interaction": "Spatial navigation",
+    "interaction": "Skip and restore",
     "density": "Low",
     "motion": "Static",
     "mobileNotes": "The project card sits beneath the map",
@@ -229,7 +233,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Map with spatial navigation",
+    "desktopNotes": "Mapped route · Skip and restore",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Playful",
@@ -237,7 +241,9 @@ const catalog = [
     "references": [
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04",
+      "https://www.w3.org/WAI/tutorials/forms/notifications/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -246,15 +252,15 @@ const catalog = [
         "path": "index.html"
       },
       {
-        "label": "North route",
+        "label": "North",
         "path": "north-route.html"
       },
       {
-        "label": "South route",
+        "label": "South",
         "path": "south-route.html"
       },
       {
-        "label": "Plan a tour",
+        "label": "Plan route",
         "path": "plan-a-tour.html"
       },
       {
@@ -269,7 +275,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Choose departure and duration to build an ordered tour with linked reading stops.",
+    "task": "Select and skip map stops, recalculate the remaining minutes and revisit details from the itinerary.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -279,14 +285,14 @@ const catalog = [
     "audience": "Analysts",
     "style": "Dashboard",
     "goal": "Compare evidence",
-    "strengths": "Compares tested specifications and results",
+    "strengths": "Cost terminal · Transaction ledger",
     "tradeoffs": "More technical language",
-    "rationale": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
+    "rationale": "Price three fictional transactions and audit cumulative charges with a plot, ledger and rate sensitivity.",
     "desktop": "desktop.png",
     "purpose": "Research",
     "industry": "Finance",
     "layout": "Dashboard",
-    "interaction": "Tabs",
+    "interaction": "Transaction ledger",
     "density": "High",
     "motion": "Static",
     "mobileNotes": "Test controls move into a row",
@@ -297,7 +303,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Dashboard with tabs",
+    "desktopNotes": "Cost terminal · Transaction ledger",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Dashboard",
@@ -306,7 +312,9 @@ const catalog = [
       "https://carbondesignsystem.com/data-visualization/chart-types/",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05",
+      "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -315,7 +323,7 @@ const catalog = [
         "path": "index.html"
       },
       {
-        "label": "Model log",
+        "label": "Models",
         "path": "model-log.html"
       },
       {
@@ -327,7 +335,7 @@ const catalog = [
         "path": "cost-lab.html"
       },
       {
-        "label": "Report",
+        "label": "Ledger",
         "path": "report.html"
       }
     ],
@@ -337,8 +345,8 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "interior": "interior-desktop.png",
-    "interiorRoute": 1,
-    "task": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
+    "interiorRoute": 3,
+    "task": "Price three fictional transactions and audit cumulative charges with a plot, ledger and rate sensitivity.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -347,15 +355,15 @@ const catalog = [
     "title": "Iris Studio",
     "audience": "Founders",
     "style": "Glass",
-    "strengths": "Project dock · Adjustable sculpture",
+    "strengths": "Live application canvas · Contrast check",
     "tradeoffs": "Project details require a click",
-    "rationale": "Pair purpose with a three-swatch color direction and hex values.",
+    "rationale": "Apply a four-color palette to a canvas, correct low contrast and export the applied type and colors as CSS.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Technology",
     "layout": "Split feature",
-    "interaction": "Project switcher",
+    "interaction": "Contrast check",
     "density": "Low",
     "motion": "Subtle",
     "mobileNotes": "Controls and artwork stack vertically",
@@ -366,7 +374,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Split feature with project switcher",
+    "desktopNotes": "Live application canvas · Contrast check",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Translucent glass and spectral line art",
@@ -375,7 +383,9 @@ const catalog = [
       "https://www.pentagram.com/work",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/06"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/06",
+      "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -384,19 +394,19 @@ const catalog = [
         "path": "index.html"
       },
       {
-        "label": "Selected builds",
+        "label": "Application",
         "path": "selected-builds.html"
       },
       {
-        "label": "Objects",
+        "label": "Type",
         "path": "objects.html"
       },
       {
-        "label": "Art direction",
+        "label": "Colors",
         "path": "art-direction.html"
       },
       {
-        "label": "Brief",
+        "label": "Proof",
         "path": "brief.html"
       }
     ],
@@ -406,8 +416,8 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "interior": "interior-desktop.png",
-    "interiorRoute": 1,
-    "task": "Pair purpose with a three-swatch color direction and hex values.",
+    "interiorRoute": 3,
+    "task": "Apply a four-color palette to a canvas, correct low contrast and export the applied type and colors as CSS.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -416,15 +426,15 @@ const catalog = [
     "title": "Signal Shell",
     "audience": "Recruiters",
     "style": "Terminal",
-    "strengths": "Fast project switching · Inline case notes",
+    "strengths": "File explorer · Check transcript",
     "tradeoffs": "Command-line styling may feel specialized",
-    "rationale": "Match claims to evidence and review the reason for a pass or mismatch.",
+    "rationale": "Trace a claim to its input file, identify a conflicting test output and rerun the corrected check.",
     "goal": "Explain research",
     "desktop": "desktop.png",
     "purpose": "Research",
     "industry": "Finance",
     "layout": "Workspace",
-    "interaction": "File switcher",
+    "interaction": "Check transcript",
     "density": "High",
     "motion": "Subtle",
     "mobileNotes": "The file list moves above the notes",
@@ -435,7 +445,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Workspace with file switcher",
+    "desktopNotes": "File explorer · Check transcript",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Dark terminal with a keyboard-driven file list",
@@ -444,7 +454,9 @@ const catalog = [
       "https://primer.style/product/components/tree-view/",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/07"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/07",
+      "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -453,15 +465,15 @@ const catalog = [
         "path": "index.html"
       },
       {
-        "label": "research.md",
+        "label": "inputs",
         "path": "research-md.html"
       },
       {
-        "label": "build.md",
+        "label": "tests",
         "path": "build-md.html"
       },
       {
-        "label": "run check",
+        "label": "run",
         "path": "run-check.html"
       },
       {
@@ -475,8 +487,8 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "interior": "interior-desktop.png",
-    "interiorRoute": 1,
-    "task": "Match claims to evidence and review the reason for a pass or mismatch.",
+    "interiorRoute": 3,
+    "task": "Trace a claim to its input file, identify a conflicting test output and rerun the corrected check.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -485,15 +497,15 @@ const catalog = [
     "title": "Harbor Demo",
     "audience": "Students",
     "style": "Product",
-    "strengths": "Immediate hands-on example · Clear cash flow comparison",
+    "strengths": "Cash calendar · Reserve allocation",
     "tradeoffs": "Gives the simulation more space than other projects",
-    "rationale": "Run a position settlement and compare it with the 70% stress example.",
+    "rationale": "Reschedule fictional shipyard receipts and allocate limited reserves to resolve daily cash shortfalls.",
     "goal": "Teach a concept",
     "desktop": "desktop.png",
     "purpose": "Education",
     "industry": "Finance",
     "layout": "Split feature",
-    "interaction": "Scenario",
+    "interaction": "Reserve allocation",
     "density": "Medium",
     "motion": "Subtle",
     "mobileNotes": "The scenario follows the introduction",
@@ -504,7 +516,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Split feature with scenario",
+    "desktopNotes": "Cash calendar · Reserve allocation",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Bright product showcase with an embedded scenario",
@@ -513,7 +525,9 @@ const catalog = [
       "https://pudding.cool/",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/08"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/08",
+      "https://www.w3.org/WAI/tutorials/tables/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -522,19 +536,19 @@ const catalog = [
         "path": "index.html"
       },
       {
-        "label": "Borrower",
+        "label": "Books",
         "path": "borrower.html"
       },
       {
-        "label": "Lesson",
+        "label": "Receipts",
         "path": "lesson.html"
       },
       {
-        "label": "Run scenario",
+        "label": "Reserves",
         "path": "run-scenario.html"
       },
       {
-        "label": "Settlement",
+        "label": "Exceptions",
         "path": "settlement.html"
       }
     ],
@@ -544,8 +558,8 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "interior": "interior-desktop.png",
-    "interiorRoute": 1,
-    "task": "Run a position settlement and compare it with the 70% stress example.",
+    "interiorRoute": 2,
+    "task": "Reschedule fictional shipyard receipts and allocate limited reserves to resolve daily cash shortfalls.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -554,15 +568,15 @@ const catalog = [
     "title": "Pocket Index",
     "audience": "Small businesses",
     "style": "Bento",
-    "strengths": "Topic filters · All project types visible together",
+    "strengths": "Project shelves · Review queue",
     "tradeoffs": "Less space for long summaries",
-    "rationale": "Generate a project-specific review check from a visitor goal.",
+    "rationale": "Pin projects across shelves, reorder the queue and attach a prompt to each printable review card.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Technology",
     "layout": "Grid",
-    "interaction": "Filtering",
+    "interaction": "Review queue",
     "density": "Medium",
     "motion": "Subtle",
     "mobileNotes": "Tiles reflow into a narrow grid",
@@ -573,7 +587,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Grid with filtering",
+    "desktopNotes": "Project shelves · Review queue",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Graphic Bento with oversized symbols",
@@ -582,7 +596,8 @@ const catalog = [
       "https://www.pentagram.com/work",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
@@ -599,11 +614,11 @@ const catalog = [
         "path": "web-shelf.html"
       },
       {
-        "label": "Pick a project",
+        "label": "Queue",
         "path": "pick-a-project.html"
       },
       {
-        "label": "Review",
+        "label": "Print cards",
         "path": "review.html"
       }
     ],
@@ -614,7 +629,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Generate a project-specific review check from a visitor goal.",
+    "task": "Pin projects across shelves, reorder the queue and attach a prompt to each printable review card.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -623,15 +638,15 @@ const catalog = [
     "title": "Working Drawing",
     "audience": "Engineers",
     "style": "Blueprint",
-    "strengths": "Interactive diagram · Readable project specification",
+    "strengths": "Scaled drawing · Layer inspection",
     "tradeoffs": "Diagram needs vertical room on small screens",
-    "rationale": "Compute track widths and draw a scaled example with margins and gutters.",
+    "rationale": "Inspect a dimensioned grid at different widths and reconcile its margins, gutters and tracks with the table.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Engineering",
     "layout": "Diagram",
-    "interaction": "Project switcher",
+    "interaction": "Layer inspection",
     "density": "Medium",
     "motion": "Subtle",
     "mobileNotes": "Technical notes follow the drawing",
@@ -642,7 +657,7 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Diagram with project switcher",
+    "desktopNotes": "Scaled drawing · Layer inspection",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Cobalt drafting sheet with exploded project layers",
@@ -651,20 +666,22 @@ const catalog = [
       "https://www.ibm.com/design/language/2x-grid/",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
-      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10"
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10",
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
     ],
     "scope": "Full website",
     "routes": [
       {
-        "label": "Drawing",
+        "label": "Plan",
         "path": "index.html"
       },
       {
-        "label": "Layer key",
+        "label": "Layers",
         "path": "layer-key.html"
       },
       {
-        "label": "Grid specs",
+        "label": "Arithmetic",
         "path": "grid-specs.html"
       },
       {
@@ -672,7 +689,7 @@ const catalog = [
         "path": "size-a-grid.html"
       },
       {
-        "label": "Dimensions",
+        "label": "Drawing",
         "path": "dimensions.html"
       }
     ],
@@ -682,8 +699,8 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "interior": "interior-desktop.png",
-    "interiorRoute": 1,
-    "task": "Compute track widths and draw a scaled example with margins and gutters.",
+    "interiorRoute": 3,
+    "task": "Inspect a dimensioned grid at different widths and reconcile its margins, gutters and tracks with the table.",
     "sector": "General studies",
     "keywords": ""
   },

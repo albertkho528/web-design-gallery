@@ -1,11 +1,36 @@
 {
   "id": "10",
   "features": [
-    "Drawing layer control and spacing slider",
-    "Compute track widths and draw a scaled example with margins and gutters."
+    "Scaled drawing",
+    "Layer inspection"
   ],
-  "flow": "Compute track widths and draw a scaled example with margins and gutters.",
+  "flow": "Inspect a dimensioned grid at different widths and reconcile its margins, gutters and tracks with the table.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "layer-key.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "grid-specs.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "size-a-grid.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "dimensions.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "dimensions.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "layer-key.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "grid-specs.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "size-a-grid.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "dimensions.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

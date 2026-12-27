@@ -4,14 +4,14 @@
   "audience": "Researchers",
   "style": "Editorial",
   "goal": "Explain research",
-  "strengths": "Clear evidence and context",
+  "strengths": "Continuous annotated reader · Finding anchors",
   "tradeoffs": "Longer reading time",
-  "rationale": "Pair a finding with a seminar prompt to file a qualified interpretation.",
+  "rationale": "Link a specific forecast finding to its method and export a seminar note with its caveat.",
   "desktop": "desktop.png",
   "purpose": "Research",
   "industry": "Finance",
   "layout": "Three columns",
-  "interaction": "File switcher",
+  "interaction": "Finding anchors",
   "density": "Medium",
   "motion": "Static",
   "mobileNotes": "The contents move above the article",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Three columns with file switcher",
+  "desktopNotes": "Continuous annotated reader · Finding anchors",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Editorial",
@@ -30,12 +30,14 @@
   "references": [
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01",
+    "https://www.w3.org/WAI/tutorials/forms/notifications/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
     {
-      "label": "Contents",
+      "label": "Folio",
       "path": "index.html"
     },
     {
@@ -43,7 +45,7 @@
       "path": "methods.html"
     },
     {
-      "label": "Findings",
+      "label": "Reader",
       "path": "findings.html"
     },
     {
@@ -61,6 +63,6 @@
     "interior": "thumb-interior.webp"
   },
   "interior": "interior-desktop.png",
-  "interiorRoute": 1,
-  "task": "Pair a finding with a seminar prompt to file a qualified interpretation."
+  "interiorRoute": 2,
+  "task": "Link a specific forecast finding to its method and export a seminar note with its caveat."
 }

@@ -1,11 +1,36 @@
 {
   "id": "05",
   "features": [
-    "Three benchmark panels",
-    "Compare hypothetical transaction charges at a chosen rate versus 25 bp."
+    "Cost terminal",
+    "Transaction ledger"
   ],
-  "flow": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
+  "flow": "Price three fictional transactions and audit cumulative charges with a plot, ledger and rate sensitivity.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "model-log.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "backtest.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "cost-lab.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "report.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "report.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "model-log.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "backtest.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "cost-lab.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "report.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

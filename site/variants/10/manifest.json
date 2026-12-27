@@ -3,15 +3,15 @@
   "title": "Working Drawing",
   "audience": "Engineers",
   "style": "Blueprint",
-  "strengths": "Interactive diagram · Readable project specification",
+  "strengths": "Scaled drawing · Layer inspection",
   "tradeoffs": "Diagram needs vertical room on small screens",
-  "rationale": "Compute track widths and draw a scaled example with margins and gutters.",
+  "rationale": "Inspect a dimensioned grid at different widths and reconcile its margins, gutters and tracks with the table.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Engineering",
   "layout": "Diagram",
-  "interaction": "Project switcher",
+  "interaction": "Layer inspection",
   "density": "Medium",
   "motion": "Subtle",
   "mobileNotes": "Technical notes follow the drawing",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Diagram with project switcher",
+  "desktopNotes": "Scaled drawing · Layer inspection",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Cobalt drafting sheet with exploded project layers",
@@ -31,20 +31,22 @@
     "https://www.ibm.com/design/language/2x-grid/",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10",
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
     {
-      "label": "Drawing",
+      "label": "Plan",
       "path": "index.html"
     },
     {
-      "label": "Layer key",
+      "label": "Layers",
       "path": "layer-key.html"
     },
     {
-      "label": "Grid specs",
+      "label": "Arithmetic",
       "path": "grid-specs.html"
     },
     {
@@ -52,7 +54,7 @@
       "path": "size-a-grid.html"
     },
     {
-      "label": "Dimensions",
+      "label": "Drawing",
       "path": "dimensions.html"
     }
   ],
@@ -62,6 +64,6 @@
     "interior": "thumb-interior.webp"
   },
   "interior": "interior-desktop.png",
-  "interiorRoute": 1,
-  "task": "Compute track widths and draw a scaled example with margins and gutters."
+  "interiorRoute": 3,
+  "task": "Inspect a dimensioned grid at different widths and reconcile its margins, gutters and tracks with the table."
 }

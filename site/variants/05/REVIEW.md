@@ -1,32 +1,40 @@
 # 05 · Benchmark desk
-  
-Three benchmark panels. Compare hypothetical transaction charges at a chosen rate versus 25 bp.
 
-## Routes
+Trace three ticket charges from entered amounts to a cumulative plot and running ledger. Assumptions, calculation and sensitivity share a keyboard tablist. 10 instead verifies spatial dimensions at two scales.
 
-- [Desk](index.html)
-- [Model log](model-log.html)
-- [Backtest](backtest.html)
-- [Cost lab](cost-lab.html)
-- [Report](report.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [Desk](index.html)
+2. [Models](model-log.html)
+3. [Backtest](backtest.html)
+4. [Cost lab](cost-lab.html)
+5. [Ledger](report.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[Carbon](https://carbondesignsystem.com/data-visualization/chart-types/) — Use a shared scale for cost bars, and label each value with its amount and units.
+Use the arrow key from calculation to sensitivity. Reject 230 bp, then price $10,000, $3,600 and $2,400 at 15 bp for a $24 total. Compare 50 bp.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+WAI APG tabs guided the arrow, Home and End navigation and current tab state.
 
-```
-05 1440 PASS
-05 390 PASS
-05 320 PASS
-05 820 PASS
-```
+- https://carbondesignsystem.com/data-visualization/chart-types/
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://www.w3.org/WAI/ARIA/apg/patterns/tabs/
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 10, 16, 286, 137
+
+Interior candidates — 07, 21, 88, 99
+
+A left rail and the cumulative price chart distinguish this data desk from 07’s command transcript. Neither 21’s tasting view nor 88’s allocation control traces a sequence of trade charges.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

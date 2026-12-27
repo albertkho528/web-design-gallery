@@ -1,11 +1,36 @@
 {
   "id": "08",
   "features": [
-    "Two repayment presets",
-    "Run a position settlement and compare it with the 70% stress example."
+    "Cash calendar",
+    "Reserve allocation"
   ],
-  "flow": "Run a position settlement and compare it with the 70% stress example.",
+  "flow": "Reschedule fictional shipyard receipts and allocate limited reserves to resolve daily cash shortfalls.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "borrower.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "lesson.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "run-scenario.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "settlement.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "settlement.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "borrower.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "lesson.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "run-scenario.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "settlement.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

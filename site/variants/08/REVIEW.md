@@ -1,32 +1,40 @@
 # 08 · Harbor Demo
-  
-Two repayment presets. Run a position settlement and compare it with the 70% stress example.
 
-## Routes
+Spend a limited reserve against specific bills while moving two invoice dates. The daily balances expose timing exceptions even when the week ends positive. 02 reprices a single lender settlement. 16’s linear story cannot express this schedule.
 
-- [Harbor](index.html)
-- [Borrower](borrower.html)
-- [Lesson](lesson.html)
-- [Run scenario](run-scenario.html)
-- [Settlement](settlement.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [Harbor](index.html)
+2. [Books](borrower.html)
+3. [Receipts](lesson.html)
+4. [Reserves](run-scenario.html)
+5. [Exceptions](settlement.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[Pudding](https://pudding.cool/) — Connect a visual story to a reader-controlled choice. Teach the distinction between face value and cost through a boundary experiment.
+Move the two receipts to Monday and Tuesday. Reject $4,200 in reserve releases. Release $2,000 and $1,000 to cover the week, then remove the last release to expose a $1,000 shortage.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/08). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+WAI table guidance informed named dates and repeated row labels. The mobile board keeps each day’s income, bill, reserve and balance together.
 
-```
-08 1440 PASS
-08 390 PASS
-08 320 PASS
-08 820 PASS
-```
+- https://pudding.cool/
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://www.w3.org/WAI/tutorials/tables/
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 06, 11, 197, 184
+
+Interior candidates — 07, 31, 139, 251
+
+Two dated receipts affect five simultaneous balances. 07 offers discrete evidence commands, while 31 is a line-item summary and 139 compares setups.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

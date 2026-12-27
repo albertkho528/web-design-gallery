@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+body.book{margin:auto;padding:0 4vw;max-width:1560px;font:17px/1.55 Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.book h1,.book h2,.work h1,.work h2,.work h3{line-height:1.05;letter-spacing:-.04em;margin:0 0 .55em;overflow-wrap:anywhere}
+.book h1,.work h1{font-size:clamp(2rem,5vw,5.4rem)}
+.book h2,.work h2{font-size:clamp(1.45rem,2.6vw,2.8rem)}
+.work p{margin:.7em 0;max-width:64ch}.work small,.book small{font:600 .82rem/1.45 monospace;letter-spacing:.04em}
+.book a,.work a,.work button,.book button,.work input,.work select,.utility a,.utility button{color:inherit;font:inherit}
+.book a,.work a,.utility a{text-underline-offset:4px}
+.work button,.work input,.work select,.book button,.utility button{background:var(--bg);color:var(--ink);border:1px solid;border-radius:var(--radius,2px);min-height:44px;padding:.55em .8em;cursor:pointer;max-width:100%;white-space:normal}
+.work label{display:block;font-size:1rem;margin:12px 0}
+.work input,.work select{display:block;width:100%;margin-top:6px;font-size:1rem}
+.work button[aria-pressed=true],.work button.primary,.work .primary,.book .pages a[aria-current]{background:var(--accent);color:var(--op);border-color:var(--accent)}
+.work a.primary,.work a.jump{display:inline-block;padding:.7em 1em;border-radius:var(--radius,2px);min-height:44px;text-decoration:none;font-weight:bold}
+.work a.jump{border:1px solid}
+.work,.utility,.pages{overflow-wrap:anywhere}
+.work *{min-width:0}
+.work svg{display:block;width:100%;height:auto}
+.work table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.work td,.work th{padding:12px 5px;border-bottom:1px solid var(--line)}
+.work summary{cursor:pointer;padding:14px 0}
+.book :focus-visible,.work :focus-visible,.utility :focus-visible{outline:3px solid var(--ink);outline-offset:4px;box-shadow:0 0 0 4px var(--bg)}
+.book .skip{position:absolute;top:-400px;background:var(--bg);z-index:20;padding:1em}
+.book .skip:focus{top:0}
+.book .pages,.utility,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.book .pages{border-bottom:1px solid var(--line);margin-bottom:3vw;padding:14px 0;gap:6px;font-size:.92rem}
+.book .pages a,.utility a{display:inline-flex;align-items:center;padding:8px 12px;min-height:44px}
+.book .pages a:first-child{margin-right:auto;font-weight:bold}
+.work{padding:2vw 0}
+body:not(.book) .work,body:not(.book) .utility{width:min(92%,1200px);margin:auto}
+.utility{border-top:1px solid var(--line);padding:26px 0;margin-top:5vw;font:14px/1.45 Arial,sans-serif}
+.utility span{max-width:57ch;margin-right:auto}
+#alert:not(:empty),#info:not(:empty){padding:14px;border-left:5px solid var(--accent);background:var(--bg);color:var(--ink);margin:10px auto;max-width:74ch}
+#alert:empty,#info:empty{margin:0}
+#alert:not(:empty){background:#fff0cf;color:#50210b;border-color:#b34212}
+body{--line:color-mix(in srgb,var(--ink) 32%,transparent)}
+@media(max-width:600px){.book .pages{gap:1px}.book .pages a{padding:6px 9px}.work table{font-size:.87rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body.book{--ink:#202148;--bg:#f4f0ff;--accent:#242650;--op:#ebff70;--radius:44px;font-family:'Trebuchet MS',sans-serif}
+.book .pages a{border-radius:36px}
+.atlas{display:grid;grid-template-columns:1.6fr 1fr;border:2px solid;border-radius:24px;overflow:hidden}
+.atlas>div+div{padding:3vw;background:white}
+.terrain{position:relative;background:#d7d4ff}
+.terrain svg{max-height:450px;min-height:310px}
+.terrain button{position:absolute;background:white;box-shadow:2px 4px;font-weight:bold}
+.terrain button:nth-of-type(1){left:9%;top:12%}.terrain button:nth-of-type(2){right:10%;top:34%}.terrain button:nth-of-type(3){left:15%;top:57%}.terrain button:nth-of-type(4){right:8%;bottom:6%}
+.atlas article{background:#202148;color:white;padding:26px}.atlas article h2{color:#eaff6c;margin-top:12px}
+.atlas ol{list-style:none;padding:0}.atlas li{display:flex;gap:4px;padding:8px 0;border-bottom:1px solid}.atlas li button:first-child{flex:1;text-align:left}.atlas li button+button{border:none;background:#ebff70}
+@media(max-width:850px){.atlas{display:block}.atlas>div+div{padding:20px}}
+.book .pages{border:none;gap:0}.book .pages a{font-weight:700;border:2px solid;background:#fff}.book .pages a+a{margin:5px}.book .pages a:first-child{background:#eaff6c}.book .pages a[aria-current]{outline:2px solid #202148;outline-offset:2px}

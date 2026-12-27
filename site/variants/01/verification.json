@@ -1,11 +1,36 @@
 {
   "id": "01",
   "features": [
-    "Original file picker and margin note",
-    "Pair a finding with a seminar prompt to file a qualified interpretation."
+    "Continuous annotated reader",
+    "Finding anchors"
   ],
-  "flow": "Pair a finding with a seminar prompt to file a qualified interpretation.",
+  "flow": "Link a specific forecast finding to its method and export a seminar note with its caveat.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "methods.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "findings.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "annotate.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "notes.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "notes.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "methods.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "findings.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "annotate.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "notes.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

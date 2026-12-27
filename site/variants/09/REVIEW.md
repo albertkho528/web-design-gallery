@@ -1,32 +1,39 @@
 # 09 · Pocket Index
-  
-Finance and web filters plus project detail dialogs. Generate a project-specific review check from a visitor goal.
 
-## Routes
+Pin across two shelves, reorder an arbitrary two-to-four-item stack, attach a project-specific prompt and print separate annotated cards. 19’s fixed comparison has no review queue. 03 collects a conversation in discovery order.
 
-- [All work](index.html)
-- [Finance shelf](finance-shelf.html)
-- [Web shelf](web-shelf.html)
-- [Pick a project](pick-a-project.html)
-- [Review](review.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [All work](index.html)
+2. [Finance shelf](finance-shelf.html)
+3. [Web shelf](web-shelf.html)
+4. [Queue](pick-a-project.html)
+5. [Print cards](review.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[Pentagram](https://www.pentagram.com/work) — Offer two routes to the same topic through filtering and dedicated shelf pages.
+Pin Market Lab and INTI Kepri. Block missing questions, reorder, assign distinct prompts and revise the first prompt on return.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+The Pentagram work archive informed browsing by project family. The ordered queue and printable set are specific to this study.
 
-```
-09 1440 PASS
-09 390 PASS
-09 320 PASS
-09 820 PASS
-```
+- https://www.pentagram.com/work
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 03, 15, 196, 89
+
+Interior candidates — 04, 14, 109, 136
+
+Two subject shelves lead to a staggered reorderable stack and printable sheets. 04 retains a single map. The print preview in 14 and factor chart in 109 lack this queue.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

@@ -1,32 +1,39 @@
 # 04 · Project atlas
-  
-Map and list switching. Choose departure and duration to build an ordered tour with linked reading stops.
 
-## Routes
+Four named places remain on a contour map, alongside the actual sequence and time cost. Dropping a place removes its duration and final list entry. 01’s continuous reader has no time budget or trip order.
 
-- [Map](index.html)
-- [North route](north-route.html)
-- [South route](south-route.html)
-- [Plan a tour](plan-a-tour.html)
-- [Itinerary](itinerary.html)
+## Original gallery slots
 
-The final route takes its numeric selections from the preceding form in a URL fragment. Empty or invalid fragments offer a path back. Download is a local text file. All examples and contact previews are illustrative. No personal information or external submission.
+1. [Map](index.html)
+2. [North](north-route.html)
+3. [South](south-route.html)
+4. [Plan route](plan-a-tour.html)
+5. [Itinerary](itinerary.html)
 
-## Research and provenance
+## Reproducible exercise
 
-[GOV](https://design-system.service.gov.uk/patterns/check-answers/) — Make route choices easy to revisit from the resulting itinerary without re-entering them.
+Skip every place and recover from the empty route. Restore Harbor and INTI Kepri for seven minutes. Change departure and open a named detail.
 
-[W3C multi-page forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) and [GOV.UK check answers](https://design-system.service.gov.uk/patterns/check-answers/) informed the two-step flow, validation and return links. Original project facts, credits, visuals and opening interactions come from the [supplied gallery](https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04). No remote assets.
+Use site links for the calculation or draft. The current address contains only constrained demo values after #!. An unmodified gallery selector opens a route with its starting values. “Open with choices” carries this page’s current state into a separate tab. Reset rewrites this entry only. Browser history and previously saved copies remain. Numeric worksheet addresses and #classic access the earlier exercise.
 
-## Chromium verification
+## Design reference
 
-All five HTML views, reduced motion emulated. Tested skip focus with Tab and Enter, Escape from the preview dialog, the original home controls, required input blocking, keyboard completion, local download, reload, edit, Back, invalid fragments, local links, page width and console errors. Sizes indicate CSS pixel widths. Desktop and mobile PNGs show the home viewport. Interior PNGs show the first reading page.
+WAI notifications informed the explicit empty-route recovery.
 
-```
-04 1440 PASS
-04 390 PASS
-04 320 PASS
-04 820 PASS
-```
+- https://design-system.service.gov.uk/patterns/check-answers/
+- https://www.w3.org/WAI/tutorials/forms/multi-page/
+- https://www.w3.org/WAI/tutorials/forms/notifications/
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
 
-Standalone checks only. The parent gallery and publication are outside this pack.
+
+## Visual comparison
+
+Desktop candidates — 10, 15, 57, 61
+
+Interior candidates — 09, 15, 123, 136
+
+The large navigable contour plate and ordered list stay together. 09 uses individual pin cards and 136 a linear illustrated path. Each of the four Atlas stops opens its own field note.
+
+## Verification
+
+All five views passed Chromium at 320, 390, 768 and 1440 CSS px. The core flow was exercised with keyboard activation, invalid inputs, a retry, changed input, Back, reload, Forward, reset and downloaded output. Tests denied browser storage at 320 and 390, emulated reduced motion and allowed only local fixture GETs.

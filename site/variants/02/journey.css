@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+body.book{margin:auto;padding:0 4vw;max-width:1560px;font:17px/1.55 Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.book h1,.book h2,.work h1,.work h2,.work h3{line-height:1.05;letter-spacing:-.04em;margin:0 0 .55em;overflow-wrap:anywhere}
+.book h1,.work h1{font-size:clamp(2rem,5vw,5.4rem)}
+.book h2,.work h2{font-size:clamp(1.45rem,2.6vw,2.8rem)}
+.work p{margin:.7em 0;max-width:64ch}.work small,.book small{font:600 .82rem/1.45 monospace;letter-spacing:.04em}
+.book a,.work a,.work button,.book button,.work input,.work select,.utility a,.utility button{color:inherit;font:inherit}
+.book a,.work a,.utility a{text-underline-offset:4px}
+.work button,.work input,.work select,.book button,.utility button{background:var(--bg);color:var(--ink);border:1px solid;border-radius:var(--radius,2px);min-height:44px;padding:.55em .8em;cursor:pointer;max-width:100%;white-space:normal}
+.work label{display:block;font-size:1rem;margin:12px 0}
+.work input,.work select{display:block;width:100%;margin-top:6px;font-size:1rem}
+.work button[aria-pressed=true],.work button.primary,.work .primary,.book .pages a[aria-current]{background:var(--accent);color:var(--op);border-color:var(--accent)}
+.work a.primary,.work a.jump{display:inline-block;padding:.7em 1em;border-radius:var(--radius,2px);min-height:44px;text-decoration:none;font-weight:bold}
+.work a.jump{border:1px solid}
+.work,.utility,.pages{overflow-wrap:anywhere}
+.work *{min-width:0}
+.work svg{display:block;width:100%;height:auto}
+.work table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.work td,.work th{padding:12px 5px;border-bottom:1px solid var(--line)}
+.work summary{cursor:pointer;padding:14px 0}
+.book :focus-visible,.work :focus-visible,.utility :focus-visible{outline:3px solid var(--ink);outline-offset:4px;box-shadow:0 0 0 4px var(--bg)}
+.book .skip{position:absolute;top:-400px;background:var(--bg);z-index:20;padding:1em}
+.book .skip:focus{top:0}
+.book .pages,.utility,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.book .pages{border-bottom:1px solid var(--line);margin-bottom:3vw;padding:14px 0;gap:6px;font-size:.92rem}
+.book .pages a,.utility a{display:inline-flex;align-items:center;padding:8px 12px;min-height:44px}
+.book .pages a:first-child{margin-right:auto;font-weight:bold}
+.work{padding:2vw 0}
+body:not(.book) .work,body:not(.book) .utility{width:min(92%,1200px);margin:auto}
+.utility{border-top:1px solid var(--line);padding:26px 0;margin-top:5vw;font:14px/1.45 Arial,sans-serif}
+.utility span{max-width:57ch;margin-right:auto}
+#alert:not(:empty),#info:not(:empty){padding:14px;border-left:5px solid var(--accent);background:var(--bg);color:var(--ink);margin:10px auto;max-width:74ch}
+#alert:empty,#info:empty{margin:0}
+#alert:not(:empty){background:#fff0cf;color:#50210b;border-color:#b34212}
+body{--line:color-mix(in srgb,var(--ink) 32%,transparent)}
+@media(max-width:600px){.book .pages{gap:1px}.book .pages a{padding:6px 9px}.work table{font-size:.87rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body.book{--bg:#fffef8;--ink:#10244d;--accent:#143ead;--op:white;max-width:1400px}
+.mast{font:bold clamp(1.8rem,4vw,4rem) Georgia;letter-spacing:-.06em;border-block:4px double;text-align:center;padding:12px}
+.book h1,.book h2{font-family:Georgia}.book h1{margin:28px 0}
+.press{display:grid;grid-template-columns:1.7fr 1fr;gap:5%;align-items:start}
+.press article{font:1.23rem/1.6 Georgia}.press svg{float:right;width:44%;margin:12px}
+.press section{display:flex;gap:24px;border-top:1px solid;padding:24px 0}
+.press time{font:bold 1rem monospace;min-width:4ch;color:#143ead}
+.press details{font:1rem Arial;color:#143ead}
+.press aside,.edition{border:1px solid;padding:3vw;background:#e4f0ff}
+.receipt{background:white;padding:20px;border-block:2px dashed;margin:18px 0}
+.receipt strong{font:bold clamp(1.6rem,3vw,3rem) Georgia}
+.lex{columns:2;column-rule:1px solid;column-gap:6vw}.lex div{break-inside:avoid;padding:26px 0;border-top:2px solid}
+.edition{max-width:780px;margin:auto}
+@media(max-width:780px){.press{display:block}.press aside{margin:24px 0}.lex{columns:1}.press section{gap:12px}}

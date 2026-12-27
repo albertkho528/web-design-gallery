@@ -4,14 +4,14 @@
   "audience": "Analysts",
   "style": "Dashboard",
   "goal": "Compare evidence",
-  "strengths": "Compares tested specifications and results",
+  "strengths": "Cost terminal · Transaction ledger",
   "tradeoffs": "More technical language",
-  "rationale": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
+  "rationale": "Price three fictional transactions and audit cumulative charges with a plot, ledger and rate sensitivity.",
   "desktop": "desktop.png",
   "purpose": "Research",
   "industry": "Finance",
   "layout": "Dashboard",
-  "interaction": "Tabs",
+  "interaction": "Transaction ledger",
   "density": "High",
   "motion": "Static",
   "mobileNotes": "Test controls move into a row",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Dashboard with tabs",
+  "desktopNotes": "Cost terminal · Transaction ledger",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Dashboard",
@@ -31,7 +31,9 @@
     "https://carbondesignsystem.com/data-visualization/chart-types/",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05",
+    "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -40,7 +42,7 @@
       "path": "index.html"
     },
     {
-      "label": "Model log",
+      "label": "Models",
       "path": "model-log.html"
     },
     {
@@ -52,7 +54,7 @@
       "path": "cost-lab.html"
     },
     {
-      "label": "Report",
+      "label": "Ledger",
       "path": "report.html"
     }
   ],
@@ -62,6 +64,6 @@
     "interior": "thumb-interior.webp"
   },
   "interior": "interior-desktop.png",
-  "interiorRoute": 1,
-  "task": "Compare hypothetical transaction charges at a chosen rate versus 25 bp."
+  "interiorRoute": 3,
+  "task": "Price three fictional transactions and audit cumulative charges with a plot, ledger and rate sensitivity."
 }

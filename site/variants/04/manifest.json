@@ -4,14 +4,14 @@
   "audience": "Explorers",
   "style": "Playful",
   "goal": "Explore projects",
-  "strengths": "Spatial browsing with a list alternative",
+  "strengths": "Mapped route · Skip and restore",
   "tradeoffs": "Less direct for linear reading",
-  "rationale": "Choose departure and duration to build an ordered tour with linked reading stops.",
+  "rationale": "Select and skip map stops, recalculate the remaining minutes and revisit details from the itinerary.",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Technology",
   "layout": "Map",
-  "interaction": "Spatial navigation",
+  "interaction": "Skip and restore",
   "density": "Low",
   "motion": "Static",
   "mobileNotes": "The project card sits beneath the map",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Map with spatial navigation",
+  "desktopNotes": "Mapped route · Skip and restore",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Playful",
@@ -30,7 +30,9 @@
   "references": [
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04",
+    "https://www.w3.org/WAI/tutorials/forms/notifications/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -39,15 +41,15 @@
       "path": "index.html"
     },
     {
-      "label": "North route",
+      "label": "North",
       "path": "north-route.html"
     },
     {
-      "label": "South route",
+      "label": "South",
       "path": "south-route.html"
     },
     {
-      "label": "Plan a tour",
+      "label": "Plan route",
       "path": "plan-a-tour.html"
     },
     {
@@ -62,5 +64,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Choose departure and duration to build an ordered tour with linked reading stops."
+  "task": "Select and skip map stops, recalculate the remaining minutes and revisit details from the itinerary."
 }

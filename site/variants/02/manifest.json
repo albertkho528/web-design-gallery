@@ -4,14 +4,14 @@
   "audience": "Students",
   "style": "Illustrated",
   "goal": "Teach a concept",
-  "strengths": "Hands-on lending example",
+  "strengths": "Dated invoice timeline · Live clipping",
   "tradeoffs": "Other work sits below the lead",
-  "rationale": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
+  "rationale": "Reprice a fictional invoice and read the revised settlement alongside the original article.",
   "desktop": "desktop.png",
   "purpose": "Education",
   "industry": "Finance",
   "layout": "Split feature",
-  "interaction": "Scenario",
+  "interaction": "Live clipping",
   "density": "Medium",
   "motion": "Static",
   "mobileNotes": "The illustration leads into stacked choices",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Split feature with scenario",
+  "desktopNotes": "Dated invoice timeline · Live clipping",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Illustrated",
@@ -31,7 +31,8 @@
     "https://pudding.cool/",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -48,11 +49,11 @@
       "path": "glossary.html"
     },
     {
-      "label": "Calculator",
+      "label": "Invoice",
       "path": "calculator.html"
     },
     {
-      "label": "Statement",
+      "label": "Edition",
       "path": "statement.html"
     }
   ],
@@ -63,5 +64,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Adjust holding size and recovery to calculate cash and loss against purchase price."
+  "task": "Reprice a fictional invoice and read the revised settlement alongside the original article."
 }

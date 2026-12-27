@@ -1,11 +1,36 @@
 {
   "id": "02",
   "features": [
-    "Full and partial recovery controls",
-    "Adjust holding size and recovery to calculate cash and loss against purchase price."
+    "Dated invoice timeline",
+    "Live clipping"
   ],
-  "flow": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
+  "flow": "Reprice a fictional invoice and read the revised settlement alongside the original article.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "money-desk.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "glossary.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "calculator.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "statement.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "statement.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "money-desk.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "glossary.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "calculator.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "statement.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

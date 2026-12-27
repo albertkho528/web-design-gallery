@@ -4,14 +4,14 @@
   "audience": "Recruiters",
   "style": "Minimal",
   "goal": "Introduce yourself",
-  "strengths": "Fast introduction and optional detail",
+  "strengths": "Responsibility index · Case collection",
   "tradeoffs": "Project evidence starts collapsed",
-  "rationale": "Combine a project-specific question and follow-up into an unsent note.",
+  "rationale": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Professional services",
   "layout": "Index",
-  "interaction": "Disclosure",
+  "interaction": "Case collection",
   "density": "Low",
   "motion": "Static",
   "mobileNotes": "The mark moves above the introduction",
@@ -22,7 +22,7 @@
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Index with disclosure",
+  "desktopNotes": "Responsibility index · Case collection",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Minimal",
@@ -31,7 +31,8 @@
     "https://www.pentagram.com/work",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
-    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03"
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
   ],
   "scope": "Full website",
   "routes": [
@@ -40,15 +41,15 @@
       "path": "index.html"
     },
     {
-      "label": "Web work",
+      "label": "Web cases",
       "path": "web-work.html"
     },
     {
-      "label": "Finance",
+      "label": "Finance cases",
       "path": "finance.html"
     },
     {
-      "label": "Conversation",
+      "label": "Outline",
       "path": "conversation.html"
     },
     {
@@ -63,5 +64,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Combine a project-specific question and follow-up into an unsent note."
+  "task": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline."
 }

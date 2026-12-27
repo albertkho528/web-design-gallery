@@ -1,11 +1,36 @@
 {
   "id": "06",
   "features": [
-    "Rotatable line sculpture and project dialogs",
-    "Pair purpose with a three-swatch color direction and hex values."
+    "Live application canvas",
+    "Contrast check"
   ],
-  "flow": "Pair purpose with a three-swatch color direction and hex values.",
+  "flow": "Apply a four-color palette to a canvas, correct low contrast and export the applied type and colors as CSS.",
   "views": [
+    {
+      "width": 320,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "selected-builds.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "objects.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "art-direction.html",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "brief.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -28,6 +53,31 @@
     },
     {
       "width": 390,
+      "path": "brief.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "selected-builds.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "objects.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "art-direction.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "brief.html",
       "pass": true
     },
@@ -59,7 +109,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {
