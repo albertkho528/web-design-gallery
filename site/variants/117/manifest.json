@@ -1,0 +1,100 @@
+{
+  "id": "117",
+  "title": "Rill & Grade",
+  "audience": "Municipal project teams",
+  "style": "Topographic atlas",
+  "goal": "Outline a feasibility study",
+  "strengths": "Makes an initial scope tangible",
+  "tradeoffs": "Map is schematic and cannot support design",
+  "rationale": "Layered drawings show how the same corridor raises different questions.",
+  "sector": "Construction and property",
+  "subsector": "Civil engineering consultancy",
+  "intent": "Outline a feasibility study",
+  "visual": "Topographic atlas / eaf1ef 133d4a 064f66 ffffff d0e1de",
+  "layout": "Survey plate with indexed study layers",
+  "interaction": "Convert corridor length into study sheets and select consultation focus",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.arup.com/",
+      "takeaway": "Link consultancy capabilities to public project examples."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Civil engineering consultancy",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Start with the ground."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Study layers"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Field method"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Water edge"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Street seam"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Green link"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Scope study"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Feasibility outline",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.arup.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Topographic atlas",
+  "density": "Medium",
+  "desktopNotes": "Survey plate with indexed study layers · Convert corridor length into study sheets and select consultation focus",
+  "mobileNotes": "Check the water edge view and the start with the ground. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Convert corridor length into study sheets and select consultation focus",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

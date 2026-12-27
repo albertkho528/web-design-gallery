@@ -1,0 +1,100 @@
+{
+  "id": "118",
+  "title": "Porchlight File",
+  "audience": "First-time buyers",
+  "style": "Illustrated field notebook",
+  "goal": "Rehearse an inspection package",
+  "strengths": "Shows package boundaries in plain language",
+  "tradeoffs": "Cannot evaluate condition",
+  "rationale": "The notebook separates visible observations from questions for a later discussion.",
+  "sector": "Construction and property",
+  "subsector": "Home inspection",
+  "intent": "Rehearse an inspection package",
+  "visual": "Illustrated field notebook / fffdf3 243948 963f22 ffffff f3e4bf",
+  "layout": "Tabbed field book with a preparation checklist",
+  "interaction": "Check preparation tasks and estimate report discussion time",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
+      "takeaway": "Compare inspection packages by the scope of the report."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Home inspection",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "What goes in the report?"
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Report options"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Before a visit"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Brief file"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Photo file"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Walkthrough file"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Try a package"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Discussion plan",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Illustrated field notebook",
+  "density": "Medium",
+  "desktopNotes": "Tabbed field book with a preparation checklist · Check preparation tasks and estimate report discussion time",
+  "mobileNotes": "Check the brief file view and the what goes in the report? controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Check preparation tasks and estimate report discussion time",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

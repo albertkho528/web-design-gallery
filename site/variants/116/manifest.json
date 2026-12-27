@@ -1,0 +1,100 @@
+{
+  "id": "116",
+  "title": "Bandworks",
+  "audience": "Plant coordinators",
+  "style": "High-contrast wayfinding",
+  "goal": "Model a shutdown sequence",
+  "strengths": "Connects finish choice to operational phasing",
+  "tradeoffs": "Excludes preparation and cure schedules",
+  "rationale": "A floor graphic makes the work boundary the first planning decision.",
+  "sector": "Construction and property",
+  "subsector": "Industrial flooring and painting",
+  "intent": "Model a shutdown sequence",
+  "visual": "High-contrast wayfinding / 20211e f8f6eb f9dc32 151810 393a36",
+  "layout": "Diagonal finish swatches with production lanes",
+  "interaction": "Divide floor area into mock work zones and choose a shift",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.stonhard.com/",
+      "takeaway": "Organize solutions by finish and the work environment."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Industrial flooring and painting",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Mark the next shutdown."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Finish book"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Shift notes"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Signal"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Flake"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Solid"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Split the floor"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Work zone plan",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.stonhard.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "High-contrast wayfinding",
+  "density": "Medium",
+  "desktopNotes": "Diagonal finish swatches with production lanes · Divide floor area into mock work zones and choose a shift",
+  "mobileNotes": "Check the signal view and the mark the next shutdown. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Divide floor area into mock work zones and choose a shift",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "119",
+  "title": "Roundshift",
+  "audience": "Multi-site operators",
+  "style": "Control-room timetable",
+  "goal": "Simulate a maintenance rota",
+  "strengths": "Clear workload and ownership",
+  "tradeoffs": "No real dispatch or emergency response",
+  "rationale": "The timetable puts frequency and handover responsibility in one place.",
+  "sector": "Construction and property",
+  "subsector": "Facilities maintenance",
+  "intent": "Simulate a maintenance rota",
+  "visual": "Control-room timetable / 0f2728 f2f9e9 a4edc2 0f2728 1a393a",
+  "layout": "Shift board and expandable work orders",
+  "interaction": "Estimate routine crew rounds across locations and assign a handover",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.abm.com/",
+      "takeaway": "Group facility support around recurring needs across multiple sites."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Facilities maintenance",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Every shift accounted for."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Rounds"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Handover log"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Entry round"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Supply round"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Fabric round"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Draft rota"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Weekly rota",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.abm.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Control-room timetable",
+  "density": "Medium",
+  "desktopNotes": "Shift board and expandable work orders · Estimate routine crew rounds across locations and assign a handover",
+  "mobileNotes": "Check the entry round view and the every shift accounted for. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Estimate routine crew rounds across locations and assign a handover",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
