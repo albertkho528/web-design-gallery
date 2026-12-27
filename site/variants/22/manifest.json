@@ -1,0 +1,75 @@
+{
+  "id": "22",
+  "title": "Form Supply",
+  "industry": "Home retail",
+  "audience": "Lighting shoppers",
+  "style": "Swiss retail with color blocks",
+  "visualLanguage": "Swiss retail with color blocks",
+  "layout": "Search bar above a facet rail and stock grid",
+  "interaction": "Text search with simultaneous price and shade filters",
+  "goal": "Narrow a catalog",
+  "intent": "Narrow a catalog",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Counts update instantly · Reset from empty state",
+  "tradeoffs": "Small inventory",
+  "rationale": "Visible facet controls keep search terms in place while shoppers narrow by shade and budget.",
+  "research": [
+    {
+      "url": "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
+      "application": "Visible facet controls keep search terms in place while shoppers narrow by shade and budget."
+    }
+  ],
+  "researchRefs": [
+    "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Catalog"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Light details"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Desk guide"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Shortlist"
+    }
+  ],
+  "features": [
+    "Text search with simultaneous price and shade filters",
+    "Light details",
+    "Desk guide",
+    "Shortlist"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component"
+  ],
+  "density": "High",
+  "desktopNotes": "Search bar above a facet rail and stock grid · Text search with simultaneous price and shade filters",
+  "mobileNotes": "Check the light details view and the catalog controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small inventory.",
+  "task": "Text search with simultaneous price and shade filters → Light details → Desk guide → Shortlist",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "23",
+  "title": "Kiln Circle",
+  "industry": "Craft marketplace",
+  "audience": "Ceramics collectors",
+  "style": "Folk motifs on deckled tones",
+  "visualLanguage": "Folk motifs on deckled tones",
+  "layout": "Asymmetric maker fair with collection tray",
+  "interaction": "Save handmade pieces and isolate favorites",
+  "goal": "Collect pieces",
+  "intent": "Collect pieces",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Maker-led browsing · Reversible choices",
+  "tradeoffs": "Collection resets on reload",
+  "rationale": "A temporary collection separates saving an object from buying it, inspired by marketplace favorites.",
+  "research": [
+    {
+      "url": "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
+      "application": "A temporary collection separates saving an object from buying it, inspired by marketplace favorites."
+    }
+  ],
+  "researchRefs": [
+    "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Market"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Makers"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Studio visits"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Collection"
+    }
+  ],
+  "features": [
+    "Save handmade pieces and isolate favorites",
+    "Makers",
+    "Studio visits",
+    "Collection"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Asymmetric maker fair with collection tray · Save handmade pieces and isolate favorites",
+  "mobileNotes": "Check the makers view and the market controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Collection resets on reload.",
+  "task": "Save handmade pieces and isolate favorites → Makers → Studio visits → Collection",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

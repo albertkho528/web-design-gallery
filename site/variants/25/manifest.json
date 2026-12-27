@@ -1,0 +1,75 @@
+{
+  "id": "25",
+  "title": "Hushwater",
+  "industry": "Hospitality",
+  "audience": "Groups planning a retreat",
+  "style": "Layered sunset landscapes",
+  "visualLanguage": "Layered sunset landscapes",
+  "layout": "Panoramic masthead and floating search ribbon",
+  "interaction": "Guest capacity and amenity matching with stay totals",
+  "goal": "Find a cabin",
+  "intent": "Find a cabin",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Cost for entire stay · Explicit no-match state",
+  "tradeoffs": "No date inventory",
+  "rationale": "Capacity and amenity filters narrow stays together while the number of nights adjusts the full price.",
+  "research": [
+    {
+      "url": "https://www.airbnb.com/help/article/479",
+      "application": "Capacity and amenity filters narrow stays together while the number of nights adjusts the full price."
+    }
+  ],
+  "researchRefs": [
+    "https://www.airbnb.com/help/article/479"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Find a stay"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Cabin tour"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Lake walks"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Stay plan"
+    }
+  ],
+  "features": [
+    "Guest capacity and amenity matching with stay totals",
+    "Cabin tour",
+    "Lake walks",
+    "Stay plan"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://www.airbnb.com/help/article/479"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Panoramic masthead and floating search ribbon · Guest capacity and amenity matching with stay totals",
+  "mobileNotes": "Check the cabin tour view and the find a stay controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No date inventory.",
+  "task": "Guest capacity and amenity matching with stay totals → Cabin tour → Lake walks → Stay plan",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

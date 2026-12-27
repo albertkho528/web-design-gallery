@@ -1,0 +1,75 @@
+{
+  "id": "21",
+  "title": "Fizz! Press",
+  "industry": "Beverage",
+  "audience": "Direct shoppers",
+  "style": "Citrus pop art",
+  "visualLanguage": "Citrus pop art",
+  "layout": "Oversized wordmark and tilted pack",
+  "interaction": "Flavor preview and pack builder",
+  "goal": "Configure a drink",
+  "intent": "Configure a drink",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Immediate visual feedback · Named flavors",
+  "tradeoffs": "One product family",
+  "rationale": "A separate visual and tasting note for each variant lets shoppers compare flavors before choosing a pack.",
+  "research": [
+    {
+      "url": "https://help.shopify.com/en/manual/products/variants/",
+      "application": "A separate visual and tasting note for each variant lets shoppers compare flavors before choosing a pack."
+    }
+  ],
+  "researchRefs": [
+    "https://help.shopify.com/en/manual/products/variants/"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Mix"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Tasting notes"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Serve book"
+    },
+    {
+      "path": "index.html#review",
+      "label": "My pack"
+    }
+  ],
+  "features": [
+    "Flavor preview and pack builder",
+    "Tasting notes",
+    "Serve book",
+    "My pack"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://help.shopify.com/en/manual/products/variants/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Oversized wordmark and tilted pack · Flavor preview and pack builder",
+  "mobileNotes": "Check the tasting notes view and the mix controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One product family.",
+  "task": "Flavor preview and pack builder → Tasting notes → Serve book → My pack",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "24",
+  "title": "Red Ladle",
+  "industry": "Restaurant",
+  "audience": "Dinner guests",
+  "style": "Chili ink and gingham",
+  "visualLanguage": "Chili ink and gingham",
+  "layout": "Folded menu beside a reservation slip",
+  "interaction": "Review courses and find a sample seating time",
+  "goal": "Plan a meal",
+  "intent": "Plan a meal",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Party-aware times · Menu visible during planning",
+  "tradeoffs": "One sample evening",
+  "rationale": "Party size changes seating options and table duration, making turn times visible before previewing a reservation.",
+  "research": [
+    {
+      "url": "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
+      "application": "Party size changes seating options and table duration, making turn times visible before previewing a reservation."
+    }
+  ],
+  "researchRefs": [
+    "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Dinner"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Full menu"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Visit"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Table plan"
+    }
+  ],
+  "features": [
+    "Review courses and find a sample seating time",
+    "Full menu",
+    "Visit",
+    "Table plan"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc"
+  ],
+  "density": "Low",
+  "desktopNotes": "Folded menu beside a reservation slip · Review courses and find a sample seating time",
+  "mobileNotes": "Check the full menu view and the dinner controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One sample evening.",
+  "task": "Review courses and find a sample seating time → Full menu → Visit → Table plan",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
