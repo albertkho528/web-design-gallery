@@ -31,7 +31,7 @@ const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=
 const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+(Number.isNaN(v)?'':v)+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
 let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
 let s=0,o=0,i=0,ready=false,approved=false
-const val=(j=s)=>+R[j][4],nameOf=(j=s)=>R[j][0],slot=(j=s)=>'view-'+(j+1),link=j=>A(slot(j)),indexLinks=()=>row(each((x,j)=>link(j))),pic=(j=s)=>img(j),pick=(j,t='Use '+nameOf(j))=>B('pick-'+j,t),switches=()=>row(each((x,j)=>B('slide-'+j,x[0],s===j).replace('<button','<button data-slide="'+j+'"'))),intro=(j=i)=>head(nameOf(j),R[j][2],R[j][1])+P(R[j][3]),options=()=>row(all(O,(x,j)=>B('opt-'+j,x,o===j))),valid=(v,m=max)=>Number.isInteger(v)&&v>0&&v<=m,ask=t=>B('check',t),accept=t=>row(B('finish',t)+A('plan','Edit draft')),review=()=>{ready=true;route('review')},changeItem=j=>{s=j},mark=t=>wrap(t,'paper'),bar=(x,t)=>wrap('<i style="width:'+Math.max(0,Math.min(100,x))+'%"></i>'+t,'meter')
+const val=(j=s)=>+R[j][4],nameOf=(j=s)=>R[j][0],slot=(j=s)=>'view-'+(j+1),link=j=>A(slot(j)),indexLinks=()=>row(each((x,j)=>link(j))),pic=(j=s)=>img(j),pick=(j,t='Use '+nameOf(j))=>B('pick-'+j,t),switches=()=>row(each((x,j)=>B('slide-'+j,x[0],s===j).replace('<button','<button data-slide="'+j+'"'))),intro=(j=i)=>head(nameOf(j),R[j][2],R[j][1])+P(R[j][3]),options=()=>row(all(O,(x,j)=>B('opt-'+j,x,team&&o===j))),valid=(v,m=max)=>Number.isInteger(v)&&v>0&&v<=m,ask=t=>B('check',t),accept=t=>row(B('finish',t)+A('plan','Edit draft')),review=()=>{ready=true;route('review')},changeItem=j=>{s=j},mark=t=>wrap(t,'paper'),bar=(x,t)=>wrap('<i style="width:'+Math.max(0,Math.min(100,x))+'%"></i>'+t,'meter')
 let choose=j=>{s=j},option=j=>{o=j}
 let sites=1,team=false,defer=[],plain=false
 const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],count=()=>valid(sites)?sites*val():0,where=k=>'B'+(Math.floor(k/val())+1)+' '+days[k%val()],board=()=>wrap(Array.from({length:count()},(_,k)=>B('defer-'+k,where(k)+(defer.includes(k)?' · deferred':' · open'),defer.includes(k))).join(''),plain?'actions':'orders'),stats=()=>pair(count()+' rounds',count()-defer.length+' open · '+defer.length+' deferred')+pair('Weekly crew time',(count()*[20,35,60][s]/60).toFixed(1)+' hours'),roster=()=>num('sites','Buildings · 1–120',sites,1,max)+row(B('list',plain?'Grid view':'List view')+A('guide'))+stats()+board(),handover=()=>H(team?O[o]:'Assign handover')+all(defer,k=>pair(where(k),['Entry exceptions','Open supply requests','Overnight access notes'][o]))+P('Training only. No dispatch.')
@@ -42,12 +42,16 @@ option=j=>{o=j;team=true}
 display=()=>r==='home'?head('This week','Open or defer individual rounds on the board. Changing the routine starts a different schedule. No live dispatch.')+switches()+stats()+board()+go('plan','Edit roster'):r==='browse'?head('Routine catalogue')+each((x,j)=>pair(link(j),x[1]))+P('All selected buildings use one schedule. Weekly checks fall on Monday.'):r==='guide'?head('Handover queue')+options()+handover()+notes()+go('plan'):r.startsWith('view')?intro()+pair('Weekly visits per location',val(i))+pick(i)+pic(i):r==='plan'?head(nameOf()+' roster','Toggle a day to defer. Select the team, including for an all-open handover.')+options()+ask('Reconcile rounds')+roster():r==='review'?head('Open rounds')+stats()+handover()+accept('Close shift log'):head('Shift log',nameOf()+' · '+sites+(+sites===1?' building':' buildings'))+stats()+handover()+Array.from({length:count()},(_,k)=>pair(where(k),defer.includes(k)?'Deferred':'Open')).join('')
 field=(k,v)=>{sites=v}
 document.addEventListener('change',e=>{if(e.target.dataset.field==='sites'&&valid(sites))defer=defer.filter(j=>j<count())})
-act=(k,j)=>{if(k==='list')plain=!plain;else if(k.startsWith('defer'))defer=toggle(defer,j);else if(!count()||!team)return fail('Set the building count and assign a handover team.');else review()}
+act=(k,j)=>{defer=defer.filter(x=>x>=0&&x<count());
+ if(k==='list')plain=!plain;else if(k.startsWith('defer')){
+ if(!Number.isInteger(j)||j<0||j>=count()){draw();return fail('Round count changed. Choose a current round.')}
+ defer=toggle(defer,j);
+ }else if(!count()||!team)return fail('Set the building count and assign a handover team.');else review()}
 clear=()=>{sites=1;team=plain=false;defer=[]}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- if(code==='main'&&M.dataset.route){r=M.dataset.route;M.focus();return}
+ if(code==='main')r='home'
  if((r==='review'&&!ready)||(r==='result'&&!approved)){location.replace('#plan');r='plan'}
  i=r.startsWith('view-')?+r.slice(-1)-1:s
  const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
@@ -73,7 +77,7 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected&&!$('#alert')?.textContent)draw()},180);else draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field){ready=approved=false;if(t.type==='number')field(t.dataset.field,t.value===''?NaN:+t.value,t);live(t.dataset.field,t.value===''?NaN:+t.value,t)}})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

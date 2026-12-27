@@ -45,7 +45,7 @@ clear=()=>{pins=[0,1];limit=0}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- if(code==='main'&&M.dataset.route){r=M.dataset.route;M.focus();return}
+ if(code==='main')r='home'
  if((r==='review'&&!ready)||(r==='result'&&!approved)){location.replace('#plan');r='plan'}
  i=r.startsWith('view-')?+r.slice(-1)-1:s
  const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
@@ -71,7 +71,7 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected&&!$('#alert')?.textContent)draw()},180);else draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field){ready=approved=false;if(t.type==='number')field(t.dataset.field,t.value===''?NaN:+t.value,t);live(t.dataset.field,t.value===''?NaN:+t.value,t)}})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

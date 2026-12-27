@@ -113,6 +113,12 @@
   document.querySelector(".skip").after(banner);
   const personal = () =>
     id === 20 && Object.keys(s).some((k) => k.startsWith("note") && s[k]);
+  window.reviewPendingNotes = () => {
+    if (!portable || !personal()) return false;
+    banner.scrollIntoView();
+    banner.querySelector("button")?.focus();
+    return true;
+  };
   function notice() {
     banner.hidden = false;
     banner.textContent =
@@ -146,6 +152,8 @@
         portable = false;
         save();
         if (!portable) {
+          history.replaceState(history.state, "", location.pathname + location.search);
+          feedback("Saved in this tab.");
           banner.textContent = "Saved in this tab. You can continue.";
         }
       };

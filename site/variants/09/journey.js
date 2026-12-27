@@ -93,7 +93,9 @@ function action(k,v){
  if(k==='finish')return done()?go(4):error('Pin at least two projects and choose a prompt for every card.');
  if(k==='pin')state.pins=state.pins.includes(v)?state.pins.replace(v,''):state.pins+v;
  if(k==='up'){const p=[...state.pins],j=p.indexOf(v);[p[j-1],p[j]]=[p[j],p[j-1]];state.pins=p.join('')}
- sync();refresh();message('Queue · '+([...state.pins].map(i=>cards[i][0]).join(' then ')||'empty'))
+ sync();refresh(k==='up'?'[data-field="q'+v+'"]':null);
+ if(k==='up')document.activeElement.scrollIntoView({block:'nearest'});
+ message('Queue · '+([...state.pins].map(i=>cards[i][0]).join(' then ')||'empty'))
 }
 mount()
 

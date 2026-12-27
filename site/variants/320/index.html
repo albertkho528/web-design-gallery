@@ -44,14 +44,14 @@ function art(j){
 function render(){
  let order=s.d?[2,1,0]:[0,1,2],wrong=order.find(k=>s.marks[k]!==((k%2)^s.d))
  let rail=`<div class="rail">${s.d?'Summit → Valley':'Valley → Summit'} · facing forward</div>`
- let windows=`<div class="views">${order.map((k,i)=>`<section>${art(k)}<h2>${i+1}. ${names[k]}</h2>`+[
+ let windows=`<div class="views">${order.map((k,i)=>`<section aria-label="${names[k]}">${art(k)}<h2>${i+1}. ${names[k]}</h2>`+[
  '',`<p>${['Follow the arches above the river gorge.','Look for the red roof below the snow line.','Watch the reflection just beyond the trees.'][k]}<br>Uphill · ${side[k%2]}</p>`,
- rep(2,j=>B('m'+(2*k+j),side[j],s.marks[k]===j)),`<p>${side[s.marks[k]]||'Unmarked'}</p>`][r]+'</section>').join('')}</div>`
+ '<div role="group" aria-label="'+names[k]+'">'+rep(2,j=>B('m'+(2*k+j),side[j],s.marks[k]===j))+'</div>',`<p>${side[s.marks[k]]||'Unmarked'}</p>`][r]+'</section>').join('')}</div>`
  return `<h1>${['The high pass','Along the climb','Facing the view','Window album'][r]}</h1>`+[
  rail+windows+`<p>Three views from a mountain train. Learn where to look on the ascent, then rebuild the album on the return trip.</p>${A(1,'Open the field notes')}`,
  windows+`<p>Valley to summit is uphill. On the descent both the order and viewing sides reverse.</p>${A(2)}`,
  group(['Uphill','Downhill'],'d',s.d)+rail+`<p>Mark a side for each view. Turning the train around keeps your marks for comparison.</p>`+windows+A(3,'Check album'),
- rail+(wrong!==undefined?bad('Check '+names[wrong]+'. Reverse the uphill side when travelling downhill.',2):`<h2>All three in view</h2>${B('print','Print album')}`)+windows][r]
+ rail+(wrong!==undefined?bad('Check '+names[wrong]+'. Reverse the uphill side when travelling downhill.',2):!s.d?`<h2>Uphill only</h2><p>Now reverse the direction and sides on the return trip.</p>${A(2,'Try downhill')}`:`<h2>All three in view</h2>${B('print','Print album')}`)+windows][r]
 }
 
 

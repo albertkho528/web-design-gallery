@@ -41,7 +41,7 @@ clear=()=>{tasks=[];queue=[];room=0}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- if(code==='main'&&M.dataset.route){r=M.dataset.route;M.focus();return}
+ if(code==='main')r='home'
  if((r==='review'&&!ready)||(r==='result'&&!approved)){location.replace('#plan');r='plan'}
  i=r.startsWith('view-')?+r.slice(-1)-1:s
  const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field

@@ -20,7 +20,7 @@ const ids=["home", "facilities", "platform", "boarding"],labels=["Formation", "F
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
 const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
-const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const bad=(t,i)=>`<h1>Boarding check</h1><div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
 const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
 const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
 const download=(text,label='Download notes')=>`<a class="dl" download="study-305.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Coach Letters · Fictional demo\n'+text)}">${label}</a>`

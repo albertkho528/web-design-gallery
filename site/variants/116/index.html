@@ -40,12 +40,16 @@ foot=reset+A('guide')+A('plan')
 display=()=>r==='home'?head('Divide the floor.','Choose a finish legend to see the sample coverage. Assign numbered zones to shifts using the drawing or text list.')+wrap(wrap(pic()+wrap('Sample dispatch bay / '+nameOf(),'floorlabel'),'bay')+wrap(switches()+H(nameOf()+' / '+val()+' m²')+go('plan')+P(risk)),'spread'):r==='browse'?head('Finish legend')+each((x,j)=>pair(link(j),x[1]+' · '+val(j)+' m²'))+A('guide'):r==='guide'?head('Access windows')+all(O,(x,j)=>pair(x,['Dispatch breaks','Overnight access','Monday handback'][j]))+notes()+go('plan'):r.startsWith('view')?intro()+pic(i)+pair('Nominal zone',val(i)+' m²')+pick(i):r==='plan'?head(nameOf()+' floor')+switches()+split(pic(),num('area','Area m² · 1–25000',area,1,max)+H(count()+(+count()===1?' zone':' zones'))+options()+P('Choose a shift, then assign zones. Changing size or finish clears the grid.')+B('bulk','Fill open zones'))+floor()+table(true)+ask('Check roster'):r==='review'?head('Shift roster',nameOf())+all(O,(x,j)=>pair(x,Object.values(assign).filter(y=>y===j).length+' zones'))+table(false)+accept('Prepare handoff'):head(nameOf()+' / '+count()+(+count()===1?' zone':' zones'),risk)+pair('Area',area+' m²')+pair('Nominal zone',val()+' m²')+table(false)+P('Day · dispatch breaks. Night · overnight access. Weekend · Monday handback.')
 choose=j=>{if(j!==s)assign={};s=j}
 field=(k,v)=>{if(v!==area)assign={};area=v}
-act=(k,j)=>{if(!count())return fail('Enter 1–25000 m².');if(k==='bulk'){for(let x=0;x<count();x++)assign[x]??=o;return}if(k!=='check'){assign[j]=o;return}if(Object.keys(assign).length!==count())return fail('Assign every zone to an access window.');review()}
+act=(k,j)=>{if(!count())return fail('Enter 1–25000 m².');if(k==='bulk'){for(let x=0;x<count();x++)assign[x]??=o;return}if(k!=='check'){
+ if(!Number.isInteger(j)||j<0||j>=count()){draw();return fail('Zone count changed. Assign a current zone.')}
+ assign[j]=o;return
+}
+if(!Array.from({length:count()},(_,z)=>O[assign[z]]).every(Boolean))return fail('Assign every zone to an access window.');review()}
 clear=()=>{assign={};area=0}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- if(code==='main'&&M.dataset.route){r=M.dataset.route;M.focus();return}
+ if(code==='main')r='home'
  if((r==='review'&&!ready)||(r==='result'&&!approved)){location.replace('#plan');r='plan'}
  i=r.startsWith('view-')?+r.slice(-1)-1:s
  const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
@@ -71,7 +75,7 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected&&!$('#alert')?.textContent)draw()},180);else draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field){ready=approved=false;if(t.type==='number')field(t.dataset.field,t.value===''?NaN:+t.value,t);live(t.dataset.field,t.value===''?NaN:+t.value,t)}})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

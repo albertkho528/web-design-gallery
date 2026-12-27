@@ -8,7 +8,7 @@
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
-</style><body>
+main,main>*{min-width:0;overflow-wrap:anywhere}</style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>Kiln Room</strong><small>Fictional design demo</small></div><nav aria-label="Main"></nav></header>
 <main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
@@ -38,7 +38,7 @@ function render(){
 root.oninput=e=>s.edit[s.i]=e.target.value
 
 
-function draw(focus){
+let focusIndex=0;function draw(focus){
  root.innerHTML=render()
  if(!root.querySelector('h1')){
   const heading=document.createElement('h1')
@@ -46,7 +46,7 @@ function draw(focus){
   heading.textContent=document.querySelector('header strong').textContent+' · '+labels[r]
   root.prepend(heading)
  }
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').filter(x=>x.dataset.act===focus)[focusIndex];(b||root).focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)
@@ -63,7 +63,7 @@ document.addEventListener('click',e=>{
  if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
  if(a==='print'){window.print();return}
  let m=act(a,Number(a.slice(1)))
- draw(a);$('#status').textContent=m||b.innerText+' updated'
+ focusIndex=all("main [data-act]").filter(x=>x.dataset.act===a).indexOf(b);draw(a);$('#status').textContent=m||b.innerText+' updated'
 })
 window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
 </script></body></html>

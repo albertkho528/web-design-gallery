@@ -482,6 +482,7 @@
         display();
       };
     $("#sign").onchange = (e) => {
+      s.arr ??= s[2] ?? 0;
       if (e.target.value === "") delete s[2];
       else s[2] = +e.target.value;
       save();

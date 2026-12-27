@@ -20,7 +20,7 @@
     12: { arr: [0, 5], ink: [0, 2] },
     13: { duration: [15, 60], weight: [0, 2] },
     14: { zoom: [100, 180], x: [0, 100], y: [0, 100], trim: [0, 12] },
-    15: { count: [1, 100] },
+    15: { count: [0, 100] },
     17: {},
     20: {},
   };
@@ -57,7 +57,12 @@
   }
   const safe = (raw, publicOnly) =>
     Object.fromEntries(
-      Object.entries(raw).filter(([k, v]) => valid(k, v, publicOnly)),
+      Object.entries(raw).filter(([k, v]) => {
+        if (k === "count" && raw.qty !== undefined) {
+          if (!valid("qty", raw.qty, publicOnly) || raw.qty[raw[1] ?? 1] !== v) return false;
+        } else if (k === "count" && v === 0) return false;
+        return valid(k, v, publicOnly);
+      }),
     );
   // The previous planner and meeting clock wrote slider values as strings.
   function parseDraft(raw) {
@@ -369,7 +374,7 @@
             x +
             ' languages">' +
             menu(langs, lang[j] - 1) +
-            '</select></label></td><td><label>Owner<select data-owner="' +
+            '</select></label></td><td><label>Reviewer <select data-owner="' +
             j +
             '" aria-label="' +
             x +

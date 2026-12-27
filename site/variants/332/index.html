@@ -12,7 +12,18 @@ main{padding:32px 0 45px}h1,h2,h3,p{margin:0 0 16px}h1,h2{font:normal clamp(42px
 const $=s=>document.querySelector(s),main=$('main'),days=['Mon 12','Wed 14','Fri 16'],use=[42,72,54],original=['6','2','10','2','6','2'],truth=['6','2','8','2','6','3'],owners=['Attendance desk','Cleaning team','Meter records'],next=['Compare signed attendance with the register','Check cleaning slips against the cart log','Request a second transcription of the meter sheet'],key='quiet-flow-332-field-v2'
 const fresh=()=>({values:[...original],verified:false,pick:-1,owner:-1,action:-1,history:[]})
 let s=fresh()
-try{const saved=JSON.parse(sessionStorage.getItem(key));if(saved&&Array.isArray(saved.values)&&saved.values.length===6&&Array.isArray(saved.history))s=saved}catch{}
+const draft=v=>v && Array.isArray(v.values) && v.values.length===truth.length &&
+ v.values.every(x=>typeof x==='string') && [v.pick,v.owner,v.action].every(x=>Number.isInteger(x)&&x>=-1&&x<=2)
+const corrected=v=>v.values.every((x,i)=>/^\d{1,2}$/.test(x)&&Number(x)===Number(truth[i]))
+const revision=v=>draft(v)&&corrected(v)&&v.pick===1&&v.owner>=0&&v.owner===v.action
+try{
+ const saved=JSON.parse(sessionStorage.getItem(key))
+ if(Array.isArray(saved?.history))s.history=saved.history.filter(revision).map(({values,owner,action,pick})=>({values,owner,action,pick}))
+ if(draft(saved)){
+  const {values,owner,action,pick,verified}=saved
+  Object.assign(s,{values,owner,action,pick,verified:verified===true&&corrected(saved)})
+ }
+}catch{}
 function save(){try{sessionStorage.setItem(key,JSON.stringify(s))}catch{$('#status').textContent='Fictional lab · Memory only · Reload clears work'}}
 const esc=v=>String(v).replace(/[^0-9.-]/g,''),total=i=>3*Number(s.values[2*i])+12*Number(s.values[2*i+1]),gap=i=>use[i]-total(i)
 const head=(tag,title)=>'<span class="tag">'+tag+'</span><h1 tabindex="-1">'+title+'</h1>'
@@ -39,7 +50,7 @@ main.oninput=e=>{
  let el=e.target;el.removeAttribute('aria-invalid')
  if(el.id.startsWith('n')){s.values[+el.id.slice(1)]=el.value;s.verified=false;outputs()}
  if(el.name==='pick'){s.pick=Number(el.value);document.querySelectorAll('input[name=pick]').forEach(x=>x.removeAttribute('aria-invalid'))}
- if(['action','owner'].includes(el.id)){s[el.id]=Number(el.value);if(el.id==='action'){let p=$('#preview');if(!p){p=document.createElement('p');p.id='preview';el.parentElement.after(p)}p.textContent=next[s.action]||''}}
+ if(['action','owner'].includes(el.id)){s[el.id]=Number(el.value);if(s.action===s.owner && s.owner>=0)$('#action').removeAttribute('aria-invalid');if(el.id==='action'){let p=$('#preview');if(!p){p=document.createElement('p');p.id='preview';el.parentElement.after(p)}p.textContent=next[s.action]||''}}
  if($('#error'))$('#error').textContent='';save()
 }
 main.onclick=e=>{

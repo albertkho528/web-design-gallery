@@ -1,5 +1,5 @@
 (()=>{
-const page=+document.body.dataset.page;
+let page=+document.body.dataset.page;
 const {nameOf,names,paths}={"nameOf": "Signal Shell", "names": ["~/home", "inputs", "tests", "run", "log"], "paths": ["index.html", "research-md.html", "build-md.html", "run-check.html", "log.html"]};
 const root=document.getElementById('workspace'), get=id=>document.getElementById(id);
 const old=/^#(?:classic$|[^!])/.test(location.hash)&&page>=3;
@@ -57,7 +57,7 @@ if(old){
  const b=e.target.closest('button[data-do]');if(!b)return;
  get('alert').textContent='';get('info').textContent='';
  const {do:key,val:v}=b.dataset;
- if(key==='reset'){Object.assign(state,defaults);bad=false;sync();refresh();message('Current choices reset. Earlier addresses and downloaded copies are unchanged.');return}
+ if(key==='reset'){invalidate();Object.assign(state,defaults);bad=false;sync();refresh();message('Current choices reset. Earlier addresses and downloaded copies are unchanged.');return}
  action(key,v);
  });
  root.addEventListener('input',e=>{
@@ -71,6 +71,19 @@ if(old){
  window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
  }
 choose('claim',0,2);choose('test',0,3);field('failed','',/^[1-3]?$/);
+field('run','',/^[a-f0-9]{24}$|^$/);
+const receiptKey='signal-shell:last-run';
+let localReceipt='';
+function signature(){return JSON.stringify([state.run,state.claim,state.test,state.failed])}
+function verified(){
+ if(!state.run||+state.test!==+state.claim+1)return false;
+ if(localReceipt)return localReceipt===signature();
+ try{return sessionStorage.getItem(receiptKey)===signature()}catch{return false}
+}
+function invalidate(){
+ state.run='';localReceipt='';
+ try{sessionStorage.removeItem(receiptKey)}catch{}
+}
 const cases=[
  ['btc','Did the return model beat its rival?','target = next_day_return\nfeatures = momentum_30d, trailing_volatility\nwindow = 2024..2025','compare_squared_error','OOS R² = −0.017%','The historical mean had the lower total squared error. A volatility loss measures a different target.'],
  ['yard','What remains after settlement?','face = 10000.00\nrecovery = 0.70\nprice = 9918.48','reconcile_cash','net = −$2,918.48','70% of face returns $7,000. Subtracting the purchase price gives the loss. This borrower is fictional.'],
@@ -80,16 +93,24 @@ function view(){
  const i=+state.claim,c=cases[i],tree=cases.map((x,j)=>btn('claim',j,'▸ '+x[0]+'.input',j===i)).join('');
  const file=`<pre>${c[2]}</pre>`;
  const commands=cases.map((x,j)=>btn('test',j+1,'$ '+x[3],+state.test===j+1)).join('');
- const screens=[`<h1>Evidence explorer</h1>${tree}`,`<h1>${c[1]}</h1>${file}<p>Inspect the available variables before choosing a test.</p>${link(2,'ls ./tests →','jump')}`,`<h1>Test registry</h1>${cases.map((x,j)=>`<details open><summary>${x[3]}</summary>Reads ${['forecast errors and a return baseline','face, recovery fraction and purchase price','a project ownership record'][j]}. ${btn('load',j+1,'Load '+x[3])}</details>`).join('')}`,`<h1>${c[1]}</h1>${file}<div class="commands">${commands}</div><p>${state.failed?'Last mismatch · '+cases[+state.failed-1][3]+' returned '+cases[+state.failed-1][4]:''}</p><button class="primary" data-do="run">Run selected check</button>`,`<h1>Check log</h1>${+state.test===i+1?`<h2>PASS / ${c[3]}</h2><pre>${c[4]}</pre><p>${c[5]}</p>${state.failed?'<p>Corrected from '+cases[+state.failed-1][3]+' · '+cases[+state.failed-1][4]+'</p>':''}${btn('save','','Save transcript')}`:'<h2>Awaiting a matching test</h2><p>${c[1]}</p>${file}<p>Run a command against this input to create an evidence record.</p>'} ${link(3,'Rerun →','jump')}`];
+ const screens=[`<h1>Evidence explorer</h1>${tree}`,`<h1>${c[1]}</h1>${file}<p>Inspect the available variables before choosing a test.</p>${link(2,'ls ./tests →','jump')}`,`<h1>Test registry</h1>${cases.map((x,j)=>`<details open><summary>${x[3]}</summary>Reads ${['forecast errors and a return baseline','face, recovery fraction and purchase price','a project ownership record'][j]}. ${btn('load',j+1,'Load '+x[3])}</details>`).join('')}`,`<h1>${c[1]}</h1>${file}<div class="commands">${commands}</div><p>${state.failed?'Last mismatch · '+cases[+state.failed-1][3]+' returned '+cases[+state.failed-1][4]:''}</p><button class="primary" data-do="run">Run selected check</button>`,`<h1>Check log</h1>${verified()?`<h2>PASS / ${c[3]}</h2><pre>${c[4]}</pre><p>${c[5]}</p>${state.failed?'<p>Corrected from '+cases[+state.failed-1][3]+' · '+cases[+state.failed-1][4]+'</p>':''}${btn('save','','Save transcript')}`:'<h2>Awaiting a matching test</h2><p>${c[1]}</p>${file}<p>Run a command against this input to create an evidence record.</p>'} ${link(3,'Rerun →','jump')}`];
  return `<div class="terminal"><aside><small>~/CLAIMS</small>${tree}<p>Active file<br>${c[0]}.input</p>${link(1,'View input')}</aside><article><small>~/${c[0]} / ${names[page]}</small>${screens[page]}</article></div>`
 }
 function change(){}
 function action(k,v){
+ if(['claim','test','load','run'].includes(k))invalidate();
  if(k==='claim'){state.claim=v;state.test='0';state.failed='';return go(1)}
  if(k==='test'||k==='load'){state.test=v;if(k==='load')return go(3);sync();return refresh()}
+ if(k==='save'&&!verified()){refresh();return error('Run this check again before saving.')}
  if(k==='save')return download(cases[state.claim][1]+'\n'+root.querySelector('article').innerText);
  if(!+state.test)return error('Choose one test to run.');
  if(+state.test!==+state.claim+1){state.failed=state.test;sync();refresh();return error('Conflict. '+cases[+state.test-1][4]+' answers “'+cases[+state.test-1][1]+'” Try a test that reads this file.')}
+ state.run=Array.from(crypto.getRandomValues(new Uint8Array(12)),n=>n.toString(16).padStart(2,'0')).join('');
+ try{sessionStorage.setItem(receiptKey,signature())}
+ catch{
+  localReceipt=signature();page=4;refresh();root.focus();
+  message('Storage unavailable. Save the transcript here before leaving.');return
+ }
  go(4)
 }
 mount()

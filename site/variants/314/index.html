@@ -72,7 +72,7 @@ document.addEventListener('click',e=>{
  if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
  if(a==='print'){window.print();return}
  let m=act(a,Number(a.slice(1)))
- draw(a);$('#status').textContent=m||b.innerText+' updated'
+ draw(a==='exit'?'t3':a==='t3'||a==='t5'?'exit':a);$('#status').textContent=m||b.innerText+' updated'
 })
 window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
 </script></body></html>

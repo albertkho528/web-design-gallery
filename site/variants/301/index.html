@@ -20,7 +20,7 @@ const ids=["home", "dispatch", "waits", "service"],labels=["Loop", "Dispatch", "
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
 const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
-const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const bad=(t,i)=>`<h1>Service check</h1><div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
 const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
 const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
 const download=(text,label='Download notes')=>`<a class="dl" download="study-301.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Pace Loop · Fictional demo\n'+text)}">${label}</a>`
@@ -31,14 +31,14 @@ const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
 const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
 let r=0,s
 
-const init=()=>({b:6,c:23}),act=(a,i)=>{s[a[0]]=Math.max(a[0]==='b'?2:16,Math.min(a[0]==='b'?14:28,s[a[0]]+i))}
+const init=()=>({b:6,c:23}),act=(a,i)=>{if(a==='presetB'){s.b=10;return}if(a==='presetC'){s.c=20;return}s[a[0]]=Math.max(a[0]==='b'?2:16,Math.min(a[0]==='b'?14:28,s[a[0]]+i))}
 function render(){
  let m=[0,s.b,s.c],g=[s.b,s.c-s.b,30-s.c],ok=g.every(v=>v===10)
  let clock=svg(C(300,290,234,'none').replace('fill','stroke="white" stroke-width="2" fill')+rep(30,i=>`<g transform="rotate(${i*12} 300 290)">${R(298,62,4,i%5?13:33,'white')}</g>`)+rep(3,i=>{let t=m[i]*Math.PI/15,x=300+232*Math.sin(t),y=290-232*Math.cos(t);return C(x,y,34,'#f1ff65')+T(x,y+10,'ABC'[i],30,'#1136bc')})+T(300,278,'30 MIN',63)+T(300,324,'CIRCULAR SERVICE',21),600,580,'Departures at minutes '+m)
  let list=m.map((v,i)=>`<article>${'ABC'[i]} / ${fmt(480+v)} · ${g[i]} min to next</article>`).join('')
  return clock+`<section>`+[
  `<h1>Mind the<br>interval.</h1><p>Three buses, one half-hour cycle. Spread departures evenly so the longest wait falls to ten minutes.</p>${list}${A(1,'Retiming desk →')}`,
- `<h1>Move the pins</h1><p>A is fixed at 08:00. Shift B and C by a minute or jump to their ten-minute marks.</p>`+['b','c'].map(k=>`<article>${k.toUpperCase()} / ${fmt(480+s[k])}<br>${B(k+'-1',k.toUpperCase()+' −1')+B(k+'1',k.toUpperCase()+' +1')+B(k+(k==='b'?10-s[k]:20-s[k]),k==='b'?'Set 08:10':'Set 08:20')}</article>`).join('')+A(2),
+ `<h1>Move the pins</h1><p>A is fixed at 08:00. Shift B and C by a minute or jump to their ten-minute marks.</p>`+['b','c'].map(k=>`<article>${k.toUpperCase()} / ${fmt(480+s[k])}<br>${B(k+'-1',k.toUpperCase()+' −1')+B(k+'1',k.toUpperCase()+' +1')+B(k==='b'?'presetB':'presetC',k==='b'?'Set 08:10':'Set 08:20')}</article>`).join('')+A(2),
  `<h1>Wait profile</h1><div class="band">${g.map(x=>`<b style="flex:${x}">${x}</b>`).join('')}</div><aside>Longest gap / ${Math.max(...g)} min</aside><p>The final gap wraps to A at 08:30. The shortest gap is ${Math.min(...g)} minutes. Their difference is ${Math.max(...g)-Math.min(...g)}.</p>${A(3)}`,
  ok?`<h1>Even service</h1>${list}<aside>Released locally · Repeat at 08:30</aside>`:bad('Unequal gaps: '+g.join(' / ')+'. Aim for 10 each.',1)][r]+'</section>'
 }

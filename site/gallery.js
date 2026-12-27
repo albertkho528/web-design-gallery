@@ -27,6 +27,8 @@ function loadSaved(){
   const latest=new Set((Array.isArray(data)?data:[]).filter(id=>lookup.has(id)));
   for(const [id,add] of pending)add?latest.add(id):latest.delete(id);
   saved=latest;
+  // Preserve new IDs written by another version. Present only items this catalog knows.
+  return (Array.isArray(data)?data:[]).filter(id=>typeof id==='string' && /^\d{2,}$/.test(id) && !lookup.has(id));
 }
 function readSaved(){try{loadSaved()}catch{/* Keep the last readable choices. */}}
 readSaved();
@@ -143,6 +145,10 @@ function render(){
   const pool=catalog.filter(x=>(!sectorPicker.value||sectorPicker.value===x.sector)&&(!interior||x.interior)&&(!only||saved.has(x.id))&&(!collection||x.collection===collection)&&tokens.every(t=>index.get(x.id).includes(t)));
   const accepts=(x,except)=>active.every(k=>k===except||select(k).value===x[k]);
   const matches=pool.filter(x=>accepts(x));
+  if(tokens.length===1 && /^\d+$/.test(tokens[0])){
+    const hit=matches.findIndex(x=>x.id===tokens[0]);
+    if(hit>0)matches.unshift(matches.splice(hit,1)[0]);
+  }
   for(const k of Object.keys(fields)){
     select(k).options=tally(pool.filter(x=>accepts(x,k)).map(x=>x[k]));select(k).sync();
   }
@@ -219,14 +225,15 @@ function sync(){
     btn.disabled=pairs.size>=3&&!pairs.has(x.id);
   }
   if(current)mark(byId('saveCurrent'),current);
+  for(const btn of all('#columns [data-save-id]'))mark(btn,lookup.get(btn.dataset.saveId));
 }
 function save(x){
   const add=!saved.has(x.id);
   pending.set(x.id,add);
   add?saved.add(x.id):saved.delete(x.id);
   try{
-    loadSaved();
-    localStorage.setItem(storeKey,JSON.stringify([...saved]));
+    const unseen=loadSaved();
+    localStorage.setItem(storeKey,JSON.stringify([...new Set([...saved,...unseen])]));
     pending.clear();
     byId('saveWarning')?.remove();
     if(viewer.open)text('linkStatus','');
@@ -255,7 +262,7 @@ function compare(){
     element('h3',col,id+' · '+x.title);
     const options=element('div',col);options.className='options';
     element('button',options,'Preview').onclick=()=>{fromCompare=true;preview(x)};
-    const btn=element('button',options);mark(btn,x);btn.onclick=()=>{save(x);mark(btn,x)};
+    const btn=element('button',options);btn.dataset.saveId=x.id;mark(btn,x);btn.onclick=()=>{save(x);mark(btn,x)};
     element('button',options,'Remove').onclick=()=>{pair(x);compare();byId('closeCompare').focus()};
     fillNotes(element('dl',col),x);
   }
@@ -281,7 +288,18 @@ function displayRoute(i,link=true,state=""){
     try{history.replaceState({resultSlot:hash},'',location.href)}catch{}
   }
 }
+function keepJournal(){
+  if(+current?.id!==20)return false;
+  try{
+    if(!frame.contentWindow.reviewPendingNotes?.())return false;
+    syncRoute();
+    text('linkStatus','Written notes are unsaved. Retry storage, save a copy or continue without notes.');
+    return true;
+  }catch{return false}
+}
+viewer.addEventListener('cancel',e=>{if(keepJournal())e.preventDefault()});
 function jump(i,link=true,state=""){
+  if(keepJournal())return;
   displayRoute(i,link,state);
   const target=new URL(byId('full').href);
   // Pages redirects index.html to its directory. Keep hash changes in the same document.
@@ -346,7 +364,7 @@ function bindEscape(doc){
   escapeDocuments.add(doc);
   doc.addEventListener('keydown',event=>{
       if(event.key==='Escape'&&!event.defaultPrevented&&!doc.querySelector('dialog[open]')&&viewer.open){
-        event.preventDefault();viewer.close();
+        event.preventDefault();if(!keepJournal())viewer.close();
       }
     })
 }
@@ -382,6 +400,7 @@ function updateHash(hash){
   try{history.replaceState(null,'',location.href.split('#')[0]+hash)}catch{}
 }
 function route(){
+  if(viewer.open&&keepJournal())return;
   const [id,num,state]=location.hash.replace(/^#design-/,'').split('/');
   const x=lookup.get(id);
   const wanted=x?.routes[Number(num)-1];
@@ -400,6 +419,7 @@ function route(){
   else if(viewer.open)viewer.close();
 }
 viewer.onclose=()=>{
+  if(keepJournal()){viewer.showModal();keepJournal();return}
   frame.removeAttribute('src');updateHash('');
   if(fromCompare){compare();byId('closeCompare').focus();fromCompare=false}
   else if(only){render();favorites.focus()}
