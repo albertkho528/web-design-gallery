@@ -1,0 +1,67 @@
+{
+  "id": "91",
+  "title": "Spore Atlas",
+  "audience": "Natural history students",
+  "industry": "Knowledge management",
+  "layout": "Radial concept map",
+  "style": "Bioluminescent network",
+  "visual_language": "Bioluminescent network",
+  "interaction": "Traverse connected notes",
+  "goal": "Build a reading path",
+  "intent": "Build a reading path",
+  "strengths": "Spatial relationships",
+  "tradeoffs": "Five curated concepts",
+  "rationale": "A local network connects a short explanation to its neighbors.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://help.obsidian.md/plugins/graph",
+      "influence": "Show directly related notes as a local graph."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "reader-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Network"
+    },
+    {
+      "path": "index.html#reader",
+      "label": "Reader"
+    },
+    {
+      "path": "index.html#notebook",
+      "label": "Notebook"
+    },
+    {
+      "path": "index.html#reading-path",
+      "label": "Reading path"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://help.obsidian.md/plugins/graph"
+  ],
+  "visualLanguage": "Bioluminescent network",
+  "density": "Low",
+  "desktopNotes": "Radial concept map · Traverse connected notes",
+  "mobileNotes": "Check the reader view and the network controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Five curated concepts.",
+  "task": "Follow a graph edge, annotate a concept and assemble an ordered reading path.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

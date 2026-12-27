@@ -1,0 +1,67 @@
+{
+  "id": "93",
+  "title": "Grid Manual",
+  "audience": "Front-end learners",
+  "industry": "Developer education",
+  "layout": "Reference rail and sandbox",
+  "style": "Technical print",
+  "visual_language": "Technical print",
+  "interaction": "Edit grid tracks",
+  "goal": "Generate CSS",
+  "intent": "Generate CSS",
+  "strengths": "Visible code output",
+  "tradeoffs": "Small syntax subset",
+  "rationale": "The page pairs each layout declaration with its rendered effect.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-columns",
+      "influence": "Show track values alongside a live CSS grid."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "playground-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Recipes"
+    },
+    {
+      "path": "index.html#playground",
+      "label": "Playground"
+    },
+    {
+      "path": "index.html#inspector",
+      "label": "Inspector"
+    },
+    {
+      "path": "index.html#snippet",
+      "label": "Snippet"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-columns"
+  ],
+  "visualLanguage": "Technical print",
+  "density": "Medium",
+  "desktopNotes": "Reference rail and sandbox · Edit grid tracks",
+  "mobileNotes": "Check the playground view and the recipes controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small syntax subset.",
+  "task": "Edit fractional track sizes, inspect the live preview and generate a reusable named CSS rule.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

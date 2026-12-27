@@ -1,0 +1,85 @@
+{
+  "id": "94",
+  "features": [
+    "Recall and self-grade",
+    "Word bank",
+    "Quick quiz",
+    "Results"
+  ],
+  "flow": "Reveal cards, self-rate, use the word bank and complete a scored translation quiz.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#word-bank",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#word-bank",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#quick-quiz",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#quick-quiz",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#results",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#results",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      ".answer:nth-of-type(2)"
+    ],
+    [
+      ".answer:nth-of-type(3)"
+    ],
+    [
+      ".answer",
+      "3 of 3 correct"
+    ]
+  ]
+}

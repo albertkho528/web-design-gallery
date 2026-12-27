@@ -1,0 +1,67 @@
+{
+  "id": "92",
+  "title": "Switchyard",
+  "audience": "Audio producers",
+  "industry": "Search software",
+  "layout": "Centered search palette",
+  "style": "Neon paper directory",
+  "visual_language": "Neon paper directory",
+  "interaction": "Keyboard search",
+  "goal": "Build a sound queue",
+  "intent": "Build a sound queue",
+  "strengths": "Fast query refinement",
+  "tradeoffs": "Curated sample catalog",
+  "rationale": "Query and keyboard selection share one compact surface.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://docs.github.com/en/get-started/accessibility/github-command-palette",
+      "influence": "Support keyboard navigation from search to action."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "clip-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Search"
+    },
+    {
+      "path": "index.html#clip",
+      "label": "Clip"
+    },
+    {
+      "path": "index.html#sequence",
+      "label": "Sequence"
+    },
+    {
+      "path": "index.html#cue-sheet",
+      "label": "Cue sheet"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://docs.github.com/en/get-started/accessibility/github-command-palette"
+  ],
+  "visualLanguage": "Neon paper directory",
+  "density": "Medium",
+  "desktopNotes": "Centered search palette · Keyboard search",
+  "mobileNotes": "Check the clip view and the search controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Curated sample catalog.",
+  "task": "Inspect a recording, add it to an ordered sequence and create a named cue sheet.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

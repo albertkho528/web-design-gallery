@@ -1,0 +1,67 @@
+{
+  "id": "94",
+  "title": "Saku Kata",
+  "audience": "Beginning learners",
+  "industry": "Language learning",
+  "layout": "Flip card study desk",
+  "style": "Two-color woodblock",
+  "visual_language": "Two-color woodblock",
+  "interaction": "Recall and self-grade",
+  "goal": "Practice Indonesian",
+  "intent": "Practice Indonesian",
+  "strengths": "Repeat missed words",
+  "tradeoffs": "Six nouns only",
+  "rationale": "A single word and example sentence keep attention on recall.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://docs.ankiweb.net/studying.html",
+      "influence": "Separate answer reveal from the learner’s self-rating."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "word-bank-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Practice"
+    },
+    {
+      "path": "index.html#word-bank",
+      "label": "Word bank"
+    },
+    {
+      "path": "index.html#quick-quiz",
+      "label": "Quick quiz"
+    },
+    {
+      "path": "index.html#results",
+      "label": "Results"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://docs.ankiweb.net/studying.html"
+  ],
+  "visualLanguage": "Two-color woodblock",
+  "density": "Low",
+  "desktopNotes": "Flip card study desk · Recall and self-grade",
+  "mobileNotes": "Check the word bank view and the practice controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Six nouns only.",
+  "task": "Reveal cards, self-rate, use the word bank and complete a scored translation quiz.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

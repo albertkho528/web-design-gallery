@@ -1,0 +1,87 @@
+{
+  "id": "91",
+  "features": [
+    "Traverse connected notes",
+    "Reader",
+    "Notebook",
+    "Reading path"
+  ],
+  "flow": "Follow a graph edge, annotate a concept and assemble an ordered reading path.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notebook",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notebook",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading-path",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading-path",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      ".edge"
+    ],
+    [
+      2
+    ],
+    [
+      "#entry",
+      "",
+      "What feeds the soil?"
+    ],
+    [
+      "#save",
+      "What feeds the soil?"
+    ]
+  ]
+}

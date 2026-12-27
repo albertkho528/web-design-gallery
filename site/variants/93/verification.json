@@ -1,0 +1,99 @@
+{
+  "id": "93",
+  "features": [
+    "Edit grid tracks",
+    "Playground",
+    "Inspector",
+    "Snippet"
+  ],
+  "flow": "Edit fractional track sizes, inspect the live preview and generate a reusable named CSS rule.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#playground",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#playground",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#inspector",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#inspector",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#snippet",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#snippet",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      "#entry",
+      "",
+      "1px"
+    ],
+    [
+      "#save",
+      "valid fr"
+    ],
+    [
+      "#entry",
+      "",
+      "2fr 1fr"
+    ],
+    [
+      "#save",
+      "2fr 1fr"
+    ],
+    [
+      "#entry",
+      "",
+      "catalog"
+    ],
+    [
+      "#save",
+      ".catalog"
+    ]
+  ]
+}

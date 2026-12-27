@@ -1,0 +1,67 @@
+{
+  "id": "95",
+  "title": "Hue School",
+  "audience": "Design students",
+  "industry": "Online courses",
+  "layout": "Lesson stage and chapter rail",
+  "style": "Gallery red and charcoal",
+  "visual_language": "Gallery red and charcoal",
+  "interaction": "Navigate lessons",
+  "goal": "Complete a color lesson",
+  "intent": "Complete a color lesson",
+  "strengths": "Interactive examples",
+  "tradeoffs": "Short module",
+  "rationale": "A changing color study makes each lesson concrete.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://docs.moodle.org/en/Lesson_activity",
+      "influence": "Link a sequence of lesson pages to a check for understanding."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "studio-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Lessons"
+    },
+    {
+      "path": "index.html#studio",
+      "label": "Studio"
+    },
+    {
+      "path": "index.html#knowledge-check",
+      "label": "Knowledge check"
+    },
+    {
+      "path": "index.html#progress",
+      "label": "Progress"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://docs.moodle.org/en/Lesson_activity"
+  ],
+  "visualLanguage": "Gallery red and charcoal",
+  "density": "Low",
+  "desktopNotes": "Lesson stage and chapter rail · Navigate lessons",
+  "mobileNotes": "Check the studio view and the lessons controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Short module.",
+  "task": "Explore a color property, adjust a swatch, then answer a question and review feedback.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
