@@ -334,18 +334,59 @@ function fit(){
   frame.style.transform='translateX(-50%) scale('+s+')';
 }
 new ResizeObserver(fit).observe(stage);
-function chosen(){return [...saved].map(id=>{const x=lookup.get(id);return x.id+' · '+x.title+' — '+[x.sector,x.style,x.goal,x.layout,x.interaction].join(' / ')})}
+function chosen(){
+  return [...saved].map(id=>{
+    const x=lookup.get(id);
+    return {
+      title:x.id+' · '+x.title,
+      details:[x.sector,x.style,x.goal,x.layout].filter(Boolean).join(' / '),
+      task:'Try this task — '+(x.task||x.interaction||x.goal),
+      url:'https://design.albertkho.com/'+routeHash(x,0)
+    };
+  });
+}
+function briefList(parent,items){
+  for(const item of items){
+    const li=element('li',parent);
+    const link=element('a',li,item.title+' (open preview)');
+    link.href=item.url;
+    link.target='_blank';
+    link.rel='noopener noreferrer';
+    element('div',li,item.details);
+    element('p',li,item.task);
+  }
+  if(!items.length)parent.textContent='Your shortlist is empty. Use Save on any design to include it.';
+}
 function briefOpen(){
   const list=byId('shortlist');list.replaceChildren();
-  for(const title of chosen())element('li',list,title);
-  if(!saved.size)list.textContent='Your shortlist is empty. Use Save on any design to include it.';
+  briefList(list,chosen());
   brief.showModal();
 }
-function downloadBrief(){
+function downloadBrief(format='txt'){
+  const items=chosen(), goals=byId('intent').value, notes=byId('notes').value;
+  let file;
+  if(format==='html'){
+    const doc=document.implementation.createHTMLDocument('Design brief');
+    doc.documentElement.lang='en';
+    element('meta',doc.head).charset='utf-8';
+    const viewport=element('meta',doc.head);
+    viewport.name='viewport';viewport.content='width=device-width,initial-scale=1';
+    element('style',doc.head,'body{font:1rem/1.6 system-ui;max-width:44rem;margin:2rem auto;padding:0 1rem;color:#172a30;overflow-wrap:anywhere}a{color:#075675;font-weight:bold}p{white-space:pre-wrap}li{break-inside:avoid}');
+    element('h1',doc.body,'Design brief');
+    element('h2',doc.body,'Shortlist');
+    briefList(element('ol',doc.body),items);
+    for(const [title,value] of [['Visitor goals',goals],['Design preferences',notes]]){
+      element('h2',doc.body,title);element('p',doc.body,value);
+    }
+    file=new Blob(['<!doctype html>',doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'});
+  }else{
+    const entries=items.map(x=>[x.title,x.details,x.task,x.url].join('\n'));
+    const lines=['DESIGN BRIEF','Shortlist',...entries,'Visitor goals',goals,'Design preferences',notes];
+    file=new Blob([lines.join('\n\n')],{type:'text/plain;charset=utf-8'});
+  }
   const a=document.createElement('a');
-  const lines=['DESIGN BRIEF','Shortlist',...chosen(),'Visitor goals',byId('intent').value,'Design preferences',byId('notes').value];
-  a.href=URL.createObjectURL(new Blob([lines.join('\n\n')],{type:'text/plain;charset=utf-8'}));
-  a.download='design-brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  a.href=URL.createObjectURL(file);
+  a.download='design-brief.'+format;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 }
 function turn(delta){page+=delta;render();byId('browse').focus();byId('browse').scrollIntoView()}
 on('prev',()=>turn(-1));on('next',()=>turn(1));

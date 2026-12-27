@@ -1,6 +1,6 @@
 # Albert Kho · Design library
 
-Responsive website studies for choosing a website direction. Search, filter by purpose, layout or interaction, compare up to three studies, then open an interactive preview and switch between 390 px and 1440 px. Use **Open tab** for a full-size view. Use **Interiors** to see verified inner pages when available. Save favorites, add notes to **Design brief** and download a text copy.
+Responsive website studies for choosing a website direction. Search, filter by purpose, layout or interaction, compare up to three studies, then open an interactive preview and switch between 390 px and 1440 px. Use **Open tab** for a full-size view. Use **Interiors** to see verified inner pages when available. Save favorites, add notes to **Design brief** and download a text copy or a linked HTML brief. Both include your notes locally. Each preview link opens the public design from the start without sharing your notes or session choices.
 
 ## Run locally
 
