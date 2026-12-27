@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#receipt",
-      "label": "Exchange slip"
+      "label": "Exchange slip",
+      "requiresDraft": true
     },
     {
       "path": "index.html#rate",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Violet exchange booth"
+  "visualLanguage": "Violet exchange booth",
+  "draftStart": "#drawer"
 }

@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#share",
-      "label": "Loss shares"
+      "label": "Loss shares",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Stratified stone tower"
+  "visualLanguage": "Stratified stone tower",
+  "draftStart": "#loss"
 }

@@ -262,7 +262,9 @@ function compare(){
   if(!box.open)box.showModal();
 }
 function routeHash(x,i){return '#design-'+x.id+(i?'/'+(i+1):'')}
+let prerequisite='',prerequisiteSlot=-1;
 function displayRoute(i,link=true,state=""){
+  if(i!==prerequisiteSlot)prerequisite='';
   const x=current;
   const item=x.routes[i];
   byId('route').value=String(i);
@@ -271,8 +273,11 @@ function displayRoute(i,link=true,state=""){
   byId('permalink').href=hash;
   byId('permalink').hidden=Boolean(item.requiresDraft);
   byId('full').hidden=Boolean(item.requiresDraft);
-  text('linkStatus',item.requiresDraft?'Session view':'');
+  text('linkStatus',item.requiresDraft?'This view needs choices made in this tab.':prerequisite);
   if(link)updateHash(hash);
+  if(item.requiresDraft && +x.id>=281 && +x.id<=300){
+    try{history.replaceState({resultSlot:hash},'',location.href)}catch{}
+  }
 }
 function jump(i,link=true,state=""){
   displayRoute(i,link,state);
@@ -344,7 +349,9 @@ function bindPreview(){
     })}catch{}
 }
 frame.onload=()=>{cancelAnimationFrame(previewCheck);bindPreview()};
-function preview(x,link=true,i=0,state=""){
+function preview(x,link=true,i=0,state="",explain=false){
+  prerequisiteSlot=explain?i:-1;
+  prerequisite=explain?'Complete '+x.routes[i].label+' first. Results stay in this tab.':'';
   current=x;
   text('heading',x.title);frame.title='Interactive preview of '+x.title;
   byId('routeBar').hidden=x.routes.length<2;
@@ -367,7 +374,17 @@ function route(){
   const [id,num,state]=location.hash.replace(/^#design-/,'').split('/');
   const x=lookup.get(id);
   const wanted=x?.routes[Number(num)-1];
-  if(wanted?.requiresDraft)preview(x,true,Math.max(0,x.routes.findIndex(r=>r.path.endsWith(x.draftStart||'#plan'))));
+  if(wanted?.requiresDraft){
+    const start=x.routes.findIndex(r=>r.path.endsWith(x.draftStart||'#plan'));
+    // Reload may restore the same media document from this tab's local draft.
+    let restore=false;
+    try{
+      restore=+x.id>=281 && +x.id<=300 && history.state?.resultSlot===location.hash &&
+        Boolean(sessionStorage.getItem('media'+x.id));
+    }catch{}
+    if(restore)preview(x,false,Number(num)-1);
+    else preview(x,true,Math.max(0,start),'',true);
+  }
   else if(x)preview(x,false,wanted?Number(num)-1:0,state);
   else if(viewer.open)viewer.close();
 }

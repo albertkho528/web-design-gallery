@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#audit",
-      "label": "Activity trail"
+      "label": "Activity trail",
+      "requiresDraft": true
     },
     {
       "path": "index.html#roles",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Midnight control desk"
+  "visualLanguage": "Midnight control desk",
+  "draftStart": "#draft"
 }

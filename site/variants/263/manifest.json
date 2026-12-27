@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#balance",
-      "label": "Credit note"
+      "label": "Credit note",
+      "requiresDraft": true
     },
     {
       "path": "index.html#glossary",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Green financial broadsheet"
+  "visualLanguage": "Green financial broadsheet",
+  "draftStart": "#journal"
 }

@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#record",
-      "label": "Interruption file"
+      "label": "Interruption file",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Night shopfront"
+  "visualLanguage": "Night shopfront",
+  "draftStart": "#log"
 }

@@ -31,15 +31,18 @@
     },
     {
       "path": "index.html#show",
-      "label": "Performance"
+      "label": "Performance",
+      "requiresDraft": true
     },
     {
       "path": "index.html#pause",
-      "label": "Quiet tent"
+      "label": "Quiet tent",
+      "requiresDraft": true
     },
     {
       "path": "index.html#return",
-      "label": "Reentry"
+      "label": "Reentry",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -67,5 +70,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#hall"
 }

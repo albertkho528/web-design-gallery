@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#stub",
-      "label": "Pay stub"
+      "label": "Pay stub",
+      "requiresDraft": true
     },
     {
       "path": "index.html#method",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Yellow punch cards"
+  "visualLanguage": "Yellow punch cards",
+  "draftStart": "#cards"
 }

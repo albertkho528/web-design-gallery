@@ -35,11 +35,13 @@
     },
     {
       "path": "index.html#sleeve",
-      "label": "Sleeve"
+      "label": "Sleeve",
+      "requiresDraft": true
     },
     {
       "path": "index.html#post",
-      "label": "Reply card"
+      "label": "Reply card",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -67,5 +69,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#issue"
 }

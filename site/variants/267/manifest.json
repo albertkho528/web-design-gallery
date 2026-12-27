@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#settle",
-      "label": "Index result"
+      "label": "Index result",
+      "requiresDraft": true
     },
     {
       "path": "index.html#basis",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Sky blue rain gauge"
+  "visualLanguage": "Sky blue rain gauge",
+  "draftStart": "#terms"
 }

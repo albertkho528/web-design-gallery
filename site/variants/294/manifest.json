@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#record",
-      "label": "Transcript"
+      "label": "Transcript",
+      "requiresDraft": true
     },
     {
       "path": "index.html#credit",
-      "label": "Attribution"
+      "label": "Attribution",
+      "requiresDraft": true
     },
     {
       "path": "index.html#terms",
@@ -67,5 +69,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#search"
 }

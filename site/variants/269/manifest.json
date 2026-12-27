@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#events",
-      "label": "Decision trace"
+      "label": "Decision trace",
+      "requiresDraft": true
     },
     {
       "path": "index.html#guide",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Green virtual card"
+  "visualLanguage": "Green virtual card",
+  "draftStart": "#controls"
 }

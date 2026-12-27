@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#closing",
-      "label": "Annual record"
+      "label": "Annual record",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Terracotta house section"
+  "visualLanguage": "Terracotta house section",
+  "draftStart": "#year"
 }

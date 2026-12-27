@@ -20969,7 +20969,8 @@ const catalog = [
       },
       {
         "path": "index.html#forecast",
-        "label": "Forecast"
+        "label": "Forecast",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -21018,6 +21019,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Apricot calendar",
+    "draftStart": "#move",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21038,7 +21040,8 @@ const catalog = [
       },
       {
         "path": "index.html#album",
-        "label": "Inventory album"
+        "label": "Inventory album",
+        "requiresDraft": true
       },
       {
         "path": "index.html#guide",
@@ -21091,6 +21094,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Blue cutaway house",
+    "draftStart": "#home",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21111,7 +21115,8 @@ const catalog = [
       },
       {
         "path": "index.html#balance",
-        "label": "Credit note"
+        "label": "Credit note",
+        "requiresDraft": true
       },
       {
         "path": "index.html#glossary",
@@ -21164,6 +21169,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Green financial broadsheet",
+    "draftStart": "#journal",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21184,7 +21190,8 @@ const catalog = [
       },
       {
         "path": "index.html#receipt",
-        "label": "Exchange slip"
+        "label": "Exchange slip",
+        "requiresDraft": true
       },
       {
         "path": "index.html#rate",
@@ -21237,6 +21244,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Violet exchange booth",
+    "draftStart": "#drawer",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21261,7 +21269,8 @@ const catalog = [
       },
       {
         "path": "index.html#result",
-        "label": "Funded work"
+        "label": "Funded work",
+        "requiresDraft": true
       },
       {
         "path": "index.html#rules",
@@ -21314,6 +21323,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Graphic civic placards",
+    "draftStart": "#ballot",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21334,7 +21344,8 @@ const catalog = [
       },
       {
         "path": "index.html#audit",
-        "label": "Activity trail"
+        "label": "Activity trail",
+        "requiresDraft": true
       },
       {
         "path": "index.html#roles",
@@ -21387,6 +21398,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Midnight control desk",
+    "draftStart": "#draft",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21407,7 +21419,8 @@ const catalog = [
       },
       {
         "path": "index.html#settle",
-        "label": "Index result"
+        "label": "Index result",
+        "requiresDraft": true
       },
       {
         "path": "index.html#basis",
@@ -21460,6 +21473,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Sky blue rain gauge",
+    "draftStart": "#terms",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21484,7 +21498,8 @@ const catalog = [
       },
       {
         "path": "index.html#explain",
-        "label": "Cap notes"
+        "label": "Cap notes",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -21533,6 +21548,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Boarding pass collage",
+    "draftStart": "#case",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21553,7 +21569,8 @@ const catalog = [
       },
       {
         "path": "index.html#events",
-        "label": "Decision trace"
+        "label": "Decision trace",
+        "requiresDraft": true
       },
       {
         "path": "index.html#guide",
@@ -21606,6 +21623,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Green virtual card",
+    "draftStart": "#controls",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21626,7 +21644,8 @@ const catalog = [
       },
       {
         "path": "index.html#settle",
-        "label": "Split note"
+        "label": "Split note",
+        "requiresDraft": true
       },
       {
         "path": "index.html#house",
@@ -21679,6 +21698,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Cafe chalkboard",
+    "draftStart": "#plates",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21703,7 +21723,8 @@ const catalog = [
       },
       {
         "path": "index.html#log",
-        "label": "Release log"
+        "label": "Release log",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -21752,6 +21773,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Nautical timeline",
+    "draftStart": "#jetty",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21776,7 +21798,8 @@ const catalog = [
       },
       {
         "path": "index.html#closing",
-        "label": "Annual record"
+        "label": "Annual record",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -21825,6 +21848,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Terracotta house section",
+    "draftStart": "#year",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21849,7 +21873,8 @@ const catalog = [
       },
       {
         "path": "index.html#book",
-        "label": "Book value"
+        "label": "Book value",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -21898,6 +21923,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Industrial press manual",
+    "draftStart": "#schedule",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21918,7 +21944,8 @@ const catalog = [
       },
       {
         "path": "index.html#stub",
-        "label": "Pay stub"
+        "label": "Pay stub",
+        "requiresDraft": true
       },
       {
         "path": "index.html#method",
@@ -21971,6 +21998,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Yellow punch cards",
+    "draftStart": "#cards",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -21995,7 +22023,8 @@ const catalog = [
       },
       {
         "path": "index.html#share",
-        "label": "Loss shares"
+        "label": "Loss shares",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -22044,6 +22073,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Stratified stone tower",
+    "draftStart": "#loss",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -22064,7 +22094,8 @@ const catalog = [
       },
       {
         "path": "index.html#draft",
-        "label": "Draft note"
+        "label": "Draft note",
+        "requiresDraft": true
       },
       {
         "path": "index.html#guide",
@@ -22117,6 +22148,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Red pencil casefile",
+    "draftStart": "#file",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -22141,7 +22173,8 @@ const catalog = [
       },
       {
         "path": "index.html#report",
-        "label": "Stewardship note"
+        "label": "Stewardship note",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -22190,6 +22223,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Botanical grant tabs",
+    "draftStart": "#stamp",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -22214,7 +22248,8 @@ const catalog = [
       },
       {
         "path": "index.html#note",
-        "label": "Ownership record"
+        "label": "Ownership record",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -22263,6 +22298,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Indigo anniversary rings",
+    "draftStart": "#dial",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -22287,7 +22323,8 @@ const catalog = [
       },
       {
         "path": "index.html#record",
-        "label": "Interruption file"
+        "label": "Interruption file",
+        "requiresDraft": true
       }
     ],
     "schemaVersion": 2,
@@ -22336,6 +22373,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Night shopfront",
+    "draftStart": "#log",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -22360,7 +22398,8 @@ const catalog = [
       },
       {
         "path": "index.html#bulletin",
-        "label": "Price bulletin"
+        "label": "Price bulletin",
+        "requiresDraft": true
       },
       {
         "path": "index.html#method",
@@ -22413,6 +22452,7 @@ const catalog = [
     "scope": "Full website",
     "density": "Medium",
     "visualLanguage": "Vermilion market circular",
+    "draftStart": "#basket",
     "keywords": "finance banking investment insurance"
   },
   {
@@ -22456,7 +22496,8 @@ const catalog = [
       },
       {
         "path": "index.html#notice",
-        "label": "Corrections"
+        "label": "Corrections",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -22485,6 +22526,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#column",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22524,7 +22566,8 @@ const catalog = [
       },
       {
         "path": "index.html#deck",
-        "label": "Excerpt"
+        "label": "Excerpt",
+        "requiresDraft": true
       },
       {
         "path": "index.html#notes",
@@ -22557,6 +22600,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#source",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22592,15 +22636,18 @@ const catalog = [
       },
       {
         "path": "index.html#show",
-        "label": "Performance"
+        "label": "Performance",
+        "requiresDraft": true
       },
       {
         "path": "index.html#pause",
-        "label": "Quiet tent"
+        "label": "Quiet tent",
+        "requiresDraft": true
       },
       {
         "path": "index.html#return",
-        "label": "Reentry"
+        "label": "Reentry",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -22629,6 +22676,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#hall",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22668,11 +22716,13 @@ const catalog = [
       },
       {
         "path": "index.html#sleeve",
-        "label": "Sleeve"
+        "label": "Sleeve",
+        "requiresDraft": true
       },
       {
         "path": "index.html#post",
-        "label": "Reply card"
+        "label": "Reply card",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -22701,6 +22751,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#issue",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22740,7 +22791,8 @@ const catalog = [
       },
       {
         "path": "index.html#stack",
-        "label": "Composite"
+        "label": "Composite",
+        "requiresDraft": true
       },
       {
         "path": "index.html#set",
@@ -22773,6 +22825,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#camera",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22812,7 +22865,8 @@ const catalog = [
       },
       {
         "path": "index.html#score",
-        "label": "Run card"
+        "label": "Run card",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -22841,6 +22895,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#game",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22880,7 +22935,8 @@ const catalog = [
       },
       {
         "path": "index.html#strip",
-        "label": "Score"
+        "label": "Score",
+        "requiresDraft": true
       },
       {
         "path": "index.html#manual",
@@ -22913,6 +22969,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#mixer",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -22952,7 +23009,8 @@ const catalog = [
       },
       {
         "path": "index.html#flip",
-        "label": "Flipbook"
+        "label": "Flipbook",
+        "requiresDraft": true
       },
       {
         "path": "index.html#notes",
@@ -22985,6 +23043,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#frames",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23024,7 +23083,8 @@ const catalog = [
       },
       {
         "path": "index.html#history",
-        "label": "Provenance"
+        "label": "Provenance",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -23053,6 +23113,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#layer",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23092,7 +23153,8 @@ const catalog = [
       },
       {
         "path": "index.html#folio",
-        "label": "My clipping"
+        "label": "My clipping",
+        "requiresDraft": true
       },
       {
         "path": "index.html#source",
@@ -23125,6 +23187,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#archive",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23160,11 +23223,13 @@ const catalog = [
       },
       {
         "path": "index.html#time",
-        "label": "Timing"
+        "label": "Timing",
+        "requiresDraft": true
       },
       {
         "path": "index.html#reel",
-        "label": "Playback"
+        "label": "Playback",
+        "requiresDraft": true
       },
       {
         "path": "index.html#style",
@@ -23197,6 +23262,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#booth",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23236,7 +23302,8 @@ const catalog = [
       },
       {
         "path": "index.html#end",
-        "label": "Secret page"
+        "label": "Secret page",
+        "requiresDraft": true
       },
       {
         "path": "index.html#after",
@@ -23269,6 +23336,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#panel",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23308,7 +23376,8 @@ const catalog = [
       },
       {
         "path": "index.html#export",
-        "label": "Specimen"
+        "label": "Specimen",
+        "requiresDraft": true
       },
       {
         "path": "index.html#license",
@@ -23341,6 +23410,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#bench",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23376,11 +23446,13 @@ const catalog = [
       },
       {
         "path": "index.html#record",
-        "label": "Transcript"
+        "label": "Transcript",
+        "requiresDraft": true
       },
       {
         "path": "index.html#credit",
-        "label": "Attribution"
+        "label": "Attribution",
+        "requiresDraft": true
       },
       {
         "path": "index.html#terms",
@@ -23413,6 +23485,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#search",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23452,7 +23525,8 @@ const catalog = [
       },
       {
         "path": "index.html#publish",
-        "label": "Channel grid"
+        "label": "Channel grid",
+        "requiresDraft": true
       },
       {
         "path": "index.html#rules",
@@ -23485,6 +23559,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#paint",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23524,7 +23599,8 @@ const catalog = [
       },
       {
         "path": "index.html#call",
-        "label": "Show call"
+        "label": "Show call",
+        "requiresDraft": true
       },
       {
         "path": "index.html#script",
@@ -23557,6 +23633,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#light",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23600,7 +23677,8 @@ const catalog = [
       },
       {
         "path": "index.html#rack",
-        "label": "Drying rack"
+        "label": "Drying rack",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -23629,6 +23707,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#plate",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23668,7 +23747,8 @@ const catalog = [
       },
       {
         "path": "index.html#end",
-        "label": "Endings"
+        "label": "Endings",
+        "requiresDraft": true
       },
       {
         "path": "index.html#preface",
@@ -23701,6 +23781,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#reader",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23744,7 +23825,8 @@ const catalog = [
       },
       {
         "path": "index.html#reading",
-        "label": "Reading"
+        "label": "Reading",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -23773,6 +23855,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#wall",
     "keywords": "media entertainment creative design music production"
   },
   {
@@ -23808,7 +23891,8 @@ const catalog = [
       },
       {
         "path": "index.html#dome",
-        "label": "Double dome"
+        "label": "Double dome",
+        "requiresDraft": true
       },
       {
         "path": "index.html#notes",
@@ -23845,6 +23929,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#orbit",
     "keywords": "media entertainment creative design music production"
   },
   {

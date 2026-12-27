@@ -46,7 +46,8 @@ function draw(change=false){
  M.dataset.route=r;document.title=title+' · '+L[r]
  document.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+r)a.setAttribute('aria-current','page')})
  if(change){M.focus({preventScroll:true});scrollTo(0,0)}
- else if(focused||fieldId){let el=focused?$('[data-k="'+focused+'"]'):$('[data-field="'+fieldId+'"]');(el||M).focus({preventScroll:true})}
+ else if(focused||fieldId){let el=focused?$('[data-k="'+focused+'"]'):$('[data-field="'+fieldId+'"]');if(!el && focused==='read')el=M.querySelector('[data-k="settle"]')
+  if(el)el.focus();else M.focus()}
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return
@@ -60,4 +61,13 @@ document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&fiel
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()
+
+if(["settle"].includes(location.hash.slice(1))){
+ const message=document.createElement('p')
+ message.textContent='This view uses work from this tab. To build a new result, start with '
+ const begin=document.createElement('a')
+ begin.href='#terms';begin.textContent="Trigger lab"
+ message.append(begin)
+ document.querySelector('main h1')?.after(message)
+}
 </script></body></html>

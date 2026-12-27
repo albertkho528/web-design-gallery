@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#settle",
-      "label": "Split note"
+      "label": "Split note",
+      "requiresDraft": true
     },
     {
       "path": "index.html#house",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Cafe chalkboard"
+  "visualLanguage": "Cafe chalkboard",
+  "draftStart": "#plates"
 }

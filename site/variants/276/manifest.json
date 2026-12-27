@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#draft",
-      "label": "Draft note"
+      "label": "Draft note",
+      "requiresDraft": true
     },
     {
       "path": "index.html#guide",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Red pencil casefile"
+  "visualLanguage": "Red pencil casefile",
+  "draftStart": "#file"
 }

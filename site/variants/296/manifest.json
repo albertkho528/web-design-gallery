@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#call",
-      "label": "Show call"
+      "label": "Show call",
+      "requiresDraft": true
     },
     {
       "path": "index.html#script",
@@ -67,5 +68,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#light"
 }

@@ -31,7 +31,8 @@
     },
     {
       "path": "index.html#dome",
-      "label": "Double dome"
+      "label": "Double dome",
+      "requiresDraft": true
     },
     {
       "path": "index.html#notes",
@@ -67,5 +68,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#orbit"
 }

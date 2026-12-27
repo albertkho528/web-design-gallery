@@ -39,7 +39,8 @@
     },
     {
       "path": "index.html#rack",
-      "label": "Drying rack"
+      "label": "Drying rack",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -67,5 +68,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#plate"
 }

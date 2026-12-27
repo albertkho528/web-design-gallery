@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#history",
-      "label": "Provenance"
+      "label": "Provenance",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -63,5 +64,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#layer"
 }

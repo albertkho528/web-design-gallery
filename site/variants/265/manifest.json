@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#result",
-      "label": "Funded work"
+      "label": "Funded work",
+      "requiresDraft": true
     },
     {
       "path": "index.html#rules",
@@ -72,5 +73,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Graphic civic placards"
+  "visualLanguage": "Graphic civic placards",
+  "draftStart": "#ballot"
 }

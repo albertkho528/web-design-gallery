@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#log",
-      "label": "Release log"
+      "label": "Release log",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Nautical timeline"
+  "visualLanguage": "Nautical timeline",
+  "draftStart": "#jetty"
 }

@@ -57,4 +57,13 @@ document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&fiel
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()
+
+if(["closing"].includes(location.hash.slice(1))){
+ const message=document.createElement('p')
+ message.textContent='This view uses work from this tab. To build a new result, start with '
+ const begin=document.createElement('a')
+ begin.href='#year';begin.textContent="Quarter desk"
+ message.append(begin)
+ document.querySelector('main h1')?.after(message)
+}
 </script></body></html>

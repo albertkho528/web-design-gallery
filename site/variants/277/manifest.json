@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#report",
-      "label": "Stewardship note"
+      "label": "Stewardship note",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Botanical grant tabs"
+  "visualLanguage": "Botanical grant tabs",
+  "draftStart": "#stamp"
 }

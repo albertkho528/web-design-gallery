@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#time",
-      "label": "Timing"
+      "label": "Timing",
+      "requiresDraft": true
     },
     {
       "path": "index.html#reel",
-      "label": "Playback"
+      "label": "Playback",
+      "requiresDraft": true
     },
     {
       "path": "index.html#style",
@@ -67,5 +69,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#booth"
 }

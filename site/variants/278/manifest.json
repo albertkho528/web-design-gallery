@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#note",
-      "label": "Ownership record"
+      "label": "Ownership record",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Indigo anniversary rings"
+  "visualLanguage": "Indigo anniversary rings",
+  "draftStart": "#dial"
 }

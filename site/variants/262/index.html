@@ -34,7 +34,7 @@ let item=0,record=-1,album=[]
 const names=['Amber lamp','Round clock'],rooms=['Study','Kitchen'],picture=i=>wrap('<i></i>','pic p'+i),files=['Clock · K-12 · 35 credits','Lamp · S-09 · 60 credits']
 topbar=()=>brand+demo+A('album')
 foot=reset+A('home','Explore rooms')+A('guide')
-display=()=>r==='home'?wrap(head('A record of the things you keep.','Walk through two sample rooms. Pair each object illustration with its receipt to build a pre-loss inventory.')+wrap(all(rooms,(x,i)=>wrap(picture(i)+B('room-'+i,'Open '+x),'room')),'house')+pair('Album progress',album.length+' of 2'),'center'):r==='object'?wrap(pair(rooms[item],A('home','Return to rooms'))+picture(item)+head(names[item],item?'Blue rim, white dial. The underside reads K-12.':'Brass base, amber shade. The label reads S-09.')+go('archive','Find purchase record'),'objectCard'):r==='archive'?head('Record drawer','Choose the paper slip with the matching stock mark for the '+names[item].toLowerCase()+'.')+all(files,(x,i)=>pair(x,B('rec-'+i,'Slip '+(i+1),record===i)))+row(B('attach','File with illustration')+A('object')):r==='guide'?head('Keeping records')+H('Start with the room')+P('A room name gives each object a location. Add a description and the identifying mark from its label.')+H('Connect the paperwork')+P('The mock receipts show historical purchases. These numbers do not establish today’s value or coverage.')+go('home'):head(album.length+' objects recorded','Sample inventory · original purchase amounts only.')+all(album,i=>split(picture(i),pair(rooms[i],files[1-i])))+row(all(rooms,(x,i)=>B('room-'+i,'Review '+x)))
+display=()=>r==='home'?wrap(head('A record of the things you keep.','Walk through two sample rooms. Pair each object illustration with its receipt to build a pre-loss inventory.')+wrap(all(rooms,(x,i)=>wrap(picture(i)+B('room-'+i,'Open '+x),'room')),'house')+pair('Album progress',album.length+' of 2'),'center'):r==='object'?wrap(pair(rooms[item],A('home','Return to rooms'))+picture(item)+head(names[item],item?'Blue rim, white dial. The underside reads K-12.':'Brass base, amber shade. The label reads S-09.')+go('archive','Find purchase record'),'objectCard'):r==='archive'?head('Record drawer','Choose the paper slip with the matching stock mark for the '+names[item].toLowerCase()+'.')+all(files,(x,i)=>pair(x,B('rec-'+i,'Slip '+(i+1),record===i)))+row(B('attach','File with illustration')+A('object')):r==='guide'?head('Keeping records')+H('Start with the room')+P('A room name gives each object a location. Add a description and the identifying mark from its label.')+H('Connect the paperwork')+P('The mock receipts show historical purchases. These numbers do not establish today’s value or coverage.')+go('home'):head(album.length+(album.length===1?' object recorded':' objects recorded'),'Sample inventory · original purchase amounts only.')+all(album,i=>split(picture(i),pair(rooms[i],files[1-i])))+row(all(rooms,(x,i)=>B('room-'+i,'Review '+x)))
 act=(k,i)=>{if(k.startsWith('room')){item=i;record=-1;route('object')}else if(k.startsWith('rec'))record=i;else{if(record!==1-item)return fail('The stock mark must match the object file.');album=[...new Set([...album,item])];route('album')}}
 clear=()=>{item=0;record=-1;album=[]}
 function draw(change=false){
@@ -63,4 +63,13 @@ document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&fiel
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()
+
+if(["album"].includes(location.hash.slice(1))){
+ const message=document.createElement('p')
+ message.textContent='This view uses work from this tab. To build a new result, start with '
+ const begin=document.createElement('a')
+ begin.href='#home';begin.textContent="Rooms"
+ message.append(begin)
+ document.querySelector('main h1')?.after(message)
+}
 </script></body></html>

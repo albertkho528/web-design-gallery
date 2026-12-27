@@ -25,7 +25,7 @@ const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=
 const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
 let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
 let day=1,ok=false
-const days=['Mon','Tue','Wed','Thu','Fri'],flow=()=>days.map((x,i)=>(i===2?160:i===4?-50:0)-(i===day?90:0)),balance=i=>80+flow().slice(0,i+1).reduce((a,b)=>a+b,0),week=(edit=false)=>wrap(all(days,(x,i)=>wrap(sm(x)+H((flow()[i]>0?'+':'')+flow()[i])+P(i===day?'Paper order':i===2?'Client fee':i===4?'Studio rent':'No activity')+(edit&&[1,3,4].includes(i)?B('day-'+i,'Use '+x,day===i):''),day===i?'focus':'')),'week')
+const days=['Mon','Tue','Wed','Thu','Fri'],flow=()=>days.map((x,i)=>(i===2?160:i===4?-50:0)-(i===day?90:0)),balance=i=>80+flow().slice(0,i+1).reduce((a,b)=>a+b,0),week=(edit=false)=>wrap(all(days,(x,i)=>wrap(sm(x)+H((flow()[i]>0?'+':'')+flow()[i])+P(i===4&&day===4?'Paper order −90 + rent −50':i===day?'Paper order':i===2?'Client fee':i===4?'Studio rent':'No activity')+(edit&&[1,3,4].includes(i)?B('day-'+i,'Use '+x,day===i):''),day===i?'focus':'')),'week')
 topbar=()=>brand+A('terms')+demo
 foot=nav('move','ledger','forecast')+reset
 display=()=>r==='home'?sm('Paper studio · opening 80 credits')+head('Can the paper wait?','Income lands on Wednesday. Test whether the studio can pay for paper before that deposit without dipping below zero.')+week()+row(go('move','Shift the order')+A('ledger'))+pair('Fixed costs','50 credits due Friday'):r==='move'?head('Pick a delivery day','The supplier allows Tuesday, Thursday or Friday. The studio pays on delivery.')+week(true)+B('review','Check daily balances'):r==='terms'?head('Invoice file')+pair('P-014 · Paper','90 on delivery')+pair('F-221 · Illustration','160 received Wednesday')+pair('R-009 · Rent','50 Friday')+P('Amounts are fictional credits. Only the delivery date can change. Combine all activity before testing each daily closing balance.')+go('move'):r==='ledger'?head('Daily closes','Opening balance 80. Negative days need attention even if the week ends positive.')+all(days,(x,i)=>pair(x,balance(i)+' credits'))+row(B('keep','Save forecast')+A('move')):head('Forecast')+(ok?week()+H('Closing 100 credits')+pair('Lowest close',Math.min(...days.map((x,i)=>balance(i)))):go('move'))
@@ -56,4 +56,13 @@ document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&fiel
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()
+
+if(["forecast"].includes(location.hash.slice(1))){
+ const message=document.createElement('p')
+ message.textContent='This view uses work from this tab. To build a new result, start with '
+ const begin=document.createElement('a')
+ begin.href='#move';begin.textContent="Move a bill"
+ message.append(begin)
+ document.querySelector('main h1')?.after(message)
+}
 </script></body></html>

@@ -16,7 +16,8 @@
     },
     {
       "path": "index.html#album",
-      "label": "Inventory album"
+      "label": "Inventory album",
+      "requiresDraft": true
     },
     {
       "path": "index.html#guide",
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Blue cutaway house"
+  "visualLanguage": "Blue cutaway house",
+  "draftStart": "#home"
 }

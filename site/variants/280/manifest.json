@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#bulletin",
-      "label": "Price bulletin"
+      "label": "Price bulletin",
+      "requiresDraft": true
     },
     {
       "path": "index.html#method",
@@ -72,5 +73,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Vermilion market circular"
+  "visualLanguage": "Vermilion market circular",
+  "draftStart": "#basket"
 }

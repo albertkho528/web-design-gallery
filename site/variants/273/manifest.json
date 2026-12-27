@@ -20,7 +20,8 @@
     },
     {
       "path": "index.html#book",
-      "label": "Book value"
+      "label": "Book value",
+      "requiresDraft": true
     }
   ],
   "schemaVersion": 2,
@@ -68,5 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Industrial press manual"
+  "visualLanguage": "Industrial press manual",
+  "draftStart": "#schedule"
 }
