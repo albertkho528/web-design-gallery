@@ -1,0 +1,85 @@
+{
+  "id": "49",
+  "features": [
+    "Match time to role",
+    "Role guide",
+    "Shift planner",
+    "My shift",
+    "First visit"
+  ],
+  "flow": "Match time to role → Role guide → Shift planner → My shift → First visit",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#role",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#role",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#day",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#day",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#orientation",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#orientation",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "#role a",
+    "[data-day]",
+    "=Watering partner"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Earth forms",
+  "audience": "Museum visitors",
+  "style": "Minimal",
+  "goal": "Inspect an object",
+  "strengths": "Large object view",
+  "tradeoffs": "One artefact at a time",
+  "rationale": "Material and date sit beside the object while a second view isolates its surface detail.",
+  "industry": "Museum",
+  "layout": "Light table with caption",
+  "visualLanguage": "Clay gradient and hairlines",
+  "interaction": "Toggle close-up",
+  "intent": "Inspect",
+  "complexity": "Multi-view · 5 routes",
+  "id": "47",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.metmuseum.org/art/collection",
+      "interpretation": "Material and date sit beside the object while a second view isolates its surface detail."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Object"
+    },
+    {
+      "path": "index.html#collection",
+      "label": "Collection"
+    },
+    {
+      "path": "index.html#study",
+      "label": "Study table"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Compare"
+    },
+    {
+      "path": "index.html#notes",
+      "label": "Archive notes"
+    }
+  ],
+  "flow": [
+    "#home a",
+    ".item:nth-child(2)",
+    "#study a",
+    "#swap",
+    "=shoulders spread"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.metmuseum.org/art/collection"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Light table with caption · Toggle close-up",
+  "mobileNotes": "Check the study table view and the object controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One artefact at a time.",
+  "task": "Toggle close-up → Collection → Study table → Compare → Archive notes",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

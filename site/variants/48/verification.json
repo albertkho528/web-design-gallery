@@ -1,0 +1,85 @@
+{
+  "id": "48",
+  "features": [
+    "Branch by event type",
+    "Space finder",
+    "My guidance",
+    "Access",
+    "Questions"
+  ],
+  "flow": "Branch by event type → Space finder → My guidance → Access → Questions",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#space",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#space",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "input[value=large]",
+    "#space a",
+    "=Larger group"
+  ]
+}

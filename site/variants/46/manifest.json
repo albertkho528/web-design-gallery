@@ -1,0 +1,76 @@
+{
+  "title": "The reading shelf",
+  "audience": "Library patrons",
+  "style": "Playful",
+  "goal": "Discover books",
+  "strengths": "Covers encourage browsing",
+  "tradeoffs": "Few titles visible at once",
+  "rationale": "Virtual shelves inspire a face-out display with a temporary personal shelf.",
+  "industry": "Libraries",
+  "layout": "Bookcase with detail strip",
+  "visualLanguage": "Clothbound geometric covers",
+  "interaction": "Select and save books",
+  "intent": "Collect",
+  "complexity": "Multi-view · 5 routes",
+  "id": "46",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://openlibrary.org/",
+      "interpretation": "Virtual shelves inspire a face-out display with a temporary personal shelf."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Staff picks"
+    },
+    {
+      "path": "index.html#catalog",
+      "label": "Catalogue"
+    },
+    {
+      "path": "index.html#book",
+      "label": "Book details"
+    },
+    {
+      "path": "index.html#reading",
+      "label": "My shelf"
+    },
+    {
+      "path": "index.html#club",
+      "label": "Reading group"
+    }
+  ],
+  "flow": [
+    "#home a",
+    "#books button",
+    "#add",
+    "=Wild Type"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://openlibrary.org/"
+  ],
+  "density": "High",
+  "desktopNotes": "Bookcase with detail strip · Select and save books",
+  "mobileNotes": "Check the book details view and the staff picks controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Few titles visible at once.",
+  "task": "Select and save books → Catalogue → Book details → My shelf → Reading group",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

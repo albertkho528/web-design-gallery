@@ -1,0 +1,77 @@
+{
+  "title": "A light left on",
+  "audience": "Supporters",
+  "style": "Narrative",
+  "goal": "Show community impact",
+  "strengths": "Concrete change without metrics",
+  "tradeoffs": "Illustrative story only",
+  "rationale": "An impact story unfolds through objects and scenes instead of a fundraising counter.",
+  "industry": "Charity",
+  "layout": "Chaptered full-width scene",
+  "visualLanguage": "Twilight silhouettes",
+  "interaction": "Advance story",
+  "intent": "Understand",
+  "complexity": "Multi-view · 5 routes",
+  "id": "50",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.charitywater.org/stories",
+      "interpretation": "An impact story unfolds through objects and scenes instead of a fundraising counter."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Story"
+    },
+    {
+      "path": "index.html#project",
+      "label": "Project"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Impact"
+    },
+    {
+      "path": "index.html#prompt",
+      "label": "Discussion"
+    },
+    {
+      "path": "index.html#brief",
+      "label": "My brief"
+    }
+  ],
+  "flow": [
+    "#home a",
+    "#project a",
+    "#review a",
+    "#topics button",
+    "=Mark the final bus"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.charitywater.org/stories"
+  ],
+  "density": "Low",
+  "desktopNotes": "Chaptered full-width scene · Advance story",
+  "mobileNotes": "Check the impact view and the story controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Illustrative story only.",
+  "task": "Advance story → Project → Impact → Discussion → My brief",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

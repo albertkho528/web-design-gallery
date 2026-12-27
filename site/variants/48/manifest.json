@@ -1,0 +1,77 @@
+{
+  "title": "Park use guide",
+  "audience": "Residents",
+  "style": "Civic",
+  "goal": "Check service fit",
+  "strengths": "No personal details needed",
+  "tradeoffs": "Simplified eligibility rules",
+  "rationale": "A service suitability check branches before any paperwork is introduced.",
+  "industry": "Public services",
+  "layout": "Single question with result",
+  "visualLanguage": "Solid bands and plain type",
+  "interaction": "Branch by event type",
+  "intent": "Decide",
+  "complexity": "Multi-view · 5 routes",
+  "id": "48",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://design-system.service.gov.uk/patterns/",
+      "interpretation": "A service suitability check branches before any paperwork is introduced."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Service guide"
+    },
+    {
+      "path": "index.html#space",
+      "label": "Space finder"
+    },
+    {
+      "path": "index.html#result",
+      "label": "My guidance"
+    },
+    {
+      "path": "index.html#access",
+      "label": "Access"
+    },
+    {
+      "path": "index.html#help",
+      "label": "Questions"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "input[value=large]",
+    "#space a",
+    "=Larger group"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://design-system.service.gov.uk/patterns/"
+  ],
+  "density": "Low",
+  "desktopNotes": "Single question with result · Branch by event type",
+  "mobileNotes": "Check the space finder view and the service guide controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Simplified eligibility rules.",
+  "task": "Branch by event type → Space finder → My guidance → Access → Questions",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

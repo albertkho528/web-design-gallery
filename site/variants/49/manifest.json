@@ -1,0 +1,77 @@
+{
+  "title": "Small shifts",
+  "audience": "Volunteers",
+  "style": "Friendly",
+  "goal": "Find a volunteer role",
+  "strengths": "Time commitment comes first",
+  "tradeoffs": "Sample roles only",
+  "rationale": "Volunteer opportunities are matched to a time budget before showing what a shift involves.",
+  "industry": "Nonprofit",
+  "layout": "Illustrated role matcher",
+  "visualLanguage": "Cut-paper flower and rounded panels",
+  "interaction": "Match time to role",
+  "intent": "Participate",
+  "complexity": "Multi-view · 5 routes",
+  "id": "49",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.redcross.org/volunteer/volunteer-opportunities.html",
+      "interpretation": "Volunteer opportunities are matched to a time budget before showing what a shift involves."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Volunteer"
+    },
+    {
+      "path": "index.html#role",
+      "label": "Role guide"
+    },
+    {
+      "path": "index.html#day",
+      "label": "Shift planner"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "My shift"
+    },
+    {
+      "path": "index.html#orientation",
+      "label": "First visit"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "#role a",
+    "[data-day]",
+    "=Watering partner"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.redcross.org/volunteer/volunteer-opportunities.html"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Illustrated role matcher · Match time to role",
+  "mobileNotes": "Check the role guide view and the volunteer controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Sample roles only.",
+  "task": "Match time to role → Role guide → Shift planner → My shift → First visit",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

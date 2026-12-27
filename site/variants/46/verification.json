@@ -1,0 +1,84 @@
+{
+  "id": "46",
+  "features": [
+    "Select and save books",
+    "Catalogue",
+    "Book details",
+    "My shelf",
+    "Reading group"
+  ],
+  "flow": "Select and save books → Catalogue → Book details → My shelf → Reading group",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#catalog",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#catalog",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#book",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#book",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "#home a",
+    "#books button",
+    "#add",
+    "=Wild Type"
+  ]
+}
