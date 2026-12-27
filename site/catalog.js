@@ -7268,5 +7268,4045 @@ const catalog = [
     },
     "sector": "Whiteboarding",
     "keywords": ""
+  },
+  {
+    "id": "101",
+    "title": "Strata Dept.",
+    "audience": "Trade buyers",
+    "style": "Technical cutaway",
+    "goal": "Estimate pack counts",
+    "strengths": "Fast pack comparison",
+    "tradeoffs": "Excludes actual substrate and waste allowances",
+    "rationale": "The section diagram links a material family to its ordering unit.",
+    "sector": "Construction & property",
+    "subsector": "Waterproofing supply",
+    "intent": "Estimate pack counts",
+    "visual": "Technical cutaway / f2f2eb 17282e e5ff54 17282e d6dfdc",
+    "layout": "Engineering plate with indexed stock table",
+    "interaction": "Area to whole packs and surplus by system",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.tremcosealants.com/",
+        "takeaway": "Pair a product taxonomy with a practical buyer tool."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Waterproofing supply",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Water out. Work on."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Stock index"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Ordering notes"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Bond 18"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Flow 06"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Veil 12"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Count packs"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Sample pick list",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.tremcosealants.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Technical cutaway",
+    "density": "Medium",
+    "desktopNotes": "Engineering plate with indexed stock table · Area to whole packs and surplus by system",
+    "mobileNotes": "Check the bond 18 view and the water out. work on. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Area to whole packs and surplus by system",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "102",
+    "title": "Alder & Eave",
+    "audience": "Families building on their own land",
+    "style": "Woodcut landscape",
+    "goal": "Prepare a home brief",
+    "strengths": "Readable room and land tradeoffs",
+    "tradeoffs": "Limited to three starter footprints",
+    "rationale": "The landscape sets a rural context before the family chooses rooms and a site condition.",
+    "sector": "Construction & property",
+    "subsector": "Residential contractor",
+    "intent": "Prepare a home brief",
+    "visual": "Woodcut landscape / f7f1e5 233e32 294b38 fff9ec e6decb",
+    "layout": "Full landscape panorama and home folio",
+    "interaction": "Choose a base home and size a studio extension",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.lennar.com/",
+        "takeaway": "Guide a home search with a short preference sequence."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Residential contractor",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Room to put down roots."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "House plans"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "How we build"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Orchard"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Switchback"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Twin Pines"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Shape a home"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Design meeting brief",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.lennar.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Woodcut landscape",
+    "density": "Medium",
+    "desktopNotes": "Full landscape panorama and home folio · Choose a base home and size a studio extension",
+    "mobileNotes": "Check the orchard view and the room to put down roots. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Choose a base home and size a studio extension",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "103",
+    "title": "Bayform",
+    "audience": "Development teams",
+    "style": "Industrial poster",
+    "goal": "Scope a tender",
+    "strengths": "Clear procurement milestones",
+    "tradeoffs": "Less useful for small domestic work",
+    "rationale": "A project register connects building type to the procurement questions that change a bid.",
+    "sector": "Construction & property",
+    "subsector": "Commercial builder",
+    "intent": "Scope a tender",
+    "visual": "Industrial poster / 181b1b f6f4e9 ff663d 161717 303534",
+    "layout": "Oversized masthead over a three-column project register",
+    "interaction": "Split gross area into bid packages by project type",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.turnerconstruction.com/",
+        "takeaway": "Use market sectors to route owners to relevant construction experience."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Commercial builder",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Built in phases."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Projects"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Delivery stages"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Pier Exchange"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Kiln Works"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Meridian House"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Frame a tender"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Tender agenda",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.turnerconstruction.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Industrial poster",
+    "density": "Medium",
+    "desktopNotes": "Oversized masthead over a three-column project register · Split gross area into bid packages by project type",
+    "mobileNotes": "Check the pier exchange view and the built in phases. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Split gross area into bid packages by project type",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "104",
+    "title": "Peakpost",
+    "audience": "Household decision makers",
+    "style": "Alpine field guide",
+    "goal": "Plan a roof survey",
+    "strengths": "Clear preparation list",
+    "tradeoffs": "No material price comparison",
+    "rationale": "A roof silhouette helps owners describe their property without technical measurements.",
+    "sector": "Construction & property",
+    "subsector": "Roofing",
+    "intent": "Plan a roof survey",
+    "visual": "Alpine field guide / fff9ec 32252b a63422 fff9ec f1dec6",
+    "layout": "Stamp-shaped roof study and service tabs",
+    "interaction": "Match roof profile and building height to survey notes",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.gaf.com/",
+        "takeaway": "Start from the homeowner role and let material type narrow the next action."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Roofing",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Read your roof."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Roof types"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Visit guide"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Clay tile"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Standing seam"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Low slope"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan a survey"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Survey checklist",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.gaf.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Alpine field guide",
+    "density": "Medium",
+    "desktopNotes": "Stamp-shaped roof study and service tabs · Match roof profile and building height to survey notes",
+    "mobileNotes": "Check the clay tile view and the read your roof. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Match roof profile and building height to survey notes",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "105",
+    "title": "Loopdrop",
+    "audience": "Renters and homeowners",
+    "style": "Pop utility",
+    "goal": "Rehearse a service call",
+    "strengths": "Low effort symptom routing",
+    "tradeoffs": "Routine jobs only",
+    "rationale": "A fixture-first menu lets residents describe a problem without naming a repair.",
+    "sector": "Construction & property",
+    "subsector": "Plumbing",
+    "intent": "Rehearse a service call",
+    "visual": "Pop utility / e5f5ff 112871 153ec9 ffffff c1e7ff",
+    "layout": "Curved pipe mural with large issue shortcuts",
+    "interaction": "Select fixture, count and preferred visit window",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.mrrooter.com/",
+        "takeaway": "Keep the booking shortcut visible beside the service menu."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Plumbing",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "What’s dripping?"
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Fixtures"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Visit prep"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Tap drip"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Slow basin"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Running cistern"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Try a visit"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Practice visit card",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.mrrooter.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Pop utility",
+    "density": "Medium",
+    "desktopNotes": "Curved pipe mural with large issue shortcuts · Select fixture, count and preferred visit window",
+    "mobileNotes": "Check the tap drip view and the what’s dripping? controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Select fixture, count and preferred visit window",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "106",
+    "title": "Flux Lane",
+    "audience": "Small shop operators",
+    "style": "Night circuit diagram",
+    "goal": "Map a lighting visit",
+    "strengths": "Gives operators a handoff checklist",
+    "tradeoffs": "No wiring or load design",
+    "rationale": "A routing diagram echoes the floor walk a shop manager would make.",
+    "sector": "Construction & property",
+    "subsector": "Electrical",
+    "intent": "Map a lighting visit",
+    "visual": "Night circuit diagram / 11172d f6f6ff d8ff3b 151634 242d4c",
+    "layout": "Circuit board service rail with numbered nodes",
+    "interaction": "Count fixture groups and build a lighting audit agenda",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.mrelectric.com/",
+        "takeaway": "Put local service selection directly before visit planning."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Electrical",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Light the late shift."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Spaces"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Walkthrough"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Window bay"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Sales aisle"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Stock room"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Map a visit"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Lighting audit sheet",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.mrelectric.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Night circuit diagram",
+    "density": "Medium",
+    "desktopNotes": "Circuit board service rail with numbered nodes · Count fixture groups and build a lighting audit agenda",
+    "mobileNotes": "Check the window bay view and the light the late shift. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Count fixture groups and build a lighting audit agenda",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "107",
+    "title": "Moss Parade",
+    "audience": "Courtyard committees",
+    "style": "Botanical collage",
+    "goal": "Draft a grounds calendar",
+    "strengths": "Connects appearance to ongoing care",
+    "tradeoffs": "Does not model local climate",
+    "rationale": "Changing the garden in place lets a committee compare the character of each care plan.",
+    "sector": "Construction & property",
+    "subsector": "Landscaping",
+    "intent": "Draft a grounds calendar",
+    "visual": "Botanical collage / f4f6de 153d2b 18573b ffffee dbe9bf",
+    "layout": "Seasonal garden switcher with a maintenance journal",
+    "interaction": "Preview planting treatments and convert visits into crew hours",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.brightview.com/",
+        "takeaway": "Present landscaping as ongoing property care with visible site examples."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Landscaping",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Keep a courtyard growing."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Gardens"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Care journal"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Fern court"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Orchard walk"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Seed terrace"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan a season"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Season calendar",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.brightview.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Botanical collage",
+    "density": "Medium",
+    "desktopNotes": "Seasonal garden switcher with a maintenance journal · Preview planting treatments and convert visits into crew hours",
+    "mobileNotes": "Check the fern court view and the keep a courtyard growing. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Preview planting treatments and convert visits into crew hours",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "108",
+    "title": "Hinge House",
+    "audience": "Owners staying in place",
+    "style": "Graph paper workshop",
+    "goal": "Phase a remodel",
+    "strengths": "Makes disruption explicit",
+    "tradeoffs": "Sequential blocks assume no overlap",
+    "rationale": "An illustrated room scope lets households weigh access before talking finishes.",
+    "sector": "Construction & property",
+    "subsector": "Renovation",
+    "intent": "Phase a remodel",
+    "visual": "Graph paper workshop / faf5ed 37231d b73319 ffffff f1d6c2",
+    "layout": "Room sketchbook over a sequence of work cards",
+    "interaction": "Set room count and occupancy to model work blocks",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.neilkelly.com/",
+        "takeaway": "Link a specific room story to the remodeling process."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Renovation",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "One room at a time."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Room studies"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Work sequence"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Galley reset"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Bath edit"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Entry bench"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Phase the work"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Occupancy sketch",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.neilkelly.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Graph paper workshop",
+    "density": "Medium",
+    "desktopNotes": "Room sketchbook over a sequence of work cards · Set room count and occupancy to model work blocks",
+    "mobileNotes": "Check the galley reset view and the one room at a time. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Set room count and occupancy to model work blocks",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "109",
+    "title": "Soft Index",
+    "audience": "Apartment dwellers",
+    "style": "Modernist color study",
+    "goal": "Compose a room palette",
+    "strengths": "A visual way to describe taste",
+    "tradeoffs": "No furniture sourcing",
+    "rationale": "An illustrated palette gives clients a concrete starting point for a remote room discussion.",
+    "sector": "Construction & property",
+    "subsector": "Interior design",
+    "intent": "Compose a room palette",
+    "visual": "Modernist color study / fff2e7 462133 792c55 ffffff f3d9de",
+    "layout": "Gallery wall with interactive fabric studies",
+    "interaction": "Mix a palette with daylight and room size for a styling card",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.havenly.com/",
+        "takeaway": "Adapt the style quiz into a small palette experiment."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Interior design",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Color, in good company."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Palettes"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Studio notes"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Apricot"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Tide pool"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Fig leaf"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Mix a room"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Room recipe",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.havenly.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Modernist color study",
+    "density": "Medium",
+    "desktopNotes": "Gallery wall with interactive fabric studies · Mix a palette with daylight and room size for a styling card",
+    "mobileNotes": "Check the apricot view and the color, in good company. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Mix a palette with daylight and room size for a styling card",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "110",
+    "title": "Line / Common",
+    "audience": "Cultural organizations",
+    "style": "Monochrome monograph",
+    "goal": "Prepare a cultural programme",
+    "strengths": "Puts spatial requirements beside a precedent",
+    "tradeoffs": "Abstract for residential buyers",
+    "rationale": "The archive presents three different ways a public room can be shared.",
+    "sector": "Construction & property",
+    "subsector": "Architecture",
+    "intent": "Prepare a cultural programme",
+    "visual": "Monochrome monograph / f8f8f6 191919 171717 ffffff e6e6e3",
+    "layout": "Asymmetric drawing archive with typographic project index",
+    "interaction": "Translate visitor groups into a concept programme",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.snohetta.com/",
+        "takeaway": "Give projects and design process separate paths."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Architecture",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Rooms for public life."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Archive"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Method"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Lantern hall"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Fold library"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Clay school"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Write programme"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Programme study",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.snohetta.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Monochrome monograph",
+    "density": "Medium",
+    "desktopNotes": "Asymmetric drawing archive with typographic project index · Translate visitor groups into a concept programme",
+    "mobileNotes": "Check the lantern hall view and the rooms for public life. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Translate visitor groups into a concept programme",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "111",
+    "title": "Ledger Grove",
+    "audience": "Owners of small portfolios",
+    "style": "Quiet operations dashboard",
+    "goal": "Plan owner reporting",
+    "strengths": "Sets expectations for repeat work",
+    "tradeoffs": "Omits fees and leasing commissions",
+    "rationale": "A lightweight owner dashboard demonstrates what each reporting plan covers.",
+    "sector": "Construction & property",
+    "subsector": "Property management",
+    "intent": "Plan owner reporting",
+    "visual": "Quiet operations dashboard / eff4f6 122f40 13564d ffffff d7e6e7",
+    "layout": "Owner dashboard with expandable service register",
+    "interaction": "Translate unit count and reporting cadence into annual review load",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.realpropertymgt.com/",
+        "takeaway": "Separate the types of properties managed from the services owners can request."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Property management",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "A clearer month-end."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Service plans"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Owner handbook"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Essentials"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Caretaker"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Steward"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Model reporting"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Owner calendar",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.realpropertymgt.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Quiet operations dashboard",
+    "density": "Medium",
+    "desktopNotes": "Owner dashboard with expandable service register · Translate unit count and reporting cadence into annual review load",
+    "mobileNotes": "Check the essentials view and the a clearer month-end. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Translate unit count and reporting cadence into annual review load",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "112",
+    "title": "Brickberry",
+    "audience": "Apartment seekers",
+    "style": "Playful floor-plan atlas",
+    "goal": "Shortlist a rental tour",
+    "strengths": "Quick comparison without registration",
+    "tradeoffs": "Simulated inventory only",
+    "rationale": "A visible ceiling and drawn plans let renters narrow the list before rehearsing a visit.",
+    "sector": "Construction & property",
+    "subsector": "Rental leasing",
+    "intent": "Shortlist a rental tour",
+    "visual": "Playful floor-plan atlas / fff9ed 342153 6031a9 ffffff e8d9ff",
+    "layout": "Price filter over illustrated floor plans",
+    "interaction": "Filter by asking rent and test a move window against a monthly cap",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.avaloncommunities.com/",
+        "takeaway": "Bring community discovery and renter next steps into the same journey."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Rental leasing",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Find your little corner."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Apartments"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Tour guide"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Pip studio"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Plum one"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Bramble two"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Try a tour"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Rental tour card",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.avaloncommunities.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Playful floor-plan atlas",
+    "density": "Medium",
+    "desktopNotes": "Price filter over illustrated floor plans · Filter by asking rent and test a move window against a monthly cap",
+    "mobileNotes": "Check the pip studio view and the find your little corner. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Filter by asking rent and test a move window against a monthly cap",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "113",
+    "title": "Westward Desk",
+    "audience": "Buyers comparing neighborhoods",
+    "style": "Newspaper property pages",
+    "goal": "Build a viewing shortlist",
+    "strengths": "Supports a decision beyond list price",
+    "tradeoffs": "No live maps or market data",
+    "rationale": "Putting travel time beside each listing makes the tradeoff legible before a viewing.",
+    "sector": "Construction & property",
+    "subsector": "Real estate brokerage",
+    "intent": "Build a viewing shortlist",
+    "visual": "Newspaper property pages / fcfaf3 202820 9e361d ffffff e7e8da",
+    "layout": "Classified listings with side-by-side comparison",
+    "interaction": "Compare two homes then check a daily trip preference",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.redfin.com/",
+        "takeaway": "Combine a listing browse path with a buyer preparation guide."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Real estate brokerage",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "The walk home."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Listings"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Buyer notes"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Aster Row"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Bell Mews"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Ridge End"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan viewing"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Viewing agenda",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.redfin.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Newspaper property pages",
+    "density": "Medium",
+    "desktopNotes": "Classified listings with side-by-side comparison · Compare two homes then check a daily trip preference",
+    "mobileNotes": "Check the aster row view and the the walk home. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Compare two homes then check a daily trip preference",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "114",
+    "title": "Solmere Quay",
+    "audience": "Prospective residents and visitors",
+    "style": "Coastal travel poster",
+    "goal": "Design a district walk",
+    "strengths": "Explains the public realm before sales",
+    "tradeoffs": "No unit availability",
+    "rationale": "A district walk ties the homes to public spaces and amenities.",
+    "sector": "Construction & property",
+    "subsector": "New development",
+    "intent": "Design a district walk",
+    "visual": "Coastal travel poster / f7eddc 113e52 124d62 ffffff f2ceaa",
+    "layout": "Waterfront panorama with destination selector",
+    "interaction": "Build a timed preview route through a mixed-use neighborhood",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.hudsonyardsnewyork.com/",
+        "takeaway": "Organize a mixed-use destination around what visitors want to do there."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "New development",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Meet the water."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Destinations"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "District story"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Tide square"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Arcade"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Garden deck"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan a walk"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Quay itinerary",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.hudsonyardsnewyork.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Coastal travel poster",
+    "density": "Medium",
+    "desktopNotes": "Waterfront panorama with destination selector · Build a timed preview route through a mixed-use neighborhood",
+    "mobileNotes": "Check the tide square view and the meet the water. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Build a timed preview route through a mixed-use neighborhood",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "115",
+    "title": "Castlot",
+    "audience": "Site procurement teams",
+    "style": "Warehouse docket",
+    "goal": "Prepare a dispatch request",
+    "strengths": "Ordering units and freight visible together",
+    "tradeoffs": "Product suitability requires separate review",
+    "rationale": "A warehouse docket makes order multiples explicit before a request is prepared.",
+    "sector": "Construction & property",
+    "subsector": "Precast distribution",
+    "intent": "Prepare a dispatch request",
+    "visual": "Warehouse docket / f2f2ee 282828 ffc234 211903 ddded7",
+    "layout": "Stock-code matrix with dispatch docket",
+    "interaction": "Calculate pallet rounding and sample freight weight",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.oldcastleinfrastructure.com/",
+        "takeaway": "Connect product lookup with delivery location."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Precast distribution",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Precast by the pallet."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Stock codes"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Freight desk"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "K-08"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "P-24"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "B-04"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Build docket"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Dispatch docket",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.oldcastleinfrastructure.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Warehouse docket",
+    "density": "Medium",
+    "desktopNotes": "Stock-code matrix with dispatch docket · Calculate pallet rounding and sample freight weight",
+    "mobileNotes": "Check the k-08 view and the precast by the pallet. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Calculate pallet rounding and sample freight weight",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "116",
+    "title": "Bandworks",
+    "audience": "Plant coordinators",
+    "style": "High-contrast wayfinding",
+    "goal": "Model a shutdown sequence",
+    "strengths": "Connects finish choice to operational phasing",
+    "tradeoffs": "Excludes preparation and cure schedules",
+    "rationale": "A floor graphic makes the work boundary the first planning decision.",
+    "sector": "Construction & property",
+    "subsector": "Industrial flooring and painting",
+    "intent": "Model a shutdown sequence",
+    "visual": "High-contrast wayfinding / 20211e f8f6eb f9dc32 151810 393a36",
+    "layout": "Diagonal finish swatches with production lanes",
+    "interaction": "Divide floor area into mock work zones and choose a shift",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.stonhard.com/",
+        "takeaway": "Organize solutions by finish and the work environment."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Industrial flooring and painting",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Mark the next shutdown."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Finish book"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Shift notes"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Signal"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Flake"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Solid"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Split the floor"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Work zone plan",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.stonhard.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "High-contrast wayfinding",
+    "density": "Medium",
+    "desktopNotes": "Diagonal finish swatches with production lanes · Divide floor area into mock work zones and choose a shift",
+    "mobileNotes": "Check the signal view and the mark the next shutdown. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Divide floor area into mock work zones and choose a shift",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "117",
+    "title": "Rill & Grade",
+    "audience": "Municipal project teams",
+    "style": "Topographic atlas",
+    "goal": "Outline a feasibility study",
+    "strengths": "Makes an initial scope tangible",
+    "tradeoffs": "Map is schematic and cannot support design",
+    "rationale": "Layered drawings show how the same corridor raises different questions.",
+    "sector": "Construction & property",
+    "subsector": "Civil engineering consultancy",
+    "intent": "Outline a feasibility study",
+    "visual": "Topographic atlas / eaf1ef 133d4a 064f66 ffffff d0e1de",
+    "layout": "Survey plate with indexed study layers",
+    "interaction": "Convert corridor length into study sheets and select consultation focus",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.arup.com/",
+        "takeaway": "Link consultancy capabilities to public project examples."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Civil engineering consultancy",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Start with the ground."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Study layers"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Field method"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Water edge"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Street seam"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Green link"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Scope study"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Feasibility outline",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.arup.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Topographic atlas",
+    "density": "Medium",
+    "desktopNotes": "Survey plate with indexed study layers · Convert corridor length into study sheets and select consultation focus",
+    "mobileNotes": "Check the water edge view and the start with the ground. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Convert corridor length into study sheets and select consultation focus",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "118",
+    "title": "Porchlight File",
+    "audience": "First-time buyers",
+    "style": "Illustrated field notebook",
+    "goal": "Rehearse an inspection package",
+    "strengths": "Shows package boundaries in plain language",
+    "tradeoffs": "Cannot evaluate condition",
+    "rationale": "The notebook separates visible observations from questions for a later discussion.",
+    "sector": "Construction & property",
+    "subsector": "Home inspection",
+    "intent": "Rehearse an inspection package",
+    "visual": "Illustrated field notebook / fffdf3 243948 963f22 ffffff f3e4bf",
+    "layout": "Tabbed field book with a preparation checklist",
+    "interaction": "Check preparation tasks and estimate report discussion time",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
+        "takeaway": "Compare inspection packages by the scope of the report."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Home inspection",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "What goes in the report?"
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Report options"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Before a visit"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Brief file"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Photo file"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Walkthrough file"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Try a package"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Discussion plan",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Illustrated field notebook",
+    "density": "Medium",
+    "desktopNotes": "Tabbed field book with a preparation checklist · Check preparation tasks and estimate report discussion time",
+    "mobileNotes": "Check the brief file view and the what goes in the report? controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Check preparation tasks and estimate report discussion time",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "119",
+    "title": "Roundshift",
+    "audience": "Multi-site operators",
+    "style": "Control-room timetable",
+    "goal": "Simulate a maintenance rota",
+    "strengths": "Clear workload and ownership",
+    "tradeoffs": "No real dispatch or emergency response",
+    "rationale": "The timetable puts frequency and handover responsibility in one place.",
+    "sector": "Construction & property",
+    "subsector": "Facilities maintenance",
+    "intent": "Simulate a maintenance rota",
+    "visual": "Control-room timetable / 0f2728 f2f9e9 a4edc2 0f2728 1a393a",
+    "layout": "Shift board and expandable work orders",
+    "interaction": "Estimate routine crew rounds across locations and assign a handover",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.abm.com/",
+        "takeaway": "Group facility support around recurring needs across multiple sites."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Facilities maintenance",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Every shift accounted for."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Rounds"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Handover log"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Entry round"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Supply round"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Fabric round"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Draft rota"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Weekly rota",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.abm.com/",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Control-room timetable",
+    "density": "Medium",
+    "desktopNotes": "Shift board and expandable work orders · Estimate routine crew rounds across locations and assign a handover",
+    "mobileNotes": "Check the entry round view and the every shift accounted for. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Estimate routine crew rounds across locations and assign a handover",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "120",
+    "title": "Datum Folio",
+    "audience": "Commercial property administrators",
+    "style": "Formal stationery",
+    "goal": "Draft an illustrative inquiry",
+    "strengths": "Clarifies what to discuss without sensitive data",
+    "tradeoffs": "No value, advice or fee estimate",
+    "rationale": "A document register keeps the focus on preparing an inquiry and prevents a simulated price being mistaken for a valuation.",
+    "sector": "Construction & property",
+    "subsector": "Property valuation inquiry",
+    "intent": "Draft an illustrative inquiry",
+    "visual": "Formal stationery / f6f1e6 302431 512944 ffffff e9ddce",
+    "layout": "Folio title page with numbered document register",
+    "interaction": "Generate a document checklist by property type and scope",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://www.cbre.com/services/invest-finance-and-value/valuation-and-advisory",
+        "takeaway": "Separate specialist property contexts within a broad advisory practice."
+      },
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group business designs by client need and visual approach."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Property valuation inquiry",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 3,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Before a valuation."
+      },
+      {
+        "path": "index.html#browse",
+        "label": "Property files"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Scope guide"
+      },
+      {
+        "path": "index.html#view-1",
+        "label": "Office"
+      },
+      {
+        "path": "index.html#view-2",
+        "label": "Shopfront"
+      },
+      {
+        "path": "index.html#view-3",
+        "label": "Warehouse"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Draft inquiry"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Edit or accept local selections",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#result",
+        "label": "Illustrative inquiry",
+        "requiresDraft": true
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a project",
+    "references": [
+      "https://www.cbre.com/services/invest-finance-and-value/valuation-and-advisory",
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    ],
+    "visualLanguage": "Formal stationery",
+    "density": "Medium",
+    "desktopNotes": "Folio title page with numbered document register · Generate a document checklist by property type and scope",
+    "mobileNotes": "Check the office view and the before a valuation. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Generate a document checklist by property type and scope",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "construction architecture real estate property engineering renovation contractors"
+  },
+  {
+    "id": "121",
+    "title": "Loam Club",
+    "subsector": "Independent café",
+    "sector": "Hospitality & food",
+    "audience": "Morning commuters",
+    "style": "Warm modernist",
+    "goal": "Build a coffee",
+    "intent": "Build a coffee",
+    "strengths": "Quick repeat pickup",
+    "tradeoffs": "Single recipe per ticket",
+    "rationale": "The gate schedule gives rail commuters a quick route from drink to collection.",
+    "visual": "Warm modernist • f7edda 213e31 d8552e e4b64b",
+    "layout": "Split poster",
+    "interaction": "Milk / Pickup window / cups → Drink ticket",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://bluebottlecoffee.com",
+        "takeaway": "Highlight café access beside the coffee range."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "A little time for coffee."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Drink list"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Garden gate"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Build a coffee"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Drink ticket",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Orchard flat white"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Jet iced latte"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Honey cortado"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Independent café",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://bluebottlecoffee.com"
+    ],
+    "visualLanguage": "Warm modernist",
+    "density": "Medium",
+    "desktopNotes": "Split poster · Milk / Pickup window / cups → Drink ticket",
+    "mobileNotes": "Check the drink list view and the a little time for coffee. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Milk / Pickup window / cups → Drink ticket",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "122",
+    "title": "Vesper Salt",
+    "subsector": "Fine dining",
+    "sector": "Hospitality & food",
+    "audience": "Anniversary diners",
+    "style": "Nocturnal etching",
+    "goal": "Find a sitting",
+    "intent": "Find a sitting",
+    "strengths": "Duration beside price",
+    "tradeoffs": "Limited group size",
+    "rationale": "Reading the progression before choosing a seat sets expectations for a long dinner.",
+    "visual": "Nocturnal etching • 112a30 f6dec0 f1ad76 24515a",
+    "layout": "Center stage",
+    "interaction": "Sitting / Counter section / diners → Table plan",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.thomaskeller.com/tfl",
+        "takeaway": "Separate tasting menus and reservation information."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "An evening on the tide."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Tastings"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "The evening"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Find a sitting"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Table plan",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Spring tide"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Dune garden"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Estuary"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Fine dining",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.thomaskeller.com/tfl"
+    ],
+    "visualLanguage": "Nocturnal etching",
+    "density": "Medium",
+    "desktopNotes": "Center stage · Sitting / Counter section / diners → Table plan",
+    "mobileNotes": "Check the tastings view and the an evening on the tide. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Sitting / Counter section / diners → Table plan",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "123",
+    "title": "Crackle Yard",
+    "subsector": "Street food",
+    "sector": "Hospitality & food",
+    "audience": "Market regulars",
+    "style": "Block print",
+    "goal": "Stack a bag",
+    "intent": "Stack a bag",
+    "strengths": "Visible sauce options",
+    "tradeoffs": "One filling per bag",
+    "rationale": "Large numbers and a short board suit people deciding in a queue.",
+    "visual": "Block print • ffcb37 271916 b22619 ffebc5",
+    "layout": "Broadside",
+    "interaction": "Sauce / Market pickup / pockets → Bag list",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.tacombi.com",
+        "takeaway": "Keep ordering close to location details."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Big crunch. Small stall."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Pocket board"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Stall map"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Stack a bag"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Bag list",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Red smoke"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Gold rush"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Night bean"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Street food",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.tacombi.com"
+    ],
+    "visualLanguage": "Block print",
+    "density": "Medium",
+    "desktopNotes": "Broadside · Sauce / Market pickup / pockets → Bag list",
+    "mobileNotes": "Check the pocket board view and the big crunch. small stall. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Sauce / Market pickup / pockets → Bag list",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "124",
+    "title": "Flour Post",
+    "subsector": "Bakery",
+    "sector": "Hospitality & food",
+    "audience": "Weekend bread buyers",
+    "style": "Country letterpress",
+    "goal": "Set aside bread",
+    "intent": "Set aside bread",
+    "strengths": "Bake timeline",
+    "tradeoffs": "One weekly service",
+    "rationale": "A dated bake sheet makes the small production cycle legible to regulars.",
+    "visual": "Country letterpress • fff8e8 492a29 8d4034 e3ba8e",
+    "layout": "Journal",
+    "interaction": "Finish / Sunday shelf / loaves → Shelf slip",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://tartinebakery.com",
+        "takeaway": "Give collection location a prominent place."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "The Sunday bake."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Bake sheet"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Oven diary"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Set aside bread"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Shelf slip",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Mill round"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Fig baton"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Sun tin"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Bakery",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://tartinebakery.com"
+    ],
+    "visualLanguage": "Country letterpress",
+    "density": "Medium",
+    "desktopNotes": "Journal · Finish / Sunday shelf / loaves → Shelf slip",
+    "mobileNotes": "Check the bake sheet view and the the sunday bake. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Finish / Sunday shelf / loaves → Shelf slip",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "125",
+    "title": "Tray Office",
+    "subsector": "Catering",
+    "sector": "Hospitality & food",
+    "audience": "Team coordinators",
+    "style": "Swiss grid",
+    "goal": "Estimate lunch",
+    "intent": "Estimate lunch",
+    "strengths": "Transparent setup cost",
+    "tradeoffs": "One menu per group",
+    "rationale": "A live headcount estimate helps coordinators compare lunch formats before a meeting.",
+    "visual": "Swiss grid • edf2ef 142f47 244ac2 b9d8f6",
+    "layout": "Service desk",
+    "interaction": "Handoff / Delivery slot / people → Delivery estimate",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.ezcater.com",
+        "takeaway": "Start with workplace handoff logistics."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Lunch for the whole floor."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Lunch formats"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Delivery guide"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Estimate lunch"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Delivery estimate",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Workshop box"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Garden bowl"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Board spread"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Catering",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.ezcater.com"
+    ],
+    "visualLanguage": "Swiss grid",
+    "density": "Medium",
+    "desktopNotes": "Service desk · Handoff / Delivery slot / people → Delivery estimate",
+    "mobileNotes": "Check the lunch formats view and the lunch for the whole floor. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Handoff / Delivery slot / people → Delivery estimate",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "126",
+    "title": "Batch March",
+    "subsector": "Meal prep",
+    "sector": "Hospitality & food",
+    "audience": "Shift workers",
+    "style": "Utility planner",
+    "goal": "Plan my shifts",
+    "intent": "Plan my shifts",
+    "strengths": "Two-drop breakdown",
+    "tradeoffs": "Repeats one dish",
+    "rationale": "Split deliveries suit people whose working week starts outside the usual weekend cycle.",
+    "visual": "Utility planner • f4f5ed 162c28 337356 c5ed94",
+    "layout": "Service desk",
+    "interaction": "Route / Start day / meals → Shift calendar",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.factor75.com",
+        "takeaway": "Offer meal choices alongside plan information."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "A week in the fridge."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Meal roster"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Drop schedule"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan my shifts"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Shift calendar",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Ginger rice"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Smoky beans"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Lemon orzo"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Meal prep",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.factor75.com"
+    ],
+    "visualLanguage": "Utility planner",
+    "density": "Medium",
+    "desktopNotes": "Service desk · Route / Start day / meals → Shift calendar",
+    "mobileNotes": "Check the meal roster view and the a week in the fridge. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Route / Start day / meals → Shift calendar",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "127",
+    "title": "Papier Rouge",
+    "subsector": "Bistro",
+    "sector": "Hospitality & food",
+    "audience": "Theatre audiences",
+    "style": "Paris playbill",
+    "goal": "Time supper",
+    "intent": "Time supper",
+    "strengths": "Works back from showtime",
+    "tradeoffs": "No à la carte choices",
+    "rationale": "A calculated arrival time helps diners choose how many courses fit.",
+    "visual": "Paris playbill • fff4da 6e1e29 97362d f2d7b6",
+    "layout": "Journal",
+    "interaction": "Seating / Curtain / guests → Supper timetable",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.buvette.com",
+        "takeaway": "Connect menu browsing with the dining room."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Supper before the curtain."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Prix fixe"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Theatre notes"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Time supper"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Supper timetable",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Matinée"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Overture"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Encore"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Bistro",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.buvette.com"
+    ],
+    "visualLanguage": "Paris playbill",
+    "density": "Medium",
+    "desktopNotes": "Journal · Seating / Curtain / guests → Supper timetable",
+    "mobileNotes": "Check the prix fixe view and the supper before the curtain. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Seating / Curtain / guests → Supper timetable",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "128",
+    "title": "Bloop Works",
+    "subsector": "Bubble tea",
+    "sector": "Hospitality & food",
+    "audience": "Tea experimenters",
+    "style": "Pop confectionery",
+    "goal": "Mix a cup",
+    "intent": "Mix a cup",
+    "strengths": "Recipe preview",
+    "tradeoffs": "One size",
+    "rationale": "Pairing texture notes with sweetness controls makes custom drinks easier to explore.",
+    "visual": "Pop confectionery • ffe2ed 392454 772d83 baa7fa",
+    "layout": "Split poster",
+    "interaction": "Texture / Added sweetness / cups → Recipe card",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.kungfutea.com",
+        "takeaway": "Give toppings their own guide beside the drinks."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Shake up a cloud."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Tea lab"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Texture guide"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Mix a cup"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Recipe card",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Peach fog"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Violet moon"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Lime flash"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Bubble tea",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.kungfutea.com"
+    ],
+    "visualLanguage": "Pop confectionery",
+    "density": "Medium",
+    "desktopNotes": "Split poster · Texture / Added sweetness / cups → Recipe card",
+    "mobileNotes": "Check the tea lab view and the shake up a cloud. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Texture / Added sweetness / cups → Recipe card",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "129",
+    "title": "Ring Road Bagels",
+    "subsector": "Franchise",
+    "sector": "Hospitality & food",
+    "audience": "Prospective operators",
+    "style": "Industrial handbook",
+    "goal": "Model a shop",
+    "intent": "Model a shop",
+    "strengths": "Crew and floor estimates",
+    "tradeoffs": "Illustrative equipment only",
+    "rationale": "Operational comparisons give prospective owners a concrete starting point without a profit forecast.",
+    "visual": "Industrial handbook • 16344d fcedc9 f9b843 265577",
+    "layout": "Center stage",
+    "interaction": "Pitch / Practice emphasis / outlets → Equipment sketch",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.kungfutea.com/franchise",
+        "takeaway": "Separate the operator journey from customer menus."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Run the morning loop."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Shop formats"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Training path"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Model a shop"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Equipment sketch",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Cart"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Kiosk"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Bake shop"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Franchise",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.kungfutea.com/franchise"
+    ],
+    "visualLanguage": "Industrial handbook",
+    "density": "Medium",
+    "desktopNotes": "Center stage · Pitch / Practice emphasis / outlets → Equipment sketch",
+    "mobileNotes": "Check the shop formats view and the run the morning loop. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Pitch / Practice emphasis / outlets → Equipment sketch",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "130",
+    "title": "Stem & Supper",
+    "subsector": "Event catering",
+    "sector": "Hospitality & food",
+    "audience": "Celebration hosts",
+    "style": "Botanical salon",
+    "goal": "Draft a reception",
+    "intent": "Draft a reception",
+    "strengths": "Staffing and timing together",
+    "tradeoffs": "One party menu",
+    "rationale": "Comparing circulation and seating lets hosts plan the social rhythm alongside the cost.",
+    "visual": "Botanical salon • f5eddf 393823 834339 ddc9b0",
+    "layout": "Split poster",
+    "interaction": "Setting / Guest arrival / guests → Reception brief",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.pinchfooddesign.com",
+        "takeaway": "Organize catering by occasion and service style."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "A party in bloom."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Party menus"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Run of show"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Draft a reception"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Reception brief",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Petal pass"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Meadow table"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Twilight feast"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Event catering",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.pinchfooddesign.com"
+    ],
+    "visualLanguage": "Botanical salon",
+    "density": "Medium",
+    "desktopNotes": "Split poster · Setting / Guest arrival / guests → Reception brief",
+    "mobileNotes": "Check the party menus view and the a party in bloom. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Setting / Guest arrival / guests → Reception brief",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "131",
+    "title": "Axle Noodle",
+    "subsector": "Food truck",
+    "sector": "Hospitality & food",
+    "audience": "Lunch break walkers",
+    "style": "Transit signage",
+    "goal": "Choose a stop",
+    "intent": "Choose a stop",
+    "strengths": "Walking and wok time",
+    "tradeoffs": "Assumes no queue delay",
+    "rationale": "Stop directions come first because a nearby truck matters more than a long menu at lunch.",
+    "visual": "Transit signage • f2f0dc 0f3437 096156 fdbb52",
+    "layout": "Broadside",
+    "interaction": "Lunch run / Queue time / bowls → Lunch route",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://kogibbq.com",
+        "takeaway": "Tie a mobile food brand to its service locations."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Follow the wok."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Wok list"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Route book"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Choose a stop"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Lunch route",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Pepper loop"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Depot sesame"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Terminal tofu"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Food truck",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://kogibbq.com"
+    ],
+    "visualLanguage": "Transit signage",
+    "density": "Medium",
+    "desktopNotes": "Broadside · Lunch run / Queue time / bowls → Lunch route",
+    "mobileNotes": "Check the wok list view and the follow the wok. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Lunch run / Queue time / bowls → Lunch route",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "132",
+    "title": "Terrace Press",
+    "subsector": "Food retail producer",
+    "sector": "Hospitality & food",
+    "audience": "Home cooks and gift buyers",
+    "style": "Harvest label",
+    "goal": "Pack a case",
+    "intent": "Pack a case",
+    "strengths": "Per-bottle gift pricing",
+    "tradeoffs": "Single grove per case",
+    "rationale": "Tasting notes and suggested dishes help cooks decide which oil deserves shelf space.",
+    "visual": "Harvest label • f6f2cd 364509 6f441c d6d979",
+    "layout": "Journal",
+    "interaction": "Wrap / Dispatch / bottles → Case label",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.brightland.co",
+        "takeaway": "Show the range beside gifting choices."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Oil from the ridge."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Pressings"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Tasting bench"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Pack a case"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Case label",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "High stone"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "West wall"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Low garden"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Food retail producer",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.brightland.co"
+    ],
+    "visualLanguage": "Harvest label",
+    "density": "Medium",
+    "desktopNotes": "Journal · Wrap / Dispatch / bottles → Case label",
+    "mobileNotes": "Check the pressings view and the oil from the ridge. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Wrap / Dispatch / bottles → Case label",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "133",
+    "title": "Roundabout Pie",
+    "subsector": "Casual family restaurant",
+    "sector": "Hospitality & food",
+    "audience": "Families sharing dinner",
+    "style": "Diner stripes",
+    "goal": "Feed the table",
+    "intent": "Feed the table",
+    "strengths": "Rounds up whole pies",
+    "tradeoffs": "Equal portions assumed",
+    "rationale": "A slice calculator helps parents estimate leftovers and cost before arriving.",
+    "visual": "Diner stripes • fff1d8 56242b a42a2c ffc784",
+    "layout": "Broadside",
+    "interaction": "Slices each / Dinner time / diners → Table share",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.redrobin.com",
+        "takeaway": "Make a family dining visit easy to plan."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Pass the pizza!"
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Big pies"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Family guide"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Feed the table"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Table share",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Classic red"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Park picnic"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Double deck"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Casual family restaurant",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.redrobin.com"
+    ],
+    "visualLanguage": "Diner stripes",
+    "density": "Medium",
+    "desktopNotes": "Broadside · Slices each / Dinner time / diners → Table share",
+    "mobileNotes": "Check the big pies view and the pass the pizza! controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Slices each / Dinner time / diners → Table share",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "134",
+    "title": "Lintel House",
+    "subsector": "Boutique hotel",
+    "sector": "Hospitality & food",
+    "audience": "City break couples",
+    "style": "Architectural journal",
+    "goal": "Plan a stay",
+    "intent": "Plan a stay",
+    "strengths": "Checkout day and breakfast total",
+    "tradeoffs": "One room only",
+    "rationale": "Room descriptions foreground the view and street character that shape a short city stay.",
+    "visual": "Architectural journal • e9e2d5 203342 883d27 c99472",
+    "layout": "Journal",
+    "interaction": "Breakfast / Arrival / nights → Stay outline",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.thehoxton.com",
+        "takeaway": "Connect room search with neighbourhood discovery."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Sleep above the arcade."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Rooms"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Neighbourhood"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan a stay"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Stay outline",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Court"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Arcade"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Lantern"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Boutique hotel",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.thehoxton.com"
+    ],
+    "visualLanguage": "Architectural journal",
+    "density": "Medium",
+    "desktopNotes": "Journal · Breakfast / Arrival / nights → Stay outline",
+    "mobileNotes": "Check the rooms view and the sleep above the arcade. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Breakfast / Arrival / nights → Stay outline",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "135",
+    "title": "Drift Bunks",
+    "subsector": "Hostel",
+    "sector": "Hospitality & food",
+    "audience": "Solo rail travellers",
+    "style": "Rail zine",
+    "goal": "Pick my bunk",
+    "intent": "Pick my bunk",
+    "strengths": "Cost per night after extras",
+    "tradeoffs": "Single bed only",
+    "rationale": "A concise arrival board supports travellers coming in at different hours.",
+    "visual": "Rail zine • ddedff 201550 422aac b7fc6e",
+    "layout": "Sidebar and house board",
+    "interaction": "Extras / Arrival / nights → Rail stop card",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.generatorhostels.com",
+        "takeaway": "Put budget accommodation choices near arrival details."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Drop your pack."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Bunks"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "House board"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Pick my bunk"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Rail stop card",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Night train"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Quiet coach"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Twin track"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Hostel",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.generatorhostels.com"
+    ],
+    "visualLanguage": "Rail zine",
+    "density": "Medium",
+    "desktopNotes": "Sidebar and house board · Extras / Arrival / nights → Rail stop card",
+    "mobileNotes": "Check the bunks view and the drop your pack. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Extras / Arrival / nights → Rail stop card",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "136",
+    "title": "Cove Meridian",
+    "subsector": "Resort",
+    "sector": "Hospitality & food",
+    "audience": "Couples on a coastal retreat",
+    "style": "Coastal panorama",
+    "goal": "Shape a retreat",
+    "intent": "Shape a retreat",
+    "strengths": "Activity count and transfer timing",
+    "tradeoffs": "Fixed two-person pass",
+    "rationale": "The itinerary links arrival to a first activity for a short retreat.",
+    "visual": "Coastal panorama • f5f0df 153f41 805326 97d1ca",
+    "layout": "Split poster",
+    "interaction": "Daily rhythm / Arrival ferry / nights → Cove itinerary",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.sixsenses.com",
+        "takeaway": "Pair accommodation choices with experiences."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Stay by the tide."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Cabins"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Cove rituals"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Shape a retreat"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Cove itinerary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Dune"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Pool"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Point"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Resort",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.sixsenses.com"
+    ],
+    "visualLanguage": "Coastal panorama",
+    "density": "Medium",
+    "desktopNotes": "Split poster · Daily rhythm / Arrival ferry / nights → Cove itinerary",
+    "mobileNotes": "Check the cabins view and the stay by the tide. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Daily rhythm / Arrival ferry / nights → Cove itinerary",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "137",
+    "title": "Thimble Rooms",
+    "subsector": "Guesthouse",
+    "sector": "Hospitality & food",
+    "audience": "Walking partners",
+    "style": "Cottage notebook",
+    "goal": "Plan a walking break",
+    "intent": "Plan a walking break",
+    "strengths": "Bath sharing and walk durations",
+    "tradeoffs": "All rooms upstairs",
+    "rationale": "A route-led stay card connects room choice to the next morning outside.",
+    "visual": "Cottage notebook • faf0e6 48382d 813e35 eccbb7",
+    "layout": "Journal",
+    "interaction": "Breakfast / First walk / nights → Walking card",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.bedandbreakfast.eu",
+        "takeaway": "Use small lodging details to help guests choose a base."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Boots off by the fire."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Bedrooms"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Trail notes"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Plan a walking break"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Walking card",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Plum"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Pear"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Apple"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Guesthouse",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.bedandbreakfast.eu"
+    ],
+    "visualLanguage": "Cottage notebook",
+    "density": "Medium",
+    "desktopNotes": "Journal · Breakfast / First walk / nights → Walking card",
+    "mobileNotes": "Check the bedrooms view and the boots off by the fire. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Breakfast / First walk / nights → Walking card",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "138",
+    "title": "Gridstay",
+    "subsector": "Serviced apartments",
+    "sector": "Hospitality & food",
+    "audience": "Relocating professionals",
+    "style": "Modular property guide",
+    "goal": "Price my stay",
+    "intent": "Price my stay",
+    "strengths": "Daily cost and service cycles",
+    "tradeoffs": "Whole weeks only",
+    "rationale": "Weekly math gives relocating guests a comparable daily figure for each floor plan.",
+    "visual": "Modular property guide • eef1f2 172933 175192 bed3ea",
+    "layout": "Service desk",
+    "interaction": "Desk / Move in / weeks → Move-in budget",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.staycity.com",
+        "takeaway": "Explain apartment features alongside hotel services."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Make the week yours."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Floor plans"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Included services"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Price my stay"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Move-in budget",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Studio"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "One bed"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Corner"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Serviced apartments",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.staycity.com"
+    ],
+    "visualLanguage": "Modular property guide",
+    "density": "Medium",
+    "desktopNotes": "Service desk · Desk / Move in / weeks → Move-in budget",
+    "mobileNotes": "Check the floor plans view and the make the week yours. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Desk / Move in / weeks → Move-in budget",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "139",
+    "title": "Span Works",
+    "subsector": "Venue booking",
+    "sector": "Hospitality & food",
+    "audience": "Independent event producers",
+    "style": "Warehouse type",
+    "goal": "Block out time",
+    "intent": "Block out time",
+    "strengths": "Net guest hours",
+    "tradeoffs": "Fixed setup allowance",
+    "rationale": "Counting setup and strike inside the hire period prevents an optimistic run sheet.",
+    "visual": "Warehouse type • ffe04c 211f1e 702625 fff5cd",
+    "layout": "Broadside",
+    "interaction": "Equipment / Access starts / hours → Hire sheet",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.peerspace.com",
+        "takeaway": "Show event use and venue capacity before quoting."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "A room for the run."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Spaces"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Production notes"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Block out time"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Hire sheet",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Type room"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Paper hall"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Press bay"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Venue booking",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.peerspace.com"
+    ],
+    "visualLanguage": "Warehouse type",
+    "density": "Medium",
+    "desktopNotes": "Broadside · Equipment / Access starts / hours → Hire sheet",
+    "mobileNotes": "Check the spaces view and the a room for the run. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Equipment / Access starts / hours → Hire sheet",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "140",
+    "title": "Fold School",
+    "subsector": "Culinary class",
+    "sector": "Hospitality & food",
+    "audience": "Beginner cooks",
+    "style": "Kitchen workbook",
+    "goal": "Choose a class",
+    "intent": "Choose a class",
+    "strengths": "Bench count and finish time",
+    "tradeoffs": "Single lesson selection",
+    "rationale": "Duration and equipment details help a group choose its first hands-on lesson.",
+    "visual": "Kitchen workbook • f6e8ce 243925 993824 e9aa63",
+    "layout": "Split poster",
+    "interaction": "Materials / Class starts / cooks → Lesson card",
+    "motion": "Subtle",
+    "research": [
+      {
+        "url": "https://webflow.com/templates/search/business",
+        "takeaway": "Group designs by business use so owners can compare relevant choices."
+      },
+      {
+        "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+        "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+      },
+      {
+        "url": "https://www.surlatable.com/cooking-classes/",
+        "takeaway": "Make class selection depend on skill and session time."
+      }
+    ],
+    "desktop": "desktop.png",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Flour on your sleeves."
+      },
+      {
+        "path": "index.html#menu",
+        "label": "Workshops"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "First lesson"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Choose a class"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Editable summary",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#done",
+        "label": "Lesson card",
+        "requiresDraft": true
+      },
+      {
+        "path": "index.html#item0",
+        "label": "Little ears"
+      },
+      {
+        "path": "index.html#item1",
+        "label": "Green ribbons"
+      },
+      {
+        "path": "index.html#item2",
+        "label": "Soft parcels"
+      }
+    ],
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Culinary class",
+    "mobile": "mobile.png",
+    "interior": "menu.png",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://webflow.com/templates/search/business",
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.surlatable.com/cooking-classes/"
+    ],
+    "visualLanguage": "Kitchen workbook",
+    "density": "Medium",
+    "desktopNotes": "Split poster · Materials / Class starts / cooks → Lesson card",
+    "mobileNotes": "Check the workshops view and the flour on your sleeves. controls at phone width.",
+    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+    "task": "Materials / Class starts / cooks → Lesson card",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "restaurants food catering cafes hotels hospitality lodging"
   }
 ];
