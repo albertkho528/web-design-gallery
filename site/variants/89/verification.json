@@ -1,0 +1,85 @@
+{
+  "id": "89",
+  "features": [
+    "Subset observations",
+    "Specimens",
+    "Compare",
+    "Field note"
+  ],
+  "flow": "Select two trees, compare observed height and age and record an interpretation.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#specimens",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#specimens",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#field-note",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#field-note",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      "#save",
+      "Height difference"
+    ],
+    [
+      "#entry",
+      "",
+      "Different ages"
+    ],
+    [
+      "#save",
+      "Field note recorded"
+    ]
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "89",
+  "title": "Canopy Survey",
+  "audience": "Field researchers",
+  "industry": "Environmental research",
+  "layout": "Scatterplot and specimen key",
+  "style": "Field notebook",
+  "visual_language": "Field notebook",
+  "interaction": "Subset observations",
+  "goal": "Inspect samples",
+  "intent": "Inspect samples",
+  "strengths": "Point-level context",
+  "tradeoffs": "Small synthetic sample",
+  "rationale": "Linked marks and a sample key let readers check individual trees against the full distribution.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://ourworldindata.org/how-to-use-our-world-in-data",
+      "influence": "Pair data exploration with explicit units and sample context."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "specimens-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Plot"
+    },
+    {
+      "path": "index.html#specimens",
+      "label": "Specimens"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Compare"
+    },
+    {
+      "path": "index.html#field-note",
+      "label": "Field note"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://ourworldindata.org/how-to-use-our-world-in-data"
+  ],
+  "visualLanguage": "Field notebook",
+  "density": "High",
+  "desktopNotes": "Scatterplot and specimen key · Subset observations",
+  "mobileNotes": "Check the specimens view and the plot controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small synthetic sample.",
+  "task": "Select two trees, compare observed height and age and record an interpretation.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

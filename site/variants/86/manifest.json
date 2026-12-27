@@ -1,0 +1,67 @@
+{
+  "id": "86",
+  "title": "Paste Up",
+  "audience": "Magazine teams",
+  "industry": "Publishing",
+  "layout": "Three swimlanes",
+  "style": "Cut paper collage",
+  "visual_language": "Cut paper collage",
+  "interaction": "Move and add tasks",
+  "goal": "Coordinate an issue",
+  "intent": "Coordinate an issue",
+  "strengths": "Visible work in progress",
+  "tradeoffs": "No dependencies",
+  "rationale": "A tactile pinboard turns the editorial process into a sequence of handoffs.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://support.atlassian.com/trello/docs/moving-cards-or-lists/",
+      "influence": "Offer explicit move controls so dragging is optional."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "assignment-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Board"
+    },
+    {
+      "path": "index.html#assignment",
+      "label": "Assignment"
+    },
+    {
+      "path": "index.html#proof-desk",
+      "label": "Proof desk"
+    },
+    {
+      "path": "index.html#print-list",
+      "label": "Print list"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://support.atlassian.com/trello/docs/moving-cards-or-lists/"
+  ],
+  "visualLanguage": "Cut paper collage",
+  "density": "High",
+  "desktopNotes": "Three swimlanes · Move and add tasks",
+  "mobileNotes": "Check the assignment view and the board controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No dependencies.",
+  "task": "Assign an open story, check the proof and approve its move to the print list.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "87",
+  "title": "Dayfold",
+  "audience": "Independent planners",
+  "industry": "Scheduling",
+  "layout": "Week ribbon and agenda",
+  "style": "Soft lilac planner",
+  "visual_language": "Soft lilac planner",
+  "interaction": "Reserve time",
+  "goal": "Plan a week",
+  "intent": "Plan a week",
+  "strengths": "Clear slot occupancy",
+  "tradeoffs": "Fixed one-hour blocks",
+  "rationale": "A compact week ribbon leaves room for an editable daily agenda.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://support.google.com/calendar/answer/72143?hl=en",
+      "influence": "Choose the day and time before adding the event."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "week-summary-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Calendar"
+    },
+    {
+      "path": "index.html#week-summary",
+      "label": "Week summary"
+    },
+    {
+      "path": "index.html#new-block",
+      "label": "New block"
+    },
+    {
+      "path": "index.html#booking",
+      "label": "Booking"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://support.google.com/calendar/answer/72143?hl=en"
+  ],
+  "visualLanguage": "Soft lilac planner",
+  "density": "High",
+  "desktopNotes": "Week ribbon and agenda · Reserve time",
+  "mobileNotes": "Check the week summary view and the calendar controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Fixed one-hour blocks.",
+  "task": "Pick a date, reserve an available hour, inspect the schedule and cancel the reservation.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

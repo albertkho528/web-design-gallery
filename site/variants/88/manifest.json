@@ -1,0 +1,67 @@
+{
+  "id": "88",
+  "title": "Pocket Pie",
+  "audience": "Households",
+  "industry": "Personal budgeting",
+  "layout": "Allocation dial and sliders",
+  "style": "Warm modernist",
+  "visual_language": "Warm modernist",
+  "interaction": "Balance envelopes",
+  "goal": "Allocate a sample budget",
+  "intent": "Allocate a sample budget",
+  "strengths": "Immediate arithmetic",
+  "tradeoffs": "One fixed total",
+  "rationale": "The unassigned amount sits at the center of a ring that changes with each adjustment.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://www.ynab.com/the-four-rules",
+      "influence": "Give each part of the available sum a visible purpose."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "allocation-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Envelopes"
+    },
+    {
+      "path": "index.html#allocation",
+      "label": "Allocation"
+    },
+    {
+      "path": "index.html#transfer",
+      "label": "Transfer"
+    },
+    {
+      "path": "index.html#statement",
+      "label": "Statement"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://www.ynab.com/the-four-rules"
+  ],
+  "visualLanguage": "Warm modernist",
+  "density": "Medium",
+  "desktopNotes": "Allocation dial and sliders · Balance envelopes",
+  "mobileNotes": "Check the allocation view and the envelopes controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One fixed total.",
+  "task": "Review the plan, transfer funds between two envelopes and inspect the updated balances.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

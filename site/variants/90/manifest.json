@@ -1,0 +1,67 @@
+{
+  "id": "90",
+  "title": "Fold Audio",
+  "audience": "Gear shoppers",
+  "industry": "Consumer products",
+  "layout": "Comparison matrix",
+  "style": "Monochrome industrial",
+  "visual_language": "Monochrome industrial",
+  "interaction": "Toggle differences",
+  "goal": "Compare headphones",
+  "intent": "Compare headphones",
+  "strengths": "Aligned specifications",
+  "tradeoffs": "Three models only",
+  "rationale": "A shared baseline makes tradeoffs visible without switching between product pages.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://design-system.service.gov.uk/components/table/",
+      "influence": "Use row headings and column headings for fast comparisons."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "listening-guide-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Compare"
+    },
+    {
+      "path": "index.html#listening-guide",
+      "label": "Listening guide"
+    },
+    {
+      "path": "index.html#model-detail",
+      "label": "Model detail"
+    },
+    {
+      "path": "index.html#shortlist",
+      "label": "Shortlist"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://design-system.service.gov.uk/components/table/"
+  ],
+  "visualLanguage": "Monochrome industrial",
+  "density": "High",
+  "desktopNotes": "Comparison matrix · Toggle differences",
+  "mobileNotes": "Check the listening guide view and the compare controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Three models only.",
+  "task": "Choose a listening priority, inspect the recommended headphones and add a model to a shortlist.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
