@@ -10,53 +10,121 @@ main{padding:3vw 5%;min-height:65vh}main>*{min-width:0}.split>*,.gallery>*,.spre
 @media(max-width:1020px){.gallery{grid-template-columns:1fr 1fr}header nav{width:100%;margin:auto;justify-content:flex-start}header{gap:12px}.split{gap:20px}.pair{gap:8px}}
 @media(max-width:720px){main{padding:24px 5%}.gallery{grid-template-columns:1fr}header{padding-block:14px}header nav{font-size:16px;gap:12px}.actions{gap:8px}header .cta{display:inline-block;margin:0}.split{margin:14px 0}.actions button{font-size:15px}th,td{padding:6px}body{font-size:17px}.large :is(.cta,button){font-size:18px}}
 @media print{header,footer,button,nav,.actions,.skip,main a.cta{display:none!important}main{padding:0}body{color:#111;background:white;display:block!important}article{break-inside:avoid}}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+body{max-width:1580px}main>*{min-width:0}main *{min-width:0}
+nav a,footer a,header a{display:inline-flex;align-items:center;min-height:44px}
+button,.cta{max-width:100%}button{white-space:normal}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--bg)}
+footer{padding-block:22px}footer nav{margin:0 auto 0 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transform:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.no-print,#alert{display:none!important}body{font-size:12pt}main{min-height:0}h1{font-size:26pt}h2{font-size:18pt}}
 .v189 .gallery img{border-radius:50%;margin-bottom:16px}.v189 .gallery{text-align:center}.v189 .gallery>div{padding:1vw}.v189 .split img{border:8px double}.v189 h1,.v189 .brand{font-weight:1000;letter-spacing:-.07em}.v189 button,.v189 .cta{border-radius:28px}.v189 header .actions{margin:0}
-</style><body class="v189"><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 189, "title": "Paw Post", "sub": "Veterinary service", "eye": "Veterinary front desk · Practice run", "h": "Which door, whiskers?", "p": "A tour for people bringing a companion to a neighborhood vet. Explore the three welcome routes and make a sample arrival checklist.", "index": "Welcome routes", "guide": "Desk questions", "plan": "Pack a visit list", "output": "Arrival postcard", "mode": "single", "q": "Which handoff should the list explain?", "choices": ["Main desk", "Quiet waiting bay", "Departure counter"], "records": [["Dog door", "Blue route · Lobby", "A blue paw trail starts outside the wide entrance.", "The first sign points to a check-in window on the left. Benches face the courtyard with space between each seating group.", "Look for the blue paw trail.", "Blue"], ["Cat corner", "Gold route · Side hall", "A golden arch marks a quieter part of the lobby.", "The short side hall ends at a recessed window. The adjoining room has raised shelves and separate seats facing the window.", "Find the gold arch.", "Gold"], ["Companion pickup", "Green route · Exit", "A separate collection point faces the garden gate.", "The sign next to the gate points to a covered pickup desk. The demonstration ends at the counter and never releases a real animal.", "Follow the green garden signs.", "Green"]], "notes": [["Where do questions go?", "In this example, reception explains the route while the service desk handles paperwork. This page does not receive messages."], ["Is a record needed here?", "No. The checklist uses no animal names, veterinary records or owner details. A real clinic sets its own requirements."], ["What about urgent care?", "This is a fictional tour with no monitoring or triage. Contact a real veterinary service directly for urgent help."]], "routes": {"home": "Pet arrivals", "checkin": "Reception", "waiting": "Waiting bay", "exit": "Garden exit", "handoff": "Handover", "help": "Questions"}, "alias": {"home": "home", "explore": "home", "guide": "help", "entry-1": "checkin", "entry-2": "waiting", "entry-3": "exit", "choose": "checkin", "customize": "waiting", "finish": "handoff"}};
-const {n,title,eye,h,p,records:R,notes:N,routes:L,alias,choices:C}=data
-const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
-const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over'),notice='Fictional demo. No medical advice, bookings, payment or messages. Nothing is sent. Reloading clears the activity.'
-const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=(x,y)=>wrap(wrap(x)+wrap(y),'split'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),txt=i=>sm(R[i][1])+H(R[i][0])+P(R[i][2])+P(R[i][3]),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>'),when=t=>String(Math.floor(t/60)%24).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
-const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
-let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
-let role=0,done=[],pet=0
+.v189 main{max-width:1440px;margin:auto}
+.v189 main>nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid;border-radius:16px;overflow:visible}
+.v189 main>nav a{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:12px 20px;text-decoration:none;border-radius:12px}
+.v189 main>nav small{grid-column:1/-1}
+.v189 main>nav a[aria-current]{background:#293557;color:white}
+.v189 main>nav strong{font-size:1.15rem}.v189 main>nav a:hover{text-decoration:underline}
+.stationTitle,.reviewBox{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin:18px 0}
+.stationTitle h1,.receipt h1{font-size:clamp(2.5rem,5.5vw,5.7rem);margin:5px 0}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lane{padding:clamp(20px,2.5vw,42px);border:2px dashed;border-radius:22px;background:#dceafa;display:flex;flex-direction:column;align-items:start}
+.lane:nth-child(2){background:#ffe6a6}
+.lane.current{border-style:solid;box-shadow:0 5px #293557}
+.lane h2{margin:.25em 0 .5em}
+.lane .duty{border-top:2px dotted;width:100%;padding-top:18px;flex:1}
+.lane .duty b{font:700 1rem monospace}
+.lane:not(.current) button{border:1px solid;background:transparent;color:var(--ink)}
+.lanes+.actions{justify-content:space-between;margin:26px 0}
+.remaining{border-top:2px solid;margin-top:1em}.remaining h2{font-size:1.55rem}
+.remaining li{padding:6px 0}
+.receipt{max-width:900px;margin:auto;padding:3vw;border-top:3px dashed}
+.dutyRow{display:grid;grid-template-columns:1fr 1fr 2fr .65fr;gap:12px;border-top:1px dashed;padding:16px 0}
+@media(max-width:850px){.v189 main>nav a{display:flex;flex-direction:column;align-items:start;padding:10px 6px}.v189 main>nav strong{font-size:1rem}.v189 main>nav small{font-size:.72rem}.lanes{grid-template-columns:1fr}.reviewBox{margin:0}.dutyRow{grid-template-columns:1fr 1fr}.stationTitle{margin-top:26px}}
+@media(max-width:480px){.v189 main>nav a{font-size:.85rem}.v189 main>nav strong{font-size:.91rem}.v189 main>nav{align-items:stretch}.lane h2{font-size:1.8rem}}
+@media print{.dutyRow{grid-template-columns:1fr 1fr 2fr .65fr;break-inside:avoid}.receipt h1{font-size:24pt}.receipt a{text-decoration:none!important}}
+</style><body class="v189"><a href="#main" class="skip">Skip to content</a><header></header><div class="sr" id="status" role="status"></div><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 189, "title": "Paw Post", "sub": "Veterinary service", "eye": "Veterinary front desk · Practice run", "h": "Which door, whiskers?", "p": "A tour for people bringing a companion to a neighborhood vet. Explore the three welcome routes and make a sample arrival checklist.", "index": "Welcome routes", "guide": "Desk questions", "plan": "Pack a visit list", "output": "Arrival postcard", "mode": "single", "q": "Which handoff should the list explain?", "choices": ["Main desk", "Quiet waiting bay", "Departure counter"], "records": [["Dog door", "Blue route · Lobby", "A blue paw trail starts outside the wide entrance.", "The first sign points to a check-in window on the left. Benches face the courtyard with space between each seating group.", "Look for the blue paw trail.", "Blue"], ["Cat corner", "Gold route · Side hall", "A golden arch marks a quieter part of the lobby.", "The short side hall ends at a recessed window. The adjoining room has raised shelves and separate seats facing the window.", "Find the gold arch.", "Gold"], ["Companion pickup", "Green route · Exit", "A separate collection point faces the garden gate.", "The sign next to the gate points to a covered pickup desk. The demonstration ends at the counter and never releases a real animal.", "Follow the green garden signs.", "Green"]], "notes": [["Where do questions go?", "In this example, reception explains the route while the service desk handles paperwork. This page does not receive messages."], ["Is a record needed here?", "No. The checklist uses no animal names, veterinary records or owner details. A real clinic sets its own requirements."], ["What does the receipt do?", "The practice receipt lists completed and open duties for both roles. Reopen a station to change its status. This exercise does not contact any clinic."]], "routes": {"home": "Pet arrivals", "checkin": "Reception", "waiting": "Waiting bay", "exit": "Garden exit", "handoff": "Handover", "help": "Questions"}, "alias": {"home": "home", "explore": "home", "guide": "help", "entry-1": "checkin", "entry-2": "waiting", "entry-3": "exit", "choose": "checkin", "customize": "waiting", "finish": "handoff"}};
+const {n,title,eye,h,p,records:R,notes:N,routes:L,alias}=data
+const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f)
+const wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
+const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button type="button" data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(name,...keys)=>'<nav aria-label="'+name+'">'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over')
+const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>')
+const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x)
+let r='home',topbar,display,act,field=()=>{},clear,snapshot,restore,foot,summary,after=()=>{}
+const route=k=>{if(k===r)draw(true);else location.hash=k}
+const fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
+const inRange=(x,m)=>Number.isInteger(x)&&x>=0&&x<m, arrayOK=(a,m)=>Array.isArray(a)&&a.length===new Set(a).size&&a.every(x=>inRange(x,m))
+let role=0,done=[],pet=0,last=0
 const stops=['checkin','waiting','exit'],tasks=['Find the welcome sign','Point out the waiting bay','Choose a seat','Explain the exit route','Locate the collection counter','Show the garden gate'],roles=['Guardian','Desk']
+const messages=[
+ ['Match the blue paw trail with the sign by the main entrance.','Point from the check-in window to the courtyard benches.','Find a bench facing the courtyard.','Show where the blue trail meets the green exit line.','Match the green sign to the pickup counter.','Point to the gate beyond the counter.'],
+ ['Find the gold arch at the side entrance.','Point from the recessed window to the separate corner seats.','Choose a seat across from the raised shelves.','Trace the side hall back to the green exit line.','Look for the covered counter beyond the hall.','Show the gate at the end of the covered path.'],
+ ['Find the welcome sign facing the garden entrance.','Indicate the small bench just inside the pickup gate.','Pick a place beside the garden window.','Explain how to follow the green return arrows.','Find the counter under the green canopy.','Point out the pickup gate and the final arrow.']
+]
+const count=()=>6-done.length
 const switcher=()=>row(B('guardian','Guardian',!role)+B('desk','Desk',!!role))
-const station=i=>wrap(sm('Station '+(i+1))+H(A(stops[i]))+all(roles,(x,k)=>pair(x,done.includes(2*i+k)?'Done':'Open')),'label')
 topbar=()=>brand+demo+switcher()
-foot=nav('home','help').replace('<nav>','<nav aria-label="Support">')
+foot=()=>nav('Practice information','home','help')+reset
+clear=()=>{role=pet=last=0;done=[]}
+snapshot=()=>({role,done,pet,last})
+restore=s=>{if(inRange(s.role,2)&&arrayOK(s.done,6)&&inRange(s.pet,3)&&inRange(s.last,3))({role,done,pet,last}=s)}
+summary=()=>R[pet][0]+'. '+roles[role]+' view. '+count()+' open duties.'
+const stopbar=i=>'<nav aria-label="Practice stations">'+all(stops,(s,j)=>A(s,sm('0'+(j+1)+(j===i?' · Current':''))+'<strong>'+L[s]+'</strong>'+wrap((2-done.filter(k=>Math.floor(k/2)===j).length)+' open')) )+'</nav>'
+function lane(i,owner){
+ const k=i*2+owner,active=owner===role,label=roles[owner],complete=done.includes(k)
+ return '<section class="lane '+(active?'active':'')+'">'+sm(active?'Your role':'Counterpart')+H(label)+wrap('<b>'+(complete?'✓ Done':'○ Open')+'</b>'+sub(tasks[k])+P(messages[pet][k]),'duty')+(active?B('mark-'+k,complete?'Reopen step':'Mark complete'):B('switch-'+owner,'Switch to '+label))+'</section>'
+}
+const totals=()=>'<div class="receiptRows">'+all(tasks,(x,j)=>'<div class="dutyRow">'+A(stops[Math.floor(j/2)],L[stops[Math.floor(j/2)]])+'<b>'+roles[j%2]+'</b><span>'+x+'</span><strong>'+(done.includes(j)?'Done':'Open')+'</strong></div>')+'</div>'
 display=()=>{
  let i=stops.indexOf(r)
  if(r==='home')return wrap(titlepage(),'center')+grid(each(([a],j)=>wrap(img(j)+B('pet-'+j,a,pet===j))))+row(go('checkin','Begin · '+R[pet][0])+A('help'))+faq()
- if(r==='help')return head(L[r])+notes()+go('home')
- if(r==='handoff')return head('Handover · '+(6-done.length)+' open',R[pet][0]+' · Practice receipt')+grid(all(stops,(x,j)=>station(j)))+all(tasks,(x,j)=>done.includes(j)?'':pair(roles[j%2]+' · '+L[stops[Math.floor(j/2)]],x))+row((done.length?print:go(stops[0]))+reset)
- let k=i*2+role
- return row(nav(...stops))+split(img(pet),head(L[r],R[pet][4],roles[role]+' view')+wrap(H(tasks[k])+B('mark-'+k,done.includes(k)?'Reopen step':'Mark complete',done.includes(k)),'paper')+P(['Collect a blank route card at the arrival window.','The seats face the courtyard. The quieter corner is through the side hall.','The collection counter is under the green sign. No animal is released here.'][i])+row((i<2?go(stops[i+1]):'')+B('receipt','Review handover')))+grid(all(stops,(x,j)=>station(j)))
+ if(r==='help')return head('Practice questions','Take turns as Guardian and Desk. Each role owns one duty per station. Your partner’s completed duties stay on the board when you switch.')+notes()+row(go(stops[last],'Back to practice')+A('handoff','Check progress'))
+ if(r==='handoff'){
+  if(!done.length)return head('Handover not started','Complete at least one practice step first. Printing becomes available after a duty is marked.')+go(stops[last],'Back to '+L[stops[last]])
+  return wrap(sm('Paw Post · Fictional practice receipt')+head('Handover · '+count()+' open',R[pet][0]+' · Practice receipt')+P(count()?'Open duties still belong to the role shown. Choose a station to continue.':'Both roles have finished all three stops. No animal handoff has taken place.')+totals()+row(go(stops[last],'Return to '+L[stops[last]])+print),'receipt')
+ }
+ last=i
+ return stopbar(i)+wrap(wrap(sm(R[pet][0]+' / '+roles[role]+' view')+head(L[r]))+wrap('<b>'+count()+' open</b>'+B('receipt','Review handover'),'reviewBox'),'stationTitle')+
+ wrap(lane(i,0)+lane(i,1),'lanes')+
+ row((i?A(stops[i-1],'← '+L[stops[i-1]]):A('home','Arrival cards'))+(i<2?go(stops[i+1]):B('receipt-end','Finish at the gate →')))+
+ '<section class="remaining">'+H('Still to do')+(count()?'<ul>'+all(tasks,(x,j)=>done.includes(j)?'':'<li>'+A(stops[Math.floor(j/2)],L[stops[Math.floor(j/2)]])+' · '+roles[j%2]+' — '+x+'</li>')+'</ul>':P('Nothing left open. Review the handover to print your practice copy.'))+'</section>'
 }
-act=(k,i)=>{if(k==='receipt'){if(!done.length)return fail('Complete at least one practice step first.');return route('handoff')}if(k.startsWith('mark'))done=toggle(done,i);else if(k.startsWith('pet')){if(done.length)return fail('Finish the open handover and reset before switching routes.');pet=i}else role=k==='desk'?1:0}
-clear=()=>{role=pet=0;done=[]}
+act=(k,i)=>{
+ if(k.startsWith('receipt')){if(!done.length)return fail('Complete at least one practice step first.');return route('handoff')}
+ if(k.startsWith('mark')){if(i%2===role)done=toggle(done,i)}
+ else if(k.startsWith('pet')){if(done.length&&pet!==i)return fail('Finish the open handover and reset before switching routes.');pet=i}
+ else if(k.startsWith('switch-'))role=i
+ else role=k==='desk'?1:0
+}
+after=()=>{if(stops.includes(r))M.querySelectorAll('.lane').forEach((l,k)=>l.classList.toggle('current',role===k))}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
+ const el=document.activeElement?.dataset||{}
  $('header').innerHTML=topbar()
- M.innerHTML=alertBox+display()
- $('footer').innerHTML=foot+P(notice)
- after()
- M.dataset.route=r;document.title=title+' · '+L[r]
+ M.innerHTML='<div id="alert" role="alert" tabindex="-1"></div>'+display()
+ let saved=false
+ try{history.replaceState({...history.state,['local'+n]:snapshot()},'');saved=true}catch{}
+ $('footer').innerHTML=foot()+P('Fictional practice only. Nothing is sent. No advice, appointments or messages. '+(saved?'Reload keeps this entry. Start over resets the open activity. Earlier browser history and printed copies may remain.':'This browser blocked saving. Reload will discard new changes.'))
+ after();M.dataset.route=r;document.title=title+' · '+L[r]
  document.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+r)a.setAttribute('aria-current','page')})
  if(change){M.focus({preventScroll:true});scrollTo(0,0)}
- else if(focused||fieldId){let el=focused?$('[data-k="'+focused+'"]'):$('[data-field="'+fieldId+'"]');(el||M).focus({preventScroll:true})}
+ else if(el.k||el.field){
+   const target=el.k?.startsWith('switch-')?$('button[data-k^=mark-]'):el.k?$('[data-k="'+el.k+'"]'):$('[data-field="'+el.field+'"]')
+   if(target)target.focus({preventScroll:true});else {M.focus();scrollTo(0,0)}
+ }
+ $('#status').textContent=summary()
 }
 document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return
- let k=b.dataset.k
- if(k==='print')return window.print()
- if(k==='reset'){clear();if(r!=='home')return route('home');draw(true);return}
- let res=act(k,+k.split('-').at(-1))
+ const b=e.target.closest('button[data-k]');if(!b)return
+ const k=b.dataset.k
+ if(k==='print'){window.print();return}
+ if(k==='reset'){clear();draw();return route('home')}
+ const res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value,t)!==false)draw()})
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,+t.value,t)})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value)!==false)draw()})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
-window.onhashchange=()=>draw(true);draw()
+window.onhashchange=()=>draw(true)
+try{const stored=history.state?.['local'+n];if(stored)restore(stored)}catch{clear()}
+draw()
 </script></body></html>

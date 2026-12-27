@@ -8,110 +8,212 @@
     "Author response",
     "Peer protocol"
   ],
-  "flow": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "flow": "Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
   "views": [
     {
+      "id": "217",
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 1440,
       "path": "index.html#abstracts",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 1440,
       "path": "index.html#margins",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 1440,
       "path": "index.html#evidence",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 1440,
       "path": "index.html#revision",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 1440,
       "path": "index.html#session",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 390,
       "path": "index.html#abstracts",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 390,
       "path": "index.html#margins",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 390,
       "path": "index.html#evidence",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 390,
       "path": "index.html#revision",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 390,
       "path": "index.html#session",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 320,
       "path": "index.html#abstracts",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 320,
       "path": "index.html#margins",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 320,
       "path": "index.html#evidence",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 320,
       "path": "index.html#revision",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "217",
+      "width": 320,
       "path": "index.html#session",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "path": "index.html#abstracts",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "path": "index.html#margins",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "path": "index.html#evidence",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "path": "index.html#revision",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "path": "index.html#session",
+      "pass": true,
+      "issues": []
     }
   ],
   "tasks": [
     {
-      "width": 320,
-      "pass": true
-    },
-    {
-      "width": 390,
-      "pass": true
-    },
-    {
+      "id": "217",
       "width": 1440,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "217",
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "217",
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "217",
+      "width": 768,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "217",
+      "width": 390,
+      "storage": "blocked",
+      "pass": true
+    },
+    {
+      "id": "217",
+      "width": 320,
+      "storage": "full",
       "pass": true
     }
   ],

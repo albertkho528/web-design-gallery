@@ -4,20 +4,24 @@
   "sector": "Education and training",
   "subsector": "Student mentorship",
   "audience": "Students exploring study options",
-  "style": "Dialogue map",
+  "style": "Meeting timeline",
   "goal": "Meet a mentor",
-  "strengths": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "strengths": "Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
   "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
-  "rationale": "Use a concrete exchange to explain the relationship between student and mentor before a meeting. Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "rationale": "Give the learner a purpose and a concrete action for the next meeting. Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
   "intent": "Meet a mentor",
-  "visual": "Dialogue map / f5ecff 332748 efb9cf 603483",
-  "layout": "Scripted conversation and priority stack",
-  "interaction": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "visual": "Meeting timeline / f5ecff 332748 efb9cf 603483",
+  "layout": "A time strip leads into paired mentor notes and an editable minute-by-minute rehearsal",
+  "interaction": "Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
   "motion": "Motion-free activities and optional hover shift",
   "research": [
     {
-      "url": "https://www.mentoring.org/",
-      "takeaway": "Use a concrete exchange to explain the relationship between student and mentor before a meeting."
+      "url": "https://www.mentoring.org/resource/elements-of-effective-practice-for-mentoring/",
+      "takeaway": "Give the learner a purpose and a concrete action for the next meeting."
+    },
+    {
+      "url": "https://work.co/clients/planned-parenthood/",
+      "takeaway": "Organize guidance around the next user decision. Show two fictional cases to compare."
     }
   ],
   "routes": [
@@ -48,11 +52,11 @@
   "schemaVersion": 2,
   "purpose": "Learn",
   "industry": "Student mentorship",
-  "visualLanguage": "Dialogue map",
+  "visualLanguage": "Meeting timeline",
   "density": "Medium",
   "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
-  "desktopNotes": "Scripted conversation and priority stack",
-  "mobileNotes": "Open Meet a mentor to try the activity at phone width.",
+  "desktopNotes": "A time strip leads into paired mentor notes and an editable minute-by-minute rehearsal.",
+  "mobileNotes": "Stack the case notes, keep minute counts visible and use buttons to reorder without dragging.",
   "devices": [
     "Desktop",
     "Mobile"
@@ -60,7 +64,8 @@
   "collection": "Business collections",
   "scope": "Full website",
   "references": [
-    "https://www.mentoring.org/"
+    "https://www.mentoring.org/resource/elements-of-effective-practice-for-mentoring/",
+    "https://work.co/clients/planned-parenthood/"
   ],
   "interiorRoute": 1,
   "thumbs": {

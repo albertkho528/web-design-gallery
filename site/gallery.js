@@ -273,7 +273,9 @@ function displayRoute(i,link=true,state=""){
   byId('permalink').href=hash;
   byId('permalink').hidden=Boolean(item.requiresDraft);
   byId('full').hidden=Boolean(item.requiresDraft);
-  text('linkStatus',item.requiresDraft?'This view needs choices made in this tab.':prerequisite);
+  const exampleOnly=+x.id>=221&&+x.id<=260;
+  byId('full').setAttribute('title',exampleOnly?'Open page only. Your work stays in this tab.':'Open website in a new tab');
+  text('linkStatus',exampleOnly?'Links open the page only. Work stays in this tab.':item.requiresDraft?'This view needs choices made in this tab.':prerequisite);
   if(link)updateHash(hash);
   if(item.requiresDraft && +x.id>=281 && +x.id<=300){
     try{history.replaceState({resultSlot:hash},'',location.href)}catch{}

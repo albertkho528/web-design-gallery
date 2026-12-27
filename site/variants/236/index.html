@@ -56,7 +56,8 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+live=(k,v)=>{field(k,v);$('#alert').textContent='';$('.cells').outerHTML=cells(Number.isInteger(max)&&max>=4&&max<=10?Math.min(want(),max):0)}
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type!=='number')draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

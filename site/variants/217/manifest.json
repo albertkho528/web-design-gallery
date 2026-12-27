@@ -4,20 +4,24 @@
   "sector": "Education and training",
   "subsector": "Academic workshop",
   "audience": "Graduate writers",
-  "style": "Scholarly annotations",
+  "style": "Editorial proof board",
   "goal": "Choose an abstract",
-  "strengths": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "strengths": "Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
   "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
-  "rationale": "Connect academic writing guidance to a focused revision exercise. Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "rationale": "Make the scope of the claim answerable with the evidence available. Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
   "intent": "Choose an abstract",
-  "visual": "Scholarly annotations / f4f1e7 282822 e2c6c4 76393e",
-  "layout": "Scholarly margin exchange",
-  "interaction": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "visual": "Editorial proof board / f4f1e7 282822 e2c6c4 76393e",
+  "layout": "A disputed inference leads to sentence-level annotations, evidence matches and a side-by-side revision",
+  "interaction": "Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
   "motion": "Motion-free activities and optional hover shift",
   "research": [
     {
-      "url": "https://writingcenter.unc.edu/tips-and-tools/",
-      "takeaway": "Connect academic writing guidance to a focused revision exercise."
+      "url": "https://writingcenter.fas.harvard.edu/thesis",
+      "takeaway": "Make the scope of the claim answerable with the evidence available."
+    },
+    {
+      "url": "https://ustwo.com/work/brilliant/",
+      "takeaway": "Let the learner retry the specific reasoning step that failed."
     }
   ],
   "routes": [
@@ -52,11 +56,11 @@
   "schemaVersion": 2,
   "purpose": "Learn",
   "industry": "Academic workshop",
-  "visualLanguage": "Scholarly annotations",
+  "visualLanguage": "Editorial proof board",
   "density": "High",
   "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
-  "desktopNotes": "Scholarly margin exchange",
-  "mobileNotes": "Open Choose an abstract to try the activity at phone width.",
+  "desktopNotes": "A disputed inference leads to sentence-level annotations, evidence matches and a side-by-side revision.",
+  "mobileNotes": "Sentence numbers, selected evidence and the disputed claim remain legible in a single reading column.",
   "devices": [
     "Desktop",
     "Mobile"
@@ -64,7 +68,8 @@
   "collection": "Business collections",
   "scope": "Full website",
   "references": [
-    "https://writingcenter.unc.edu/tips-and-tools/"
+    "https://writingcenter.fas.harvard.edu/thesis",
+    "https://ustwo.com/work/brilliant/"
   ],
   "interiorRoute": 1,
   "thumbs": {

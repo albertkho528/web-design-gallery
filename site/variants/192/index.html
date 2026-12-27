@@ -10,58 +10,181 @@ main{padding:3vw 5%;min-height:65vh}main>*{min-width:0}.split>*,.gallery>*,.spre
 @media(max-width:1020px){.gallery{grid-template-columns:1fr 1fr}header nav{width:100%;margin:auto;justify-content:flex-start}header{gap:12px}.split{gap:20px}.pair{gap:8px}}
 @media(max-width:720px){main{padding:24px 5%}.gallery{grid-template-columns:1fr}header{padding-block:14px}header nav{font-size:16px;gap:12px}.actions{gap:8px}header .cta{display:inline-block;margin:0}.split{margin:14px 0}.actions button{font-size:15px}th,td{padding:6px}body{font-size:17px}.large :is(.cta,button){font-size:18px}}
 @media print{header,footer,button,nav,.actions,.skip,main a.cta{display:none!important}main{padding:0}body{color:#111;background:white;display:block!important}article{break-inside:avoid}}
-.v192 h1,.v192 h2{font-weight:400}.campus{position:relative}.campus img{border:6px double}.campus button{position:absolute;max-width:46%;padding:7px 10px;border:2px solid}.campus button:nth-child(2){top:24%;left:4%}.campus button:nth-child(3){right:4%;top:17%}.campus button:nth-child(4){bottom:13%;left:30%}.v192 .split{grid-template-columns:1.35fr 1fr}.v192 .paper{margin-bottom:1em}@media(max-width:800px){.v192 .split{display:block}.campus button{font-size:14px}}
-</style><body class="v192"><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 192, "title": "Harbor Path Campus", "sub": "Rehabilitation center", "eye": "Visitor atlas / Rehabilitation campus", "h": "The public side of campus.", "p": "A visitor’s guide to a fictional rehabilitation center. Trace the public paths between the entrance, the family lounge and the garden.", "index": "Campus atlas", "guide": "Visitor rules", "plan": "Draw a circuit", "output": "Visitor circuit", "mode": "multi", "q": "Choose a meeting landmark.", "choices": ["Tram arch", "Parking lobby", "Garden gate"], "records": [["Welcome pavilion", "A · Ground floor", "A central information desk with a wide waiting area.", "The glass pavilion joins the public paths. The visitor board faces the main doors. Private corridors begin beyond a separate staffed entrance.", "Read the visitor board by the north doors.", "4"], ["Family lounge", "B · First floor", "A public room with tables, chairs and a small kitchenette.", "The lift from the pavilion opens onto a landing with a green wall. Turn toward the bookcase to reach the shared lounge.", "Use the lift beside the green wall.", "8"], ["Courtyard garden", "C · Outside", "A paved loop with seating around a small pool.", "A covered walkway leads from the pavilion to the courtyard. The loop returns to the same door and does not enter private areas.", "Follow the covered path back to the pavilion.", "12"]], "notes": [["Visiting someone", "The map covers common areas only. A real facility has separate visiting arrangements. This page cannot find a person or provide a room number."], ["Planning the walk", "Select two different public landmarks. The guide shows a route and its reverse without estimating travel time."], ["Public boundaries", "The visitor route stops at the public lobby. No access to a ward, unit or clinical room is represented."]], "routes": {"home": "Campus map", "landmarks": "Landmarks", "path": "Wayfinding", "return": "Reverse directions", "visitors": "Visitor information"}, "alias": {"home": "home", "explore": "landmarks", "guide": "visitors", "entry-1": "landmarks", "entry-2": "landmarks", "entry-3": "landmarks", "choose": "path", "customize": "path", "finish": "return"}};
-const {n,title,eye,h,p,records:R,notes:N,routes:L,alias,choices:C}=data
-const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
-const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over'),notice='Fictional demo. No medical advice, bookings, payment or messages. Nothing is sent. Reloading clears the activity.'
-const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=(x,y)=>wrap(wrap(x)+wrap(y),'split'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),txt=i=>sm(R[i][1])+H(R[i][0])+P(R[i][2])+P(R[i][3]),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>'),when=t=>String(Math.floor(t/60)%24).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
-const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
-let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+body{max-width:1580px}main>*{min-width:0}main *{min-width:0}
+nav a,footer a,header a{display:inline-flex;align-items:center;min-height:44px}
+button,.cta{max-width:100%}button{white-space:normal}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--bg)}
+footer{padding-block:22px}footer nav{margin:0 auto 0 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transform:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.no-print,#alert{display:none!important}body{font-size:12pt}main{min-height:0}h1{font-size:26pt}h2{font-size:18pt}}
+body.v192{--font:Arial,sans-serif;--ink:#173a33;--accent:#214e43;--bg:#f3f2e9;--wash:#dce9dc}
+.v192 .brand:before{content:'→';display:inline-block;background:#234e42;color:#fff;padding:7px}
+.v192 h1{font-weight:700;font-size:clamp(2.5rem,5.1vw,5.9rem);letter-spacing:-.065em;margin:.34em 0}
+.v192 h2{font-size:clamp(1.55rem,2.3vw,2.8rem)}
+.v192 header{border-bottom:3px solid}.v192 main{padding:2.2vw 5%}
+.cut{display:grid;grid-template-columns:minmax(0,3fr) 1fr;border:2px solid;background:#e1ebdc}
+.cut svg{display:block;width:100%;max-height:410px}
+.key{display:grid;background:#173a33;color:white;font:bold clamp(.88rem,1.3vw,1.3rem)/1.2 monospace}
+.key span{padding:16px;display:flex;align-items:center;border-bottom:1px solid #a9cbbb}
+.signs{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 20px}
+.signs button{flex:1;text-align:left;min-width:min(210px,100%);border:2px solid}
+.signs button:after{content:'→';float:right}
+.notice{background:#d4e6d5;padding:12px 16px;font-weight:bold;border-left:6px solid #214e43}
+.notice.shut{background:#ffe1b5;color:#70290f;border-color:#963516}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0 24px}
+.controls label{margin:0;padding:0;border:none;display:grid;font-weight:bold;font-size:15px}
+.controls select{min-height:48px;width:100%}.controls .actions{align-self:end;margin:0}
+.itinerary{display:grid;grid-template-columns:1.15fr 1fr;gap:4vw;align-items:start}
+.itinerary .cut{display:block}.itinerary .key{display:flex;flex-wrap:wrap;font-size:.82rem}
+.itinerary .key span{padding:10px}
+.itinerary h2{margin-top:0}.paper{padding:20px}.paper h2{margin-top:8px}
+.stages{list-style:none;padding:0}.stages li{border-top:1px solid;padding:10px 12px}.stages button{background:none;color:var(--ink);padding:8px 8px 8px 0;font-size:1.15rem;text-decoration:underline;text-align:left}
+.stages li[aria-current]{background:#ffdfa3;border-left:5px solid #873315}
+.stages p{font-size:1rem;margin:0 0 7px}.directory{display:grid;align-items:center;grid-template-columns:1fr 2fr 2fr 2fr 1.5fr;gap:22px;border-top:1px solid;padding:22px 0}
+@media(max-width:920px){.cut,.itinerary,.directory{display:block}.key{display:flex;flex-wrap:wrap}.key span{padding:9px 12px}.v192 main{padding-block:20px}.itinerary .cut{margin-bottom:12px}.controls label{width:100%}.controls .actions{margin-top:10px}}
+@media print{.controls,.signs,.key,.paper,.cut,.stages small,main>small{display:none!important}.itinerary{display:block}.stages li{break-inside:avoid}.stages button{display:inline!important;font-weight:bold;text-decoration:none;min-height:0}.v192 h1{font-size:21pt}.stages p{font-size:11pt}}
+@media screen{.notice{position:sticky;top:0;z-index:3;font-size:1rem;line-height:1.3}.v192 main :is(a,button,select){scroll-margin-top:8rem}}
+@media print{.v192 main:before{content:'Harbor Path Campus · Fictional practice map only';font:bold 10pt monospace}}
+</style><body class="v192"><a href="#main" class="skip">Skip to content</a><header></header><div class="sr" id="status" role="status"></div><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 192, "title": "Harbor Path Campus", "sub": "Rehabilitation center", "eye": "Visitor atlas / Rehabilitation campus", "h": "The public side of campus.", "p": "A visitor’s guide to a fictional rehabilitation center. Trace the public paths between the entrance, the family lounge and the garden.", "index": "Campus atlas", "guide": "Visitor rules", "plan": "Draw a circuit", "output": "Visitor circuit", "mode": "multi", "q": "Choose a meeting landmark.", "choices": ["Tram arch", "Parking lobby", "Garden gate"], "records": [["Welcome pavilion", "A · Ground floor", "A central information desk with a wide waiting area.", "The glass pavilion joins the public paths. The visitor board faces the main doors. Private corridors begin beyond a separate staffed entrance.", "Read the visitor board by the north doors.", "4"], ["Family lounge", "B · First floor", "A public room with tables, chairs and a small kitchenette.", "From the upper landing follow the bookcase signs.", "Find the bookcase.", "8"], ["Courtyard garden", "C · Outside", "A paved loop with seating around a small pool.", "A covered walkway leads from the pavilion to the courtyard. The loop returns to the same door and does not enter private areas.", "Follow the covered path back to the pavilion.", "12"]], "notes": [["Visiting someone", "The map covers common areas only. A real facility has separate visiting arrangements. This page cannot find a person or provide a room number."], ["When the central link closes", "Use the garden gallery and East lift for floor changes. The outer paved loop connects the pavilion and garden. A return route visits the same junctions in reverse."], ["Public boundaries", "This guide connects only the pavilion, lounge and courtyard. It shows no ward, unit or clinical room."]], "routes": {"home": "Campus map", "landmarks": "Landmarks", "path": "Wayfinding", "return": "Reverse directions", "visitors": "Visitor information"}, "alias": {"home": "home", "explore": "landmarks", "guide": "visitors", "entry-1": "landmarks", "entry-2": "landmarks", "entry-3": "landmarks", "choose": "path", "customize": "path", "finish": "return"}};
+const {n,title,eye,h,p,records:R,notes:N,routes:L,alias}=data
+const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f)
+const wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
+const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button type="button" data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(name,...keys)=>'<nav aria-label="'+name+'">'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over')
+const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>')
+const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x)
+let r='home',topbar,display,act,field=()=>{},clear,snapshot,restore,foot,summary,after=()=>{}
+const route=k=>{if(k===r)draw(true);else location.hash=k}
+const fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
+const inRange=(x,m)=>Number.isInteger(x)&&x>=0&&x<m, arrayOK=(a,m)=>Array.isArray(a)&&a.length===new Set(a).size&&a.every(x=>inRange(x,m))
 const labels=R.map(x=>x[0])
-let from=0,to=0,closed=false,level=false,ready=false
-const map=(arrival=to)=>wrap(img(arrival)+each(([a],i)=>B('dest-'+i,'ABC'[i]+' · '+a,arrival===i)),'campus')
-const controls=()=>select('from','Start at',labels,from)+select('end','Go to',labels,to)+row(B('closed','Central link closed',closed)+B('level','Avoid steps',level))+B('trace','Trace route')
-function directions(a,b){
- const upstairs=[a,b].includes(1)
- let via=upstairs?closed?'East lift via garden gallery':level?'Green wall lift':'Central stairs':closed?'Outer paved loop':'Covered walkway'
- return wrap(H(labels[a]+' → '+labels[b])+pair('Via',via)+P(upstairs?'Step-free option · '+(closed?'East lift':'Green wall lift'):'The public path is level.')+P('Arrival · '+labels[b]+' · '+R[b][1])+P(['Meet at the pavilion welcome desk.','Follow the bookcase sign into the lounge.','Meet beside the courtyard seating.'][b]),'paper')
+let from=0,to=0,closed=false,level=false,ready=false,step=0
+clear=()=>{from=to=step=0;closed=level=ready=false}
+snapshot=()=>({from,to,closed,level,ready,step})
+restore=s=>{if(!inRange(s.from,3)||!inRange(s.to,3)||!inRange(s.step,10)||!['closed','level','ready'].every(k=>typeof s[k]==='boolean')||s.ready&&s.from===s.to)return;({from,to,closed,level,ready,step}=s)}
+const points={
+ A:['Welcome pavilion',96,280,'Ground','The visitor board faces the glass doors.'],
+ B:['Family lounge',668,88,'First','Look for the bookcase at the public lounge entrance.'],
+ C:['Courtyard garden',721,280,'Outside','The garden gate opens beside the pool benches.'],
+ hall:['Pavilion arch',192,280,'Ground','Follow the striped paving to the indoor junction.'],
+ west:['Central junction',335,280,'Ground','The floor sign marks the central connection.'],
+ stairs:['Central stairs',377,170,'Stairway','Use the stairway between ground and first floor.'],
+ green:['Green wall lift',294,170,'Lift','Use the public lift at the green wall.'],
+ landing:['Upper landing',335,88,'First','The central landing faces the long upper corridor.'],
+ lobby:['Garden gallery',525,280,'Ground','The gallery windows face the garden.'],
+ east:['East lift',525,170,'Lift','Use the public lift beside the garden windows.'],
+ upper:['East landing',525,88,'First','The east landing overlooks the gallery.'],
+ roof:['Covered walkway',427,280,'Ground','The sheltered ground-level link joins the two entrances.'],
+ loop:['Outer paved loop',427,362,'Outside','Follow the level garden perimeter around the closure.'],
+ gate:['Garden arch',624,280,'Ground','The gatehouse connects the garden to the public path.']
 }
-topbar=()=>brand+demo+nav('landmarks','visitors')
-foot=go('path')
+function journey(a,b){
+ if(a===b)return null
+ const lounge=a===1||b===1
+ const branch=closed?['lobby','east','upper']:['west',level?'green':'stairs','landing']
+ let chain=lounge?[...(a===0||b===0?['A','hall']:['C','gate']),...branch,'B']:['A','hall',closed?'loop':'roof','gate','C']
+ if(chain[0]!=='ABC'[a])chain.reverse()
+ const via=chain.includes('east')?'East lift via garden gallery':points[chain.find(k=>['green','stairs','roof','loop'].includes(k))][0]
+ return {a,b,via,chain}
+}
+function section(j=null,current=-1){
+ const route=j?j.chain:[]
+ const line=route.map(k=>k==='loop'?(route[0]==='A'?'225,362 427,362 597,362':'597,362 427,362 225,362'):points[k].slice(1,3).join(',')).join(' ')
+ const tree=x=>`<path d="M${x} 277v-40" stroke="#465d49" stroke-width="6"/><circle cx="${x}" cy="228" r="23" fill="#8aaa7a"/>`
+ const windows=Array.from({length:5},(_,i)=>`<rect x="${587+31*i}" y="58" width="22" height="34" fill="#bbd8cc"/>`).join('')
+ return `<div class="cut"><svg viewBox="0 0 820 410" aria-hidden="true">
+ <rect width="820" height="410" fill="#e1ebdc"/>
+ <circle cx="103" cy="90" r="52" fill="#edb056"/>
+ <path d="M0 278V174L95 122 196 174V280H245V26H771V119H575V280Z" fill="#fcfbef" stroke="#325349" stroke-width="4"/>
+ <path d="M244 26H774 M245 119H771 M0 286H818" stroke="#203a38" stroke-width="8"/>
+ ${windows}<path d="M20 254V184H165V254ZM305 95V55H351V95Z" fill="#bbd8cc"/>
+ <path d="M40 184V253M80 184V253M120 184V253M0 173L94 120L197 173" stroke="#426859" stroke-width="5" fill="none"/>
+ <path d="M260 280V124H330V280M491 280V124H560V280" stroke="#325349" stroke-width="5" fill="#c3dacd"/>
+ <path d="M337 261h17v-20h17v-20h17v-20h17v-20h17v-20h17v-20h17" fill="none" stroke="#576f62" stroke-width="5"/>
+ <path d="M0 304H820V410H0Z" fill="#ceddb5"/><path d="M191 284L225 362H597L633 284" fill="none" stroke="white" stroke-width="19"/>
+ ${tree(649)}${tree(773)}
+ ${closed?'<path d="M274 142L427 260M274 260L427 142" stroke="#98391f" stroke-width="10"/>':''}
+ ${j?`<polyline points="${line}" fill="none" stroke="white" stroke-width="19" stroke-linejoin="round"/><polyline points="${line}" fill="none" stroke="#a33c13" stroke-width="10" stroke-linejoin="round"/>`:''}
+ ${['A','B','C'].map(k=>{const [,x,y]=points[k];return `<circle cx="${x}" cy="${y}" r="25" fill="#173a33"/><text x="${x}" y="${y+10}" fill="white" text-anchor="middle" font-size="31" font-weight="bold">${k}</text>`}).join('')}
+ ${route.map((k,z)=>{const [,x,y]=points[k];if(k.length===1&&z!==current)return '';return `<circle data-point="${k}" cx="${x}" cy="${y}" r="${z===current?32:10}" stroke="#a33c13" stroke-width="5" fill="${z===current?'#ffce69':'white'}"/><text x="${x}" y="${y+10}" font-size="30" font-weight="bold" text-anchor="middle" fill="#173a33">${z===current?(k.length===1?k:z+1):''}</text>`}).join('')}
+ </svg><div class="key"><span>01 &nbsp; B / Family lounge</span><span>00 &nbsp; A / Welcome pavilion</span><span>OUT &nbsp; C / Courtyard garden</span></div></div>`
+}
+const banner=()=>wrap((closed?'× Central link closed · ':'Central link open · ')+(closed?'Use the garden side for floor changes and the perimeter between ground entrances.':level?'Step-free routes selected.':'Stairs available for floor changes.'),'notice '+(closed?'shut':''))
+const signs=end=>wrap(each(([a],i)=>B('dest-'+i,'ABC'[i]+' &nbsp; '+a,end===i)),'signs')
+const controls=()=>wrap(select('from','Start at',labels,from)+select('end','Go to',labels,to)+row(B('closed','Central link closed',closed)+B('level','Avoid steps',level)+B('trace','Trace route')),'controls')
+function instructions(j){
+ const {a,b,chain,via}=j
+ const cursor=Math.min(step,chain.length-1),end=cursor===chain.length-1
+ const explain=(k,i)=>{
+  if(i===0)return 'Start at '+points[k][0]+'. Follow signs for '+points[chain[1]][0]+'.'
+  if(i===chain.length-1)return 'Arrive at '+points[k][0]+'. '+points[k][4]
+  const vertical=['green','east','stairs'].includes(k)
+  return (vertical?'Go '+(b===1?'up to the first floor':'down to the ground floor')+'. ':points[k][4]+' ')+'Continue to '+points[chain[i+1]][0]+'.'
+ }
+ return `<div class="itinerary"><div class="cutaway">${section(j,cursor)}${pair('Via',via)}<div class="paper">${sm('Junction '+(cursor+1)+' of '+chain.length)}${H(points[chain[cursor]][0])}${P(explain(chain[cursor],cursor))}</div>
+ ${row((cursor?B('prev','← Previous'):'')+(end?go(r==='return'?'path':'return',r==='return'?'Forward route':'Reverse directions'):B('next','Next junction →')))}</div>
+ <div><h2>${labels[a]} → ${labels[b]}</h2><ol class="stages">${chain.map((k,i)=>`<li data-node="${k}" ${i===cursor?'aria-current="step"':''}>${B('step-'+i,(i+1)+' · '+points[k][0])}${sm(points[k][3])}${P(explain(k,i))}</li>`).join('')}</ol>
+ ${row(go(r==='return'?'path':'return',r==='return'?'Forward route':'Reverse directions')+print)}</div></div>`
+}
+topbar=()=>brand+demo+nav('Visitor atlas','landmarks','path','visitors')
+foot=()=>nav('Campus directory','home','visitors')+reset
+summary=()=>ready&&['path','return'].includes(r)?'Junction '+(step+1)+'. '+points[journey(...(r==='return'?[to,from]:[from,to])).chain[step]||'A'][0]:closed?'Central link closed. Review the changed route.':'Choose two different landmarks.'
 display=()=>{
- if(r==='home')return split(map(),titlepage()+P('Choose a letter to set the destination, or open the text directory.')+go('path'))+faq()
- if(r==='landmarks')return head(L[r])+each((x,i)=>wrap(txt(i)+B('dest-'+i,'Go to '+x[0]),'rule'))
- if(r==='visitors')return head(L[r])+split(notes(),map())
- if(r==='return')return head(L[r])+(ready?split(map(from),directions(to,from)+row(go('path','Forward route')+reset)):go('path'))
- return head('Find a public path')+split(map(),controls())+(ready?directions(from,to)+go('return'):'')
+ if(lastRoute&&lastRoute!==r&&['return','path'].includes(r))step=0
+ const rev=r==='return',j=ready?journey(...(rev?[to,from]:[from,to])):null
+ if(r==='home')return sm('Harbor Path · Fictional visitor atlas')+head('One campus, two floors.')+section()+H('Where are you going?')+signs(to===from?-1:to)+row(go('path','Set a starting point')+A('landmarks','Text directory'))+P('Explore the public areas of this fictional rehabilitation campus. The diagram is an orientation guide for this demo only.')
+ if(r==='landmarks')return head('Find a landmark','Choose a destination sign to open the planner. The public route never enters a care area.')+each(([name,fl,desc],i)=>wrap(sm(fl)+H(name)+P(desc)+P(points['ABC'[i]][4])+B('dest-'+i,'Go to '+name),'directory'))+go('path')
+ if(r==='visitors')return head('Before you walk')+banner()+notes()+row(go('path','Plan a walk')+A('landmarks'))
+ if(rev&&!j)return head('Reverse directions','Trace a route first. The return will visit every public junction in reverse order.')+banner()+go('path')
+ return banner()+head(rev?'Return journey':'Trace a public path')+sm(rev?'Return destination':'Choose a destination sign')+signs(j?j.b:from===to?-1:to)+(rev?'':controls())+(j?instructions(j):section()+P('Select a different start and destination, then trace the route. Changing a field clears the last trace.'))
 }
-field=(k,v)=>{if(k==='end')to=v;else from=v;ready=false}
-act=(k,i)=>{ready=false;if(k.startsWith('dest')){to=i;return route('path')}if(k==='closed')closed=!closed;if(k==='level')level=!level;if(k==='trace'){if(from===to){ready=false;draw();return fail('Choose two different landmarks.')};ready=true}}
-clear=()=>{ready=level=closed=false;to=from=0}
+let lastRoute=''
+after=()=>{lastRoute=r}
+field=(k,v)=>{if(k==='end')to=v;else from=v;step=0;ready=false}
+act=(k,i)=>{
+ if(['next','prev'].includes(k)||k.startsWith('step-')){
+  const last=journey(from,to).chain.length-1
+  step=Math.max(0,Math.min(last,k==='next'?step+1:k==='prev'?step-1:i));return
+ }
+ if(k.startsWith('dest-')){
+  if(r==='return'){if(i===to)return fail('Choose two different landmarks. The return starts at '+labels[to]+'.');if(i===from)return;from=to}
+  if(i===from&&['home','landmarks'].includes(r))from=i===1?0:1
+  if(i===from)return fail('Choose two different landmarks. Change the starting point first.')
+  to=i;step=0;ready=false;return route('path')
+ }
+ ready=false;step=0
+ if(k==='closed')closed=!closed
+ if(k==='level')level=!level
+ if(k==='trace'){if(from===to)return fail('Choose two different landmarks.');ready=true}
+}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
+ const el=document.activeElement?.dataset||{}
  $('header').innerHTML=topbar()
- M.innerHTML=alertBox+display()
- $('footer').innerHTML=foot+P(notice)
- after()
- M.dataset.route=r;document.title=title+' · '+L[r]
+ M.innerHTML='<div id="alert" role="alert" tabindex="-1"></div>'+display()
+ let saved=false
+ try{history.replaceState({...history.state,['local'+n]:snapshot()},'');saved=true}catch{}
+ $('footer').innerHTML=foot()+P('Fictional practice only. Nothing is sent. No advice, appointments or messages. '+(saved?'Reload keeps this entry. Start over resets the open activity. Earlier browser history and printed copies may remain.':'This browser blocked saving. Reload will discard new changes.'))
+ after();M.dataset.route=r;document.title=title+' · '+L[r]
  document.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+r)a.setAttribute('aria-current','page')})
  if(change){M.focus({preventScroll:true});scrollTo(0,0)}
- else if(focused||fieldId){let el=focused?$('[data-k="'+focused+'"]'):$('[data-field="'+fieldId+'"]');(el||M).focus({preventScroll:true})}
+ else if(el.k||el.field){
+   const target=el.k?.startsWith('switch-')?$('button[data-k^=mark-]'):el.k?$('[data-k="'+el.k+'"]'):$('[data-field="'+el.field+'"]')
+   if(target)target.focus({preventScroll:true});else {M.focus();scrollTo(0,0)}
+ }
+ $('#status').textContent=summary()
 }
 document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return
- let k=b.dataset.k
- if(k==='print')return window.print()
- if(k==='reset'){clear();if(r!=='home')return route('home');draw(true);return}
- let res=act(k,+k.split('-').at(-1))
+ const b=e.target.closest('button[data-k]');if(!b)return
+ const k=b.dataset.k
+ if(k==='print'){window.print();return}
+ if(k==='reset'){clear();draw();return route('home')}
+ const res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value,t)!==false)draw()})
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,+t.value,t)})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value)!==false)draw()})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
-window.onhashchange=()=>draw(true);draw()
+window.onhashchange=()=>draw(true)
+try{const stored=history.state?.['local'+n];if(stored)restore(stored)}catch{clear()}
+draw()
 </script></body></html>

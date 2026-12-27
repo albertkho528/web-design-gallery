@@ -1,5 +1,6 @@
 {
   "id": "189",
+  "flow": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
   "features": [
     "Pet arrivals",
     "Reception",
@@ -8,7 +9,6 @@
     "Handover",
     "Questions"
   ],
-  "flow": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
   "views": [
     {
       "path": "index.html#home",
@@ -72,6 +72,36 @@
     },
     {
       "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#checkin",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#waiting",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#exit",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#handoff",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
@@ -111,13 +141,109 @@
       "pass": true
     },
     {
+      "width": 768,
+      "pass": true
+    },
+    {
       "width": 1440,
       "pass": true
     }
   ],
+  "checks": [
+    {
+      "width": 320,
+      "view": "home",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "checkin",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "waiting",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "exit",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "handoff",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "help",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "board",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "outcome",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "home",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "checkin",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "waiting",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "exit",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "handoff",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "help",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "board",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "outcome",
+      "violations": []
+    }
+  ],
   "keyboard": true,
   "reducedMotion": true,
-  "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "offline": true
 }

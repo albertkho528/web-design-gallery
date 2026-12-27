@@ -22,7 +22,7 @@ const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=
 const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
 let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
 document.body.className='rail'
-topbar=()=>brand+sm('Docs / v1')+nav('home','endpoint','shell')+sm('Session')+nav('trail','complete')+demo
+topbar=()=>brand+sm('Docs / v1')+nav('home','endpoint','shell').replace('<nav>','<nav aria-label="Docs">')+sm('Session')+nav('trail','complete').replace('<nav>','<nav aria-label="Session">')+demo
 foot=reset
 let cursor=0,count=0,finalized=false
 const keys=['start','elm','ash'],items=['Fern','Bay','Alder','Pine','Oak'],json=i=>wrap('<code>'+JSON.stringify({data:items.slice(i*2,i*2+2),next:keys[i+1]||null},null,2)+'</code>','paper')

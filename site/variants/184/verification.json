@@ -1,5 +1,6 @@
 {
   "id": "184",
+  "flow": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
   "features": [
     "Threshold",
     "Reading nook",
@@ -8,7 +9,6 @@
     "My room note",
     "Participation"
   ],
-  "flow": "Collect individual sensory details while moving between rooms.",
   "views": [
     {
       "path": "index.html#home",
@@ -72,6 +72,36 @@
     },
     {
       "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#salon",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#participation",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
@@ -111,13 +141,109 @@
       "pass": true
     },
     {
+      "width": 768,
+      "pass": true
+    },
+    {
       "width": 1440,
       "pass": true
     }
   ],
+  "checks": [
+    {
+      "width": 320,
+      "view": "home",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "reading",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "paper",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "salon",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "note",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "participation",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "joined",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "outcome",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "home",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "reading",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "paper",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "salon",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "note",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "participation",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "joined",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "outcome",
+      "violations": []
+    }
+  ],
   "keyboard": true,
   "reducedMotion": true,
-  "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "offline": true
 }

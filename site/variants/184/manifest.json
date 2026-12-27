@@ -6,17 +6,17 @@
   "goal": "Explore nonclinical community spaces",
   "strengths": "No personal story needed",
   "tradeoffs": "Not a crisis or counseling channel",
-  "rationale": "A neutral activity-first index lets people explore without explaining why they are there.",
+  "rationale": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
   "sector": "Healthcare and wellness",
   "subsector": "Mental wellness center",
   "intent": "Explore nonclinical community spaces",
   "visual": "Quiet cut-paper scenes / f6f0f6 392b49 59376e ffffff e5dbf0",
-  "layout": "Quiet walkthrough with optional low-stimulation mode",
-  "interaction": "Collect individual sensory details while moving between rooms.",
+  "layout": "Text-first room comparison with optional paper illustrations",
+  "interaction": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
   "motion": "Subtle",
   "research": [
-    "https://www.mind.org.uk/information-support/local-minds/",
-    "https://service-manual.nhs.uk/design-system/patterns"
+    "https://area17.com/clients/humanly",
+    "https://ustwo.com/work/lego-foundation/"
   ],
   "desktop": "desktop.png",
   "schemaVersion": 2,
@@ -59,15 +59,15 @@
   ],
   "purpose": "Plan a visit",
   "references": [
-    "https://www.mind.org.uk/information-support/local-minds/",
-    "https://service-manual.nhs.uk/design-system/patterns"
+    "https://area17.com/clients/humanly",
+    "https://ustwo.com/work/lego-foundation/"
   ],
   "visualLanguage": "Quiet cut-paper scenes",
   "density": "Medium",
-  "desktopNotes": "Quiet walkthrough with optional low-stimulation mode",
+  "desktopNotes": "Text-first room comparison with optional paper illustrations",
   "mobileNotes": "Use the paper table view and follow the task at phone width.",
-  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
-  "task": "Collect individual sensory details while moving between rooms.",
+  "accessibility": "Keyboard and reduced motion. Choices stay in the current browser history entry when available. Start over clears the active demo.",
+  "task": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

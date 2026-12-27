@@ -7,95 +7,184 @@
     "Meeting agenda",
     "Ground rules"
   ],
-  "flow": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "flow": "Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
   "views": [
     {
+      "id": "219",
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 1440,
       "path": "index.html#talk",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 1440,
       "path": "index.html#topics",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 1440,
       "path": "index.html#agenda",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 1440,
       "path": "index.html#norms",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 390,
       "path": "index.html#talk",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 390,
       "path": "index.html#topics",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 390,
       "path": "index.html#agenda",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 390,
       "path": "index.html#norms",
-      "width": 390,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 320,
       "path": "index.html#talk",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 320,
       "path": "index.html#topics",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 320,
       "path": "index.html#agenda",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "219",
+      "width": 320,
       "path": "index.html#norms",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "219",
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "219",
+      "width": 768,
+      "path": "index.html#talk",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "219",
+      "width": 768,
+      "path": "index.html#topics",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "219",
+      "width": 768,
+      "path": "index.html#agenda",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "219",
+      "width": 768,
+      "path": "index.html#norms",
+      "pass": true,
+      "issues": []
     }
   ],
   "tasks": [
     {
-      "width": 320,
-      "pass": true
-    },
-    {
-      "width": 390,
-      "pass": true
-    },
-    {
+      "id": "219",
       "width": 1440,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "219",
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "219",
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "219",
+      "width": 768,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "219",
+      "width": 390,
+      "storage": "blocked",
+      "pass": true
+    },
+    {
+      "id": "219",
+      "width": 320,
+      "storage": "full",
       "pass": true
     }
   ],

@@ -6,17 +6,17 @@
   "goal": "Rehearse a first visit",
   "strengths": "Makes handoff roles clear",
   "tradeoffs": "No clinical triage or advice",
-  "rationale": "Distinct arrival cards explain the route through a practice without asking for pet details.",
+  "rationale": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
   "sector": "Healthcare and wellness",
   "subsector": "Veterinary service",
   "intent": "Rehearse a first visit",
   "visual": "Playful animal postcards / fffaee 293557 193b75 ffffff dceafa",
-  "layout": "Role-switching station checklist",
-  "interaction": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+  "layout": "Animal postcards and a two-lane station board",
+  "interaction": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
   "motion": "Subtle",
   "research": [
-    "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
-    "https://service-manual.nhs.uk/design-system/patterns"
+    "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/navigation.html",
+    "https://ustwo.com/work/lego-foundation/"
   ],
   "desktop": "desktop.png",
   "schemaVersion": 2,
@@ -59,15 +59,15 @@
   ],
   "purpose": "Plan a visit",
   "references": [
-    "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
-    "https://service-manual.nhs.uk/design-system/patterns"
+    "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/navigation.html",
+    "https://ustwo.com/work/lego-foundation/"
   ],
   "visualLanguage": "Playful animal postcards",
   "density": "Medium",
-  "desktopNotes": "Role-switching station checklist",
+  "desktopNotes": "Animal postcards and a two-lane station board",
   "mobileNotes": "Use the waiting bay view and follow the task at phone width.",
-  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
-  "task": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+  "accessibility": "Keyboard and reduced motion. Choices stay in the current browser history entry when available. Start over clears the active demo.",
+  "task": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

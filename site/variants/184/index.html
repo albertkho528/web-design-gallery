@@ -10,52 +10,119 @@ main{padding:3vw 5%;min-height:65vh}main>*{min-width:0}.split>*,.gallery>*,.spre
 @media(max-width:1020px){.gallery{grid-template-columns:1fr 1fr}header nav{width:100%;margin:auto;justify-content:flex-start}header{gap:12px}.split{gap:20px}.pair{gap:8px}}
 @media(max-width:720px){main{padding:24px 5%}.gallery{grid-template-columns:1fr}header{padding-block:14px}header nav{font-size:16px;gap:12px}.actions{gap:8px}header .cta{display:inline-block;margin:0}.split{margin:14px 0}.actions button{font-size:15px}th,td{padding:6px}body{font-size:17px}.large :is(.cta,button){font-size:18px}}
 @media print{header,footer,button,nav,.actions,.skip,main a.cta{display:none!important}main{padding:0}body{color:#111;background:white;display:block!important}article{break-inside:avoid}}
-.v184 h1,.v184 h2,.v184 .brand{font-weight:normal}.v184 h1{font-style:italic}.v184 .split img{border-radius:48% 48% 10px 10px}.v184 .banner img{height:230px}.v184 button,.v184 .cta{border-radius:44px}.v184 .tall{line-height:1.8}.quiet img,.quiet .banner{display:none}.quiet .split{display:block;max-width:700px;margin:auto}.quiet *{animation:none!important;transition:none!important;transform:none!important}.quiet{--bg:#f3f1eb;--accent:#323936;--ink:#232824;--on:#fff}
-</style><body class="v184"><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 184, "title": "Kindred Window", "sub": "Mental wellness center", "eye": "Community rooms · Open edition", "h": "Come as a reader, maker or listener.", "p": "A fictional mental wellness center with community activities. Look around at your own pace. This demo offers no counseling or urgent support.", "index": "Community rooms", "guide": "Participation guide", "plan": "Make a room note", "output": "Room note", "mode": "single", "q": "How should the note read?", "choices": ["One sentence", "With room details", "With conversation prompt"], "records": [["Reading room", "Self-directed · Tuesday", "A small lending library opens onto a window seat.", "Browse the shelves in any order. A printed catalog sits at the entrance, and returns go into a tray rather than through a conversation at the desk.", "How does borrowing work?", "1"], ["Paper table", "Hosted · Thursday", "A long table holds paper, stamps and blank postcards.", "A host introduces the available materials. Visitors may watch, make a small card or leave before the end of the session. No sharing round is planned.", "Can I start after the introduction?", "2"], ["Listening salon", "Group · Saturday", "An informal gathering around a short public reading.", "The reader uses a printed text available at the door. The last ten minutes are for general discussion of the text. Speaking is optional.", "Is a printed copy available?", "3"]], "notes": [["Choose your level of participation", "The three rooms offer different social formats. Each has a seat near the exit and a clear description at the door."], ["How groups work", "The sample activities focus on books and making things. The website does not host discussion, collect disclosures or connect visitors to a professional."], ["Scope of this site", "This page is an unmonitored design demonstration. For real support, contact a suitable local service directly. No messages are received here."]], "routes": {"home": "Threshold", "reading": "Reading nook", "paper": "Paper table", "salon": "Salon", "note": "My room note", "participation": "Participation"}, "alias": {"home": "home", "explore": "reading", "guide": "participation", "entry-1": "reading", "entry-2": "paper", "entry-3": "salon", "choose": "reading", "customize": "note", "finish": "note"}};
-const {n,title,eye,h,p,records:R,notes:N,routes:L,alias,choices:C}=data
-const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
-const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over'),notice='Fictional demo. No medical advice, bookings, payment or messages. Nothing is sent. Reloading clears the activity.'
-const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=(x,y)=>wrap(wrap(x)+wrap(y),'split'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),txt=i=>sm(R[i][1])+H(R[i][0])+P(R[i][2])+P(R[i][3]),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>'),when=t=>String(Math.floor(t/60)%24).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
-const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
-let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
-const keys=['reading','paper','salon'],facts=['Window light','Quiet page turns','Seat near the exit','Warm table lamp','Paper rustle','Long shared table','Curtains drawn','Spoken reading','Seats around the edge']
-let quiet=false,kept=[],saved=false
-topbar=()=>brand+demo+B('quiet','Low stimulation',quiet)+A('note','My note ('+kept.length+')')
-foot=nav('home','participation')
-const doors=()=>row(all(keys,k=>A(k)))
-clear=()=>{kept=[];saved=false;quiet=false}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+body{max-width:1580px}main>*{min-width:0}main *{min-width:0}
+nav a,footer a,header a{display:inline-flex;align-items:center;min-height:44px}
+button,.cta{max-width:100%}button{white-space:normal}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--bg)}
+footer{padding-block:22px}footer nav{margin:0 auto 0 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transform:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.no-print,#alert{display:none!important}body{font-size:12pt}main{min-height:0}h1{font-size:26pt}h2{font-size:18pt}}
+body.v184{--ink:#392b49;--accent:#59376e;--bg:#f6f0f6;--wash:#e5dbf0;--font:Georgia,serif}
+.v184 h1,.v184 h2,.v184 .brand{font-weight:400}.v184 h1{font-size:clamp(2.55rem,5.6vw,6rem);font-style:italic;line-height:1.02}
+.v184 .brand:before{content:'';display:inline-block;width:26px;height:32px;background:linear-gradient(90deg,#59376e 45%,transparent 45% 55%,#965b6e 55%);border-radius:20px 20px 1px 1px}
+.v184 header,.v184 footer{border-color:#c1aecb}
+.opening,.editor{display:grid;grid-template-columns:1.05fr 1fr;gap:6vw;align-items:center}
+.opening p,.guide>p{font-size:clamp(1.08rem,1.6vw,1.45rem)}
+.modes{display:flex;flex-wrap:wrap;gap:10px}
+.v184 button,.v184 .cta{border-radius:28px}
+.places,.illustrations{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4vw;margin:2em 0}
+.illustrations img,.scene img{border-radius:120px 120px 12px 12px;max-height:285px;object-fit:cover}
+.scene{max-width:600px}
+.place{border-top:3px solid;display:flex;flex-direction:column;padding-top:20px}
+.place h2{font-size:clamp(1.65rem,2.65vw,3.25rem);margin:.35em 0}
+.place:nth-child(2){border-color:#975135}.place:nth-child(3){border-color:#3a6051}
+.chosen{background:#ece2ef;padding:20px}
+.place dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 18px;font-size:1rem;flex:1;align-content:start}
+dt{font-weight:600}dd{margin:0}
+.place button{align-self:flex-start}
+.editor{align-items:start;border-top:1px solid #bfaac8;margin:30px 0}
+.requests button{display:block;margin:10px 0;text-align:left}
+.requests button[aria-pressed=true]:before{content:'✓ '}
+.personal,.invitation{max-width:800px;margin:20px auto;background:#fffaf5;padding:clamp(20px,4vw,58px);border:1px solid #bda6cb;border-radius:4px 54px 4px 4px}
+.personal h2{font-size:1.8rem}
+.quiet *{transition:none!important;animation:none!important;transform:none!important}
+@media(max-width:920px){.opening,.editor,.places{display:block}.place{margin:26px 0}.opening h1{max-width:15ch}.editor>div{padding-block:10px}.v184 header small{order:3}}
+@media print{.personal{padding:0;border:0}.v184 .personal h1{font-size:28pt}}
+</style><body class="v184"><a href="#main" class="skip">Skip to content</a><header></header><div class="sr" id="status" role="status"></div><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 184, "title": "Kindred Window", "sub": "Mental wellness center", "eye": "Community rooms · Open edition", "h": "Come as a reader, maker or listener.", "p": "A fictional mental wellness center with community activities. Look around at your own pace. This demo offers no counseling or urgent support.", "index": "Community rooms", "guide": "Participation guide", "plan": "Make a room note", "output": "Room note", "mode": "single", "q": "How should the note read?", "choices": ["One sentence", "With room details", "With conversation prompt"], "records": [["Reading room", "Self-directed · Tuesday", "A small lending library opens onto a window seat.", "Browse the shelves in any order. A printed catalog sits at the entrance, and returns go into a tray rather than through a conversation at the desk.", "How does borrowing work?", "1"], ["Paper table", "Hosted · Thursday", "A long table holds paper, stamps and blank postcards.", "A host introduces the available materials. Visitors may watch, make a small card or leave before the end of the session. No sharing round is planned.", "Can I start after the introduction?", "2"], ["Listening salon", "Group · Saturday", "An informal gathering around a short public reading.", "The reader uses a printed text available at the door. The last ten minutes are for general discussion of the text. Speaking is optional.", "Is a printed copy available?", "3"]], "notes": [["Can I change how I join?", "Choose a different approach at any time. Compare the joining instructions before printing your card."], ["How groups work", "The sample activities focus on books and making things. The website does not host discussion, collect disclosures or connect visitors to a professional."], ["What stays private?", "This example uses preset choices only. Nothing is sent to a host. You can print a card or reset the open activity."]], "routes": {"home": "Threshold", "reading": "Reading nook", "paper": "Paper table", "salon": "Salon", "note": "My room note", "participation": "Participation"}, "alias": {"home": "home", "explore": "reading", "guide": "participation", "entry-1": "reading", "entry-2": "paper", "entry-3": "salon", "choose": "reading", "customize": "note", "finish": "note"}};
+const {n,title,eye,h,p,records:R,notes:N,routes:L,alias}=data
+const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f)
+const wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
+const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button type="button" data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(name,...keys)=>'<nav aria-label="'+name+'">'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over')
+const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>')
+const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x)
+let r='home',topbar,display,act,field=()=>{},clear,snapshot,restore,foot,summary,after=()=>{}
+const route=k=>{if(k===r)draw(true);else location.hash=k}
+const fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
+const inRange=(x,m)=>Number.isInteger(x)&&x>=0&&x<m, arrayOK=(a,m)=>Array.isArray(a)&&a.length===new Set(a).size&&a.every(x=>inRange(x,m))
+const keys=['reading','paper','salon'],modes=['Quiet participation','Social participation']
+const rooms=[
+ ['Tuesday','Reading nook','Quiet page turns','Window light','Read in a window seat. Leave books in the tray.','Ask the host for a book suggestion.','Window seat facing the shelves','Window light falls across the outer row. A catalogue and a return tray let readers come and go without checking in.'],
+ ['Thursday','Paper table','Paper rustle','Warm table lamp','Take a blank postcard and work independently.','Join the shared stamp tray and exchange designs.','End of the shared table','The host puts out cards and stamps before a short introduction. You can begin later. There is no presentation round.'],
+ ['Saturday','Listening salon','Spoken reading','Curtains drawn','Listen from an edge seat without speaking.','Join the conversation after the reading.','Chair beside the side door','A reader speaks from the center. The lamps stay on behind drawn curtains. Discussion follows a short break, when guests can leave.']
+]
+const supports=['Show the welcome in writing','Point out a seat near the exit','Let me join after the introduction','Offer a break before conversation']
+let mode=-1,room=-1,quiet=true,requests=[],saved=false
+clear=()=>{mode=room=-1;quiet=true;requests=[];saved=false}
+snapshot=()=>({mode,room,quiet,requests,saved})
+restore=s=>{if(!inRange(s.mode+1,3)||!inRange(s.room+1,4)||typeof s.mode!=='number'||typeof s.room!=='number'||!arrayOK(s.requests,4))return;mode=s.mode;room=s.room;quiet=s.quiet!==false;requests=s.requests;saved=!!s.saved&&complete()}
+const complete=()=>mode>=0&&room>=0&&requests.length>0
+const changeMode=()=>wrap(modes.map((t,i)=>B('mode-'+i,t,mode===i)).join(''),'modes')
+const compare=()=>wrap(rooms.map(([date,name,sound,light,q,s],i)=>`<section class="place ${room===i?'chosen':''}"><div>${sm(date)}${H(A(keys[i],name))}</div><dl><dt>Sound</dt><dd>${sound}</dd><dt>Light</dt><dd>${light}</dd><dt>Join</dt><dd>${mode<0?q+' Or '+s[0].toLowerCase()+s.slice(1):mode?s:q}</dd></dl>${B('choose-'+i,(room===i?'Chosen · ':'Choose ')+name,room===i)}</section>`).join(''),'places')
+topbar=()=>brand+demo+B('quiet',quiet?'Show illustrations':'Text only')+A('note','Private card')
+foot=()=>nav('Community rooms','home','participation','note')+reset
+summary=()=>[modes[mode],rooms[room]?.[1],requests.length+' accommodations',saved?'Card ready':'Draft'].filter(Boolean).join('. ')
 display=()=>{
  document.body.classList.toggle('quiet',quiet)
- let i=keys.indexOf(r)
- if(r==='home')return split(img(0),titlepage()+P('Switch off the illustrations and animation at any time. Keep just the room details you want.')+go('reading','Enter quietly'))+doors()+faq()
- if(r==='participation')return wrap(head(L[r])+notes()+doors(),'tall')
- if(r==='note')return wrap(head(saved?'Room note':'Your collected details','Only on this page. No personal information is recorded.')+each(([a],k)=>{let items=kept.filter(x=>Math.floor(x/3)===k);return items.length?H(a)+all(items,x=>pair(facts[x],saved?'':B('keep-'+x,'Remove'))):''})+row(saved?B('edit','Edit')+print+reset:B('save','Read my note'))+doors(),'tall')
- return wrap(doors()+head(R[i][0],R[i][2],R[i][1])+wrap(img(i),'banner')+P(R[i][3])+H('What the room is like')+all(['Light','Sound','Seating'],(a,j)=>{let x=i*3+j;return pair(a,B('keep-'+x,(kept.includes(x)?'Kept · ':'Keep · ')+facts[x],kept.includes(x)))})+row(go(keys[i+1]||'note')+A('participation')),'tall')
+ const i=keys.indexOf(r)
+ if(r==='home')return `<div class="opening"><div>${sm('Kindred Window · community rooms')}${head('How would you like to join?')}</div><div>${P('Choose a way to take part. Compare three fictional rooms without giving a name or explaining why.')}${changeMode()}</div></div>${quiet?'':wrap(img(0)+img(1)+img(2),'illustrations')}${compare()}${row(go('note','Prepare my card')+A('participation','How the rooms work'))}`
+ if(r==='participation')return wrap(head('Taking part','Each host offers a different way in. Quiet participation can mean listening to a speaker. The sound column describes the room itself.')+changeMode()+compare()+H('Before choosing')+faq()+go('note','Prepare a card'),'guide')
+ if(i>=0){
+  const x=rooms[i]
+  return sm('Room '+(i+1)+' / '+x[0])+head(x[1],x[7])+(!quiet?wrap(img(i),'scene'):'')+wrap(H('Ways to join')+P(x[4])+P(x[5])+changeMode()+row(B('choose-'+i,'Use '+x[1]+' on my card',room===i)+A('note','Check my preferences')),'invitation')+H('Compare all rooms')+compare()
+ }
+ if(saved&&complete()){
+  const x=rooms[room]
+  return wrap(sm('Fictional practice · private copy')+head('My visit card')+H(x[1]+' · '+x[0])+P(modes[mode]+' · '+x[4+mode])+pair('Sound',x[2])+pair('Light',x[3])+pair('Seat',x[6])+H('Please help me join')+'<ul>'+all(requests,j=>'<li>'+supports[j]+'</li>')+'</ul>'+P('This is a sample conversation aid. No room or support has been arranged.')+row(B('edit','Edit card')+print),'personal')
+ }
+ return head('Private accommodations card','Choose a room, a way of joining and at least one request. This fictional card stays in this browser. No form is sent.')+wrap(wrap(H('My visit')+changeMode()+row(all(rooms,(x,j)=>B('choose-'+j,x[1],room===j)))+(room>=0?P(rooms[room][2]+' · '+rooms[room][3]+(mode>=0?' · '+rooms[room][4+mode]:'')):'')+A('home','Compare the rooms'))+wrap(H('What would help?')+all(supports,(t,j)=>B('request-'+j,t,requests.includes(j)))+row(B('save','Make my card →')),'requests'),'editor')
 }
-act=(k,i)=>{if(k==='quiet')quiet=!quiet;if(k.startsWith('keep')){kept=toggle(kept,i);saved=false}if(k==='save'){if(!kept.length)return fail('Keep one detail from a room first.');saved=true}if(k==='edit')saved=false}
+act=(k,i)=>{
+ if(k==='quiet'){quiet=!quiet;return}
+ if(k==='save'){if(mode<0)return fail('Choose quiet or social participation.');if(room<0)return fail('Choose one room.');if(!requests.length)return fail('Choose at least one request for the host.');saved=true;return}
+ saved=false
+ if(k.startsWith('mode-'))mode=i
+ if(k.startsWith('choose-')){room=i;if(r!=='note'&&mode>=0)route('note')}
+ if(k.startsWith('request-'))requests=toggle(requests,i)
+}
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
+ const el=document.activeElement?.dataset||{}
  $('header').innerHTML=topbar()
- M.innerHTML=alertBox+display()
- $('footer').innerHTML=foot+P(notice)
- after()
- M.dataset.route=r;document.title=title+' · '+L[r]
+ M.innerHTML='<div id="alert" role="alert" tabindex="-1"></div>'+display()
+ let saved=false
+ try{history.replaceState({...history.state,['local'+n]:snapshot()},'');saved=true}catch{}
+ $('footer').innerHTML=foot()+P('Fictional practice only. Nothing is sent. No advice, appointments or messages. '+(saved?'Reload keeps this entry. Start over resets the open activity. Earlier browser history and printed copies may remain.':'This browser blocked saving. Reload will discard new changes.'))
+ after();M.dataset.route=r;document.title=title+' · '+L[r]
  document.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+r)a.setAttribute('aria-current','page')})
  if(change){M.focus({preventScroll:true});scrollTo(0,0)}
- else if(focused||fieldId){let el=focused?$('[data-k="'+focused+'"]'):$('[data-field="'+fieldId+'"]');(el||M).focus({preventScroll:true})}
+ else if(el.k||el.field){
+   const target=el.k?.startsWith('switch-')?$('button[data-k^=mark-]'):el.k?$('[data-k="'+el.k+'"]'):$('[data-field="'+el.field+'"]')
+   if(target)target.focus({preventScroll:true});else {M.focus();scrollTo(0,0)}
+ }
+ $('#status').textContent=summary()
 }
 document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return
- let k=b.dataset.k
- if(k==='print')return window.print()
- if(k==='reset'){clear();if(r!=='home')return route('home');draw(true);return}
- let res=act(k,+k.split('-').at(-1))
+ const b=e.target.closest('button[data-k]');if(!b)return
+ const k=b.dataset.k
+ if(k==='print'){window.print();return}
+ if(k==='reset'){clear();draw();return route('home')}
+ const res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value,t)!==false)draw()})
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,+t.value,t)})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value)!==false)draw()})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
-window.onhashchange=()=>draw(true);draw()
+window.onhashchange=()=>draw(true)
+try{const stored=history.state?.['local'+n];if(stored)restore(stored)}catch{clear()}
+draw()
 </script></body></html>

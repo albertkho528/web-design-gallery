@@ -1,5 +1,6 @@
 {
   "id": "192",
+  "flow": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
   "features": [
     "Campus map",
     "Landmarks",
@@ -7,7 +8,6 @@
     "Reverse directions",
     "Visitor information"
   ],
-  "flow": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
   "views": [
     {
       "path": "index.html#home",
@@ -61,6 +61,31 @@
     },
     {
       "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#landmarks",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#return",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#visitors",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
@@ -95,13 +120,99 @@
       "pass": true
     },
     {
+      "width": 768,
+      "pass": true
+    },
+    {
       "width": 1440,
       "pass": true
     }
   ],
+  "checks": [
+    {
+      "width": 320,
+      "view": "home",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "landmarks",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "path",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "return",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "visitors",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "traced",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "outcome",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "home",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "landmarks",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "path",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "return",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "visitors",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "traced",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "outcome",
+      "violations": []
+    }
+  ],
   "keyboard": true,
   "reducedMotion": true,
-  "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "offline": true
 }

@@ -15265,17 +15265,17 @@ const catalog = [
     "goal": "Explore nonclinical community spaces",
     "strengths": "No personal story needed",
     "tradeoffs": "Not a crisis or counseling channel",
-    "rationale": "A neutral activity-first index lets people explore without explaining why they are there.",
+    "rationale": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
     "sector": "Healthcare & wellness",
     "subsector": "Mental wellness center",
     "intent": "Explore nonclinical community spaces",
     "visual": "Quiet cut-paper scenes / f6f0f6 392b49 59376e ffffff e5dbf0",
-    "layout": "Quiet walkthrough with optional low-stimulation mode",
-    "interaction": "Collect individual sensory details while moving between rooms.",
+    "layout": "Text-first room comparison with optional paper illustrations",
+    "interaction": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
     "motion": "Subtle",
     "research": [
-      "https://www.mind.org.uk/information-support/local-minds/",
-      "https://service-manual.nhs.uk/design-system/patterns"
+      "https://area17.com/clients/humanly",
+      "https://ustwo.com/work/lego-foundation/"
     ],
     "desktop": "desktop.png",
     "schemaVersion": 2,
@@ -15318,15 +15318,15 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
-      "https://www.mind.org.uk/information-support/local-minds/",
-      "https://service-manual.nhs.uk/design-system/patterns"
+      "https://area17.com/clients/humanly",
+      "https://ustwo.com/work/lego-foundation/"
     ],
     "visualLanguage": "Quiet cut-paper scenes",
     "density": "Medium",
-    "desktopNotes": "Quiet walkthrough with optional low-stimulation mode",
+    "desktopNotes": "Text-first room comparison with optional paper illustrations",
     "mobileNotes": "Use the paper table view and follow the task at phone width.",
-    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
-    "task": "Collect individual sensory details while moving between rooms.",
+    "accessibility": "Keyboard and reduced motion. Choices stay in the current browser history entry when available. Start over clears the active demo.",
+    "task": "Choose quiet or social participation, compare three rooms and prepare a private sample accommodations card.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -15716,17 +15716,17 @@ const catalog = [
     "goal": "Rehearse a first visit",
     "strengths": "Makes handoff roles clear",
     "tradeoffs": "No clinical triage or advice",
-    "rationale": "Distinct arrival cards explain the route through a practice without asking for pet details.",
+    "rationale": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
     "sector": "Healthcare & wellness",
     "subsector": "Veterinary service",
     "intent": "Rehearse a first visit",
     "visual": "Playful animal postcards / fffaee 293557 193b75 ffffff dceafa",
-    "layout": "Role-switching station checklist",
-    "interaction": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+    "layout": "Animal postcards and a two-lane station board",
+    "interaction": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
     "motion": "Subtle",
     "research": [
-      "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
-      "https://service-manual.nhs.uk/design-system/patterns"
+      "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/navigation.html",
+      "https://ustwo.com/work/lego-foundation/"
     ],
     "desktop": "desktop.png",
     "schemaVersion": 2,
@@ -15769,15 +15769,15 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
-      "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
-      "https://service-manual.nhs.uk/design-system/patterns"
+      "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/navigation.html",
+      "https://ustwo.com/work/lego-foundation/"
     ],
     "visualLanguage": "Playful animal postcards",
     "density": "Medium",
-    "desktopNotes": "Role-switching station checklist",
+    "desktopNotes": "Animal postcards and a two-lane station board",
     "mobileNotes": "Use the waiting bay view and follow the task at phone width.",
-    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
-    "task": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+    "accessibility": "Keyboard and reduced motion. Choices stay in the current browser history entry when available. Start over clears the active demo.",
+    "task": "Rehearse six station duties as Guardian and Desk and revise an outstanding handover.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -15980,17 +15980,18 @@ const catalog = [
     "goal": "Plan a visitor circuit",
     "strengths": "Separates public and restricted spaces",
     "tradeoffs": "No individual ward information",
-    "rationale": "A wayfinding map keeps family amenities separate from private care areas.",
+    "rationale": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
     "sector": "Healthcare & wellness",
     "subsector": "Rehabilitation center",
     "intent": "Plan a visitor circuit",
     "visual": "Civic visitor map / f3f2e9 203a38 33584d ffffff dae5df",
-    "layout": "Landmark pins with a closure-aware directions panel",
-    "interaction": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+    "layout": "Campus cross-section and sequential text directions",
+    "interaction": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
     "motion": "Subtle",
     "research": [
-      "https://www.sralab.org/visitor",
-      "https://service-manual.nhs.uk/design-system/patterns"
+      "https://appliedinformation.group/insight/a-wayfinding-emergency",
+      "https://appliedinformation.group/projects/the-met",
+      "https://www.w3.org/WAI/tutorials/images/complex/"
     ],
     "desktop": "desktop.png",
     "schemaVersion": 2,
@@ -16029,15 +16030,16 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
-      "https://www.sralab.org/visitor",
-      "https://service-manual.nhs.uk/design-system/patterns"
+      "https://appliedinformation.group/insight/a-wayfinding-emergency",
+      "https://appliedinformation.group/projects/the-met",
+      "https://www.w3.org/WAI/tutorials/images/complex/"
     ],
     "visualLanguage": "Civic visitor map",
     "density": "Medium",
-    "desktopNotes": "Landmark pins with a closure-aware directions panel",
+    "desktopNotes": "Campus cross-section and sequential text directions",
     "mobileNotes": "Use the wayfinding view and follow the task at phone width.",
-    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
-    "task": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+    "accessibility": "Keyboard and reduced motion. Choices stay in the current browser history entry when available. Start over clears the active demo.",
+    "task": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -17502,20 +17504,24 @@ const catalog = [
     "sector": "Education & training",
     "subsector": "Adult literacy",
     "audience": "Adults practising everyday reading",
-    "style": "Large print",
+    "style": "Illustrated high street",
     "goal": "Walk the street",
-    "strengths": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+    "strengths": "Open any shop, reveal its sign and enter the opening hour. Revisit just the missed signs until all three hours are correct.",
     "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
-    "rationale": "Teach functional reading through familiar signage instead of an abstract comprehension form. Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+    "rationale": "Practice reading signs in an everyday setting. Open any shop, reveal its sign and enter the opening hour. Revisit just the missed signs until all three hours are correct.",
     "intent": "Walk the street",
-    "visual": "Large print / fffdf5 142f3d f9d053 284a71",
-    "layout": "Large-print street directory",
-    "interaction": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+    "visual": "Illustrated high street / fffdf5 142f3d f9d053 284a71",
+    "layout": "A street of illustrated doors above a large-print directory and a separate retry lane",
+    "interaction": "Open any shop, reveal its sign and enter the opening hour. Revisit just the missed signs until all three hours are correct.",
     "motion": "Motion-free activities and optional hover shift",
     "research": [
       {
         "url": "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/",
-        "takeaway": "Teach functional reading through familiar signage instead of an abstract comprehension form."
+        "takeaway": "Practice reading signs in an everyday setting."
+      },
+      {
+        "url": "https://ustwo.com/work/lego-foundation/",
+        "takeaway": "Offer equal routes into the activity for readers who use text or pictures."
       }
     ],
     "routes": [
@@ -17545,11 +17551,11 @@ const catalog = [
     "schemaVersion": 2,
     "purpose": "Learn",
     "industry": "Adult literacy",
-    "visualLanguage": "Large print",
+    "visualLanguage": "Illustrated high street",
     "density": "Medium",
     "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
-    "desktopNotes": "Large-print street directory",
-    "mobileNotes": "Open Walk the street to try the activity at phone width.",
+    "desktopNotes": "A street of illustrated doors above a large-print directory and a separate retry lane.",
+    "mobileNotes": "Each door and its large-print equivalent go directly to the sign. Missed doors stay available below the list.",
     "devices": [
       "Desktop",
       "Mobile"
@@ -17557,7 +17563,8 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "references": [
-      "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/"
+      "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/",
+      "https://ustwo.com/work/lego-foundation/"
     ],
     "interiorRoute": 1,
     "thumbs": {
@@ -17952,20 +17959,24 @@ const catalog = [
     "sector": "Education & training",
     "subsector": "Academic workshop",
     "audience": "Graduate writers",
-    "style": "Scholarly annotations",
+    "style": "Editorial proof board",
     "goal": "Choose an abstract",
-    "strengths": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+    "strengths": "Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
     "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
-    "rationale": "Connect academic writing guidance to a focused revision exercise. Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+    "rationale": "Make the scope of the claim answerable with the evidence available. Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
     "intent": "Choose an abstract",
-    "visual": "Scholarly annotations / f4f1e7 282822 e2c6c4 76393e",
-    "layout": "Scholarly margin exchange",
-    "interaction": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+    "visual": "Editorial proof board / f4f1e7 282822 e2c6c4 76393e",
+    "layout": "A disputed inference leads to sentence-level annotations, evidence matches and a side-by-side revision",
+    "interaction": "Compare two fictional claims, annotate both sentences of one draft, match the observation and the missing measure, challenge the inference and justify a narrower conclusion.",
     "motion": "Motion-free activities and optional hover shift",
     "research": [
       {
-        "url": "https://writingcenter.unc.edu/tips-and-tools/",
-        "takeaway": "Connect academic writing guidance to a focused revision exercise."
+        "url": "https://writingcenter.fas.harvard.edu/thesis",
+        "takeaway": "Make the scope of the claim answerable with the evidence available."
+      },
+      {
+        "url": "https://ustwo.com/work/brilliant/",
+        "takeaway": "Let the learner retry the specific reasoning step that failed."
       }
     ],
     "routes": [
@@ -18000,11 +18011,11 @@ const catalog = [
     "schemaVersion": 2,
     "purpose": "Learn",
     "industry": "Academic workshop",
-    "visualLanguage": "Scholarly annotations",
+    "visualLanguage": "Editorial proof board",
     "density": "High",
     "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
-    "desktopNotes": "Scholarly margin exchange",
-    "mobileNotes": "Open Choose an abstract to try the activity at phone width.",
+    "desktopNotes": "A disputed inference leads to sentence-level annotations, evidence matches and a side-by-side revision.",
+    "mobileNotes": "Sentence numbers, selected evidence and the disputed claim remain legible in a single reading column.",
     "devices": [
       "Desktop",
       "Mobile"
@@ -18012,7 +18023,8 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "references": [
-      "https://writingcenter.unc.edu/tips-and-tools/"
+      "https://writingcenter.fas.harvard.edu/thesis",
+      "https://ustwo.com/work/brilliant/"
     ],
     "interiorRoute": 1,
     "thumbs": {
@@ -18106,20 +18118,24 @@ const catalog = [
     "sector": "Education & training",
     "subsector": "Student mentorship",
     "audience": "Students exploring study options",
-    "style": "Dialogue map",
+    "style": "Meeting timeline",
     "goal": "Meet a mentor",
-    "strengths": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+    "strengths": "Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
     "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
-    "rationale": "Use a concrete exchange to explain the relationship between student and mentor before a meeting. Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+    "rationale": "Give the learner a purpose and a concrete action for the next meeting. Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
     "intent": "Meet a mentor",
-    "visual": "Dialogue map / f5ecff 332748 efb9cf 603483",
-    "layout": "Scripted conversation and priority stack",
-    "interaction": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+    "visual": "Meeting timeline / f5ecff 332748 efb9cf 603483",
+    "layout": "A time strip leads into paired mentor notes and an editable minute-by-minute rehearsal",
+    "interaction": "Choose a purpose, compare mentor notes and allocate minutes. Rehearse one follow-up grounded in an observation and close the brief with a specific action.",
     "motion": "Motion-free activities and optional hover shift",
     "research": [
       {
-        "url": "https://www.mentoring.org/",
-        "takeaway": "Use a concrete exchange to explain the relationship between student and mentor before a meeting."
+        "url": "https://www.mentoring.org/resource/elements-of-effective-practice-for-mentoring/",
+        "takeaway": "Give the learner a purpose and a concrete action for the next meeting."
+      },
+      {
+        "url": "https://work.co/clients/planned-parenthood/",
+        "takeaway": "Organize guidance around the next user decision. Show two fictional cases to compare."
       }
     ],
     "routes": [
@@ -18150,11 +18166,11 @@ const catalog = [
     "schemaVersion": 2,
     "purpose": "Learn",
     "industry": "Student mentorship",
-    "visualLanguage": "Dialogue map",
+    "visualLanguage": "Meeting timeline",
     "density": "Medium",
     "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
-    "desktopNotes": "Scripted conversation and priority stack",
-    "mobileNotes": "Open Meet a mentor to try the activity at phone width.",
+    "desktopNotes": "A time strip leads into paired mentor notes and an editable minute-by-minute rehearsal.",
+    "mobileNotes": "Stack the case notes, keep minute counts visible and use buttons to reorder without dragging.",
     "devices": [
       "Desktop",
       "Mobile"
@@ -18162,7 +18178,8 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "references": [
-      "https://www.mentoring.org/"
+      "https://www.mentoring.org/resource/elements-of-effective-practice-for-mentoring/",
+      "https://work.co/clients/planned-parenthood/"
     ],
     "interiorRoute": 1,
     "thumbs": {

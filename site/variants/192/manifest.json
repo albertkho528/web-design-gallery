@@ -6,17 +6,18 @@
   "goal": "Plan a visitor circuit",
   "strengths": "Separates public and restricted spaces",
   "tradeoffs": "No individual ward information",
-  "rationale": "A wayfinding map keeps family amenities separate from private care areas.",
+  "rationale": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
   "sector": "Healthcare and wellness",
   "subsector": "Rehabilitation center",
   "intent": "Plan a visitor circuit",
   "visual": "Civic visitor map / f3f2e9 203a38 33584d ffffff dae5df",
-  "layout": "Landmark pins with a closure-aware directions panel",
-  "interaction": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+  "layout": "Campus cross-section and sequential text directions",
+  "interaction": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
   "motion": "Subtle",
   "research": [
-    "https://www.sralab.org/visitor",
-    "https://service-manual.nhs.uk/design-system/patterns"
+    "https://appliedinformation.group/insight/a-wayfinding-emergency",
+    "https://appliedinformation.group/projects/the-met",
+    "https://www.w3.org/WAI/tutorials/images/complex/"
   ],
   "desktop": "desktop.png",
   "schemaVersion": 2,
@@ -55,15 +56,16 @@
   ],
   "purpose": "Plan a visit",
   "references": [
-    "https://www.sralab.org/visitor",
-    "https://service-manual.nhs.uk/design-system/patterns"
+    "https://appliedinformation.group/insight/a-wayfinding-emergency",
+    "https://appliedinformation.group/projects/the-met",
+    "https://www.w3.org/WAI/tutorials/images/complex/"
   ],
   "visualLanguage": "Civic visitor map",
   "density": "Medium",
-  "desktopNotes": "Landmark pins with a closure-aware directions panel",
+  "desktopNotes": "Campus cross-section and sequential text directions",
   "mobileNotes": "Use the wayfinding view and follow the task at phone width.",
-  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
-  "task": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+  "accessibility": "Keyboard and reduced motion. Choices stay in the current browser history entry when available. Start over clears the active demo.",
+  "task": "Trace a public route through named junctions and reverse the same itinerary around a simulated closure.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

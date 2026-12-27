@@ -4,20 +4,24 @@
   "sector": "Education and training",
   "subsector": "Adult literacy",
   "audience": "Adults practising everyday reading",
-  "style": "Large print",
+  "style": "Illustrated high street",
   "goal": "Walk the street",
-  "strengths": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "strengths": "Open any shop, reveal its sign and enter the opening hour. Revisit just the missed signs until all three hours are correct.",
   "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
-  "rationale": "Teach functional reading through familiar signage instead of an abstract comprehension form. Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "rationale": "Practice reading signs in an everyday setting. Open any shop, reveal its sign and enter the opening hour. Revisit just the missed signs until all three hours are correct.",
   "intent": "Walk the street",
-  "visual": "Large print / fffdf5 142f3d f9d053 284a71",
-  "layout": "Large-print street directory",
-  "interaction": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "visual": "Illustrated high street / fffdf5 142f3d f9d053 284a71",
+  "layout": "A street of illustrated doors above a large-print directory and a separate retry lane",
+  "interaction": "Open any shop, reveal its sign and enter the opening hour. Revisit just the missed signs until all three hours are correct.",
   "motion": "Motion-free activities and optional hover shift",
   "research": [
     {
       "url": "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/",
-      "takeaway": "Teach functional reading through familiar signage instead of an abstract comprehension form."
+      "takeaway": "Practice reading signs in an everyday setting."
+    },
+    {
+      "url": "https://ustwo.com/work/lego-foundation/",
+      "takeaway": "Offer equal routes into the activity for readers who use text or pictures."
     }
   ],
   "routes": [
@@ -47,11 +51,11 @@
   "schemaVersion": 2,
   "purpose": "Learn",
   "industry": "Adult literacy",
-  "visualLanguage": "Large print",
+  "visualLanguage": "Illustrated high street",
   "density": "Medium",
   "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
-  "desktopNotes": "Large-print street directory",
-  "mobileNotes": "Open Walk the street to try the activity at phone width.",
+  "desktopNotes": "A street of illustrated doors above a large-print directory and a separate retry lane.",
+  "mobileNotes": "Each door and its large-print equivalent go directly to the sign. Missed doors stay available below the list.",
   "devices": [
     "Desktop",
     "Mobile"
@@ -59,7 +63,8 @@
   "collection": "Business collections",
   "scope": "Full website",
   "references": [
-    "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/"
+    "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/",
+    "https://ustwo.com/work/lego-foundation/"
   ],
   "interiorRoute": 1,
   "thumbs": {
