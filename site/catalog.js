@@ -21965,5 +21965,1437 @@ const catalog = [
     "density": "Medium",
     "visualLanguage": "Vermilion market circular",
     "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "281",
+    "title": "The Estuary Post",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Local editorial",
+    "audience": "Civic readers",
+    "style": "Broadsheet",
+    "goal": "Dispatch",
+    "strengths": "Compare a harbor dispatch with original tide logs, replace two inaccurate passages in place and publish a local redline with linked evidence.",
+    "tradeoffs": "Preset local editorial scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Corrections should explicitly identify the changed statement and supporting record. Compare a harbor dispatch with original tide logs, replace two inaccurate passages in place and publish a local redline with linked evidence.",
+    "intent": "Dispatch",
+    "visual": "Broadsheet • masthead sections and article rail / f5f1df 182921 efba54",
+    "layout": "Broadsheet • masthead sections and article rail",
+    "interaction": "Compare a harbor dispatch with original tide logs, replace two inaccurate passages in place and publish a local redline with linked evidence.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.theguardian.com/news/2026/mar/01/corrections-and-clarifications",
+        "takeaway": "Corrections should explicitly identify the changed statement and supporting record."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Front page"
+      },
+      {
+        "path": "index.html#column",
+        "label": "Dispatch"
+      },
+      {
+        "path": "index.html#log",
+        "label": "Harbor records"
+      },
+      {
+        "path": "index.html#amend",
+        "label": "Copy desk"
+      },
+      {
+        "path": "index.html#notice",
+        "label": "Corrections"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.theguardian.com/news/2026/mar/01/corrections-and-clarifications"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Local editorial",
+    "visualLanguage": "Broadsheet",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Broadsheet • masthead sections and article rail",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "282",
+    "title": "Night Ferry Cuts",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Film editing",
+    "audience": "Short film editors",
+    "style": "Cinema matte",
+    "goal": "Source monitor",
+    "strengths": "Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+    "tradeoffs": "Preset film editing scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Trim from a source monitor with independent in and out markers. Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+    "intent": "Source monitor",
+    "visual": "Cinema matte • monitor tabs and transport deck / 12151d f5ede4 ff805a",
+    "layout": "Cinema matte • monitor tabs and transport deck",
+    "interaction": "Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-in-and-out-points-in-the-source-monitor.html",
+        "takeaway": "Trim from a source monitor with independent in and out markers."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Premiere"
+      },
+      {
+        "path": "index.html#source",
+        "label": "Source monitor"
+      },
+      {
+        "path": "index.html#trim",
+        "label": "Cut check"
+      },
+      {
+        "path": "index.html#deck",
+        "label": "Excerpt"
+      },
+      {
+        "path": "index.html#notes",
+        "label": "Credits"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-in-and-out-points-in-the-source-monitor.html"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Film editing",
+    "visualLanguage": "Cinema matte",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Cinema matte • monitor tabs and transport deck",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "283",
+    "title": "Quiet Carnival",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Inclusive festival",
+    "audience": "Families planning access",
+    "style": "Striped playbill",
+    "goal": "Sensory map",
+    "strengths": "Explore the sensory map, switch from a standard performance to its adapted version and rehearse leaving and returning through an accessible exit.",
+    "tradeoffs": "Preset inclusive festival scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Show the freedom to leave and return during a relaxed performance. Explore the sensory map, switch from a standard performance to its adapted version and rehearse leaving and returning through an accessible exit.",
+    "intent": "Sensory map",
+    "visual": "Striped playbill • tear-off wayfinding tabs / ffe6ef 45134d ffae60",
+    "layout": "Striped playbill • tear-off wayfinding tabs",
+    "interaction": "Explore the sensory map, switch from a standard performance to its adapted version and rehearse leaving and returning through an accessible exit.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://events.nationaltheatre.org.uk/",
+        "takeaway": "Show the freedom to leave and return during a relaxed performance."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Playbill"
+      },
+      {
+        "path": "index.html#hall",
+        "label": "Sensory map"
+      },
+      {
+        "path": "index.html#show",
+        "label": "Performance"
+      },
+      {
+        "path": "index.html#pause",
+        "label": "Quiet tent"
+      },
+      {
+        "path": "index.html#return",
+        "label": "Reentry"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://events.nationaltheatre.org.uk/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Inclusive festival",
+    "visualLanguage": "Striped playbill",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Striped playbill • tear-off wayfinding tabs",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "284",
+    "title": "Parcel Planet",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Illustrator membership",
+    "audience": "Illustration fans",
+    "style": "Postal ephemera",
+    "goal": "Open letter",
+    "strengths": "Open a guest issue, unlock sleeve inserts with a suitable simulated access pass and assemble a stamped reply postcard without joining.",
+    "tradeoffs": "Preset illustrator membership scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Separate public samples and tier-specific extras. Open a guest issue, unlock sleeve inserts with a suitable simulated access pass and assemble a stamped reply postcard without joining.",
+    "intent": "Open letter",
+    "visual": "Postal ephemera • mailbox folders / e4efff 142f62 ffbdac",
+    "layout": "Postal ephemera • mailbox folders",
+    "interaction": "Open a guest issue, unlock sleeve inserts with a suitable simulated access pass and assemble a stamped reply postcard without joining.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://help.ko-fi.com/hc/en-us/articles/4402945994001-Ko-fi-Memberships-and-Membership-Tiers",
+        "takeaway": "Separate public samples and tier-specific extras."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Mailbox"
+      },
+      {
+        "path": "index.html#issue",
+        "label": "Open letter"
+      },
+      {
+        "path": "index.html#passes",
+        "label": "Guest passes"
+      },
+      {
+        "path": "index.html#sleeve",
+        "label": "Sleeve"
+      },
+      {
+        "path": "index.html#post",
+        "label": "Reply card"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://help.ko-fi.com/hc/en-us/articles/4402945994001-Ko-fi-Memberships-and-Membership-Tiers"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Illustrator membership",
+    "visualLanguage": "Postal ephemera",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Postal ephemera • mailbox folders",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "285",
+    "title": "Depth Orchard",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Still life studio",
+    "audience": "Art directors",
+    "style": "Lens viewfinder",
+    "goal": "Lens",
+    "strengths": "Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+    "tradeoffs": "Preset still life studio scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Visualize focus falloff by depth within the frame. Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+    "intent": "Lens",
+    "visual": "Lens viewfinder • optical scale sidebar / 22251a fdf7d9 d6ef71",
+    "layout": "Lens viewfinder • optical scale sidebar",
+    "interaction": "Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://docs.blender.org/api/htmlI/x8543.html",
+        "takeaway": "Visualize focus falloff by depth within the frame."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Portfolio"
+      },
+      {
+        "path": "index.html#camera",
+        "label": "Lens"
+      },
+      {
+        "path": "index.html#plates",
+        "label": "Contact sheet"
+      },
+      {
+        "path": "index.html#stack",
+        "label": "Composite"
+      },
+      {
+        "path": "index.html#set",
+        "label": "Set notes"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://docs.blender.org/api/htmlI/x8543.html"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Still life studio",
+    "visualLanguage": "Lens viewfinder",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Lens viewfinder • optical scale sidebar",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "286",
+    "title": "Moth Arcade",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Puzzle games",
+    "audience": "Solo puzzle players",
+    "style": "Pixel marquee",
+    "goal": "Light maze",
+    "strengths": "Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+    "tradeoffs": "Preset puzzle games scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Provide progressive solo challenges and retry at the current level. Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+    "intent": "Light maze",
+    "visual": "Pixel marquee • game cabinet buttons / 201339 fff3c7 69eac4",
+    "layout": "Pixel marquee • game cabinet buttons",
+    "interaction": "Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.thinkfun.com/en-US/thinkfun/service/thinkfun",
+        "takeaway": "Provide progressive solo challenges and retry at the current level."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Arcade"
+      },
+      {
+        "path": "index.html#game",
+        "label": "Light maze"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "How to play"
+      },
+      {
+        "path": "index.html#score",
+        "label": "Run card"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.thinkfun.com/en-US/thinkfun/service/thinkfun"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Puzzle games",
+    "visualLanguage": "Pixel marquee",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Pixel marquee • game cabinet buttons",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "287",
+    "title": "Phase Garden",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Silent visual label",
+    "audience": "Visual performance artists",
+    "style": "Oscilloscope panorama",
+    "goal": "Patch",
+    "strengths": "Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+    "tradeoffs": "Preset silent visual label scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Show how changing modulation shape alters a repeated visual cycle. Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+    "intent": "Patch",
+    "visual": "Oscilloscope panorama • signal patch bay / 0b1916 dbfff1 aaf9ae",
+    "layout": "Oscilloscope panorama • signal patch bay",
+    "interaction": "Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://learningsynths.ableton.com/en/lfos/changing-the-modulation-shape",
+        "takeaway": "Show how changing modulation shape alters a repeated visual cycle."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Signal"
+      },
+      {
+        "path": "index.html#mixer",
+        "label": "Patch"
+      },
+      {
+        "path": "index.html#scope",
+        "label": "Phase"
+      },
+      {
+        "path": "index.html#strip",
+        "label": "Score"
+      },
+      {
+        "path": "index.html#manual",
+        "label": "Signal guide"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://learningsynths.ableton.com/en/lfos/changing-the-modulation-shape"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Silent visual label",
+    "visualLanguage": "Oscilloscope panorama",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Oscilloscope panorama • signal patch bay",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "288",
+    "title": "Skipstone Frames",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Animation atelier",
+    "audience": "Beginning animators",
+    "style": "Tracing paper",
+    "goal": "Exposure sheet",
+    "strengths": "Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+    "tradeoffs": "Preset animation atelier scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "See neighboring frames through translucent onion skins. Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+    "intent": "Exposure sheet",
+    "visual": "Tracing paper • pegboard timeline / fffbf3 212034 ffcf2d",
+    "layout": "Tracing paper • pegboard timeline",
+    "interaction": "Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://docs.krita.org/en/reference_manual/dockers/onion_skin.html",
+        "takeaway": "See neighboring frames through translucent onion skins."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Sketchbook"
+      },
+      {
+        "path": "index.html#frames",
+        "label": "Exposure sheet"
+      },
+      {
+        "path": "index.html#pose",
+        "label": "Light table"
+      },
+      {
+        "path": "index.html#flip",
+        "label": "Flipbook"
+      },
+      {
+        "path": "index.html#notes",
+        "label": "Principles"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://docs.krita.org/en/reference_manual/dockers/onion_skin.html"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Animation atelier",
+    "visualLanguage": "Tracing paper",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Tracing paper • pegboard timeline",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "289",
+    "title": "Underpainting House",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Conservation exhibition",
+    "audience": "Museum visitors",
+    "style": "Old master salon",
+    "goal": "Imaging room",
+    "strengths": "Move a reveal curtain across a fictional painting, record hidden details at two depths and read the reconstructed provenance.",
+    "tradeoffs": "Preset conservation exhibition scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Explain technical imaging as a second view under paint. Move a reveal curtain across a fictional painting, record hidden details at two depths and read the reconstructed provenance.",
+    "intent": "Imaging room",
+    "visual": "Old master salon • gallery doorways / 421f20 fff1d5 cfa874",
+    "layout": "Old master salon • gallery doorways",
+    "interaction": "Move a reveal curtain across a fictional painting, record hidden details at two depths and read the reconstructed provenance.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.metmuseum.org/-/media/files/learn/family%20map%20and%20guides/what%20is%20art%20conservation.pdf#page=3",
+        "takeaway": "Explain technical imaging as a second view under paint."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Salon"
+      },
+      {
+        "path": "index.html#layer",
+        "label": "Imaging room"
+      },
+      {
+        "path": "index.html#journal",
+        "label": "Observations"
+      },
+      {
+        "path": "index.html#history",
+        "label": "Provenance"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.metmuseum.org/-/media/files/learn/family%20map%20and%20guides/what%20is%20art%20conservation.pdf#page=3"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Conservation exhibition",
+    "visualLanguage": "Old master salon",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Old master salon • gallery doorways",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "290",
+    "title": "Town Cuttings",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Newspaper archive",
+    "audience": "Family historians",
+    "style": "Lithograph collage",
+    "goal": "Page eight",
+    "strengths": "Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+    "tradeoffs": "Preset newspaper archive scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Offer bounded clipping with source information. Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+    "intent": "Page eight",
+    "visual": "Lithograph collage • accession drawer / efe8d9 22201e b6cfc8",
+    "layout": "Lithograph collage • accession drawer",
+    "interaction": "Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://guides.loc.gov/chronicling-america/images",
+        "takeaway": "Offer bounded clipping with source information."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Index"
+      },
+      {
+        "path": "index.html#archive",
+        "label": "Page eight"
+      },
+      {
+        "path": "index.html#clip",
+        "label": "Crop desk"
+      },
+      {
+        "path": "index.html#folio",
+        "label": "My clipping"
+      },
+      {
+        "path": "index.html#source",
+        "label": "Source note"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://guides.loc.gov/chronicling-america/images"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Newspaper archive",
+    "visualLanguage": "Lithograph collage",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Lithograph collage • accession drawer",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "291",
+    "title": "Caption Pier",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Screen accessibility",
+    "audience": "Caption editors",
+    "style": "Subtitling console",
+    "goal": "Line breaks",
+    "strengths": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+    "tradeoffs": "Preset screen accessibility scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Keep linguistic units together across lines. Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+    "intent": "Line breaks",
+    "visual": "Subtitling console • timed transcript rail / 122846 f3f6ff 68e0ed",
+    "layout": "Subtitling console • timed transcript rail",
+    "interaction": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://dcmp.org/learn/captioningkey/597",
+        "takeaway": "Keep linguistic units together across lines."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Desk"
+      },
+      {
+        "path": "index.html#booth",
+        "label": "Line breaks"
+      },
+      {
+        "path": "index.html#time",
+        "label": "Timing"
+      },
+      {
+        "path": "index.html#reel",
+        "label": "Playback"
+      },
+      {
+        "path": "index.html#style",
+        "label": "House rules"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://dcmp.org/learn/captioningkey/597"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Screen accessibility",
+    "visualLanguage": "Subtitling console",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Subtitling console • timed transcript rail",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "292",
+    "title": "Side Alley Ink",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Comics publisher",
+    "audience": "Serial readers",
+    "style": "Ink splash",
+    "goal": "Read",
+    "strengths": "Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+    "tradeoffs": "Preset comics publisher scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Use panel size and arrangement to steer reading flow. Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+    "intent": "Read",
+    "visual": "Ink splash • panel gutters / ffe449 151515 ff816a",
+    "layout": "Ink splash • panel gutters",
+    "interaction": "Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.clipstudio.net/how-to-draw/archives/160963",
+        "takeaway": "Use panel size and arrangement to steer reading flow."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Cover"
+      },
+      {
+        "path": "index.html#panel",
+        "label": "Read"
+      },
+      {
+        "path": "index.html#zoom",
+        "label": "Magnifier"
+      },
+      {
+        "path": "index.html#end",
+        "label": "Secret page"
+      },
+      {
+        "path": "index.html#after",
+        "label": "Sketch notes"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.clipstudio.net/how-to-draw/archives/160963"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Comics publisher",
+    "visualLanguage": "Ink splash",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Ink splash • panel gutters",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "293",
+    "title": "Block Letter Bureau",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Display type foundry",
+    "audience": "Identity designers",
+    "style": "Monumental glyph",
+    "goal": "Axes",
+    "strengths": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+    "tradeoffs": "Preset display type foundry scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Expose axis changes on a live specimen. Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+    "intent": "Axes",
+    "visual": "Monumental glyph • specimen index / eee8ff 301755 c8aafa",
+    "layout": "Monumental glyph • specimen index",
+    "interaction": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://web.dev/articles/variable-fonts",
+        "takeaway": "Expose axis changes on a live specimen."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "ABC"
+      },
+      {
+        "path": "index.html#bench",
+        "label": "Axes"
+      },
+      {
+        "path": "index.html#sizes",
+        "label": "Proof sizes"
+      },
+      {
+        "path": "index.html#export",
+        "label": "Specimen"
+      },
+      {
+        "path": "index.html#license",
+        "label": "Use notes"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://web.dev/articles/variable-fonts"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Display type foundry",
+    "visualLanguage": "Monumental glyph",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Monumental glyph • specimen index",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "294",
+    "title": "Resonance Vault",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Broadcast archive",
+    "audience": "Documentary researchers",
+    "style": "Tape reels",
+    "goal": "Find tapes",
+    "strengths": "Narrow a silent radio archive with facets, inspect rights and excerpt transcripts using permitted reuse terms to generate an attribution.",
+    "tradeoffs": "Preset broadcast archive scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Combine metadata filters with individual record details. Narrow a silent radio archive with facets, inspect rights and excerpt transcripts using permitted reuse terms to generate an attribution.",
+    "intent": "Find tapes",
+    "visual": "Tape reels • accession catalog / f4ebe0 332c29 f5a54a",
+    "layout": "Tape reels • accession catalog",
+    "interaction": "Narrow a silent radio archive with facets, inspect rights and excerpt transcripts using permitted reuse terms to generate an attribution.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.archives.gov/news/archives-home-resources",
+        "takeaway": "Combine metadata filters with individual record details."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Vault"
+      },
+      {
+        "path": "index.html#search",
+        "label": "Find tapes"
+      },
+      {
+        "path": "index.html#record",
+        "label": "Transcript"
+      },
+      {
+        "path": "index.html#credit",
+        "label": "Attribution"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Rights"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.archives.gov/news/archives-home-resources"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Broadcast archive",
+    "visualLanguage": "Tape reels",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Tape reels • accession catalog",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "295",
+    "title": "Tiny Channel",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Independent creator studio",
+    "audience": "Video creators",
+    "style": "Creator dashboard",
+    "goal": "Edit poster",
+    "strengths": "Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+    "tradeoffs": "Preset independent creator studio scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Preview poster hierarchy at actual thumbnail scale. Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+    "intent": "Edit poster",
+    "visual": "Creator dashboard • desktop and mobile tabs / fff5ec 122842 ff8878",
+    "layout": "Creator dashboard • desktop and mobile tabs",
+    "interaction": "Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.canva.com/create/youtube-thumbnails/",
+        "takeaway": "Preview poster hierarchy at actual thumbnail scale."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Channel"
+      },
+      {
+        "path": "index.html#paint",
+        "label": "Edit poster"
+      },
+      {
+        "path": "index.html#crop",
+        "label": "Square crop"
+      },
+      {
+        "path": "index.html#publish",
+        "label": "Channel grid"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "Safe areas"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.canva.com/create/youtube-thumbnails/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Independent creator studio",
+    "visualLanguage": "Creator dashboard",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Creator dashboard • desktop and mobile tabs",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "296",
+    "title": "Night Wing Stage",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Theater lighting",
+    "audience": "Community theater crews",
+    "style": "Dark proscenium",
+    "goal": "Rig",
+    "strengths": "Blend RGB spotlights to reach two distinct scripted moods, store cues and operate a manual scene change.",
+    "tradeoffs": "Preset theater lighting scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Combine colored light beams to build stage atmosphere. Blend RGB spotlights to reach two distinct scripted moods, store cues and operate a manual scene change.",
+    "intent": "Rig",
+    "visual": "Dark proscenium • cue wings / 160f24 fbf4ff e8a9ff",
+    "layout": "Dark proscenium • cue wings",
+    "interaction": "Blend RGB spotlights to reach two distinct scripted moods, store cues and operate a manual scene change.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://theatrecrafts.com/pages/home/topics/lighting/choosing-and-using-colour/",
+        "takeaway": "Combine colored light beams to build stage atmosphere."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "House"
+      },
+      {
+        "path": "index.html#light",
+        "label": "Rig"
+      },
+      {
+        "path": "index.html#book",
+        "label": "Cue book"
+      },
+      {
+        "path": "index.html#call",
+        "label": "Show call"
+      },
+      {
+        "path": "index.html#script",
+        "label": "Script"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://theatrecrafts.com/pages/home/topics/lighting/choosing-and-using-colour/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Theater lighting",
+    "visualLanguage": "Dark proscenium",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Dark proscenium • cue wings",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "297",
+    "title": "Grain Kite",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Printmaking cooperative",
+    "audience": "Print collectors",
+    "style": "Carved stripe",
+    "goal": "Block",
+    "strengths": "Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+    "tradeoffs": "Preset printmaking cooperative scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "A relief impression reverses the carved block. Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+    "intent": "Block",
+    "visual": "Carved stripe • workshop stations / ffe8c4 291f1a fb8860",
+    "layout": "Carved stripe • workshop stations",
+    "interaction": "Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.metmuseum.org/es/perspectives/materials-and-techniques-printmaking-woodcut",
+        "takeaway": "A relief impression reverses the carved block."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Kite shop"
+      },
+      {
+        "path": "index.html#plate",
+        "label": "Block"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Proof"
+      },
+      {
+        "path": "index.html#run",
+        "label": "Press"
+      },
+      {
+        "path": "index.html#rack",
+        "label": "Drying rack"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.metmuseum.org/es/perspectives/materials-and-techniques-printmaking-woodcut"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Printmaking cooperative",
+    "visualLanguage": "Carved stripe",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Carved stripe • workshop stations",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "298",
+    "title": "Lockside Tales",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Interactive fiction",
+    "audience": "Story explorers",
+    "style": "Pocket novel",
+    "goal": "Read",
+    "strengths": "Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+    "tradeoffs": "Preset interactive fiction scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Let branching text remember choices that affect later scenes. Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+    "intent": "Read",
+    "visual": "Pocket novel • bookmarks and chapter margins / 162c3a ffe9cc 93cbd5",
+    "layout": "Pocket novel • bookmarks and chapter margins",
+    "interaction": "Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.inklestudios.com/inklewriter/",
+        "takeaway": "Let branching text remember choices that affect later scenes."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Cover"
+      },
+      {
+        "path": "index.html#reader",
+        "label": "Read"
+      },
+      {
+        "path": "index.html#map",
+        "label": "Choices"
+      },
+      {
+        "path": "index.html#end",
+        "label": "Endings"
+      },
+      {
+        "path": "index.html#preface",
+        "label": "Preface"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.inklestudios.com/inklewriter/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Interactive fiction",
+    "visualLanguage": "Pocket novel",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Pocket novel • bookmarks and chapter margins",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "299",
+    "title": "Marks of Noon",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Writing exhibition",
+    "audience": "Language enthusiasts",
+    "style": "Stone pillar",
+    "goal": "Parallel texts",
+    "strengths": "Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+    "tradeoffs": "Preset writing exhibition scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Compare parallel texts to understand an unfamiliar writing system. Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+    "intent": "Parallel texts",
+    "visual": "Stone pillar • bilingual wall keys / e9eee5 18382c b2d2c2",
+    "layout": "Stone pillar • bilingual wall keys",
+    "interaction": "Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22",
+        "takeaway": "Compare parallel texts to understand an unfamiliar writing system."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Courtyard"
+      },
+      {
+        "path": "index.html#wall",
+        "label": "Parallel texts"
+      },
+      {
+        "path": "index.html#key",
+        "label": "Lexicon"
+      },
+      {
+        "path": "index.html#tablet",
+        "label": "New tablet"
+      },
+      {
+        "path": "index.html#reading",
+        "label": "Reading"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Writing exhibition",
+    "visualLanguage": "Stone pillar",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Stone pillar • bilingual wall keys",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
+  },
+  {
+    "id": "300",
+    "title": "Orbital Evenings",
+    "sector": "Media, creative & entertainment",
+    "subsector": "Planetarium",
+    "audience": "Sky watchers",
+    "style": "Star dome",
+    "goal": "Orbit",
+    "strengths": "Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+    "tradeoffs": "Preset planetarium scenarios only. Story and interactions are illustrative and local to this tab.",
+    "rationale": "Link illuminated fraction to position during a lunar cycle. Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+    "intent": "Orbit",
+    "visual": "Star dome • orbital controls / 080d25 e7edff bbc6ff",
+    "layout": "Star dome • orbital controls",
+    "interaction": "Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://science.nasa.gov/moon/moon-phases/",
+        "takeaway": "Link illuminated fraction to position during a lunar cycle."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Observatory"
+      },
+      {
+        "path": "index.html#orbit",
+        "label": "Orbit"
+      },
+      {
+        "path": "index.html#dome",
+        "label": "Double dome"
+      },
+      {
+        "path": "index.html#notes",
+        "label": "Sky notes"
+      },
+      {
+        "path": "index.html#log",
+        "label": "Field log"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://science.nasa.gov/moon/moon-phases/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Planetarium",
+    "visualLanguage": "Star dome",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Star dome • orbital controls",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Explore culture",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "media entertainment creative design music production"
   }
 ];

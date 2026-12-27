@@ -1,0 +1,107 @@
+{
+  "id": "292",
+  "features": [
+    "Cover",
+    "Read",
+    "Magnifier",
+    "Secret page",
+    "Sketch notes"
+  ],
+  "flow": "Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#panel",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#zoom",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#end",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#after",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#panel",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#zoom",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#end",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#after",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#panel",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#zoom",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#end",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#after",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

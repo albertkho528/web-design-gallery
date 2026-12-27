@@ -1,0 +1,107 @@
+{
+  "id": "282",
+  "features": [
+    "Premiere",
+    "Source monitor",
+    "Cut check",
+    "Excerpt",
+    "Credits"
+  ],
+  "flow": "Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#source",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#trim",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#deck",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#source",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#trim",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#deck",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#source",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#trim",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#deck",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

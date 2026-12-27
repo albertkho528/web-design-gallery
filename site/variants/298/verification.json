@@ -1,0 +1,107 @@
+{
+  "id": "298",
+  "features": [
+    "Cover",
+    "Read",
+    "Choices",
+    "Endings",
+    "Preface"
+  ],
+  "flow": "Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#map",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#end",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#preface",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#map",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#end",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#preface",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#map",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#end",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#preface",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

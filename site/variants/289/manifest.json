@@ -1,0 +1,67 @@
+{
+  "id": "289",
+  "title": "Underpainting House",
+  "sector": "Media and entertainment",
+  "subsector": "Conservation exhibition",
+  "audience": "Museum visitors",
+  "style": "Old master salon",
+  "goal": "Imaging room",
+  "strengths": "Move a reveal curtain across a fictional painting, record hidden details at two depths and read the reconstructed provenance.",
+  "tradeoffs": "Preset conservation exhibition scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Explain technical imaging as a second view under paint. Move a reveal curtain across a fictional painting, record hidden details at two depths and read the reconstructed provenance.",
+  "intent": "Imaging room",
+  "visual": "Old master salon • gallery doorways / 421f20 fff1d5 cfa874",
+  "layout": "Old master salon • gallery doorways",
+  "interaction": "Move a reveal curtain across a fictional painting, record hidden details at two depths and read the reconstructed provenance.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.metmuseum.org/-/media/files/learn/family%20map%20and%20guides/what%20is%20art%20conservation.pdf#page=3",
+      "takeaway": "Explain technical imaging as a second view under paint."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Salon"
+    },
+    {
+      "path": "index.html#layer",
+      "label": "Imaging room"
+    },
+    {
+      "path": "index.html#journal",
+      "label": "Observations"
+    },
+    {
+      "path": "index.html#history",
+      "label": "Provenance"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.metmuseum.org/-/media/files/learn/family%20map%20and%20guides/what%20is%20art%20conservation.pdf#page=3"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Conservation exhibition",
+  "visualLanguage": "Old master salon",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Old master salon • gallery doorways",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

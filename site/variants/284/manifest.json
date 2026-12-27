@@ -1,0 +1,71 @@
+{
+  "id": "284",
+  "title": "Parcel Planet",
+  "sector": "Media and entertainment",
+  "subsector": "Illustrator membership",
+  "audience": "Illustration fans",
+  "style": "Postal ephemera",
+  "goal": "Open letter",
+  "strengths": "Open a guest issue, unlock sleeve inserts with a suitable simulated access pass and assemble a stamped reply postcard without joining.",
+  "tradeoffs": "Preset illustrator membership scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Separate public samples and tier-specific extras. Open a guest issue, unlock sleeve inserts with a suitable simulated access pass and assemble a stamped reply postcard without joining.",
+  "intent": "Open letter",
+  "visual": "Postal ephemera • mailbox folders / e4efff 142f62 ffbdac",
+  "layout": "Postal ephemera • mailbox folders",
+  "interaction": "Open a guest issue, unlock sleeve inserts with a suitable simulated access pass and assemble a stamped reply postcard without joining.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://help.ko-fi.com/hc/en-us/articles/4402945994001-Ko-fi-Memberships-and-Membership-Tiers",
+      "takeaway": "Separate public samples and tier-specific extras."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Mailbox"
+    },
+    {
+      "path": "index.html#issue",
+      "label": "Open letter"
+    },
+    {
+      "path": "index.html#passes",
+      "label": "Guest passes"
+    },
+    {
+      "path": "index.html#sleeve",
+      "label": "Sleeve"
+    },
+    {
+      "path": "index.html#post",
+      "label": "Reply card"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://help.ko-fi.com/hc/en-us/articles/4402945994001-Ko-fi-Memberships-and-Membership-Tiers"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Illustrator membership",
+  "visualLanguage": "Postal ephemera",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Postal ephemera • mailbox folders",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

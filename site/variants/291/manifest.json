@@ -1,0 +1,71 @@
+{
+  "id": "291",
+  "title": "Caption Pier",
+  "sector": "Media and entertainment",
+  "subsector": "Screen accessibility",
+  "audience": "Caption editors",
+  "style": "Subtitling console",
+  "goal": "Line breaks",
+  "strengths": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+  "tradeoffs": "Preset screen accessibility scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Keep linguistic units together across lines. Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+  "intent": "Line breaks",
+  "visual": "Subtitling console • timed transcript rail / 122846 f3f6ff 68e0ed",
+  "layout": "Subtitling console • timed transcript rail",
+  "interaction": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://dcmp.org/learn/captioningkey/597",
+      "takeaway": "Keep linguistic units together across lines."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Desk"
+    },
+    {
+      "path": "index.html#booth",
+      "label": "Line breaks"
+    },
+    {
+      "path": "index.html#time",
+      "label": "Timing"
+    },
+    {
+      "path": "index.html#reel",
+      "label": "Playback"
+    },
+    {
+      "path": "index.html#style",
+      "label": "House rules"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://dcmp.org/learn/captioningkey/597"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Screen accessibility",
+  "visualLanguage": "Subtitling console",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Subtitling console • timed transcript rail",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

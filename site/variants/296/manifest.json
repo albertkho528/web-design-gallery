@@ -1,0 +1,71 @@
+{
+  "id": "296",
+  "title": "Night Wing Stage",
+  "sector": "Media and entertainment",
+  "subsector": "Theater lighting",
+  "audience": "Community theater crews",
+  "style": "Dark proscenium",
+  "goal": "Rig",
+  "strengths": "Blend RGB spotlights to reach two distinct scripted moods, store cues and operate a manual scene change.",
+  "tradeoffs": "Preset theater lighting scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Combine colored light beams to build stage atmosphere. Blend RGB spotlights to reach two distinct scripted moods, store cues and operate a manual scene change.",
+  "intent": "Rig",
+  "visual": "Dark proscenium • cue wings / 160f24 fbf4ff e8a9ff",
+  "layout": "Dark proscenium • cue wings",
+  "interaction": "Blend RGB spotlights to reach two distinct scripted moods, store cues and operate a manual scene change.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://theatrecrafts.com/pages/home/topics/lighting/choosing-and-using-colour/",
+      "takeaway": "Combine colored light beams to build stage atmosphere."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "House"
+    },
+    {
+      "path": "index.html#light",
+      "label": "Rig"
+    },
+    {
+      "path": "index.html#book",
+      "label": "Cue book"
+    },
+    {
+      "path": "index.html#call",
+      "label": "Show call"
+    },
+    {
+      "path": "index.html#script",
+      "label": "Script"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://theatrecrafts.com/pages/home/topics/lighting/choosing-and-using-colour/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Theater lighting",
+  "visualLanguage": "Dark proscenium",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Dark proscenium • cue wings",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

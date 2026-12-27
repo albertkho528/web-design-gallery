@@ -1,0 +1,71 @@
+{
+  "id": "293",
+  "title": "Block Letter Bureau",
+  "sector": "Media and entertainment",
+  "subsector": "Display type foundry",
+  "audience": "Identity designers",
+  "style": "Monumental glyph",
+  "goal": "Axes",
+  "strengths": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "tradeoffs": "Preset display type foundry scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Expose axis changes on a live specimen. Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "intent": "Axes",
+  "visual": "Monumental glyph • specimen index / eee8ff 301755 c8aafa",
+  "layout": "Monumental glyph • specimen index",
+  "interaction": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://web.dev/articles/variable-fonts",
+      "takeaway": "Expose axis changes on a live specimen."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "ABC"
+    },
+    {
+      "path": "index.html#bench",
+      "label": "Axes"
+    },
+    {
+      "path": "index.html#sizes",
+      "label": "Proof sizes"
+    },
+    {
+      "path": "index.html#export",
+      "label": "Specimen"
+    },
+    {
+      "path": "index.html#license",
+      "label": "Use notes"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://web.dev/articles/variable-fonts"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Display type foundry",
+  "visualLanguage": "Monumental glyph",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Monumental glyph • specimen index",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

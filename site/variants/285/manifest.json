@@ -1,0 +1,71 @@
+{
+  "id": "285",
+  "title": "Depth Orchard",
+  "sector": "Media and entertainment",
+  "subsector": "Still life studio",
+  "audience": "Art directors",
+  "style": "Lens viewfinder",
+  "goal": "Lens",
+  "strengths": "Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+  "tradeoffs": "Preset still life studio scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Visualize focus falloff by depth within the frame. Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+  "intent": "Lens",
+  "visual": "Lens viewfinder • optical scale sidebar / 22251a fdf7d9 d6ef71",
+  "layout": "Lens viewfinder • optical scale sidebar",
+  "interaction": "Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://docs.blender.org/api/htmlI/x8543.html",
+      "takeaway": "Visualize focus falloff by depth within the frame."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Portfolio"
+    },
+    {
+      "path": "index.html#camera",
+      "label": "Lens"
+    },
+    {
+      "path": "index.html#plates",
+      "label": "Contact sheet"
+    },
+    {
+      "path": "index.html#stack",
+      "label": "Composite"
+    },
+    {
+      "path": "index.html#set",
+      "label": "Set notes"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://docs.blender.org/api/htmlI/x8543.html"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Still life studio",
+  "visualLanguage": "Lens viewfinder",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Lens viewfinder • optical scale sidebar",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

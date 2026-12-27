@@ -1,0 +1,71 @@
+{
+  "id": "283",
+  "title": "Quiet Carnival",
+  "sector": "Media and entertainment",
+  "subsector": "Inclusive festival",
+  "audience": "Families planning access",
+  "style": "Striped playbill",
+  "goal": "Sensory map",
+  "strengths": "Explore the sensory map, switch from a standard performance to its adapted version and rehearse leaving and returning through an accessible exit.",
+  "tradeoffs": "Preset inclusive festival scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Show the freedom to leave and return during a relaxed performance. Explore the sensory map, switch from a standard performance to its adapted version and rehearse leaving and returning through an accessible exit.",
+  "intent": "Sensory map",
+  "visual": "Striped playbill • tear-off wayfinding tabs / ffe6ef 45134d ffae60",
+  "layout": "Striped playbill • tear-off wayfinding tabs",
+  "interaction": "Explore the sensory map, switch from a standard performance to its adapted version and rehearse leaving and returning through an accessible exit.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://events.nationaltheatre.org.uk/",
+      "takeaway": "Show the freedom to leave and return during a relaxed performance."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Playbill"
+    },
+    {
+      "path": "index.html#hall",
+      "label": "Sensory map"
+    },
+    {
+      "path": "index.html#show",
+      "label": "Performance"
+    },
+    {
+      "path": "index.html#pause",
+      "label": "Quiet tent"
+    },
+    {
+      "path": "index.html#return",
+      "label": "Reentry"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://events.nationaltheatre.org.uk/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Inclusive festival",
+  "visualLanguage": "Striped playbill",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Striped playbill • tear-off wayfinding tabs",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

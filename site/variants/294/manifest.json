@@ -1,0 +1,71 @@
+{
+  "id": "294",
+  "title": "Resonance Vault",
+  "sector": "Media and entertainment",
+  "subsector": "Broadcast archive",
+  "audience": "Documentary researchers",
+  "style": "Tape reels",
+  "goal": "Find tapes",
+  "strengths": "Narrow a silent radio archive with facets, inspect rights and excerpt transcripts using permitted reuse terms to generate an attribution.",
+  "tradeoffs": "Preset broadcast archive scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Combine metadata filters with individual record details. Narrow a silent radio archive with facets, inspect rights and excerpt transcripts using permitted reuse terms to generate an attribution.",
+  "intent": "Find tapes",
+  "visual": "Tape reels • accession catalog / f4ebe0 332c29 f5a54a",
+  "layout": "Tape reels • accession catalog",
+  "interaction": "Narrow a silent radio archive with facets, inspect rights and excerpt transcripts using permitted reuse terms to generate an attribution.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.archives.gov/news/archives-home-resources",
+      "takeaway": "Combine metadata filters with individual record details."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Vault"
+    },
+    {
+      "path": "index.html#search",
+      "label": "Find tapes"
+    },
+    {
+      "path": "index.html#record",
+      "label": "Transcript"
+    },
+    {
+      "path": "index.html#credit",
+      "label": "Attribution"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Rights"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.archives.gov/news/archives-home-resources"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Broadcast archive",
+  "visualLanguage": "Tape reels",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Tape reels • accession catalog",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

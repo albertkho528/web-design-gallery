@@ -1,0 +1,107 @@
+{
+  "id": "285",
+  "features": [
+    "Portfolio",
+    "Lens",
+    "Contact sheet",
+    "Composite",
+    "Set notes"
+  ],
+  "flow": "Capture near and far focus plates of one still life, inspect missing planes and merge complete coverage into a deep focus study.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#camera",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#plates",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#stack",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#set",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#camera",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plates",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stack",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#set",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#camera",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plates",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stack",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#set",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

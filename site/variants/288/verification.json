@@ -1,0 +1,107 @@
+{
+  "id": "288",
+  "features": [
+    "Sketchbook",
+    "Exposure sheet",
+    "Light table",
+    "Flipbook",
+    "Principles"
+  ],
+  "flow": "Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#frames",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pose",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#flip",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#frames",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pose",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#flip",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#frames",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pose",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#flip",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

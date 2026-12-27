@@ -1,0 +1,107 @@
+{
+  "id": "295",
+  "features": [
+    "Channel",
+    "Edit poster",
+    "Square crop",
+    "Channel grid",
+    "Safe areas"
+  ],
+  "flow": "Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#paint",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#crop",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#publish",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#paint",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#crop",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#publish",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#paint",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#crop",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#publish",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,107 @@
+{
+  "id": "287",
+  "features": [
+    "Signal",
+    "Patch",
+    "Phase",
+    "Score",
+    "Signal guide"
+  ],
+  "flow": "Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#mixer",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#scope",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#strip",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#manual",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#mixer",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#scope",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#strip",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#manual",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#mixer",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#scope",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#strip",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#manual",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

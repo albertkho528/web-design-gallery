@@ -1,0 +1,67 @@
+{
+  "id": "286",
+  "title": "Moth Arcade",
+  "sector": "Media and entertainment",
+  "subsector": "Puzzle games",
+  "audience": "Solo puzzle players",
+  "style": "Pixel marquee",
+  "goal": "Light maze",
+  "strengths": "Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+  "tradeoffs": "Preset puzzle games scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Provide progressive solo challenges and retry at the current level. Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+  "intent": "Light maze",
+  "visual": "Pixel marquee • game cabinet buttons / 201339 fff3c7 69eac4",
+  "layout": "Pixel marquee • game cabinet buttons",
+  "interaction": "Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.thinkfun.com/en-US/thinkfun/service/thinkfun",
+      "takeaway": "Provide progressive solo challenges and retry at the current level."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Arcade"
+    },
+    {
+      "path": "index.html#game",
+      "label": "Light maze"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "How to play"
+    },
+    {
+      "path": "index.html#score",
+      "label": "Run card"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.thinkfun.com/en-US/thinkfun/service/thinkfun"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Puzzle games",
+  "visualLanguage": "Pixel marquee",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Pixel marquee • game cabinet buttons",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

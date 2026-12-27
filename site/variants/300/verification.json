@@ -1,0 +1,107 @@
+{
+  "id": "300",
+  "features": [
+    "Observatory",
+    "Orbit",
+    "Double dome",
+    "Sky notes",
+    "Field log"
+  ],
+  "flow": "Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#orbit",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#dome",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#orbit",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#dome",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#orbit",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#dome",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

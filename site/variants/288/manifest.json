@@ -1,0 +1,71 @@
+{
+  "id": "288",
+  "title": "Skipstone Frames",
+  "sector": "Media and entertainment",
+  "subsector": "Animation atelier",
+  "audience": "Beginning animators",
+  "style": "Tracing paper",
+  "goal": "Exposure sheet",
+  "strengths": "Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+  "tradeoffs": "Preset animation atelier scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "See neighboring frames through translucent onion skins. Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+  "intent": "Exposure sheet",
+  "visual": "Tracing paper • pegboard timeline / fffbf3 212034 ffcf2d",
+  "layout": "Tracing paper • pegboard timeline",
+  "interaction": "Place two missing in-between poses with onion skins, catch a reversed trajectory and step through a complete bouncing study.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://docs.krita.org/en/reference_manual/dockers/onion_skin.html",
+      "takeaway": "See neighboring frames through translucent onion skins."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Sketchbook"
+    },
+    {
+      "path": "index.html#frames",
+      "label": "Exposure sheet"
+    },
+    {
+      "path": "index.html#pose",
+      "label": "Light table"
+    },
+    {
+      "path": "index.html#flip",
+      "label": "Flipbook"
+    },
+    {
+      "path": "index.html#notes",
+      "label": "Principles"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://docs.krita.org/en/reference_manual/dockers/onion_skin.html"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Animation atelier",
+  "visualLanguage": "Tracing paper",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Tracing paper • pegboard timeline",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

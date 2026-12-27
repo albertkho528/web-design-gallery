@@ -1,0 +1,107 @@
+{
+  "id": "293",
+  "features": [
+    "ABC",
+    "Axes",
+    "Proof sizes",
+    "Specimen",
+    "Use notes"
+  ],
+  "flow": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sizes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#export",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#license",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sizes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#export",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#license",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sizes",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#export",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#license",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

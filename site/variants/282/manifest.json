@@ -1,0 +1,71 @@
+{
+  "id": "282",
+  "title": "Night Ferry Cuts",
+  "sector": "Media and entertainment",
+  "subsector": "Film editing",
+  "audience": "Short film editors",
+  "style": "Cinema matte",
+  "goal": "Source monitor",
+  "strengths": "Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+  "tradeoffs": "Preset film editing scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Trim from a source monitor with independent in and out markers. Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+  "intent": "Source monitor",
+  "visual": "Cinema matte • monitor tabs and transport deck / 12151d f5ede4 ff805a",
+  "layout": "Cinema matte • monitor tabs and transport deck",
+  "interaction": "Jog through an original silent crossing, mark a bounded excerpt including the lighthouse flash, then step through that excerpt privately.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-in-and-out-points-in-the-source-monitor.html",
+      "takeaway": "Trim from a source monitor with independent in and out markers."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Premiere"
+    },
+    {
+      "path": "index.html#source",
+      "label": "Source monitor"
+    },
+    {
+      "path": "index.html#trim",
+      "label": "Cut check"
+    },
+    {
+      "path": "index.html#deck",
+      "label": "Excerpt"
+    },
+    {
+      "path": "index.html#notes",
+      "label": "Credits"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-in-and-out-points-in-the-source-monitor.html"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Film editing",
+  "visualLanguage": "Cinema matte",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Cinema matte • monitor tabs and transport deck",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

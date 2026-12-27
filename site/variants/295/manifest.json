@@ -1,0 +1,71 @@
+{
+  "id": "295",
+  "title": "Tiny Channel",
+  "sector": "Media and entertainment",
+  "subsector": "Independent creator studio",
+  "audience": "Video creators",
+  "style": "Creator dashboard",
+  "goal": "Edit poster",
+  "strengths": "Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+  "tradeoffs": "Preset independent creator studio scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Preview poster hierarchy at actual thumbnail scale. Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+  "intent": "Edit poster",
+  "visual": "Creator dashboard • desktop and mobile tabs / fff5ec 122842 ff8878",
+  "layout": "Creator dashboard • desktop and mobile tabs",
+  "interaction": "Reposition a thumbnail subject and title with keyboard nudges to survive a square crop and timestamp overlay.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.canva.com/create/youtube-thumbnails/",
+      "takeaway": "Preview poster hierarchy at actual thumbnail scale."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Channel"
+    },
+    {
+      "path": "index.html#paint",
+      "label": "Edit poster"
+    },
+    {
+      "path": "index.html#crop",
+      "label": "Square crop"
+    },
+    {
+      "path": "index.html#publish",
+      "label": "Channel grid"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "Safe areas"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.canva.com/create/youtube-thumbnails/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Independent creator studio",
+  "visualLanguage": "Creator dashboard",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Creator dashboard • desktop and mobile tabs",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "281",
+  "title": "The Estuary Post",
+  "sector": "Media and entertainment",
+  "subsector": "Local editorial",
+  "audience": "Civic readers",
+  "style": "Broadsheet",
+  "goal": "Dispatch",
+  "strengths": "Compare a harbor dispatch with original tide logs, replace two inaccurate passages in place and publish a local redline with linked evidence.",
+  "tradeoffs": "Preset local editorial scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Corrections should explicitly identify the changed statement and supporting record. Compare a harbor dispatch with original tide logs, replace two inaccurate passages in place and publish a local redline with linked evidence.",
+  "intent": "Dispatch",
+  "visual": "Broadsheet • masthead sections and article rail / f5f1df 182921 efba54",
+  "layout": "Broadsheet • masthead sections and article rail",
+  "interaction": "Compare a harbor dispatch with original tide logs, replace two inaccurate passages in place and publish a local redline with linked evidence.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.theguardian.com/news/2026/mar/01/corrections-and-clarifications",
+      "takeaway": "Corrections should explicitly identify the changed statement and supporting record."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Front page"
+    },
+    {
+      "path": "index.html#column",
+      "label": "Dispatch"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Harbor records"
+    },
+    {
+      "path": "index.html#amend",
+      "label": "Copy desk"
+    },
+    {
+      "path": "index.html#notice",
+      "label": "Corrections"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.theguardian.com/news/2026/mar/01/corrections-and-clarifications"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Local editorial",
+  "visualLanguage": "Broadsheet",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Broadsheet • masthead sections and article rail",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

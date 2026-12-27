@@ -1,0 +1,71 @@
+{
+  "id": "300",
+  "title": "Orbital Evenings",
+  "sector": "Media and entertainment",
+  "subsector": "Planetarium",
+  "audience": "Sky watchers",
+  "style": "Star dome",
+  "goal": "Orbit",
+  "strengths": "Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+  "tradeoffs": "Preset planetarium scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Link illuminated fraction to position during a lunar cycle. Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+  "intent": "Orbit",
+  "visual": "Star dome • orbital controls / 080d25 e7edff bbc6ff",
+  "layout": "Star dome • orbital controls",
+  "interaction": "Advance an illustrative lunar cycle, identify opposite waxing and waning views and project both in a local split dome.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "takeaway": "Link illuminated fraction to position during a lunar cycle."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Observatory"
+    },
+    {
+      "path": "index.html#orbit",
+      "label": "Orbit"
+    },
+    {
+      "path": "index.html#dome",
+      "label": "Double dome"
+    },
+    {
+      "path": "index.html#notes",
+      "label": "Sky notes"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Field log"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://science.nasa.gov/moon/moon-phases/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Planetarium",
+  "visualLanguage": "Star dome",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Star dome • orbital controls",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

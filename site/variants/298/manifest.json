@@ -1,0 +1,71 @@
+{
+  "id": "298",
+  "title": "Lockside Tales",
+  "sector": "Media and entertainment",
+  "subsector": "Interactive fiction",
+  "audience": "Story explorers",
+  "style": "Pocket novel",
+  "goal": "Read",
+  "strengths": "Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+  "tradeoffs": "Preset interactive fiction scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Let branching text remember choices that affect later scenes. Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+  "intent": "Read",
+  "visual": "Pocket novel • bookmarks and chapter margins / 162c3a ffe9cc 93cbd5",
+  "layout": "Pocket novel • bookmarks and chapter margins",
+  "interaction": "Collect an item in a branching canal mystery, rewind to a fork and use it to unlock an alternate ending with a path history.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.inklestudios.com/inklewriter/",
+      "takeaway": "Let branching text remember choices that affect later scenes."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Cover"
+    },
+    {
+      "path": "index.html#reader",
+      "label": "Read"
+    },
+    {
+      "path": "index.html#map",
+      "label": "Choices"
+    },
+    {
+      "path": "index.html#end",
+      "label": "Endings"
+    },
+    {
+      "path": "index.html#preface",
+      "label": "Preface"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.inklestudios.com/inklewriter/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Interactive fiction",
+  "visualLanguage": "Pocket novel",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Pocket novel • bookmarks and chapter margins",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

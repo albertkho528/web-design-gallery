@@ -1,0 +1,71 @@
+{
+  "id": "287",
+  "title": "Phase Garden",
+  "sector": "Media and entertainment",
+  "subsector": "Silent visual label",
+  "audience": "Visual performance artists",
+  "style": "Oscilloscope panorama",
+  "goal": "Patch",
+  "strengths": "Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+  "tradeoffs": "Preset silent visual label scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Show how changing modulation shape alters a repeated visual cycle. Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+  "intent": "Patch",
+  "visual": "Oscilloscope panorama • signal patch bay / 0b1916 dbfff1 aaf9ae",
+  "layout": "Oscilloscope panorama • signal patch bay",
+  "interaction": "Patch independent waveform sources to shape and scale channels, scrub the phase and freeze four stills as a silent visual score.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://learningsynths.ableton.com/en/lfos/changing-the-modulation-shape",
+      "takeaway": "Show how changing modulation shape alters a repeated visual cycle."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Signal"
+    },
+    {
+      "path": "index.html#mixer",
+      "label": "Patch"
+    },
+    {
+      "path": "index.html#scope",
+      "label": "Phase"
+    },
+    {
+      "path": "index.html#strip",
+      "label": "Score"
+    },
+    {
+      "path": "index.html#manual",
+      "label": "Signal guide"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://learningsynths.ableton.com/en/lfos/changing-the-modulation-shape"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Silent visual label",
+  "visualLanguage": "Oscilloscope panorama",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Oscilloscope panorama • signal patch bay",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

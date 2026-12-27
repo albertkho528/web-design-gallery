@@ -1,0 +1,107 @@
+{
+  "id": "299",
+  "features": [
+    "Courtyard",
+    "Parallel texts",
+    "Lexicon",
+    "New tablet",
+    "Reading"
+  ],
+  "flow": "Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#key",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#tablet",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#key",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#tablet",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#key",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#tablet",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

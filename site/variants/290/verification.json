@@ -1,0 +1,107 @@
+{
+  "id": "290",
+  "features": [
+    "Index",
+    "Page eight",
+    "Crop desk",
+    "My clipping",
+    "Source note"
+  ],
+  "flow": "Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#archive",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#clip",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#folio",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#source",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#archive",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#clip",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#folio",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#source",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#archive",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#clip",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#folio",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#source",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

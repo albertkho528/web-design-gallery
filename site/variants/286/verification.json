@@ -1,0 +1,91 @@
+{
+  "id": "286",
+  "features": [
+    "Arcade",
+    "Light maze",
+    "How to play",
+    "Run card"
+  ],
+  "flow": "Rotate reflector cells, trace a light ray through obstacles to a moth, then solve a second board to reveal move counts.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#game",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#game",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#game",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

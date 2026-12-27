@@ -1,0 +1,71 @@
+{
+  "id": "292",
+  "title": "Side Alley Ink",
+  "sector": "Media and entertainment",
+  "subsector": "Comics publisher",
+  "audience": "Serial readers",
+  "style": "Ink splash",
+  "goal": "Read",
+  "strengths": "Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+  "tradeoffs": "Preset comics publisher scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Use panel size and arrangement to steer reading flow. Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+  "intent": "Read",
+  "visual": "Ink splash • panel gutters / ffe449 151515 ff816a",
+  "layout": "Ink splash • panel gutters",
+  "interaction": "Navigate an illustrated short through linked panel details, zoom for two background clues and open an alternate final panel.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.clipstudio.net/how-to-draw/archives/160963",
+      "takeaway": "Use panel size and arrangement to steer reading flow."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Cover"
+    },
+    {
+      "path": "index.html#panel",
+      "label": "Read"
+    },
+    {
+      "path": "index.html#zoom",
+      "label": "Magnifier"
+    },
+    {
+      "path": "index.html#end",
+      "label": "Secret page"
+    },
+    {
+      "path": "index.html#after",
+      "label": "Sketch notes"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.clipstudio.net/how-to-draw/archives/160963"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Comics publisher",
+  "visualLanguage": "Ink splash",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Ink splash • panel gutters",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "297",
+  "title": "Grain Kite",
+  "sector": "Media and entertainment",
+  "subsector": "Printmaking cooperative",
+  "audience": "Print collectors",
+  "style": "Carved stripe",
+  "goal": "Block",
+  "strengths": "Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+  "tradeoffs": "Preset printmaking cooperative scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "A relief impression reverses the carved block. Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+  "intent": "Block",
+  "visual": "Carved stripe • workshop stations / ffe8c4 291f1a fb8860",
+  "layout": "Carved stripe • workshop stations",
+  "interaction": "Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.metmuseum.org/es/perspectives/materials-and-techniques-printmaking-woodcut",
+      "takeaway": "A relief impression reverses the carved block."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Kite shop"
+    },
+    {
+      "path": "index.html#plate",
+      "label": "Block"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Proof"
+    },
+    {
+      "path": "index.html#run",
+      "label": "Press"
+    },
+    {
+      "path": "index.html#rack",
+      "label": "Drying rack"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.metmuseum.org/es/perspectives/materials-and-techniques-printmaking-woodcut"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Printmaking cooperative",
+  "visualLanguage": "Carved stripe",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Carved stripe • workshop stations",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

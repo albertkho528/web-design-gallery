@@ -1,0 +1,107 @@
+{
+  "id": "297",
+  "features": [
+    "Kite shop",
+    "Block",
+    "Proof",
+    "Press",
+    "Drying rack"
+  ],
+  "flow": "Carve a relief block, proof a mirror impression, fix handedness and pull numbered impressions as the ink fades.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#plate",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#run",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rack",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plate",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#run",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rack",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plate",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#run",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rack",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

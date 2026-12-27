@@ -1,0 +1,71 @@
+{
+  "id": "299",
+  "title": "Marks of Noon",
+  "sector": "Media and entertainment",
+  "subsector": "Writing exhibition",
+  "audience": "Language enthusiasts",
+  "style": "Stone pillar",
+  "goal": "Parallel texts",
+  "strengths": "Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+  "tradeoffs": "Preset writing exhibition scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Compare parallel texts to understand an unfamiliar writing system. Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+  "intent": "Parallel texts",
+  "visual": "Stone pillar • bilingual wall keys / e9eee5 18382c b2d2c2",
+  "layout": "Stone pillar • bilingual wall keys",
+  "interaction": "Align fictional parallel inscriptions, infer word correspondences and transcribe a previously unseen tablet with a movable lexicon.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22",
+      "takeaway": "Compare parallel texts to understand an unfamiliar writing system."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Courtyard"
+    },
+    {
+      "path": "index.html#wall",
+      "label": "Parallel texts"
+    },
+    {
+      "path": "index.html#key",
+      "label": "Lexicon"
+    },
+    {
+      "path": "index.html#tablet",
+      "label": "New tablet"
+    },
+    {
+      "path": "index.html#reading",
+      "label": "Reading"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Writing exhibition",
+  "visualLanguage": "Stone pillar",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Stone pillar • bilingual wall keys",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

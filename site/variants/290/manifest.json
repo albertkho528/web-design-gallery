@@ -1,0 +1,71 @@
+{
+  "id": "290",
+  "title": "Town Cuttings",
+  "sector": "Media and entertainment",
+  "subsector": "Newspaper archive",
+  "audience": "Family historians",
+  "style": "Lithograph collage",
+  "goal": "Page eight",
+  "strengths": "Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+  "tradeoffs": "Preset newspaper archive scenarios only. Story and interactions are illustrative and local to this tab.",
+  "rationale": "Offer bounded clipping with source information. Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+  "intent": "Page eight",
+  "visual": "Lithograph collage • accession drawer / efe8d9 22201e b6cfc8",
+  "layout": "Lithograph collage • accession drawer",
+  "interaction": "Clip a rectangular notice from a gridded newspaper, trim unrelated columns, and keep a cited extract with original page context.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://guides.loc.gov/chronicling-america/images",
+      "takeaway": "Offer bounded clipping with source information."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Index"
+    },
+    {
+      "path": "index.html#archive",
+      "label": "Page eight"
+    },
+    {
+      "path": "index.html#clip",
+      "label": "Crop desk"
+    },
+    {
+      "path": "index.html#folio",
+      "label": "My clipping"
+    },
+    {
+      "path": "index.html#source",
+      "label": "Source note"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://guides.loc.gov/chronicling-america/images"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Newspaper archive",
+  "visualLanguage": "Lithograph collage",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Lithograph collage • accession drawer",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Explore culture",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
