@@ -1,0 +1,75 @@
+{
+  "id": "31",
+  "title": "PIT 09",
+  "industry": "Auto service",
+  "audience": "Drivers",
+  "style": "Graphite gauges and mechanic stencils",
+  "visualLanguage": "Graphite gauges and mechanic stencils",
+  "layout": "Work order console",
+  "interaction": "Vehicle class and itemized labor calculator",
+  "goal": "Review a service estimate",
+  "intent": "Review a service estimate",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Explicit parts and labor",
+  "tradeoffs": "No diagnostic recommendations",
+  "rationale": "Selecting a vehicle category before a repair gives an estimate tied to a specific sample configuration.",
+  "research": [
+    {
+      "url": "https://repairpal.com/estimator",
+      "application": "Selecting a vehicle category before a repair gives an estimate tied to a specific sample configuration."
+    }
+  ],
+  "researchRefs": [
+    "https://repairpal.com/estimator"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Garage"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Line items"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Workshop"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Visit"
+    }
+  ],
+  "features": [
+    "Vehicle class and itemized labor calculator",
+    "Line items",
+    "Workshop",
+    "Visit"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://repairpal.com/estimator"
+  ],
+  "density": "High",
+  "desktopNotes": "Work order console · Vehicle class and itemized labor calculator",
+  "mobileNotes": "Check the line items view and the garage controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No diagnostic recommendations.",
+  "task": "Vehicle class and itemized labor calculator → Line items → Workshop → Visit",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

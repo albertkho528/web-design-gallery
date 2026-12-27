@@ -1,0 +1,75 @@
+{
+  "id": "35",
+  "title": "Relay Freight",
+  "industry": "Logistics",
+  "audience": "Small sellers",
+  "style": "Dispatch labels in cobalt and safety orange",
+  "visualLanguage": "Dispatch labels in cobalt and safety orange",
+  "layout": "Origin-to-destination strip above dispatch desk",
+  "interaction": "Zone and weight rate comparison",
+  "goal": "Prepare shipment quote",
+  "intent": "Prepare shipment quote",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Transparent rate arithmetic",
+  "tradeoffs": "Sample routes only",
+  "rationale": "Origin, destination and parcel weight precede the service comparison so changes in zone affect both rates.",
+  "research": [
+    {
+      "url": "https://wwwapps.ups.com/ctc/reque",
+      "application": "Origin, destination and parcel weight precede the service comparison so changes in zone affect both rates."
+    }
+  ],
+  "researchRefs": [
+    "https://wwwapps.ups.com/ctc/reque"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Parcel"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Service levels"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Rate guide"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Dispatch note"
+    }
+  ],
+  "features": [
+    "Zone and weight rate comparison",
+    "Service levels",
+    "Rate guide",
+    "Dispatch note"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://wwwapps.ups.com/ctc/reque"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Origin-to-destination strip above dispatch desk · Zone and weight rate comparison",
+  "mobileNotes": "Check the service levels view and the parcel controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Sample routes only.",
+  "task": "Zone and weight rate comparison → Service levels → Rate guide → Dispatch note",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

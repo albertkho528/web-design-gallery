@@ -1,0 +1,75 @@
+{
+  "id": "33",
+  "title": "Fern Practice",
+  "industry": "Healthcare access",
+  "audience": "People planning routine visits",
+  "style": "High-contrast civic wayfinding",
+  "visualLanguage": "High-contrast civic wayfinding",
+  "layout": "Visit directory with split contact pathways",
+  "interaction": "Choose contact channel and access arrangements",
+  "goal": "Prepare for a routine appointment",
+  "intent": "Prepare for a routine appointment",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "No health data requested",
+  "tradeoffs": "No actual appointments",
+  "rationale": "Separate phone and online pathways make appointment access options explicit without gathering personal information.",
+  "research": [
+    {
+      "url": "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/",
+      "application": "Separate phone and online pathways make appointment access options explicit without gathering personal information."
+    }
+  ],
+  "researchRefs": [
+    "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Appointments"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Access options"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Arrival guide"
+    },
+    {
+      "path": "index.html#review",
+      "label": "My checklist"
+    }
+  ],
+  "features": [
+    "Choose contact channel and access arrangements",
+    "Access options",
+    "Arrival guide",
+    "My checklist"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Visit directory with split contact pathways · Choose contact channel and access arrangements",
+  "mobileNotes": "Check the access options view and the appointments controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No actual appointments.",
+  "task": "Choose contact channel and access arrangements → Access options → Arrival guide → My checklist",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

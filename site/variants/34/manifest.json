@@ -1,0 +1,75 @@
+{
+  "id": "34",
+  "title": "Margin Office",
+  "industry": "Legal intake",
+  "audience": "People exploring consultation formats",
+  "style": "Letterpress docket and numbered tabs",
+  "visualLanguage": "Letterpress docket and numbered tabs",
+  "layout": "Single-question interview",
+  "interaction": "Branching topic and meeting agenda",
+  "goal": "Prepare an enquiry outline",
+  "intent": "Prepare an enquiry outline",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "No free-text case data",
+  "tradeoffs": "No case-specific advice",
+  "rationale": "One question per step keeps the consultation topic separate from meeting goals and review.",
+  "research": [
+    {
+      "url": "https://design-system.service.gov.uk/patterns/question-pages/",
+      "application": "One question per step keeps the consultation topic separate from meeting goals and review."
+    }
+  ],
+  "researchRefs": [
+    "https://design-system.service.gov.uk/patterns/question-pages/"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Topic"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Meeting goal"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Office guide"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Outline"
+    }
+  ],
+  "features": [
+    "Branching topic and meeting agenda",
+    "Meeting goal",
+    "Office guide",
+    "Outline"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://design-system.service.gov.uk/patterns/question-pages/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Single-question interview · Branching topic and meeting agenda",
+  "mobileNotes": "Check the meeting goal view and the topic controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No case-specific advice.",
+  "task": "Branching topic and meeting agenda → Meeting goal → Office guide → Outline",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
