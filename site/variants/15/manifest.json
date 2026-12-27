@@ -1,14 +1,31 @@
 {
   "id": "15",
   "title": "Scope Studio",
-  "audience": "Buyers comparing website options",
-  "style": "Compact lavender configurator with diagram icons",
-  "strengths": [
-    "Transparent scope",
-    "Editable enquiry"
+  "audience": "Founders",
+  "style": "Product",
+  "strengths": "Transparent scope · Editable enquiry",
+  "tradeoffs": "Requires a selection before a useful brief",
+  "rationale": "A live summary makes proposed deliverables comparable without suggesting unverified rates.",
+  "goal": "Plan a website",
+  "desktop": "desktop.png",
+  "purpose": "Services",
+  "industry": "Professional services",
+  "layout": "Guided steps",
+  "interaction": "Configurator",
+  "density": "Medium",
+  "motion": "Static",
+  "mobileNotes": "Choices precede the enquiry summary",
+  "accessibility": "Review the summary after changing an option.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Product",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Requires a selection before a useful brief"
-  ],
-  "rationale": "A live summary makes proposed deliverables comparable without suggesting unverified rates."
+  "desktopNotes": "Guided steps with configurator",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Compact lavender configurator with diagram icons",
+  "intendedAudience": "Buyers comparing website options",
+  "references": []
 }

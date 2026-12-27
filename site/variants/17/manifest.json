@@ -1,14 +1,31 @@
 {
   "id": "17",
   "title": "The Kho Review",
-  "audience": "Readers interested in method and context",
-  "style": "Newsprint magazine with an illustrated lead",
-  "strengths": [
-    "Scannable contents",
-    "Expandable briefs"
+  "audience": "Researchers",
+  "style": "Editorial",
+  "strengths": "Scannable contents · Expandable briefs",
+  "tradeoffs": "Denser first view",
+  "rationale": "A lead story puts the research question first while side columns surface other disciplines.",
+  "goal": "Explain research",
+  "desktop": "desktop.png",
+  "purpose": "Research",
+  "industry": "Finance",
+  "layout": "Columns",
+  "interaction": "Disclosure",
+  "density": "High",
+  "motion": "Static",
+  "mobileNotes": "Articles stack in reading order",
+  "accessibility": "Expand each brief to read the complete notes.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Editorial",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Denser first view"
-  ],
-  "rationale": "A lead story puts the research question first while side columns surface other disciplines."
+  "desktopNotes": "Columns with disclosure",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Newsprint magazine with an illustrated lead",
+  "intendedAudience": "Readers interested in method and context",
+  "references": []
 }

@@ -1,0 +1,38 @@
+import {readFileSync,writeFileSync,readdirSync,existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const dir='site/variants/';
+const ids=readdirSync(dir).sort((a,b)=>Number(a)-Number(b));
+const titles=new Set(), hashes=new Set();
+const items=ids.map(id=>{
+  const read=name=>readFileSync(dir+id+'/'+name);
+  const x=JSON.parse(read('manifest.json'));
+  assert(/^([0-9]{2}|[1-9][0-9]{2,})$/.test(id)&&Number(id)>0&&x.id===id,id);
+  assert.equal(x.schemaVersion,2);
+  for(const key of 'title style audience goal strengths tradeoffs rationale purpose industry layout interaction density motion visualLanguage accessibility mobileNotes desktopNotes collection'.split(' ')){
+    assert(typeof x[key]==='string'&&x[key].trim(),id+' '+key);
+  }
+  assert.deepEqual(x.devices,['Desktop','Mobile']);
+  assert(Array.isArray(x.references)&&(+id<=20||x.references.length>0),id+' references');
+  for(const ref of x.references)assert(/^https?:\/\//.test(ref),id+' reference');
+  assert(!titles.has(x.title.toLowerCase()),id+' duplicate title');
+  titles.add(x.title.toLowerCase());
+  for(const name of [x.desktop,x.mobile]){
+    assert(/^[\w.-]+\.(png|webp|jpe?g)$/i.test(name));
+    assert(read(name).length>1000,id+' screenshot');
+  }
+  const html=read('index.html').toString();
+  const hash=createHash('sha256').update(html).digest('hex');
+  assert(!hashes.has(hash),id+' identical page');
+  hashes.add(hash);
+  for(const [,path] of html.matchAll(/\b(?:src|href)=["']([^"']+)["']/gi)){
+    if(path.startsWith('#')||path.startsWith('data:'))continue;
+    assert(!path.includes('..')&&existsSync(dir+id+'/'+path),id+' '+path);
+  }
+  return x;
+});
+for(let n=1;n<=20;n++)assert(ids.includes(String(n).padStart(2,'0')));
+const source='const catalog = '+JSON.stringify(items,null,2)+';\n';
+if(process.argv.includes('--write'))writeFileSync('site/catalog.js',source);
+else assert(readFileSync('site/catalog.js','utf8')===source,'Run node catalog.mjs --write');
+console.log('Checked '+items.length+' unique entries and local assets.');

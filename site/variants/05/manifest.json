@@ -6,5 +6,26 @@
   "goal": "Compare evidence",
   "strengths": "Compares tested specifications and results",
   "tradeoffs": "More technical language",
-  "rationale": "Switching the research question changes both the graphic and its interpretation."
+  "rationale": "Switching the research question changes both the graphic and its interpretation.",
+  "desktop": "desktop.png",
+  "purpose": "Research",
+  "industry": "Finance",
+  "layout": "Dashboard",
+  "interaction": "Tabs",
+  "density": "High",
+  "motion": "Static",
+  "mobileNotes": "Test controls move into a row",
+  "accessibility": "Chart values also appear as text. Financial vocabulary needs context.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Dashboard",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktopNotes": "Dashboard with tabs",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Dashboard",
+  "intendedAudience": "Analysts",
+  "references": []
 }

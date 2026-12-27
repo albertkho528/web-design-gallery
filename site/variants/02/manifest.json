@@ -6,5 +6,26 @@
   "goal": "Teach a concept",
   "strengths": "Hands-on lending example",
   "tradeoffs": "Other work sits below the lead",
-  "rationale": "A simulated loan turns a finance question into a decision readers can check."
+  "rationale": "A simulated loan turns a finance question into a decision readers can check.",
+  "desktop": "desktop.png",
+  "purpose": "Education",
+  "industry": "Finance",
+  "layout": "Split feature",
+  "interaction": "Scenario",
+  "density": "Medium",
+  "motion": "Static",
+  "mobileNotes": "The illustration leads into stacked choices",
+  "accessibility": "The result includes words and numbers alongside color.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Illustrated",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktopNotes": "Split feature with scenario",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Illustrated",
+  "intendedAudience": "Students",
+  "references": []
 }

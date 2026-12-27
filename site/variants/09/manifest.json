@@ -1,14 +1,31 @@
 {
   "id": "09",
   "title": "Pocket Index",
-  "audience": "Visual browsers and small businesses",
-  "style": "Graphic Bento with oversized symbols",
-  "strengths": [
-    "Topic filters",
-    "All project types visible together"
+  "audience": "Small businesses",
+  "style": "Bento",
+  "strengths": "Topic filters · All project types visible together",
+  "tradeoffs": "Less space for long summaries",
+  "rationale": "Distinctive tiles make each discipline easy to find again.",
+  "goal": "Explore projects",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Technology",
+  "layout": "Grid",
+  "interaction": "Filtering",
+  "density": "Medium",
+  "motion": "Subtle",
+  "mobileNotes": "Tiles reflow into a narrow grid",
+  "accessibility": "Filters hide projects outside the selected category.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Bento",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Less space for long summaries"
-  ],
-  "rationale": "Distinctive tiles make each discipline easy to find again."
+  "desktopNotes": "Grid with filtering",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Graphic Bento with oversized symbols",
+  "intendedAudience": "Visual browsers and small businesses",
+  "references": []
 }

@@ -1,14 +1,31 @@
 {
   "id": "08",
   "title": "Harbor Demo",
-  "audience": "Students and product teams",
-  "style": "Bright product showcase with an embedded scenario",
-  "strengths": [
-    "Immediate hands-on example",
-    "Clear cash flow comparison"
+  "audience": "Students",
+  "style": "Product",
+  "strengths": "Immediate hands-on example · Clear cash flow comparison",
+  "tradeoffs": "Gives the simulation more space than other projects",
+  "rationale": "Visitors can explore one concrete finance decision before reading the broader portfolio.",
+  "goal": "Teach a concept",
+  "desktop": "desktop.png",
+  "purpose": "Education",
+  "industry": "Finance",
+  "layout": "Split feature",
+  "interaction": "Scenario",
+  "density": "Medium",
+  "motion": "Subtle",
+  "mobileNotes": "The scenario follows the introduction",
+  "accessibility": "Compare numeric outcomes one at a time.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Product",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Gives the simulation more space than other projects"
-  ],
-  "rationale": "Visitors can explore one concrete finance decision before reading the broader portfolio."
+  "desktopNotes": "Split feature with scenario",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Bright product showcase with an embedded scenario",
+  "intendedAudience": "Students and product teams",
+  "references": []
 }

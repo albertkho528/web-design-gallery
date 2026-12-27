@@ -1,14 +1,31 @@
 {
   "id": "16",
   "title": "Afterglow",
-  "audience": "Visitors who enjoy a guided introduction",
-  "style": "Cinematic landscape and numbered chapters",
-  "strengths": [
-    "Immersive cover",
-    "Direct chapter jumps"
+  "audience": "Explorers",
+  "style": "Cinematic",
+  "strengths": "Immersive cover · Direct chapter jumps",
+  "tradeoffs": "Longer scroll",
+  "rationale": "A changing horizon and three questions introduce the work in sequence.",
+  "goal": "Introduce yourself",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Design",
+  "layout": "Long page",
+  "interaction": "Section links",
+  "density": "Low",
+  "motion": "Static",
+  "mobileNotes": "Chapters run vertically",
+  "accessibility": "Use chapter links to shorten the scroll.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Cinematic",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Longer scroll"
-  ],
-  "rationale": "A changing horizon and three questions introduce the work in sequence."
+  "desktopNotes": "Long page with section links",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Cinematic landscape and numbered chapters",
+  "intendedAudience": "Visitors who enjoy a guided introduction",
+  "references": []
 }

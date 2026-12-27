@@ -1,14 +1,31 @@
 {
   "id": "19",
   "title": "Hard Index",
-  "audience": "Recruiters and design-conscious clients",
-  "style": "Brutalist grid with a type-led project index",
-  "strengths": [
-    "Compact navigation",
-    "High contrast"
+  "audience": "Recruiters",
+  "style": "Brutalist",
+  "strengths": "Compact navigation · High contrast",
+  "tradeoffs": "Visually assertive",
+  "rationale": "A filterable project table keeps decisions fast and opens details in place.",
+  "goal": "Explore projects",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Design",
+  "layout": "Index",
+  "interaction": "Filtering",
+  "density": "High",
+  "motion": "Static",
+  "mobileNotes": "The index becomes a single column",
+  "accessibility": "Large labels emphasize hierarchy and may wrap when zoomed.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Brutalist",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Visually assertive"
-  ],
-  "rationale": "A filterable project table keeps decisions fast and opens details in place."
+  "desktopNotes": "Index with filtering",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Brutalist grid with a type-led project index",
+  "intendedAudience": "Recruiters and design-conscious clients",
+  "references": []
 }

@@ -1,14 +1,31 @@
 {
   "id": "14",
   "title": "Cutout",
-  "audience": "Creative teams looking for work samples",
-  "style": "Oversized grotesque headlines and graphic poster carousel",
-  "strengths": [
-    "High visual recognition",
-    "Fast case switching"
+  "audience": "Founders",
+  "style": "Collage",
+  "strengths": "High visual recognition · Fast case switching",
+  "tradeoffs": "One project visible at a time",
+  "rationale": "Each case pairs an original poster with a practical design or research question.",
+  "goal": "Explore projects",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Design",
+  "layout": "Showcase",
+  "interaction": "Carousel",
+  "density": "Low",
+  "motion": "Static",
+  "mobileNotes": "Use the case selector above the detail",
+  "accessibility": "Use the case list to bypass sequential navigation.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Collage",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "One project visible at a time"
-  ],
-  "rationale": "Each case pairs an original poster with a practical design or research question."
+  "desktopNotes": "Showcase with carousel",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Oversized grotesque headlines and graphic poster carousel",
+  "intendedAudience": "Creative teams looking for work samples",
+  "references": []
 }

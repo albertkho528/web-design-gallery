@@ -6,5 +6,26 @@
   "goal": "Introduce yourself",
   "strengths": "Fast introduction and optional detail",
   "tradeoffs": "Project evidence starts collapsed",
-  "rationale": "A personal wordmark and short introduction make the first impression. Expand only the relevant projects."
+  "rationale": "A personal wordmark and short introduction make the first impression. Expand only the relevant projects.",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Professional services",
+  "layout": "Index",
+  "interaction": "Disclosure",
+  "density": "Low",
+  "motion": "Static",
+  "mobileNotes": "The mark moves above the introduction",
+  "accessibility": "Expand the project names to read their descriptions.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Minimal",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktopNotes": "Index with disclosure",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Minimal",
+  "intendedAudience": "Recruiters",
+  "references": []
 }

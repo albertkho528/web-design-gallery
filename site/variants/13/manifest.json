@@ -1,14 +1,31 @@
 {
   "id": "13",
   "title": "Meridian",
-  "audience": "Organizations evaluating a potential collaborator",
-  "style": "Navy and brass editorial layout with a persistent contents rail",
-  "strengths": [
-    "Clear attribution",
-    "Detailed project notes"
+  "audience": "Recruiters",
+  "style": "Editorial",
+  "strengths": "Clear attribution · Detailed project notes",
+  "tradeoffs": "Subdued calls to action",
+  "rationale": "A numbered contents rail lets readers inspect methods and responsibilities at their own pace.",
+  "goal": "Introduce yourself",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Finance",
+  "layout": "Long page",
+  "interaction": "Section links",
+  "density": "High",
+  "motion": "Static",
+  "mobileNotes": "Sections form a continuous reading column",
+  "accessibility": "Section links help readers skip longer passages.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Editorial",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Subdued calls to action"
-  ],
-  "rationale": "A numbered contents rail lets readers inspect methods and responsibilities at their own pace."
+  "desktopNotes": "Long page with section links",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Navy and brass editorial layout with a persistent contents rail",
+  "intendedAudience": "Organizations evaluating a potential collaborator",
+  "references": []
 }

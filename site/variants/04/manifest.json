@@ -6,5 +6,26 @@
   "goal": "Explore projects",
   "strengths": "Spatial browsing with a list alternative",
   "tradeoffs": "Less direct for linear reading",
-  "rationale": "Three chapter markers turn the portfolio into a small navigable map."
+  "rationale": "Three chapter markers turn the portfolio into a small navigable map.",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Technology",
+  "layout": "Map",
+  "interaction": "Spatial navigation",
+  "density": "Low",
+  "motion": "Static",
+  "mobileNotes": "The project card sits beneath the map",
+  "accessibility": "Use list view for a linear reading order.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Playful",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktopNotes": "Map with spatial navigation",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Playful",
+  "intendedAudience": "Explorers",
+  "references": []
 }

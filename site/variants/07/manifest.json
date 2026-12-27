@@ -1,14 +1,31 @@
 {
   "id": "07",
   "title": "Signal Shell",
-  "audience": "Technical recruiters and research readers",
-  "style": "Dark terminal with a keyboard-driven file list",
-  "strengths": [
-    "Fast project switching",
-    "Inline case notes"
+  "audience": "Recruiters",
+  "style": "Terminal",
+  "strengths": "Fast project switching · Inline case notes",
+  "tradeoffs": "Command-line styling may feel specialized",
+  "rationale": "A persistent directory lets readers compare project files without losing their place.",
+  "goal": "Explain research",
+  "desktop": "desktop.png",
+  "purpose": "Research",
+  "industry": "Finance",
+  "layout": "Workspace",
+  "interaction": "File switcher",
+  "density": "High",
+  "motion": "Subtle",
+  "mobileNotes": "The file list moves above the notes",
+  "accessibility": "Terminal conventions may be unfamiliar to new readers.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Terminal",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Command-line styling may feel specialized"
-  ],
-  "rationale": "A persistent directory lets readers compare project files without losing their place."
+  "desktopNotes": "Workspace with file switcher",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Dark terminal with a keyboard-driven file list",
+  "intendedAudience": "Technical recruiters and research readers",
+  "references": []
 }

@@ -1,14 +1,31 @@
 {
   "id": "20",
   "title": "Still Ridge",
-  "audience": "Readers who prefer a quiet portfolio",
-  "style": "Japanese-inspired spatial composition with an ink landscape",
-  "strengths": [
-    "Low visual noise",
-    "One project in focus"
+  "audience": "Explorers",
+  "style": "Minimal",
+  "strengths": "Low visual noise · One project in focus",
+  "tradeoffs": "Additional work requires selection",
+  "rationale": "A quiet landscape balances a small numbered reading list with a single project note.",
+  "goal": "Introduce yourself",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Design",
+  "layout": "Showcase",
+  "interaction": "Project switcher",
+  "density": "Low",
+  "motion": "Static",
+  "mobileNotes": "Landscape and project text stack",
+  "accessibility": "Only one project is visible at a time.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Minimal",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Additional work requires selection"
-  ],
-  "rationale": "A quiet landscape balances a small numbered reading list with a single project note."
+  "desktopNotes": "Showcase with project switcher",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Japanese-inspired spatial composition with an ink landscape",
+  "intendedAudience": "Readers who prefer a quiet portfolio",
+  "references": []
 }

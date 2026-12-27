@@ -1,14 +1,31 @@
 {
   "id": "10",
   "title": "Working Drawing",
-  "audience": "Engineering teams and technically curious clients",
-  "style": "Cobalt drafting sheet with exploded project layers",
-  "strengths": [
-    "Interactive diagram",
-    "Readable project specification"
+  "audience": "Engineers",
+  "style": "Blueprint",
+  "strengths": "Interactive diagram · Readable project specification",
+  "tradeoffs": "Diagram needs vertical room on small screens",
+  "rationale": "The active drawing layer and the project note change together, linking spatial exploration to real work.",
+  "goal": "Explore projects",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Engineering",
+  "layout": "Diagram",
+  "interaction": "Project switcher",
+  "density": "Medium",
+  "motion": "Subtle",
+  "mobileNotes": "Technical notes follow the drawing",
+  "accessibility": "The drawing needs the adjacent text for context.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Blueprint",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Diagram needs vertical room on small screens"
-  ],
-  "rationale": "The active drawing layer and the project note change together, linking spatial exploration to real work."
+  "desktopNotes": "Diagram with project switcher",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Cobalt drafting sheet with exploded project layers",
+  "intendedAudience": "Engineering teams and technically curious clients",
+  "references": []
 }

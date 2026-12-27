@@ -6,5 +6,26 @@
   "goal": "Explain research",
   "strengths": "Clear evidence and context",
   "tradeoffs": "Longer reading time",
-  "rationale": "A numbered file keeps each finding beside the question that motivated it."
+  "rationale": "A numbered file keeps each finding beside the question that motivated it.",
+  "desktop": "desktop.png",
+  "purpose": "Research",
+  "industry": "Finance",
+  "layout": "Three columns",
+  "interaction": "File switcher",
+  "density": "Medium",
+  "motion": "Static",
+  "mobileNotes": "The contents move above the article",
+  "accessibility": "Long passages need comfortable reading time.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Editorial",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktopNotes": "Three columns with file switcher",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Editorial",
+  "intendedAudience": "Researchers",
+  "references": []
 }

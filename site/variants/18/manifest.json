@@ -1,14 +1,31 @@
 {
   "id": "18",
   "title": "Pocket Studio",
-  "audience": "Creative teams and curious learners",
-  "style": "Playful illustrated desktop with a project switcher",
-  "strengths": [
-    "Memorable mascot",
-    "Fast project switching"
+  "audience": "Students",
+  "style": "Playful",
+  "strengths": "Memorable mascot · Fast project switching",
+  "tradeoffs": "Less formal tone",
+  "rationale": "A friendly computer guides visitors from a short introduction to one project at a time.",
+  "goal": "Explore projects",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Technology",
+  "layout": "Workspace",
+  "interaction": "Project switcher",
+  "density": "Low",
+  "motion": "Subtle",
+  "mobileNotes": "Project controls wrap above text",
+  "accessibility": "The playful computer graphic is optional.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Playful",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Less formal tone"
-  ],
-  "rationale": "A friendly computer guides visitors from a short introduction to one project at a time."
+  "desktopNotes": "Workspace with project switcher",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Playful illustrated desktop with a project switcher",
+  "intendedAudience": "Creative teams and curious learners",
+  "references": []
 }

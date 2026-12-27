@@ -1,14 +1,31 @@
 {
   "id": "12",
   "title": "Harbor Corner",
-  "audience": "Local shops and community groups",
-  "style": "Hand-drawn storefront, warm serif lettering and awning",
-  "strengths": [
-    "Memorable welcome",
-    "Category browsing"
+  "audience": "Small businesses",
+  "style": "Illustrated",
+  "strengths": "Memorable welcome · Category browsing",
+  "tradeoffs": "Playful styling may feel informal",
+  "rationale": "An imaginary waterfront shop turns a project list into a browsable shop window.",
+  "goal": "Explore projects",
+  "desktop": "desktop.png",
+  "purpose": "Portfolio",
+  "industry": "Professional services",
+  "layout": "Grid",
+  "interaction": "Filtering",
+  "density": "Medium",
+  "motion": "Static",
+  "mobileNotes": "The storefront stacks above the collection",
+  "accessibility": "The storefront metaphor can obscure the portfolio purpose.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Illustrated",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Playful styling may feel informal"
-  ],
-  "rationale": "An imaginary waterfront shop turns a project list into a browsable shop window."
+  "desktopNotes": "Grid with filtering",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Hand-drawn storefront, warm serif lettering and awning",
+  "intendedAudience": "Local shops and community groups",
+  "references": []
 }

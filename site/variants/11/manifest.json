@@ -1,14 +1,31 @@
 {
   "id": "11",
   "title": "Blueprint",
-  "audience": "Business owners with a specific website problem",
-  "style": "Technical blue, heavy sans serif and isometric illustration",
-  "strengths": [
-    "Direct entry by need",
-    "Related evidence"
+  "audience": "Small businesses",
+  "style": "Industrial",
+  "strengths": "Direct entry by need · Related evidence",
+  "tradeoffs": "Less room for personal history",
+  "rationale": "A short diagnostic connects a business goal with relevant work.",
+  "goal": "Plan a website",
+  "desktop": "desktop.png",
+  "purpose": "Services",
+  "industry": "Professional services",
+  "layout": "Guided steps",
+  "interaction": "Questionnaire",
+  "density": "Medium",
+  "motion": "Static",
+  "mobileNotes": "Questions stack above related projects",
+  "accessibility": "Read the related evidence after choosing a need.",
+  "collection": "Portfolio studies",
+  "visualLanguage": "Industrial",
+  "devices": [
+    "Desktop",
+    "Mobile"
   ],
-  "tradeoffs": [
-    "Less room for personal history"
-  ],
-  "rationale": "A short diagnostic connects a business goal with relevant work."
+  "desktopNotes": "Guided steps with questionnaire",
+  "mobile": "mobile.png",
+  "schemaVersion": 2,
+  "description": "Technical blue, heavy sans serif and isometric illustration",
+  "intendedAudience": "Business owners with a specific website problem",
+  "references": []
 }
