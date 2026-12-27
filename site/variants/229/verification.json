@@ -7,95 +7,180 @@
     "Ratio guide",
     "Audit note"
   ],
-  "flow": "Repair low-contrast text with computed foreground and background ratios.",
+  "flow": "Inspect shared labels in context and verify four uses across different surfaces before clearing the page.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#issues",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#palette",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#math",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#pass",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#issues",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#palette",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#math",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#pass",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#issues",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#palette",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#math",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#pass",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#issues",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#palette",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#math",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#pass",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@issues",
+        "fix",
+        "audit",
+        "!",
+        "tone-2",
+        "audit",
+        "!",
+        "group-1",
+        "tone-3",
+        "audit",
+        "?Pass"
+      ],
+      "outcome": "pass",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@issues",
+        "fix",
+        "audit",
+        "!",
+        "tone-2",
+        "audit",
+        "!",
+        "group-1",
+        "tone-3",
+        "audit",
+        "?Pass"
+      ],
+      "outcome": "pass",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@issues",
+        "fix",
+        "audit",
+        "!",
+        "tone-2",
+        "audit",
+        "!",
+        "group-1",
+        "tone-3",
+        "audit",
+        "?Pass"
+      ],
+      "outcome": "pass",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@issues",
+        "fix",
+        "audit",
+        "!",
+        "tone-2",
+        "audit",
+        "!",
+        "group-1",
+        "tone-3",
+        "audit",
+        "?Pass"
+      ],
+      "outcome": "pass",
       "pass": true
     }
   ],

@@ -27,29 +27,34 @@
   "subsector": "Caption editing",
   "industry": "Caption editing",
   "audience": "Film editors",
-  "style": "Plum cinema",
+  "style": "Plum screening room and pink cue rails",
   "goal": "Timing track",
-  "strengths": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "strengths": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Keep timed text and frame preview together.",
-  "intent": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
-  "visual": "Plum cinema / 211628 fff6eb ffb0d1 231228 462e51 Georgia",
-  "layout": "Widescreen poster with transport rail and cue track",
-  "interaction": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
-  "task": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "rationale": "Inspect the collision at five seconds, trim one cue and sign the incoming frame. Picture monitor with a two-lane track and frozen approval.",
+  "intent": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
+  "visual": "Plum screening room and pink cue rails",
+  "layout": "Picture monitor with a two-lane track and frozen approval",
+  "interaction": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
+  "task": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
   "motion": "Reduced-motion aware hover",
   "research": [
     {
       "url": "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript",
       "takeaway": "Keep timed text and frame preview together."
+    },
+    {
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/about-captions.html",
+      "takeaway": "Adobe Premiere captions informed this design decision. Inspect the collision at five seconds, trim one cue and sign the incoming frame."
     }
   ],
   "references": [
-    "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript"
+    "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript",
+    "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/about-captions.html"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "Widescreen poster with transport rail and cue track",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard controls, stable error focus and reduced motion",
+  "desktopNotes": "Picture monitor with a two-lane track and frozen approval",
+  "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -67,6 +72,7 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Plum cinema",
-  "id": "223"
+  "visualLanguage": "Plum screening room and pink cue rails",
+  "id": "223",
+  "distinctness": "Picture monitor with a two-lane track and frozen approval"
 }

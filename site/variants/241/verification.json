@@ -1,5 +1,6 @@
 {
   "id": "241",
+  "engine": "156.0.8078.79",
   "features": [
     "Box shop",
     "Measure",
@@ -7,101 +8,335 @@
     "Fold sheet",
     "Inserts"
   ],
-  "flow": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "flow": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
   "views": [
     {
-      "path": "index.html#home",
       "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#size",
-      "width": 320,
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#stock",
       "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#spec",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#liner",
-      "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 390,
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#size",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#stock",
-      "width": 390,
-      "pass": true
-    },
-    {
+      "width": 320,
       "path": "index.html#spec",
-      "width": 390,
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#spec",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#size",
+      "stage": "active-size",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#stock",
+      "stage": "active-stock",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#spec",
+      "stage": "active-spec",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#liner",
-      "width": 390,
+      "stage": "active-liner",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#size",
+      "stage": "entry",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#home",
-      "width": 1440,
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#size",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#stock",
-      "width": 1440,
-      "pass": true
-    },
-    {
+      "width": 768,
       "path": "index.html#spec",
-      "width": 1440,
+      "stage": "first",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#spec",
+      "stage": "revised",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#size",
+      "stage": "active-size",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#stock",
+      "stage": "active-stock",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#spec",
+      "stage": "active-spec",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#liner",
+      "stage": "active-liner",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#size",
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#spec",
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#spec",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#size",
+      "stage": "active-size",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#stock",
+      "stage": "active-stock",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#spec",
+      "stage": "active-spec",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#liner",
+      "stage": "active-liner",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#size",
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#spec",
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#spec",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#size",
+      "stage": "active-size",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#stock",
+      "stage": "active-stock",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#spec",
+      "stage": "active-spec",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#liner",
+      "stage": "active-liner",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
+      "afterRevision": {
+        "x": 98,
+        "y": 164,
+        "r": true,
+        "p": 0,
+        "c": 1,
+        "raw": {
+          "x": "98",
+          "y": "164"
+        }
+      },
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "afterRevision": {
+        "x": 98,
+        "y": 164,
+        "r": true,
+        "p": 0,
+        "c": 1,
+        "raw": {
+          "x": "98",
+          "y": "164"
+        }
+      },
       "pass": true
     },
     {
       "width": 1440,
+      "afterRevision": {
+        "x": 98,
+        "y": 164,
+        "r": true,
+        "p": 0,
+        "c": 1,
+        "raw": {
+          "x": "98",
+          "y": "164"
+        }
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "afterRevision": {
+        "x": 98,
+        "y": 164,
+        "r": true,
+        "p": 0,
+        "c": 1,
+        "raw": {
+          "x": "98",
+          "y": "164"
+        }
+      },
       "pass": true
     }
+  ],
+  "actions": [
+    "@size|$x=9|fit|!Use whole|$x=98|$y=164|fit|0|!Overhang|turn|pad|+174 \u00d7 108|0|+TF\u201301|+6 / 12 mm|+rotated",
+    "@stock|pad|@spec|-Free space across|@stock|1|+46 / 52 mm|+0 mm liner"
   ],
   "keyboard": true,
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "sha256": "9d847c228ab49b9f4fa9108a6630999dfdd1be316723b574ecdb9fda50970521"
 }

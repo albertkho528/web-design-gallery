@@ -1,5 +1,6 @@
 {
   "id": "258",
+  "engine": "156.0.8078.79",
   "features": [
     "Range",
     "Mix tops",
@@ -7,101 +8,335 @@
     "Sample",
     "Interfaces"
   ],
-  "flow": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "flow": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
   "views": [
     {
-      "path": "index.html#home",
       "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#match",
-      "width": 320,
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#gauge",
       "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#sample",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
-      "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 390,
+      "stage": "home",
+      "tabStops": 14,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#match",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#gauge",
-      "width": 390,
-      "pass": true
-    },
-    {
+      "width": 320,
       "path": "index.html#sample",
-      "width": 390,
+      "stage": "first",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#sample",
+      "stage": "revised",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#match",
+      "stage": "active-match",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#gauge",
+      "stage": "active-gauge",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#sample",
+      "stage": "active-sample",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "stage": "active-guide",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#match",
+      "stage": "entry",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#home",
-      "width": 1440,
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#match",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#gauge",
-      "width": 1440,
-      "pass": true
-    },
-    {
+      "width": 768,
       "path": "index.html#sample",
-      "width": 1440,
+      "stage": "first",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#sample",
+      "stage": "revised",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#match",
+      "stage": "active-match",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#gauge",
+      "stage": "active-gauge",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#sample",
+      "stage": "active-sample",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
+      "stage": "active-guide",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#match",
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 14,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#sample",
+      "stage": "first",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#sample",
+      "stage": "revised",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#match",
+      "stage": "active-match",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#gauge",
+      "stage": "active-gauge",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#sample",
+      "stage": "active-sample",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#guide",
+      "stage": "active-guide",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#match",
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 14,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#sample",
+      "stage": "first",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#sample",
+      "stage": "revised",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#match",
+      "stage": "active-match",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#gauge",
+      "stage": "active-gauge",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#sample",
+      "stage": "active-sample",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "stage": "active-guide",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
+      "afterRevision": {
+        "a": 1,
+        "c": 3,
+        "ok": true,
+        "set": [
+          [
+            1,
+            3
+          ]
+        ]
+      },
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "afterRevision": {
+        "a": 1,
+        "c": 3,
+        "ok": true,
+        "set": [
+          [
+            1,
+            3
+          ]
+        ]
+      },
       "pass": true
     },
     {
       "width": 1440,
+      "afterRevision": {
+        "a": 1,
+        "c": 3,
+        "ok": true,
+        "set": [
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "afterRevision": {
+        "a": 1,
+        "c": 3,
+        "ok": true,
+        "set": [
+          [
+            1,
+            3
+          ]
+        ]
+      },
       "pass": true
     }
+  ],
+  "actions": [
+    "@match|@gauge|press|!Too tall|@match|next|@gauge|press|!Interface mismatch|@match|body|@gauge|press|+Drum / Flip lid|+2 mm to spare",
+    "@gauge|press|!Already on shelf|@match|next|@gauge|press|+9 mm to spare|r0|-Drum / Flip lid|+Drum / Snap cap"
   ],
   "keyboard": true,
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "sha256": "bd55572f55c03b14628d38be5c74f60dbe0f1f451f51a73af209ce22aa88831a"
 }

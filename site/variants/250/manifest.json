@@ -4,20 +4,20 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Cabinet hardware",
   "audience": "Millwork designers",
-  "style": "Walnut cabinet front",
+  "style": "Woodgrain elevation",
   "goal": "Door studies",
-  "strengths": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "strengths": "Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
   "tradeoffs": "Preset cabinet hardware scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Use overlay and inset relationships to explain hinge choice. Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "rationale": "Distinguish full, shared-side and inset relationships. Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
   "intent": "Door studies",
-  "visual": "Walnut cabinet front • hinged folio / 3a2016 fff1d9 ebbb87",
-  "layout": "Walnut cabinet front • hinged folio",
-  "interaction": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "visual": "Selected face and trial hinge shown together / 3a2016 fff1d9 ebbb87",
+  "layout": "Selected face and trial hinge shown together",
+  "interaction": "Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7",
-      "takeaway": "Use overlay and inset relationships to explain hinge choice."
+      "takeaway": "Distinguish full, shared-side and inset relationships."
     }
   ],
   "routes": [
@@ -51,14 +51,14 @@
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Cabinet hardware",
-  "visualLanguage": "Walnut cabinet front",
+  "visualLanguage": "Woodgrain elevation",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Walnut cabinet front • hinged folio",
+  "desktopNotes": "Selected face and trial hinge shown together",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +67,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf."
 }

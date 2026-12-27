@@ -6,18 +6,22 @@
   "audience": "Store designers",
   "style": "Tall gallery rail",
   "goal": "Material library",
-  "strengths": "Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+  "strengths": "Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
   "tradeoffs": "Preset laminate mill scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Connect room photography and the sample shelf. Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+  "rationale": "Distinguish the wall application from the horizontal work surface. Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
   "intent": "Material library",
-  "visual": "Tall gallery rail • room diptych / edeae3 302931 c7aea3",
-  "layout": "Tall gallery rail • room diptych",
-  "interaction": "Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+  "visual": "Room vignette with two editable surface targets / edeae3 302931 c7aea3",
+  "layout": "Room vignette with two editable surface targets",
+  "interaction": "Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.formica.com/products/lamhome/gallery",
       "takeaway": "Connect room photography and the sample shelf."
+    },
+    {
+      "url": "https://www.formica.com/en-us/-/media/project/formica/north-america/campaigns/application-perspectives/formica-application-perspectives-healthcare.pdf?rev=5643c1befaac44c6abd32e7fbd9b99c0#page=4",
+      "takeaway": "Distinguish the wall application from the horizontal work surface."
     }
   ],
   "routes": [
@@ -46,7 +50,8 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.formica.com/products/lamhome/gallery"
+    "https://www.formica.com/products/lamhome/gallery",
+    "https://www.formica.com/en-us/-/media/project/formica/north-america/campaigns/application-perspectives/formica-application-perspectives-healthcare.pdf?rev=5643c1befaac44c6abd32e7fbd9b99c0#page=4"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
@@ -58,7 +63,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Tall gallery rail • room diptych",
+  "desktopNotes": "Room vignette with two editable surface targets",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +72,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code."
 }

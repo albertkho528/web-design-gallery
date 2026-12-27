@@ -4,20 +4,24 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Wholesale stationery",
   "audience": "Independent retailers",
-  "style": "Bubble gum shopfront",
+  "style": "Illustrated stationery shop",
   "goal": "Line sheet",
-  "strengths": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "strengths": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
   "tradeoffs": "Preset wholesale stationery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Differentiate the first retailer order. Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "rationale": "Separate wholesale case quantities and costs from retail sell-through. Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
   "intent": "Line sheet",
-  "visual": "Bubble gum shopfront • illustrated rack / ffdce8 491336 ffb328",
-  "layout": "Bubble gum shopfront • illustrated rack",
-  "interaction": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "visual": "Live five-slot display beside product illustrations / ffdce8 491336 ffb328",
+  "layout": "Live five-slot display beside product illustrations",
+  "interaction": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.faire.com/brands/pricing",
       "takeaway": "Differentiate the first retailer order."
+    },
+    {
+      "url": "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists",
+      "takeaway": "Separate wholesale case quantities and costs from retail sell-through."
     }
   ],
   "routes": [
@@ -46,19 +50,20 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.faire.com/brands/pricing"
+    "https://www.faire.com/brands/pricing",
+    "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Wholesale stationery",
-  "visualLanguage": "Bubble gum shopfront",
+  "visualLanguage": "Illustrated stationery shop",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Bubble gum shopfront • illustrated rack",
+  "desktopNotes": "Live five-slot display beside product illustrations",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +72,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf."
 }

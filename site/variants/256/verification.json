@@ -1,5 +1,6 @@
 {
   "id": "256",
+  "engine": "156.0.8078.79",
   "features": [
     "Atlas",
     "Start district",
@@ -7,101 +8,327 @@
     "Pickup route",
     "Branch directory"
   ],
-  "flow": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "flow": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
   "views": [
     {
-      "path": "index.html#home",
       "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#zone",
-      "width": 320,
+      "stage": "entry",
+      "tabStops": 8,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#hop",
       "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#pass",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#teams",
-      "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 390,
+      "stage": "home",
+      "tabStops": 5,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#zone",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#hop",
-      "width": 390,
-      "pass": true
-    },
-    {
+      "width": 320,
       "path": "index.html#pass",
-      "width": 390,
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#pass",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#zone",
+      "stage": "active-zone",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#hop",
+      "stage": "active-hop",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#pass",
+      "stage": "active-pass",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#teams",
-      "width": 390,
+      "stage": "active-teams",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#zone",
+      "stage": "entry",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#home",
-      "width": 1440,
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#zone",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#hop",
-      "width": 1440,
-      "pass": true
-    },
-    {
+      "width": 768,
       "path": "index.html#pass",
-      "width": 1440,
+      "stage": "first",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#pass",
+      "stage": "revised",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#zone",
+      "stage": "active-zone",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#hop",
+      "stage": "active-hop",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#pass",
+      "stage": "active-pass",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#teams",
+      "stage": "active-teams",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#zone",
+      "stage": "entry",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 5,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#pass",
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#pass",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#zone",
+      "stage": "active-zone",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#hop",
+      "stage": "active-hop",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#pass",
+      "stage": "active-pass",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#teams",
+      "stage": "active-teams",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#zone",
+      "stage": "entry",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 5,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#pass",
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#pass",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#zone",
+      "stage": "active-zone",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#hop",
+      "stage": "active-hop",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#pass",
+      "stage": "active-pass",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#teams",
+      "stage": "active-teams",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
+      "afterRevision": {
+        "p": [
+          0,
+          2,
+          3
+        ],
+        "t": 3,
+        "ok": true
+      },
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "afterRevision": {
+        "p": [
+          0,
+          2,
+          3
+        ],
+        "t": 3,
+        "ok": true
+      },
       "pass": true
     },
     {
       "width": 1440,
+      "afterRevision": {
+        "p": [
+          0,
+          2,
+          3
+        ],
+        "t": 3,
+        "ok": true
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "afterRevision": {
+        "p": [
+          0,
+          2,
+          3
+        ],
+        "t": 3,
+        "ok": true
+      },
       "pass": true
     }
+  ],
+  "actions": [
+    "@zone|s3|0|claim|!Specialist unavailable|3|!Select an adjacent|1|0|!Already visited|3|claim|+Hill \u2192 Mill \u2192 Bay|+2 crossings|+13\u201315h",
+    "@hop|back|@pass|-No pickup|@hop|back|2|3|claim|+Hill \u2192 Oak \u2192 Bay"
   ],
   "keyboard": true,
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "sha256": "e5182b10077e4f269923a35eae93540bafc595a3359d20fc4b39a433ebe56b82"
 }

@@ -4,20 +4,20 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Carton converting",
   "audience": "Subscription packers",
-  "style": "Orange folded net",
+  "style": "Measured cutting mat",
   "goal": "Measure",
-  "strengths": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "strengths": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
   "tradeoffs": "Preset carton converting scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Use internal dimensions when checking the object. Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "rationale": "Measure usable interior clearance independently on each axis. Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
   "intent": "Measure",
-  "visual": "Orange folded net • measurement tabs / fff4de 30251f ff752e",
-  "layout": "Orange folded net • measurement tabs",
-  "interaction": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "visual": "Three scaled fit overlays and a signed clearance sheet / fff4de 30251f ff752e",
+  "layout": "Three scaled fit overlays and a signed clearance sheet",
+  "interaction": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://packlane.com/support/sizing-and-dimensions",
-      "takeaway": "Use internal dimensions when checking the object."
+      "takeaway": "Measure usable interior clearance independently on each axis."
     }
   ],
   "routes": [
@@ -51,14 +51,14 @@
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Carton converting",
-  "visualLanguage": "Orange folded net",
+  "visualLanguage": "Measured cutting mat",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Orange folded net • measurement tabs",
+  "desktopNotes": "Three scaled fit overlays and a signed clearance sheet",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +67,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections."
 }

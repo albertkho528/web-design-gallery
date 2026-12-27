@@ -4,20 +4,24 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Small batch machining",
   "audience": "Prototype buyers",
-  "style": "Black factory marquee",
+  "style": "Shift dispatch board",
   "goal": "Part index",
-  "strengths": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "strengths": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
   "tradeoffs": "Preset small batch machining scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Expose turning capability constraints before quoting. Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "rationale": "Keep unavailable cells in the plan and route around downtime. Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
   "intent": "Part index",
-  "visual": "Black factory marquee • process index / 14191a f3f6ee b7ff48",
-  "layout": "Black factory marquee • process index",
-  "interaction": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "visual": "Four machine cells and a job-specific operation strip / 14191a f3f6ee b7ff48",
+  "layout": "Four machine cells and a job-specific operation strip",
+  "interaction": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.protolabs.com/services/cnc-machining/cnc-turning/",
       "takeaway": "Expose turning capability constraints before quoting."
+    },
+    {
+      "url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/workflows/work_center_time_off.html",
+      "takeaway": "Keep unavailable cells in the plan and route around downtime."
     }
   ],
   "routes": [
@@ -42,19 +46,20 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.protolabs.com/services/cnc-machining/cnc-turning/"
+    "https://www.protolabs.com/services/cnc-machining/cnc-turning/",
+    "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/workflows/work_center_time_off.html"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Small batch machining",
-  "visualLanguage": "Black factory marquee",
+  "visualLanguage": "Shift dispatch board",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Black factory marquee • process index",
+  "desktopNotes": "Four machine cells and a job-specific operation strip",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -63,5 +68,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes."
 }

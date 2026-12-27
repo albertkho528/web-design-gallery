@@ -1,5 +1,6 @@
 {
   "id": "246",
+  "engine": "156.0.8078.79",
   "features": [
     "Shop",
     "Line sheet",
@@ -7,101 +8,323 @@
     "Retail math",
     "Opening terms"
   ],
-  "flow": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "flow": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
   "views": [
     {
-      "path": "index.html#home",
       "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#rack",
-      "width": 320,
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#mix",
       "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#margin",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#terms",
-      "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 390,
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#rack",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#mix",
-      "width": 390,
-      "pass": true
-    },
-    {
+      "width": 320,
       "path": "index.html#margin",
-      "width": 390,
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#margin",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#rack",
+      "stage": "active-rack",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#mix",
+      "stage": "active-mix",
+      "tabStops": 5,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#margin",
+      "stage": "active-margin",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#terms",
-      "width": 390,
+      "stage": "active-terms",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#rack",
+      "stage": "entry",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#home",
-      "width": 1440,
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#rack",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#mix",
-      "width": 1440,
-      "pass": true
-    },
-    {
+      "width": 768,
       "path": "index.html#margin",
-      "width": 1440,
+      "stage": "first",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 768,
+      "path": "index.html#margin",
+      "stage": "revised",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#rack",
+      "stage": "active-rack",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#mix",
+      "stage": "active-mix",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#margin",
+      "stage": "active-margin",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#terms",
+      "stage": "active-terms",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#rack",
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#margin",
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#margin",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#rack",
+      "stage": "active-rack",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#mix",
+      "stage": "active-mix",
+      "tabStops": 5,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#margin",
+      "stage": "active-margin",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#terms",
+      "stage": "active-terms",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rack",
+      "stage": "entry",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#margin",
+      "stage": "first",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#margin",
+      "stage": "revised",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rack",
+      "stage": "active-rack",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#mix",
+      "stage": "active-mix",
+      "tabStops": 5,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#margin",
+      "stage": "active-margin",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#terms",
+      "stage": "active-terms",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
+      "afterRevision": {
+        "qty": [
+          3,
+          1,
+          1
+        ],
+        "done": true
+      },
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "afterRevision": {
+        "qty": [
+          3,
+          1,
+          1
+        ],
+        "done": true
+      },
       "pass": true
     },
     {
       "width": 1440,
+      "afterRevision": {
+        "qty": [
+          3,
+          1,
+          1
+        ],
+        "done": true
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "afterRevision": {
+        "qty": [
+          3,
+          1,
+          1
+        ],
+        "done": true
+      },
       "pass": true
     }
+  ],
+  "actions": [
+    "@rack|1|1|1|1|2|0|!Rack full|@mix|test|!Over budget|r1|r1|@rack|0|0|@mix|test|+$110 of $110|+$192 full sell-through|+$82 gross profit|+43% margin",
+    "@mix|r1|@margin|-gross profit|@rack|0|@mix|test|+$106 of $110|+$184 full sell-through|+$78 gross profit|+42% margin"
   ],
   "keyboard": true,
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "sha256": "443b8c915fcb9db0b95b13eab5db8c94c3cca53a7c5dc4328aad61d868f69548"
 }

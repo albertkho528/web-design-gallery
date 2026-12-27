@@ -7,95 +7,168 @@
     "Crossings",
     "Trip report"
   ],
-  "flow": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "flow": "Step between positions and distinguish a change of zone from movement inside the same zone.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#ride",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#district",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#events",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#run",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#ride",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#district",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#events",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#run",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#ride",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#district",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#events",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#run",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#ride",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#district",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#events",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#run",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@ride",
+        "advance",
+        "report",
+        "!",
+        "advance",
+        "advance",
+        "report",
+        "?2_crossings"
+      ],
+      "outcome": "run",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@ride",
+        "advance",
+        "report",
+        "!",
+        "advance",
+        "advance",
+        "report",
+        "?2_crossings"
+      ],
+      "outcome": "run",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@ride",
+        "advance",
+        "report",
+        "!",
+        "advance",
+        "advance",
+        "report",
+        "?2_crossings"
+      ],
+      "outcome": "run",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@ride",
+        "advance",
+        "report",
+        "!",
+        "advance",
+        "advance",
+        "report",
+        "?2_crossings"
+      ],
+      "outcome": "run",
       "pass": true
     }
   ],

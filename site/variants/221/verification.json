@@ -7,95 +7,184 @@
     "Data contract",
     "Batch log"
   ],
-  "flow": "Map two source columns, isolate a malformed row and import valid records.",
+  "flow": "Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#schema",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#rows",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#rules",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#batch",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#schema",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#rows",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#rules",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#batch",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#schema",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#rows",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#rules",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#batch",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#schema",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rows",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rules",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#batch",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@schema",
+        "check",
+        "!",
+        "a=1",
+        "b=2",
+        "check",
+        "load",
+        "!",
+        "pick-1",
+        "drop",
+        "load",
+        "?2_records"
+      ],
+      "outcome": "batch",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@schema",
+        "check",
+        "!",
+        "a=1",
+        "b=2",
+        "check",
+        "load",
+        "!",
+        "pick-1",
+        "drop",
+        "load",
+        "?2_records"
+      ],
+      "outcome": "batch",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@schema",
+        "check",
+        "!",
+        "a=1",
+        "b=2",
+        "check",
+        "load",
+        "!",
+        "pick-1",
+        "drop",
+        "load",
+        "?2_records"
+      ],
+      "outcome": "batch",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@schema",
+        "check",
+        "!",
+        "a=1",
+        "b=2",
+        "check",
+        "load",
+        "!",
+        "pick-1",
+        "drop",
+        "load",
+        "?2_records"
+      ],
+      "outcome": "batch",
       "pass": true
     }
   ],

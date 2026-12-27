@@ -27,29 +27,34 @@
   "subsector": "Fleet events",
   "industry": "Fleet events",
   "audience": "Dispatch coordinators",
-  "style": "Teal route diagram",
+  "style": "Harbour route ribbon",
   "goal": "Replay",
-  "strengths": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "strengths": "Step between positions and distinguish a change of zone from movement inside the same zone.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Replay simulated positions to explain boundary events.",
-  "intent": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
-  "visual": "Teal route diagram / 003b40 e3ffff 87ffd1 003033 14545b Arial",
-  "layout": "Horizontal stop line with station links and checkpoint log",
-  "interaction": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
-  "task": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+  "rationale": "Step between positions and distinguish a change of zone from movement inside the same zone. A stop-by-stop ribbon beside a running boundary log.",
+  "intent": "Step between positions and distinguish a change of zone from movement inside the same zone.",
+  "visual": "Harbour route ribbon",
+  "layout": "A stop-by-stop ribbon beside a running boundary log",
+  "interaction": "Step between positions and distinguish a change of zone from movement inside the same zone.",
+  "task": "Step between positions and distinguish a change of zone from movement inside the same zone.",
   "motion": "Reduced-motion aware hover",
   "research": [
     {
       "url": "https://docs.mapbox.com/help/tutorials/ios-geofencing/",
       "takeaway": "Replay simulated positions to explain boundary events."
+    },
+    {
+      "url": "https://developers.google.com/maps/documentation/routes/understand-route-response",
+      "takeaway": "Google Maps route steps informed this design decision. Step between positions and distinguish a change of zone from movement inside the same zone."
     }
   ],
   "references": [
-    "https://docs.mapbox.com/help/tutorials/ios-geofencing/"
+    "https://docs.mapbox.com/help/tutorials/ios-geofencing/",
+    "https://developers.google.com/maps/documentation/routes/understand-route-response"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "Horizontal stop line with station links and checkpoint log",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard controls, stable error focus and reduced motion",
+  "desktopNotes": "A stop-by-stop ribbon beside a running boundary log",
+  "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -67,6 +72,7 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Teal route diagram",
-  "id": "233"
+  "visualLanguage": "Harbour route ribbon",
+  "id": "233",
+  "distinctness": "A stop-by-stop ribbon beside a running boundary log"
 }

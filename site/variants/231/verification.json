@@ -7,95 +7,164 @@
     "Line items",
     "Estimate"
   ],
-  "flow": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+  "flow": "Compare both methods at the rate break and reconcile line items under a fixed budget.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#meter",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#rates",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#breakdown",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#quote",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#meter",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#rates",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#breakdown",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#quote",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#meter",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#rates",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#breakdown",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#quote",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#meter",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rates",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#breakdown",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#quote",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@meter",
+        "calc",
+        "!",
+        "volume",
+        "calc",
+        "stamp",
+        "?12.00"
+      ],
+      "outcome": "quote",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@meter",
+        "calc",
+        "!",
+        "volume",
+        "calc",
+        "stamp",
+        "?12.00"
+      ],
+      "outcome": "quote",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@meter",
+        "calc",
+        "!",
+        "volume",
+        "calc",
+        "stamp",
+        "?12.00"
+      ],
+      "outcome": "quote",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@meter",
+        "calc",
+        "!",
+        "volume",
+        "calc",
+        "stamp",
+        "?12.00"
+      ],
+      "outcome": "quote",
       "pass": true
     }
   ],

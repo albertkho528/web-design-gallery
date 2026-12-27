@@ -14,28 +14,38 @@ svg{width:100%;display:block;height:auto}h1{font-size:clamp(38px,5.6vw,102px);li
 main:not([data-route=home]) h1{font-size:clamp(34px,4vw,78px)}
 label select{flex:1;min-width:120px}button,.cta{max-width:100%}footer p{font-size:14px}main>nav{margin:1em 0}code{white-space:pre-wrap}nav a{font-weight:bold}.paper{margin-block:1em}
 header{background:#c8f6dd}.paper,.pair{font-family:monospace}.paper{border-radius:14px;box-shadow:8px 8px #103d34}.pair strong{font-size:1.25em}label{border:dashed 2px}button,.cta{border-radius:10px}h1{max-width:13ch}
-</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": "221", "title": "Tabloom", "routes": {"home": "Inbox", "schema": "Field map", "rows": "Row inspector", "rules": "Data contract", "batch": "Batch log"}};
+header{background:#103d34;color:#fff}header a:focus-visible{outline-color:white;box-shadow:none}h1{font-size:clamp(38px,5vw,72px)}.bench{display:grid;grid-template-columns:1.1fr 1fr 1fr;border:1px solid;background:white}.bench section{padding:clamp(15px,2vw,30px)}.bench section+section{border-left:1px solid}.bench section:last-child{background:#ffe0c2}.bench small{display:block;margin-bottom:18px}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:10px 4px;border-bottom:1px solid}td button{padding:10px}.count{background:#c8f6dd;padding:18px;font:bold 18px monospace}label{padding:6px 0}select{width:100%}button,.cta{border-radius:6px}.bench p{font-size:16px}
+@media(max-width:920px){.bench{grid-template-columns:1fr}.bench section+section{border:0;border-top:1px solid}}
+.bench label{display:grid;grid-template-columns:minmax(0,1fr);padding:8px;border:1px solid #68a88e;gap:6px;font-size:16px;margin:8px 0}.bench label select{min-width:0;width:100%}.bench h2{font-size:26px}
+
+button:focus-visible,a:focus-visible{outline-offset:3px}#alert:focus{outline:3px solid var(--ink);outline-offset:3px}</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": "221", "title": "Tabloom", "routes": {"home": "Inbox", "schema": "Field map", "rows": "Row inspector", "rules": "Data contract", "batch": "Batch log"}};
 const {n,title,routes:L,alias={}}=data
 const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
 const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over'),notice='Fictional demo. Sample data only. No live connections or transactions. Nothing is sent. Reloading clears the activity.'
 const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=(x,y)=>wrap(wrap(x)+wrap(y),'split'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),txt=i=>sm(R[i][1])+H(R[i][0])+P(R[i][2])+P(R[i][3]),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>'),when=t=>String(Math.floor(t/60)%24).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
 const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
 let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
-document.body.className='rail'
-topbar=()=>brand+nav('home','schema','rows','batch')+A('rules')+demo
-foot=reset+A('schema')
-let a=0,b=0,drop=false,done=false
-const rows=[['Juniper',1997],['Dune','TBD'],['Nori',2001]],opts=['Unassigned','Title','Year']
+topbar=()=>brand+nav('schema','rows','rules','batch')+demo
+foot=reset+A('home')
+let a=0,b=0,pick=1,held=[],done=false
+const rows=[['Juniper','1997'],['Dune','TBD'],['Nori','2001']],opts=['Unassigned','Title','Year'],mapped=()=>a===1&&b===2
+const accepted=()=>rows.filter((x,i)=>mapped()&&!held.includes(i)&&i!==1)
+const count=()=>'<div class="count" role="status">'+accepted().length+' accepted · '+held.length+' held · '+(3-held.length-accepted().length)+' unresolved</div>'
+const source=()=>'<section>'+sm('Source / spring.csv')+'<table><thead><tr><th>show</th><th>opened</th></tr></thead><tbody>'+all(rows,([x,y],i)=>'<tr><td>'+B('pick-'+i,x,pick===i)+'</td><td>'+y+(held.includes(i)?' · held':'')+'</td></tr>')+'</tbody></table></section>'
+const mapping=()=>'<section>'+sm('Destination / exhibits')+select('a','show → Archive',opts,a)+select('b','opened → Archive',opts,b)+H(rows[pick][0])+P(mapped()?(pick===1?'Year TBD is not a four-digit year.':'Valid year · '+rows[pick][1]):'Match title and opening year to preview this record.')+'</section>'
+const tray=()=>'<section>'+sm('Quarantine / '+held.length)+P(held.map(i=>rows[i].join(' / ')).join(', ')||'No held rows.')+B('drop',(held.includes(pick)?'Release ':'Quarantine row · ')+rows[pick][0],held.includes(pick))+P('Keep incomplete rows out of the archive. Release valid records before loading.')+'</section>'
+const bench=()=>'<div class="bench">'+source()+mapping()+tray()+'</div>'+count()
 display=()=>{
-if(r==='home')return sm('Archive migration / Inbox 01')+head('Give every column a home.','Rescue old exhibition catalogues from spreadsheets. Align fields and separate exceptions before anything enters the collection.')+wrap(pair('spring.csv','3 rows · 2 columns')+all(rows,([x,y])=>pair(x,y))+go('schema','Connect fields'),'paper')+pair('Target · Exhibition archive',A('rules'))+pair('Latest batch',done?'2 imported':'No imports')
-if(r==='rules')return head('Archive contract','Every record needs one title and one opening year.')+pair('Title','Non-empty text · source “show”')+pair('Year','Four digits · source “opened”')+P('Unknown years stay in an exception file. Keep the original row for later verification rather than guessing a date.')+go('schema')
-if(r==='schema')return head('Wire the columns','Map each source heading to the archive field that matches its contents.')+all(['show · Juniper','opened · 1997'],(x,i)=>pair(x,select(i?'b':'a','→ Archive · '+x,opts,i?b:a)))+row(B('check','Scan sample')+A('rules'))
-if(r==='rows')return head('Row inspector','The archive accepts only four-digit years.')+all(rows,([x,y],i)=>pair(x+' / '+y,i===1?B('drop',drop?'Quarantined · undo':'Quarantine row',drop):'Valid'))+row(B('load','Import clean rows')+A('schema'))
-return head('Batch log',done?'2 records imported locally.':'No completed batch.')+(done?pair('Archive','Juniper · Nori')+pair('Exceptions','Dune / TBD · missing year'):go('schema'))
+ if(r==='home')return sm('Exhibition archive / transfer 01')+head('Spring collection')+P('Select a record to inspect the proposed mapping. Keep the original title and hold every unknown year for verification.')+bench()+row(go('schema','Review field map')+A('rules'))
+ if(r==='rules')return head('Archive contract','One exhibition per row. Match the heading before reviewing exceptions.')+pair('show → Title','Preserve text and capitalization')+pair('opened → Year','Four digits, no estimates')+pair('TBD','Keep the full source record in quarantine')+go('schema')
+ if(r==='batch')return head('Batch log')+(done?H(accepted().length+' records imported locally')+pair('Exhibits',accepted().map(x=>x[0]).join(' · '))+all(accepted(),x=>pair(x[0],x[1]))+pair('Exception','Dune / TBD · missing year')+A('rows','Review source'):P('No completed batch. Map both fields, quarantine the unknown year and import the two verified records in this tab.')+go('schema'))
+ if(r==='rows')return head('Row inspector')+count()+split(source(),wrap(sm('Source row 0'+(pick+1))+H(rows[pick][0])+pair('Opening year',rows[pick][1])+pair('Disposition',held.includes(pick)?'In quarantine':!mapped()?'Awaiting mapping':pick===1?'Unknown year':'Ready')+tray(),'paper'))+row(B('load','Import clean rows')+A('schema'))
+ return head('Field map')+bench()+row(B('check','Scan sample')+A('rules'))
 }
 field=(k,v)=>{if(k==='a')a=v;else b=v;done=false}
-act=k=>{if(k==='drop'){drop=!drop;done=false;return}if(a!==1||b!==2)return fail('Connect show to Title and opened to Year in Field map.');if(k==='check')return route('rows');if(!drop)return fail('Quarantine Dune before importing.');done=true;route('batch')}
-clear=()=>{a=b=0;drop=done=false}
+act=(k,i)=>{if(k.startsWith('pick')){pick=i;return}if(k==='drop'){held=toggle(held,pick);done=false;return}if(!mapped())return fail('Connect show to Title and opened to Year.');if(k==='check')return route('rows');if(!held.includes(1))return fail('Quarantine Dune before importing.');if(held.length!==1)return fail('Release the valid rows. Only Dune has an unknown year.');done=true;route('batch')}
+clear=()=>{a=b=0;pick=1;held=[];done=false}
+
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
@@ -62,7 +72,7 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type!=='number')draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

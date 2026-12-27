@@ -7,95 +7,168 @@
     "Transcript",
     "Caption proof"
   ],
-  "flow": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+  "flow": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#cut",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#frame",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#script",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#proof",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#cut",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#frame",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#script",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#proof",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#cut",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#frame",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#script",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#proof",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#cut",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#frame",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#script",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#proof",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@cut",
+        "proof",
+        "!",
+        "trim",
+        "proof",
+        "advance",
+        "sign",
+        "?Proof_complete"
+      ],
+      "outcome": "proof",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@cut",
+        "proof",
+        "!",
+        "trim",
+        "proof",
+        "advance",
+        "sign",
+        "?Proof_complete"
+      ],
+      "outcome": "proof",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@cut",
+        "proof",
+        "!",
+        "trim",
+        "proof",
+        "advance",
+        "sign",
+        "?Proof_complete"
+      ],
+      "outcome": "proof",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@cut",
+        "proof",
+        "!",
+        "trim",
+        "proof",
+        "advance",
+        "sign",
+        "?Proof_complete"
+      ],
+      "outcome": "proof",
       "pass": true
     }
   ],

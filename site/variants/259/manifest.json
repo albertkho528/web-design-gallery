@@ -4,20 +4,24 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Workwear recovery",
   "audience": "Uniform fleet coordinators",
-  "style": "Stitched textile field",
+  "style": "Stitched recovery bench",
   "goal": "Inspection",
-  "strengths": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+  "strengths": "Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
   "tradeoffs": "Preset workwear recovery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Inspection precedes return to circulation. Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+  "rationale": "Sequence repair and reuse ahead of fiber recovery. Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
   "intent": "Inspection",
-  "visual": "Stitched textile field • sorting bins / 172f47 fff6e5 f99069",
-  "layout": "Stitched textile field • sorting bins",
-  "interaction": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+  "visual": "Running mass ledger with individually tracked panel destinations / 172f47 fff6e5 f99069",
+  "layout": "Running mass ledger with individually tracked panel destinations",
+  "interaction": "Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.patagonia.com/worn-wear/",
       "takeaway": "Inspection precedes return to circulation."
+    },
+    {
+      "url": "https://www.patagonia.com/wornwear-recycling-scroller.html",
+      "takeaway": "Sequence repair and reuse ahead of fiber recovery."
     }
   ],
   "routes": [
@@ -46,19 +50,20 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.patagonia.com/worn-wear/"
+    "https://www.patagonia.com/worn-wear/",
+    "https://www.patagonia.com/wornwear-recycling-scroller.html"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Workwear recovery",
-  "visualLanguage": "Stitched textile field",
+  "visualLanguage": "Stitched recovery bench",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Stitched textile field • sorting bins",
+  "desktopNotes": "Running mass ledger with individually tracked panel destinations",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +72,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams."
 }

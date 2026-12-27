@@ -7,95 +7,168 @@
     "Replica pool",
     "Scale trace"
   ],
-  "flow": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "flow": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#stress",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#model",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#pool",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#trace",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#stress",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#model",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#pool",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#trace",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#stress",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#model",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#pool",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#trace",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#stress",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#model",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#pool",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#trace",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@stress",
+        "spike",
+        "deploy",
+        "!",
+        "max=8",
+        "deploy",
+        "inspect",
+        "?8_replicas"
+      ],
+      "outcome": "trace",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@stress",
+        "spike",
+        "deploy",
+        "!",
+        "max=8",
+        "deploy",
+        "inspect",
+        "?8_replicas"
+      ],
+      "outcome": "trace",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@stress",
+        "spike",
+        "deploy",
+        "!",
+        "max=8",
+        "deploy",
+        "inspect",
+        "?8_replicas"
+      ],
+      "outcome": "trace",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@stress",
+        "spike",
+        "deploy",
+        "!",
+        "max=8",
+        "deploy",
+        "inspect",
+        "?8_replicas"
+      ],
+      "outcome": "trace",
       "pass": true
     }
   ],

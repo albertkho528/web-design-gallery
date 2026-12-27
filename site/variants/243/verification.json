@@ -1,91 +1,293 @@
 {
   "id": "243",
+  "engine": "156.0.8078.79",
   "features": [
     "Plant",
     "Part index",
     "Machine status",
     "Route card"
   ],
-  "flow": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "flow": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
   "views": [
     {
-      "path": "index.html#home",
       "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#jobs",
-      "width": 320,
+      "stage": "entry",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#floor",
       "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#traveler",
-      "width": 320,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 390,
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#jobs",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#floor",
-      "width": 390,
-      "pass": true
-    },
-    {
+      "width": 320,
       "path": "index.html#traveler",
-      "width": 390,
+      "stage": "first",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#traveler",
+      "stage": "revised",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#jobs",
+      "stage": "active-jobs",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#floor",
+      "stage": "active-floor",
+      "tabStops": 7,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#traveler",
+      "stage": "active-traveler",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#jobs",
+      "stage": "entry",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#home",
-      "width": 1440,
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#jobs",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#floor",
-      "width": 1440,
-      "pass": true
-    },
-    {
+      "width": 768,
       "path": "index.html#traveler",
+      "stage": "first",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#traveler",
+      "stage": "revised",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#jobs",
+      "stage": "active-jobs",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#floor",
+      "stage": "active-floor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#traveler",
+      "stage": "active-traveler",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#jobs",
+      "stage": "entry",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#traveler",
+      "stage": "first",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#traveler",
+      "stage": "revised",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#jobs",
+      "stage": "active-jobs",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#floor",
+      "stage": "active-floor",
+      "tabStops": 7,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#traveler",
+      "stage": "active-traveler",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#jobs",
+      "stage": "entry",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#traveler",
+      "stage": "first",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#traveler",
+      "stage": "revised",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#jobs",
+      "stage": "active-jobs",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#floor",
+      "stage": "active-floor",
+      "tabStops": 7,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#traveler",
+      "stage": "active-traveler",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
+      "afterRevision": {
+        "job": 1,
+        "steps": [
+          2,
+          3
+        ]
+      },
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "afterRevision": {
+        "job": 1,
+        "steps": [
+          2,
+          3
+        ]
+      },
       "pass": true
     },
     {
       "width": 1440,
+      "afterRevision": {
+        "job": 1,
+        "steps": [
+          2,
+          3
+        ]
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "afterRevision": {
+        "job": 1,
+        "steps": [
+          2,
+          3
+        ]
+      },
       "pass": true
     }
+  ],
+  "actions": [
+    "@jobs|2|m0|!Offline|m3|!Check the next|m1|m2|m3|+Knob|+01 \u00b7 B / Turn|+02 \u00b7 C / Mill|+03 \u00b7 D / Mark",
+    "@jobs|1|@traveler|-Shift 02 / display parts|@floor|m2|m3|+Sign foot|+01 \u00b7 C / Mill|+02 \u00b7 D / Mark"
   ],
   "keyboard": true,
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "sha256": "8326cc08fb3e8ec44f5941d8aa6da5daf392691cd0f748a01d147bdbf2a9e61c"
 }

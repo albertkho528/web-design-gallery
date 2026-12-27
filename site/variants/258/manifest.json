@@ -4,20 +4,24 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Bottle components",
   "audience": "Packaging teams",
-  "style": "Bottle silhouettes",
+  "style": "Bottle compatibility atlas",
   "goal": "Mix tops",
-  "strengths": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "strengths": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
   "tradeoffs": "Preset bottle components scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Differentiate closure mechanisms in a packaging catalog. Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "rationale": "Treat neck compatibility separately from height restrictions. Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
   "intent": "Mix tops",
-  "visual": "Bottle silhouettes • carousel worktop / ffebcd 492c14 7cdbc5",
-  "layout": "Bottle silhouettes • carousel worktop",
-  "interaction": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "visual": "Three-by-four pairing matrix with a persistent sample shelf / ffebcd 492c14 7cdbc5",
+  "layout": "Three-by-four pairing matrix with a persistent sample shelf",
+  "interaction": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.berryglobal.com/en/product/caps-closures",
       "takeaway": "Differentiate closure mechanisms in a packaging catalog."
+    },
+    {
+      "url": "https://www.thecarycompany.com/insights/guides/guide-to-neck-finishes",
+      "takeaway": "Treat neck compatibility separately from height restrictions."
     }
   ],
   "routes": [
@@ -46,19 +50,20 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.berryglobal.com/en/product/caps-closures"
+    "https://www.berryglobal.com/en/product/caps-closures",
+    "https://www.thecarycompany.com/insights/guides/guide-to-neck-finishes"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Bottle components",
-  "visualLanguage": "Bottle silhouettes",
+  "visualLanguage": "Bottle compatibility atlas",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Bottle silhouettes • carousel worktop",
+  "desktopNotes": "Three-by-four pairing matrix with a persistent sample shelf",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +72,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates."
 }

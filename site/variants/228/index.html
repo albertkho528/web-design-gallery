@@ -14,7 +14,9 @@ svg{width:100%;display:block;height:auto}h1{font-size:clamp(38px,5.6vw,102px);li
 main:not([data-route=home]) h1{font-size:clamp(34px,4vw,78px)}
 label select{flex:1;min-width:120px}button,.cta{max-width:100%}footer p{font-size:14px}main>nav{margin:1em 0}code{white-space:pre-wrap}nav a{font-weight:bold}.paper{margin-block:1em}
 body,button,.cta{font-family:monospace}header{background:#211f1b}h1{color:#ffbe56}code{color:#ffcf81}.paper{border-left:4px solid}.brand:before{content:'>_'}nav a:before{content:'./'}main{padding-top:6vw}
-</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": "228", "title": "Pagecoil", "routes": {"home": "Manual", "endpoint": "GET leaves", "shell": "Run request", "trail": "Response log", "complete": "Local cache"}};
+main[data-route=shell] .split{align-items:start;gap:24px}main[data-route=shell] .pair{font-size:15px}.rule{padding:16px;background:#322d28}
+
+button:focus-visible,a:focus-visible{outline-offset:3px}#alert:focus{outline:3px solid var(--ink);outline-offset:3px}</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": "228", "title": "Pagecoil", "routes": {"home": "Manual", "endpoint": "GET leaves", "shell": "Run request", "trail": "Response log", "complete": "Local cache"}};
 const {n,title,routes:L,alias={}}=data
 const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
 const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over'),notice='Fictional demo. Sample data only. No live connections or transactions. Nothing is sent. Reloading clears the activity.'
@@ -22,13 +24,17 @@ const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=
 const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
 let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
 document.body.className='rail'
-topbar=()=>brand+sm('Docs / v1')+nav('home','endpoint','shell').replace('<nav>','<nav aria-label="Docs">')+sm('Session')+nav('trail','complete').replace('<nav>','<nav aria-label="Session">')+demo
+const group=(name,...links)=>'<small id="'+name+'">'+name+(name==='Docs'?' / v1':'')+'</small><nav aria-labelledby="'+name+'">'+all(links,k=>A(k))+'</nav>'
+topbar=()=>brand+group('Docs','home','endpoint','shell')+group('Session','trail','complete')+demo
 foot=reset
-let cursor=0,count=0,finalized=false
+let cursor=0,count=0,finalized=false,log=[]
 const keys=['start','elm','ash'],items=['Fern','Bay','Alder','Pine','Oak'],json=i=>wrap('<code>'+JSON.stringify({data:items.slice(i*2,i*2+2),next:keys[i+1]||null},null,2)+'</code>','paper')
-display=()=>r==='home'?sm('SDK playground / 01')+head('One page at a time.','Learn cursor pagination in a local API simulator. Collect the nursery catalogue in three requests.')+split(H('GET /leaves')+go('shell','Open console'),json(0))+A('endpoint','View response contract'):r==='endpoint'?head('GET /leaves')+pair('cursor','Opaque marker from the previous response')+pair('limit','Two records per page')+P('Start without a marker. Stop when next is null. Replaying a marker would duplicate cached rows.')+go('shell'):r==='shell'?head('Request shell')+wrap('GET /leaves'+(cursor?'?cursor='+keys[cursor]:'')+row(B('fetch','Send locally')+(count&&count<3?B('next','Use next cursor'):'')+B('cache','Finalize cache')),'rule')+(count?json(count-1):P('Waiting for first response.'))+A('trail'):r==='trail'?head('Response log')+P(count+' of 3 pages read')+all(keys.slice(0,count),(x,i)=>pair(x,json(i)))+go('shell'):head('Local cache')+(finalized?H('5 unique leaves')+all(items,(x,i)=>pair('0'+(i+1),x)):go('shell'))
-act=k=>{if(k==='fetch'){if(cursor<count)return fail('Duplicate cursor. Use next or finalize when next is null.');count++}if(k==='next')cursor=count;if(k==='cache'){if(count!==3)return fail('Read to the null cursor first.');finalized=true;route('complete')}}
-clear=()=>{cursor=count=0;finalized=false}
+const historyList=()=>sm('Request history')+(log.length?all(log,(x,i)=>pair('#'+(i+1)+' '+x[0],x[1])):P('Empty session.'))
+const response=()=>count?json(count-1)+P('Next cursor · '+(keys[count]||'null · end')):P('Waiting for first response.')
+display=()=>r==='home'?sm('SDK playground / 01')+head('One page at a time.','Learn cursor pagination in a local API simulator. Collect the nursery catalogue in three requests.')+split(H('GET /leaves')+go('shell','Open console'),json(0))+A('endpoint','View response contract'):r==='endpoint'?head('GET /leaves')+pair('cursor','Opaque marker from the previous response')+pair('limit','Two records per page')+P('Start without a marker. Stop when next is null. Replaying a marker would duplicate cached rows.')+go('shell'):r==='shell'?head('Request shell')+wrap('GET /leaves'+(cursor?'?cursor='+keys[cursor]:'')+row(B('fetch','Send locally')+(count&&count<3?B('next','Use next cursor'):'')+B('cache','Finalize cache')),'rule')+split(sm('Latest response')+response(),historyList())+A('trail'):r==='trail'?head('Response log')+P(count+' of 3 pages read')+historyList()+all(keys.slice(0,count),(x,i)=>pair(x,json(i)))+go('shell'):head('Local cache')+(finalized?H('5 unique leaves')+all(items,(x,i)=>pair('0'+(i+1),x))+A('trail'):go('shell'))
+act=k=>{if(k==='fetch'){if(cursor<count){log.push([keys[cursor],'Duplicate rejected']);draw();return fail('Duplicate cursor. Use next or finalize when next is null.')}log.push([keys[cursor],'200 · '+(cursor===2?'1 leaf':'2 leaves')]);count++}if(k==='next'){cursor=count;draw();$('[data-k=fetch]').focus();return false}if(k==='cache'){if(count!==3)return fail('Read to the null cursor first.');finalized=true;route('complete')}}
+clear=()=>{cursor=count=0;finalized=false;log=[]}
+
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
@@ -55,7 +61,7 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type!=='number')draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

@@ -4,20 +4,24 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Distributor network",
   "audience": "Print resellers",
-  "style": "Territorial atlas",
+  "style": "Canal timetable",
   "goal": "Start district",
-  "strengths": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "strengths": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
   "tradeoffs": "Preset distributor network scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Combine geography with product specialization. Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "rationale": "Give each location a service identity and collection window. Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
   "intent": "Start district",
-  "visual": "Territorial atlas • region legend / f1f2d7 19372d c3d86b",
-  "layout": "Territorial atlas • region legend",
-  "interaction": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "visual": "Service windows and alternative bridge paths / f1f2d7 19372d c3d86b",
+  "layout": "Service windows and alternative bridge paths",
+  "interaction": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.3m.com/3M/en_US/s/sales-rep-locator/",
       "takeaway": "Combine geography with product specialization."
+    },
+    {
+      "url": "https://local.fedex.com/en-us",
+      "takeaway": "Give each location a service identity and collection window."
     }
   ],
   "routes": [
@@ -46,19 +50,20 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.3m.com/3M/en_US/s/sales-rep-locator/"
+    "https://www.3m.com/3M/en_US/s/sales-rep-locator/",
+    "https://local.fedex.com/en-us"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Distributor network",
-  "visualLanguage": "Territorial atlas",
+  "visualLanguage": "Canal timetable",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Territorial atlas • region legend",
+  "desktopNotes": "Service windows and alternative bridge paths",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +72,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter."
 }

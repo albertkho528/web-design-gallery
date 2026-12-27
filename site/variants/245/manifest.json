@@ -4,20 +4,24 @@
   "sector": "Manufacturing and wholesale",
   "subsector": "Printed paper QA",
   "audience": "Receiving inspectors",
-  "style": "Formal paper register",
+  "style": "Print office bulletin",
   "goal": "Lot register",
-  "strengths": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "strengths": "Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
   "tradeoffs": "Preset printed paper qa scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-  "rationale": "Link visible lot identifiers to traceability. Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "rationale": "Show the relationship between input lots and their transformed outputs. Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
   "intent": "Lot register",
-  "visual": "Formal paper register • docket tabs / faf7ee 371b26 e7b3b9",
-  "layout": "Formal paper register • docket tabs",
-  "interaction": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "visual": "Branching reel ledger with a dispatch disposition preview / faf7ee 371b26 e7b3b9",
+  "layout": "Branching reel ledger with a dispatch disposition preview",
+  "interaction": "Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://www.thomassci.com/p/cell-culture-plate",
       "takeaway": "Link visible lot identifiers to traceability."
+    },
+    {
+      "url": "https://www.gs1.org/docs/traceability/Global_Traceability_Standard.pdf#page=19",
+      "takeaway": "Show the relationship between input lots and their transformed outputs."
     }
   ],
   "routes": [
@@ -46,19 +50,20 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://www.thomassci.com/p/cell-culture-plate"
+    "https://www.thomassci.com/p/cell-culture-plate",
+    "https://www.gs1.org/docs/traceability/Global_Traceability_Standard.pdf#page=19"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Printed paper QA",
-  "visualLanguage": "Formal paper register",
+  "visualLanguage": "Print office bulletin",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Formal paper register • docket tabs",
+  "desktopNotes": "Branching reel ledger with a dispatch disposition preview",
   "mobileNotes": "Controls wrap and respect the reading order.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
@@ -67,5 +72,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set."
 }

@@ -14,20 +14,36 @@ svg{width:100%;display:block;height:auto}h1{font-size:clamp(38px,5.6vw,102px);li
 main:not([data-route=home]) h1{font-size:clamp(34px,4vw,78px)}
 label select{flex:1;min-width:120px}button,.cta{max-width:100%}footer p{font-size:14px}main>nav{margin:1em 0}code{white-space:pre-wrap}nav a{font-weight:bold}.paper{margin-block:1em}
 h1{font-size:clamp(56px,10vw,210px);letter-spacing:-.09em;line-height:.89}main{padding-block:0}.paper{margin-top:0;border-bottom:14px solid}.sample i{display:block;height:100px;border-radius:80px}.pair{font-weight:bold;border-top:4px solid}.brand{text-transform:uppercase}button{font-family:monospace}
-</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": "229", "title": "Inkproof", "routes": {"home": "Cover", "issues": "Findings", "palette": "Token shelf", "math": "Ratio guide", "pass": "Audit note"}};
+body{--bg:#fff9f0;--ink:#281921;--accent:#692041;--wash:#f6dece}header{border-bottom:4px solid}.brand{font:italic bold 32px Georgia}h1{font:normal clamp(40px,6vw,86px)/1 Georgia;letter-spacing:-.05em}.contact,.review{display:grid;grid-template-columns:1fr 1fr;gap:24px}.review{grid-template-columns:1.2fr 1fr;align-items:start}.contact section{border:1px solid;padding:14px}.art{height:clamp(140px,16vw,260px);background:radial-gradient(circle at 65% 35%,#ffe68f 0 14%,transparent 14.5%),linear-gradient(160deg,#ff896e 50%,#9c443c 50% 65%,#25304c 65%)}.a1{background:radial-gradient(circle at 32% 40%,#ffbda4 0 12%,transparent 12.5%),linear-gradient(25deg,#9dbcd0 40%,#3c4160 40%)}.contact button{display:block;width:100%;text-align:left;background:transparent;color:inherit;border-top:1px solid;padding:12px 0}.panel{padding:20px;background:var(--wash)}.use{display:flex;gap:15px;align-items:center;padding:14px 0;font-size:16px;border-top:1px solid}.use i{border:12px solid;width:60px;height:60px;flex:none;outline:1px solid}button i{display:inline-block;width:16px;height:16px;vertical-align:middle;margin-right:7px;border:1px solid}
+@media(max-width:900px){.review{grid-template-columns:1fr}}@media(max-width:560px){.contact{grid-template-columns:1fr}}
+.contact button[aria-pressed=true]{background:#692041;color:white;padding:10px}.contact button[aria-pressed=false]{border:0;border-top:1px solid}
+
+button:focus-visible,a:focus-visible{outline-offset:3px}#alert:focus{outline:3px solid var(--ink);outline-offset:3px}</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": "229", "title": "Inkproof", "routes": {"home": "Cover", "issues": "Findings", "palette": "Token shelf", "math": "Ratio guide", "pass": "Audit note"}};
 const {n,title,routes:L,alias={}}=data
 const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
 const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t+' →','cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Start over'),notice='Fictional demo. Sample data only. No live connections or transactions. Nothing is sent. Reloading clears the activity.'
 const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=(x,y)=>wrap(wrap(x)+wrap(y),'split'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),txt=i=>sm(R[i][1])+H(R[i][0])+P(R[i][2])+P(R[i][3]),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>'),when=t=>String(Math.floor(t/60)%24).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
 const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+v+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
 let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
-let tone=0,pass=false
-topbar=()=>brand+nav('issues','math')+demo
-foot=reset+A('pass')
-const colors=['#888888','#999999','#404040','#111111'],ratio=()=>{let x=parseInt(colors[tone].slice(1,3),16)/255;return 1.05/(.05+(x<.04045?x/12.92:((x+.055)/1.055)**2.4))},sample=()=>wrap('<i style="background:'+colors[tone]+'"></i>'+H(colors[tone])+pair('On white',ratio().toFixed(2)+' : 1'),'sample')
-display=()=>r==='home'?wrap(sm('Design QA • Issue 01')+head('Light ink.<br>Heavy cost.')+P('Audit a muted text token against white. Find a shade that clears the normal-text threshold and record the exact ratio.')+go('issues','Inspect the finding'),'paper')+pair('01 · Metadata',A('palette'))+pair('Calculation',A('math')):r==='issues'?head('Metadata label')+pair('Used in','Photo byline · 14 px regular')+P('This token appears on a white background under every gallery image. The grey block is a colour sample. Read the ratio alongside it before selecting a replacement.')+sample()+B('fix','Change foreground'):r==='palette'?head('Neutral ink shelf')+split(sample(),P('Choose a global byline colour. The paper stays white. Minimum 4.5 : 1.')+row(all(colors,(x,i)=>B('tone-'+i,x,i===tone)))+B('audit','Check token')):r==='math'?head('Ratio guide')+H('1.05 ÷ (L + 0.05)')+P('L is the relative luminance of the grey ink. White has luminance 1. Darkening the ink increases the ratio. Normal text needs at least 4.5 to 1 for WCAG AA contrast.')+go('palette'):head('Audit note')+(pass?H('Pass · Byline')+sample()+P('This foreground and white background meet the normal-text contrast target. Other states need separate checks.'):go('issues'))
-act=(k,i)=>{if(k==='fix')return route('palette');if(k==='audit'){if(ratio()<4.5)return fail('Below 4.5 to 1. Choose darker ink.');pass=true;route('pass');return}tone=i;pass=false}
-clear=()=>{tone=0;pass=false}
+let inks=[0,1],group=0,pass=false,choice=0
+const colors=['#888888','#999999','#404040','#111111','#707070'],uses=[['Byline','Lens credit',0,255],['Byline','Artist credit',0,236],['Metadata','Year label',1,255],['Metadata','Collection tag',1,207]]
+const lum=v=>v/255<=.04045?v/255/12.92:((v/255+.055)/1.055)**2.4,ratio=([x,y,g,s])=>(lum(s)+.05)/(lum(parseInt(colors[inks[g]].slice(1,3),16))+.05)
+const left=()=>uses.filter(x=>ratio(x)<4.5).length
+const samples=g=>all(uses.filter(x=>x[2]===g),x=>'<div class="use"><i style="background:'+colors[inks[g]]+';border-color:rgb('+x[3]+' '+x[3]+' '+x[3]+')"></i><div><strong>'+x[1]+'</strong><br>On #'+x[3].toString(16).repeat(3)+' · '+ratio(x).toFixed(2)+' : 1 · '+(ratio(x)>=4.5?'Pass':'Fail')+'</div></div>')
+const queue=()=>row(all(['Byline','Metadata'],(x,i)=>B('group-'+i,x+' · '+uses.filter(y=>y[2]===i&&ratio(y)<4.5).length+' failing',group===i)))
+const page=()=>'<div class="contact">'+all(['Sun pools','Night ferry'],(x,i)=>'<section><div class="art a'+i+'"></div>'+H(x)+all([i,i+2],j=>B('use-'+j,uses[j][1]+' · '+(ratio(uses[j])>=4.5?'Pass':'Fail'),choice===j) )+'</section>')+'</div>'
+topbar=()=>brand+nav('issues','palette','math','pass')+demo
+foot=reset+A('home')
+display=()=>{
+ if(r==='home')return sm('Gallery QA / Edition 02')+head('Check the fine print.')+pair('Four text uses · two shared styles',go('issues','Open queue · '+left()+' failing'))+page()
+ if(r==='issues')return head('Issue queue')+'<div class="review">'+page()+wrap(sm('Focused use / '+uses[choice][1])+queue()+samples(group)+B('fix','Change foreground'),'panel')+'</div>'
+ if(r==='math')return head('Ratio guide')+H('(Lighter + .05) / (Darker + .05)')+P('Convert each grey to linear luminance. Compare unrounded ratios against 4.5 for normal text. A shade can pass on white and fail on the inset panel. Samples use colour swatches with separate readable labels.')+samples(0)+samples(1)+go('palette')
+ if(r==='palette')return head('Recheck the page')+queue()+'<div class="review">'+wrap(H(group?'Metadata':'Byline')+P('One foreground affects both uses of this style. Compare the two backgrounds before switching groups.')+row(all(colors,(x,i)=>B('tone-'+i,'<i style="background:'+x+'"></i>'+x,inks[group]===i)))+B('audit','Recheck all four uses'),'panel')+wrap(sm('Normal text · minimum 4.5 : 1')+samples(group)+P(left()+' failing across the page.')+A('issues','Inspect in context'))+'</div>'
+ return head('Audit note')+(pass?H('Pass · Byline and Metadata')+P('4 of 4 uses verified together.')+all(['Byline','Metadata'],(x,i)=>H(x+' · '+colors[inks[i]])+samples(i))+P('This check covers only the four normal-text occurrences in the sample gallery.'):P('Resolve both style groups and recheck all four occurrences in this tab.')+go('issues'))
+}
+act=(k,i)=>{if(k.startsWith('use-')){choice=i;group=uses[i][2];if(r==='home')route('issues');return}if(k==='fix')return route('palette');if(k.startsWith('group')){group=i;choice=i*2;return}if(k.startsWith('tone')){inks[group]=i;pass=false;return}if(left())return fail('Below 4.5 to 1 · '+uses.filter(x=>ratio(x)<4.5).map(x=>x[1]).join(', ')+'. Review both groups.');pass=true;route('pass')}
+clear=()=>{inks=[0,1];choice=group=0;pass=false}
+
 function draw(change=false){
  const code=location.hash.slice(1)
  r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
@@ -54,7 +70,7 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected)draw()},180);else draw()}})
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type!=='number')draw()}})
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,t.value===''?NaN:+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

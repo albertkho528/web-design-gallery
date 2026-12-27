@@ -27,16 +27,16 @@
   "subsector": "Community moderation",
   "industry": "Community moderation",
   "audience": "Book clubs",
-  "style": "Purple discussion stream",
+  "style": "Lilac reading room",
   "goal": "Spoiler tools",
-  "strengths": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+  "strengths": "Mask the twist and let a fresh reader choose whether to reveal it.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Keep spoilers hidden until deliberate reveal.",
-  "intent": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
-  "visual": "Purple discussion stream / f5edff 39244e 65348c ffffff e6d3f9 Georgia",
-  "layout": "Forum masthead and quoted passage composer",
-  "interaction": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
-  "task": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+  "rationale": "Mask the twist and let a fresh reader choose whether to reveal it. Moderator desk and a separate private reading rehearsal.",
+  "intent": "Mask the twist and let a fresh reader choose whether to reveal it.",
+  "visual": "Lilac reading room",
+  "layout": "Moderator desk and a separate private reading rehearsal",
+  "interaction": "Mask the twist and let a fresh reader choose whether to reveal it.",
+  "task": "Mask the twist and let a fresh reader choose whether to reveal it.",
   "motion": "Reduced-motion aware hover",
   "research": [
     {
@@ -47,9 +47,9 @@
   "references": [
     "https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "Forum masthead and quoted passage composer",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard controls, stable error focus and reduced motion",
+  "desktopNotes": "Moderator desk and a separate private reading rehearsal",
+  "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
   "interiorRoute": 2,
   "devices": [
     "Desktop",
@@ -67,6 +67,7 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Purple discussion stream",
-  "id": "234"
+  "visualLanguage": "Lilac reading room",
+  "id": "234",
+  "distinctness": "Moderator desk and a separate private reading rehearsal"
 }

@@ -27,16 +27,16 @@
   "subsector": "Capacity modeling",
   "industry": "Capacity modeling",
   "audience": "Cloud operators",
-  "style": "Green cell matrix",
+  "style": "Midnight render trace",
   "goal": "Load bench",
-  "strengths": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "strengths": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Translate utilization and target into desired replicas.",
-  "intent": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
-  "visual": "Green cell matrix / 11291f e9ffe8 a8f074 11291f 234435 monospace",
-  "layout": "Metric header with replica field and load presets",
-  "interaction": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
-  "task": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+  "rationale": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down. Selectable load samples with allocation bars, residual demand and recovery evidence.",
+  "intent": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
+  "visual": "Midnight render trace",
+  "layout": "Selectable load samples with allocation bars, residual demand and recovery evidence",
+  "interaction": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
+  "task": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
   "motion": "Reduced-motion aware hover",
   "research": [
     {
@@ -47,9 +47,9 @@
   "references": [
     "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "Metric header with replica field and load presets",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard controls, stable error focus and reduced motion",
+  "desktopNotes": "Selectable load samples with allocation bars, residual demand and recovery evidence",
+  "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -67,6 +67,7 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Green cell matrix",
-  "id": "236"
+  "visualLanguage": "Midnight render trace",
+  "id": "236",
+  "distinctness": "Selectable load samples with allocation bars, residual demand and recovery evidence"
 }

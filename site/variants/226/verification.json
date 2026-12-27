@@ -7,95 +7,168 @@
     "Recovery desk",
     "Local files"
   ],
-  "flow": "Find an older removed file and recover it beside a name collision.",
+  "flow": "Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#dates",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#folder",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#restore",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#files",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#dates",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#folder",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#restore",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#files",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#dates",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#folder",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#restore",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#files",
-      "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#dates",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#folder",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#restore",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#files",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "actions": [
+        "@dates",
+        "old",
+        "recover",
+        "copy",
+        "!",
+        "rename",
+        "copy",
+        "?Draft-1"
+      ],
+      "outcome": "files",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "actions": [
+        "@dates",
+        "old",
+        "recover",
+        "copy",
+        "!",
+        "rename",
+        "copy",
+        "?Draft-1"
+      ],
+      "outcome": "files",
+      "pass": true
+    },
+    {
       "width": 320,
+      "actions": [
+        "@dates",
+        "old",
+        "recover",
+        "copy",
+        "!",
+        "rename",
+        "copy",
+        "?Draft-1"
+      ],
+      "outcome": "files",
       "pass": true
     },
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "actions": [
+        "@dates",
+        "old",
+        "recover",
+        "copy",
+        "!",
+        "rename",
+        "copy",
+        "?Draft-1"
+      ],
+      "outcome": "files",
       "pass": true
     }
   ],

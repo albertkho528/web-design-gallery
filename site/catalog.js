@@ -18301,29 +18301,34 @@ const catalog = [
     "subsector": "CSV migration",
     "industry": "CSV migration",
     "audience": "Archive operators",
-    "style": "Mint ledger",
+    "style": "Mint archive transfer table",
     "goal": "Field map",
-    "strengths": "Map two source columns, isolate a malformed row and import valid records.",
+    "strengths": "Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Give column mapping a preview of actual source values.",
-    "intent": "Map two source columns, isolate a malformed row and import valid records.",
-    "visual": "Mint ledger / f3faf6 103d34 005c42 ffffff c8f6dd Arial",
-    "layout": "Side index and oversized field connectors",
-    "interaction": "Map two source columns, isolate a malformed row and import valid records.",
-    "task": "Map two source columns, isolate a malformed row and import valid records.",
+    "rationale": "Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows. Three linked panes for the source selection, destination mapping and exception tray.",
+    "intent": "Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows.",
+    "visual": "Mint archive transfer table",
+    "layout": "Three linked panes for the source selection, destination mapping and exception tray",
+    "interaction": "Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows.",
+    "task": "Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://support.airtable.com/articles/3067164948-csv-import-extension",
         "takeaway": "Give column mapping a preview of actual source values."
+      },
+      {
+        "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines",
+        "takeaway": "IBM Carbon data tables informed this design decision. Map two source fields, inspect individual records and quarantine the missing year while tracking accepted rows."
       }
     ],
     "references": [
-      "https://support.airtable.com/articles/3067164948-csv-import-extension"
+      "https://support.airtable.com/articles/3067164948-csv-import-extension",
+      "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Side index and oversized field connectors",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "Three linked panes for the source selection, destination mapping and exception tray",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -18341,8 +18346,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Mint ledger",
+    "visualLanguage": "Mint archive transfer table",
     "id": "221",
+    "distinctness": "Three linked panes for the source selection, destination mapping and exception tray",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -18447,29 +18453,34 @@ const catalog = [
     "subsector": "Caption editing",
     "industry": "Caption editing",
     "audience": "Film editors",
-    "style": "Plum cinema",
+    "style": "Plum screening room and pink cue rails",
     "goal": "Timing track",
-    "strengths": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+    "strengths": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Keep timed text and frame preview together.",
-    "intent": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
-    "visual": "Plum cinema / 211628 fff6eb ffb0d1 231228 462e51 Georgia",
-    "layout": "Widescreen poster with transport rail and cue track",
-    "interaction": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
-    "task": "Trim an overlapping subtitle, scrub the cut and proof a caption.",
+    "rationale": "Inspect the collision at five seconds, trim one cue and sign the incoming frame. Picture monitor with a two-lane track and frozen approval.",
+    "intent": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
+    "visual": "Plum screening room and pink cue rails",
+    "layout": "Picture monitor with a two-lane track and frozen approval",
+    "interaction": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
+    "task": "Inspect the collision at five seconds, trim one cue and sign the incoming frame.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript",
         "takeaway": "Keep timed text and frame preview together."
+      },
+      {
+        "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/about-captions.html",
+        "takeaway": "Adobe Premiere captions informed this design decision. Inspect the collision at five seconds, trim one cue and sign the incoming frame."
       }
     ],
     "references": [
-      "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript"
+      "https://help.vimeo.com/hc/en-us/articles/21957175810193-How-to-edit-my-video-s-transcript",
+      "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/about-captions.html"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Widescreen poster with transport rail and cue track",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "Picture monitor with a two-lane track and frozen approval",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -18487,8 +18498,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Plum cinema",
+    "visualLanguage": "Plum screening room and pink cue rails",
     "id": "223",
+    "distinctness": "Picture monitor with a two-lane track and frozen approval",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -18666,29 +18678,34 @@ const catalog = [
     "subsector": "Backup recovery",
     "industry": "Backup recovery",
     "audience": "Studio archivists",
-    "style": "Stacked violet folios",
+    "style": "Layered lavender archive",
     "goal": "Studio folder",
-    "strengths": "Find an older removed file and recover it beside a name collision.",
+    "strengths": "Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Tie recoverable content to an explicit snapshot date.",
-    "intent": "Find an older removed file and recover it beside a name collision.",
-    "visual": "Stacked violet folios / f8f5ff 332058 503493 ffffff e3ddff Georgia",
-    "layout": "Dated file stack with nested path navigation",
-    "interaction": "Find an older removed file and recover it beside a name collision.",
-    "task": "Find an older removed file and recover it beside a name collision.",
+    "rationale": "Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration. Snapshot stack with facing text versions and a collision-aware recovery desk.",
+    "intent": "Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration.",
+    "visual": "Layered lavender archive",
+    "layout": "Snapshot stack with facing text versions and a collision-aware recovery desk",
+    "interaction": "Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration.",
+    "task": "Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://support.apple.com/en-au/guide/mac-help/mh11422/mac",
         "takeaway": "Tie recoverable content to an explicit snapshot date."
+      },
+      {
+        "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+        "takeaway": "GOV.UK check answers informed this design decision. Compare the working text with a snapshot, recover a renamed copy and identify an existing restoration."
       }
     ],
     "references": [
-      "https://support.apple.com/en-au/guide/mac-help/mh11422/mac"
+      "https://support.apple.com/en-au/guide/mac-help/mh11422/mac",
+      "https://design-system.service.gov.uk/patterns/check-answers/"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Dated file stack with nested path navigation",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "Snapshot stack with facing text versions and a collision-aware recovery desk",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 2,
     "devices": [
       "Desktop",
@@ -18706,8 +18723,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Stacked violet folios",
+    "visualLanguage": "Layered lavender archive",
     "id": "226",
+    "distinctness": "Snapshot stack with facing text versions and a collision-aware recovery desk",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -18812,29 +18830,34 @@ const catalog = [
     "subsector": "API playground",
     "industry": "API playground",
     "audience": "Integration developers",
-    "style": "Terminal amber",
+    "style": "Amber monospace documentation",
     "goal": "Run request",
-    "strengths": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+    "strengths": "Collect three local cursor pages, review request history and finish at a null marker.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Surface continuation information next to response rows.",
-    "intent": "Follow returned cursors until a local collection is exhausted without replaying a page.",
-    "visual": "Terminal amber / 171616 ffebca ffbe56 181411 322d28 monospace",
-    "layout": "Command manual with prompt links and response panes",
-    "interaction": "Follow returned cursors until a local collection is exhausted without replaying a page.",
-    "task": "Follow returned cursors until a local collection is exhausted without replaying a page.",
+    "rationale": "Collect three local cursor pages, review request history and finish at a null marker. Named documentation and session rails, response viewer and request history.",
+    "intent": "Collect three local cursor pages, review request history and finish at a null marker.",
+    "visual": "Amber monospace documentation",
+    "layout": "Named documentation and session rails, response viewer and request history",
+    "interaction": "Collect three local cursor pages, review request history and finish at a null marker.",
+    "task": "Collect three local cursor pages, review request history and finish at a null marker.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
         "takeaway": "Surface continuation information next to response rows."
+      },
+      {
+        "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+        "takeaway": "W3C landmark regions informed this design decision. Collect three local cursor pages, review request history and finish at a null marker."
       }
     ],
     "references": [
-      "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api"
+      "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+      "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Command manual with prompt links and response panes",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "Named documentation and session rails, response viewer and request history",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 2,
     "devices": [
       "Desktop",
@@ -18852,8 +18875,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Terminal amber",
+    "visualLanguage": "Amber monospace documentation",
     "id": "228",
+    "distinctness": "Named documentation and session rails, response viewer and request history",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -18885,29 +18909,34 @@ const catalog = [
     "subsector": "Accessibility testing",
     "industry": "Accessibility testing",
     "audience": "Interface designers",
-    "style": "Magazine type specimen",
+    "style": "Coral gallery contact sheet",
     "goal": "Token shelf",
-    "strengths": "Repair low-contrast text with computed foreground and background ratios.",
+    "strengths": "Inspect shared labels in context and verify four uses across different surfaces before clearing the page.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Report a numeric contrast ratio for normal text.",
-    "intent": "Repair low-contrast text with computed foreground and background ratios.",
-    "visual": "Magazine type specimen / ffffff 141414 101010 ffffff ffea40 Arial",
-    "layout": "Typographic cover, issue list and token swatch shelf",
-    "interaction": "Repair low-contrast text with computed foreground and background ratios.",
-    "task": "Repair low-contrast text with computed foreground and background ratios.",
+    "rationale": "Inspect shared labels in context and verify four uses across different surfaces before clearing the page. An illustrated page with two issue groups, linked type samples and a page-wide recheck.",
+    "intent": "Inspect shared labels in context and verify four uses across different surfaces before clearing the page.",
+    "visual": "Coral gallery contact sheet",
+    "layout": "An illustrated page with two issue groups, linked type samples and a page-wide recheck",
+    "interaction": "Inspect shared labels in context and verify four uses across different surfaces before clearing the page.",
+    "task": "Inspect shared labels in context and verify four uses across different surfaces before clearing the page.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://webaim.org/resources/contrastchecker//",
         "takeaway": "Report a numeric contrast ratio for normal text."
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "takeaway": "W3C text contrast informed this design decision. Inspect shared labels in context and verify four uses across different surfaces before clearing the page."
       }
     ],
     "references": [
-      "https://webaim.org/resources/contrastchecker//"
+      "https://webaim.org/resources/contrastchecker//",
+      "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Typographic cover, issue list and token swatch shelf",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "An illustrated page with two issue groups, linked type samples and a page-wide recheck",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 2,
     "devices": [
       "Desktop",
@@ -18925,8 +18954,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Magazine type specimen",
+    "visualLanguage": "Coral gallery contact sheet",
     "id": "229",
+    "distinctness": "An illustrated page with two issue groups, linked type samples and a page-wide recheck",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -19031,29 +19061,34 @@ const catalog = [
     "subsector": "Meter pricing",
     "industry": "Meter pricing",
     "audience": "Platform finance teams",
-    "style": "Violet staircase",
+    "style": "Violet tariff curves",
     "goal": "Meter lab",
-    "strengths": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+    "strengths": "Compare both methods at the rate break and reconcile line items under a fixed budget.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Separate graduated charges from a volume rate.",
-    "intent": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
-    "visual": "Violet staircase / edeaff 271562 4622c2 ffffff d5cbff Arial",
-    "layout": "Rate ladder and invoice tear-off",
-    "interaction": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
-    "task": "Switch billing bases and reconcile a tiered usage estimate against a cap.",
+    "rationale": "Compare both methods at the rate break and reconcile line items under a fixed budget. A common price chart with a cap rule and marginal cost drill-down.",
+    "intent": "Compare both methods at the rate break and reconcile line items under a fixed budget.",
+    "visual": "Violet tariff curves",
+    "layout": "A common price chart with a cap rule and marginal cost drill-down",
+    "interaction": "Compare both methods at the rate break and reconcile line items under a fixed budget.",
+    "task": "Compare both methods at the rate break and reconcile line items under a fixed budget.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://docs.stripe.com/api/invoices/object",
         "takeaway": "Separate graduated charges from a volume rate."
+      },
+      {
+        "url": "https://docs.stripe.com/api/invoices/object?api-version=2024-10-28.acacia",
+        "takeaway": "Stripe tier logic informed this design decision. Compare both methods at the rate break and reconcile line items under a fixed budget."
       }
     ],
     "references": [
-      "https://docs.stripe.com/api/invoices/object"
+      "https://docs.stripe.com/api/invoices/object",
+      "https://docs.stripe.com/api/invoices/object?api-version=2024-10-28.acacia"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Rate ladder and invoice tear-off",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "A common price chart with a cap rule and marginal cost drill-down",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -19071,8 +19106,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Violet staircase",
+    "visualLanguage": "Violet tariff curves",
     "id": "231",
+    "distinctness": "A common price chart with a cap rule and marginal cost drill-down",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -19177,29 +19213,34 @@ const catalog = [
     "subsector": "Fleet events",
     "industry": "Fleet events",
     "audience": "Dispatch coordinators",
-    "style": "Teal route diagram",
+    "style": "Harbour route ribbon",
     "goal": "Replay",
-    "strengths": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+    "strengths": "Step between positions and distinguish a change of zone from movement inside the same zone.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Replay simulated positions to explain boundary events.",
-    "intent": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
-    "visual": "Teal route diagram / 003b40 e3ffff 87ffd1 003033 14545b Arial",
-    "layout": "Horizontal stop line with station links and checkpoint log",
-    "interaction": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
-    "task": "Advance a vehicle through a virtual boundary and retain both entry and exit.",
+    "rationale": "Step between positions and distinguish a change of zone from movement inside the same zone. A stop-by-stop ribbon beside a running boundary log.",
+    "intent": "Step between positions and distinguish a change of zone from movement inside the same zone.",
+    "visual": "Harbour route ribbon",
+    "layout": "A stop-by-stop ribbon beside a running boundary log",
+    "interaction": "Step between positions and distinguish a change of zone from movement inside the same zone.",
+    "task": "Step between positions and distinguish a change of zone from movement inside the same zone.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
         "url": "https://docs.mapbox.com/help/tutorials/ios-geofencing/",
         "takeaway": "Replay simulated positions to explain boundary events."
+      },
+      {
+        "url": "https://developers.google.com/maps/documentation/routes/understand-route-response",
+        "takeaway": "Google Maps route steps informed this design decision. Step between positions and distinguish a change of zone from movement inside the same zone."
       }
     ],
     "references": [
-      "https://docs.mapbox.com/help/tutorials/ios-geofencing/"
+      "https://docs.mapbox.com/help/tutorials/ios-geofencing/",
+      "https://developers.google.com/maps/documentation/routes/understand-route-response"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Horizontal stop line with station links and checkpoint log",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "A stop-by-stop ribbon beside a running boundary log",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -19217,8 +19258,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Teal route diagram",
+    "visualLanguage": "Harbour route ribbon",
     "id": "233",
+    "distinctness": "A stop-by-stop ribbon beside a running boundary log",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -19250,16 +19292,16 @@ const catalog = [
     "subsector": "Community moderation",
     "industry": "Community moderation",
     "audience": "Book clubs",
-    "style": "Purple discussion stream",
+    "style": "Lilac reading room",
     "goal": "Spoiler tools",
-    "strengths": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+    "strengths": "Mask the twist and let a fresh reader choose whether to reveal it.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Keep spoilers hidden until deliberate reveal.",
-    "intent": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
-    "visual": "Purple discussion stream / f5edff 39244e 65348c ffffff e6d3f9 Georgia",
-    "layout": "Forum masthead and quoted passage composer",
-    "interaction": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
-    "task": "Mask a plot reveal without hiding the prompt, then preview and reveal locally.",
+    "rationale": "Mask the twist and let a fresh reader choose whether to reveal it. Moderator desk and a separate private reading rehearsal.",
+    "intent": "Mask the twist and let a fresh reader choose whether to reveal it.",
+    "visual": "Lilac reading room",
+    "layout": "Moderator desk and a separate private reading rehearsal",
+    "interaction": "Mask the twist and let a fresh reader choose whether to reveal it.",
+    "task": "Mask the twist and let a fresh reader choose whether to reveal it.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
@@ -19270,9 +19312,9 @@ const catalog = [
     "references": [
       "https://support.discord.com/hc/en-us/articles/360022320632-Spoiler-Tags"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Forum masthead and quoted passage composer",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "Moderator desk and a separate private reading rehearsal",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 2,
     "devices": [
       "Desktop",
@@ -19290,8 +19332,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Purple discussion stream",
+    "visualLanguage": "Lilac reading room",
     "id": "234",
+    "distinctness": "Moderator desk and a separate private reading rehearsal",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -19396,16 +19439,16 @@ const catalog = [
     "subsector": "Capacity modeling",
     "industry": "Capacity modeling",
     "audience": "Cloud operators",
-    "style": "Green cell matrix",
+    "style": "Midnight render trace",
     "goal": "Load bench",
-    "strengths": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+    "strengths": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Translate utilization and target into desired replicas.",
-    "intent": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
-    "visual": "Green cell matrix / 11291f e9ffe8 a8f074 11291f 234435 monospace",
-    "layout": "Metric header with replica field and load presets",
-    "interaction": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
-    "task": "Simulate demand spikes and relieve a replica ceiling with computed scaling.",
+    "rationale": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down. Selectable load samples with allocation bars, residual demand and recovery evidence.",
+    "intent": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
+    "visual": "Midnight render trace",
+    "layout": "Selectable load samples with allocation bars, residual demand and recovery evidence",
+    "interaction": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
+    "task": "Test a burst, inspect constrained allocation, raise capacity and verify the later scale-down.",
     "motion": "Reduced-motion aware hover",
     "research": [
       {
@@ -19416,9 +19459,9 @@ const catalog = [
     "references": [
       "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Metric header with replica field and load presets",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard controls, stable error focus and reduced motion",
+    "desktopNotes": "Selectable load samples with allocation bars, residual demand and recovery evidence",
+    "mobileNotes": "Stacked content, persistent field labels and wrapping actions",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -19436,8 +19479,9 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Green cell matrix",
+    "visualLanguage": "Midnight render trace",
     "id": "236",
+    "distinctness": "Selectable load samples with allocation bars, residual demand and recovery evidence",
     "keywords": "technology software apps SaaS platforms"
   },
   {
@@ -19742,20 +19786,20 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Carton converting",
     "audience": "Subscription packers",
-    "style": "Orange folded net",
+    "style": "Measured cutting mat",
     "goal": "Measure",
-    "strengths": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+    "strengths": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
     "tradeoffs": "Preset carton converting scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Use internal dimensions when checking the object. Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+    "rationale": "Measure usable interior clearance independently on each axis. Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
     "intent": "Measure",
-    "visual": "Orange folded net • measurement tabs / fff4de 30251f ff752e",
-    "layout": "Orange folded net • measurement tabs",
-    "interaction": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+    "visual": "Three scaled fit overlays and a signed clearance sheet / fff4de 30251f ff752e",
+    "layout": "Three scaled fit overlays and a signed clearance sheet",
+    "interaction": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://packlane.com/support/sizing-and-dimensions",
-        "takeaway": "Use internal dimensions when checking the object."
+        "takeaway": "Measure usable interior clearance independently on each axis."
       }
     ],
     "routes": [
@@ -19789,14 +19833,14 @@ const catalog = [
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Carton converting",
-    "visualLanguage": "Orange folded net",
+    "visualLanguage": "Measured cutting mat",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Orange folded net • measurement tabs",
+    "desktopNotes": "Three scaled fit overlays and a signed clearance sheet",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -19806,6 +19850,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Measure the insert against all three stocks, rotate or line the kit and retain both raw axes through corrections.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -19816,18 +19861,22 @@ const catalog = [
     "audience": "Store designers",
     "style": "Tall gallery rail",
     "goal": "Material library",
-    "strengths": "Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+    "strengths": "Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
     "tradeoffs": "Preset laminate mill scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Connect room photography and the sample shelf. Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+    "rationale": "Distinguish the wall application from the horizontal work surface. Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
     "intent": "Material library",
-    "visual": "Tall gallery rail • room diptych / edeae3 302931 c7aea3",
-    "layout": "Tall gallery rail • room diptych",
-    "interaction": "Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+    "visual": "Room vignette with two editable surface targets / edeae3 302931 c7aea3",
+    "layout": "Room vignette with two editable surface targets",
+    "interaction": "Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.formica.com/products/lamhome/gallery",
         "takeaway": "Connect room photography and the sample shelf."
+      },
+      {
+        "url": "https://www.formica.com/en-us/-/media/project/formica/north-america/campaigns/application-perspectives/formica-application-perspectives-healthcare.pdf?rev=5643c1befaac44c6abd32e7fbd9b99c0#page=4",
+        "takeaway": "Distinguish the wall application from the horizontal work surface."
       }
     ],
     "routes": [
@@ -19856,7 +19905,8 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.formica.com/products/lamhome/gallery"
+      "https://www.formica.com/products/lamhome/gallery",
+      "https://www.formica.com/en-us/-/media/project/formica/north-america/campaigns/application-perspectives/formica-application-perspectives-healthcare.pdf?rev=5643c1befaac44c6abd32e7fbd9b99c0#page=4"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
@@ -19868,7 +19918,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Tall gallery rail • room diptych",
+    "desktopNotes": "Room vignette with two editable surface targets",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -19878,6 +19928,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Assign an ordered material pair directly in the vignette and exchange both surfaces to reverse the sample code.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -19886,20 +19937,24 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Small batch machining",
     "audience": "Prototype buyers",
-    "style": "Black factory marquee",
+    "style": "Shift dispatch board",
     "goal": "Part index",
-    "strengths": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+    "strengths": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
     "tradeoffs": "Preset small batch machining scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Expose turning capability constraints before quoting. Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+    "rationale": "Keep unavailable cells in the plan and route around downtime. Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
     "intent": "Part index",
-    "visual": "Black factory marquee • process index / 14191a f3f6ee b7ff48",
-    "layout": "Black factory marquee • process index",
-    "interaction": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+    "visual": "Four machine cells and a job-specific operation strip / 14191a f3f6ee b7ff48",
+    "layout": "Four machine cells and a job-specific operation strip",
+    "interaction": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.protolabs.com/services/cnc-machining/cnc-turning/",
         "takeaway": "Expose turning capability constraints before quoting."
+      },
+      {
+        "url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/workflows/work_center_time_off.html",
+        "takeaway": "Keep unavailable cells in the plan and route around downtime."
       }
     ],
     "routes": [
@@ -19924,19 +19979,20 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.protolabs.com/services/cnc-machining/cnc-turning/"
+      "https://www.protolabs.com/services/cnc-machining/cnc-turning/",
+      "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/workflows/work_center_time_off.html"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Small batch machining",
-    "visualLanguage": "Black factory marquee",
+    "visualLanguage": "Shift dispatch board",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Black factory marquee • process index",
+    "desktopNotes": "Four machine cells and a job-specific operation strip",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -19946,6 +20002,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Filter available cells by the next operation, assign them in sequence and replace the traveler when the part changes.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -20022,20 +20079,24 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Printed paper QA",
     "audience": "Receiving inspectors",
-    "style": "Formal paper register",
+    "style": "Print office bulletin",
     "goal": "Lot register",
-    "strengths": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+    "strengths": "Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
     "tradeoffs": "Preset printed paper qa scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Link visible lot identifiers to traceability. Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+    "rationale": "Show the relationship between input lots and their transformed outputs. Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
     "intent": "Lot register",
-    "visual": "Formal paper register • docket tabs / faf7ee 371b26 e7b3b9",
-    "layout": "Formal paper register • docket tabs",
-    "interaction": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+    "visual": "Branching reel ledger with a dispatch disposition preview / faf7ee 371b26 e7b3b9",
+    "layout": "Branching reel ledger with a dispatch disposition preview",
+    "interaction": "Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.thomassci.com/p/cell-culture-plate",
         "takeaway": "Link visible lot identifiers to traceability."
+      },
+      {
+        "url": "https://www.gs1.org/docs/traceability/Global_Traceability_Standard.pdf#page=19",
+        "takeaway": "Show the relationship between input lots and their transformed outputs."
       }
     ],
     "routes": [
@@ -20064,19 +20125,20 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.thomassci.com/p/cell-culture-plate"
+      "https://www.thomassci.com/p/cell-culture-plate",
+      "https://www.gs1.org/docs/traceability/Global_Traceability_Standard.pdf#page=19"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Printed paper QA",
-    "visualLanguage": "Formal paper register",
+    "visualLanguage": "Print office bulletin",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Formal paper register • docket tabs",
+    "desktopNotes": "Branching reel ledger with a dispatch disposition preview",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -20086,6 +20148,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Trace the master roll to reels, inspect both held and released tickets, then reconcile the exact set.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -20094,20 +20157,24 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Wholesale stationery",
     "audience": "Independent retailers",
-    "style": "Bubble gum shopfront",
+    "style": "Illustrated stationery shop",
     "goal": "Line sheet",
-    "strengths": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+    "strengths": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
     "tradeoffs": "Preset wholesale stationery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Differentiate the first retailer order. Build an opening display across product families under a shelf budget and inspect projected margin.",
+    "rationale": "Separate wholesale case quantities and costs from retail sell-through. Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
     "intent": "Line sheet",
-    "visual": "Bubble gum shopfront • illustrated rack / ffdce8 491336 ffb328",
-    "layout": "Bubble gum shopfront • illustrated rack",
-    "interaction": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+    "visual": "Live five-slot display beside product illustrations / ffdce8 491336 ffb328",
+    "layout": "Live five-slot display beside product illustrations",
+    "interaction": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.faire.com/brands/pricing",
         "takeaway": "Differentiate the first retailer order."
+      },
+      {
+        "url": "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists",
+        "takeaway": "Separate wholesale case quantities and costs from retail sell-through."
       }
     ],
     "routes": [
@@ -20136,19 +20203,20 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.faire.com/brands/pricing"
+      "https://www.faire.com/brands/pricing",
+      "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Wholesale stationery",
-    "visualLanguage": "Bubble gum shopfront",
+    "visualLanguage": "Illustrated stationery shop",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Bubble gum shopfront • illustrated rack",
+    "desktopNotes": "Live five-slot display beside product illustrations",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -20158,6 +20226,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Balance memo and wrap trays within the opening budget and track margin while editing the shelf.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -20378,20 +20447,20 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Cabinet hardware",
     "audience": "Millwork designers",
-    "style": "Walnut cabinet front",
+    "style": "Woodgrain elevation",
     "goal": "Door studies",
-    "strengths": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+    "strengths": "Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
     "tradeoffs": "Preset cabinet hardware scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Use overlay and inset relationships to explain hinge choice. Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+    "rationale": "Distinguish full, shared-side and inset relationships. Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
     "intent": "Door studies",
-    "visual": "Walnut cabinet front • hinged folio / 3a2016 fff1d9 ebbb87",
-    "layout": "Walnut cabinet front • hinged folio",
-    "interaction": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+    "visual": "Selected face and trial hinge shown together / 3a2016 fff1d9 ebbb87",
+    "layout": "Selected face and trial hinge shown together",
+    "interaction": "Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7",
-        "takeaway": "Use overlay and inset relationships to explain hinge choice."
+        "takeaway": "Distinguish full, shared-side and inset relationships."
       }
     ],
     "routes": [
@@ -20425,14 +20494,14 @@ const catalog = [
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Cabinet hardware",
-    "visualLanguage": "Walnut cabinet front",
+    "visualLanguage": "Woodgrain elevation",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Walnut cabinet front • hinged folio",
+    "desktopNotes": "Selected face and trial hinge shown together",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -20442,6 +20511,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Compare cabinet coverage and offset direction, then prove a matched family on a swung leaf.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -20810,20 +20880,24 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Distributor network",
     "audience": "Print resellers",
-    "style": "Territorial atlas",
+    "style": "Canal timetable",
     "goal": "Start district",
-    "strengths": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+    "strengths": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
     "tradeoffs": "Preset distributor network scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Combine geography with product specialization. Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+    "rationale": "Give each location a service identity and collection window. Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
     "intent": "Start district",
-    "visual": "Territorial atlas • region legend / f1f2d7 19372d c3d86b",
-    "layout": "Territorial atlas • region legend",
-    "interaction": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+    "visual": "Service windows and alternative bridge paths / f1f2d7 19372d c3d86b",
+    "layout": "Service windows and alternative bridge paths",
+    "interaction": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.3m.com/3M/en_US/s/sales-rep-locator/",
         "takeaway": "Combine geography with product specialization."
+      },
+      {
+        "url": "https://local.fedex.com/en-us",
+        "takeaway": "Give each location a service identity and collection window."
       }
     ],
     "routes": [
@@ -20852,19 +20926,20 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.3m.com/3M/en_US/s/sales-rep-locator/"
+      "https://www.3m.com/3M/en_US/s/sales-rep-locator/",
+      "https://local.fedex.com/en-us"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Distributor network",
-    "visualLanguage": "Territorial atlas",
+    "visualLanguage": "Canal timetable",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Territorial atlas • region legend",
+    "desktopNotes": "Service windows and alternative bridge paths",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -20874,6 +20949,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Choose a specialist by window, compare crossings, walk the districts and identify the selected counter.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -20958,20 +21034,24 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Bottle components",
     "audience": "Packaging teams",
-    "style": "Bottle silhouettes",
+    "style": "Bottle compatibility atlas",
     "goal": "Mix tops",
-    "strengths": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+    "strengths": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
     "tradeoffs": "Preset bottle components scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Differentiate closure mechanisms in a packaging catalog. Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+    "rationale": "Treat neck compatibility separately from height restrictions. Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
     "intent": "Mix tops",
-    "visual": "Bottle silhouettes • carousel worktop / ffebcd 492c14 7cdbc5",
-    "layout": "Bottle silhouettes • carousel worktop",
-    "interaction": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+    "visual": "Three-by-four pairing matrix with a persistent sample shelf / ffebcd 492c14 7cdbc5",
+    "layout": "Three-by-four pairing matrix with a persistent sample shelf",
+    "interaction": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.berryglobal.com/en/product/caps-closures",
         "takeaway": "Differentiate closure mechanisms in a packaging catalog."
+      },
+      {
+        "url": "https://www.thecarycompany.com/insights/guides/guide-to-neck-finishes",
+        "takeaway": "Treat neck compatibility separately from height restrictions."
       }
     ],
     "routes": [
@@ -21000,19 +21080,20 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.berryglobal.com/en/product/caps-closures"
+      "https://www.berryglobal.com/en/product/caps-closures",
+      "https://www.thecarycompany.com/insights/guides/guide-to-neck-finishes"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Bottle components",
-    "visualLanguage": "Bottle silhouettes",
+    "visualLanguage": "Bottle compatibility atlas",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Bottle silhouettes • carousel worktop",
+    "desktopNotes": "Three-by-four pairing matrix with a persistent sample shelf",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -21022,6 +21103,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Test both neck interface and available clearance, retain multiple pairs and refuse duplicates.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
@@ -21030,20 +21112,24 @@ const catalog = [
     "sector": "Manufacturing & wholesale",
     "subsector": "Workwear recovery",
     "audience": "Uniform fleet coordinators",
-    "style": "Stitched textile field",
+    "style": "Stitched recovery bench",
     "goal": "Inspection",
-    "strengths": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+    "strengths": "Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
     "tradeoffs": "Preset workwear recovery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
-    "rationale": "Inspection precedes return to circulation. Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+    "rationale": "Sequence repair and reuse ahead of fiber recovery. Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
     "intent": "Inspection",
-    "visual": "Stitched textile field • sorting bins / 172f47 fff6e5 f99069",
-    "layout": "Stitched textile field • sorting bins",
-    "interaction": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+    "visual": "Running mass ledger with individually tracked panel destinations / 172f47 fff6e5 f99069",
+    "layout": "Running mass ledger with individually tracked panel destinations",
+    "interaction": "Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://www.patagonia.com/worn-wear/",
         "takeaway": "Inspection precedes return to circulation."
+      },
+      {
+        "url": "https://www.patagonia.com/wornwear-recycling-scroller.html",
+        "takeaway": "Sequence repair and reuse ahead of fiber recovery."
       }
     ],
     "routes": [
@@ -21072,19 +21158,20 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://www.patagonia.com/worn-wear/"
+      "https://www.patagonia.com/worn-wear/",
+      "https://www.patagonia.com/wornwear-recycling-scroller.html"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Workwear recovery",
-    "visualLanguage": "Stitched textile field",
+    "visualLanguage": "Stitched recovery bench",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Stitched textile field • sorting bins",
+    "desktopNotes": "Running mass ledger with individually tracked panel destinations",
     "mobileNotes": "Controls wrap and respect the reading order.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
@@ -21094,6 +21181,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Grade the returns, recover both sides and reconcile the whole garment, patch and fiber streams.",
     "keywords": "manufacturing wholesale industrial suppliers factory"
   },
   {
