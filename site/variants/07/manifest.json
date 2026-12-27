@@ -1,0 +1,14 @@
+{
+  "id": "07",
+  "title": "Signal Shell",
+  "audience": "Technical recruiters and research readers",
+  "style": "Dark terminal with a keyboard-driven file list",
+  "strengths": [
+    "Fast project switching",
+    "Inline case notes"
+  ],
+  "tradeoffs": [
+    "Command-line styling may feel specialized"
+  ],
+  "rationale": "A persistent directory lets readers compare project files without losing their place."
+}

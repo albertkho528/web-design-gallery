@@ -1,0 +1,14 @@
+{
+  "id": "18",
+  "title": "Pocket Studio",
+  "audience": "Creative teams and curious learners",
+  "style": "Playful illustrated desktop with a project switcher",
+  "strengths": [
+    "Memorable mascot",
+    "Fast project switching"
+  ],
+  "tradeoffs": [
+    "Less formal tone"
+  ],
+  "rationale": "A friendly computer guides visitors from a short introduction to one project at a time."
+}

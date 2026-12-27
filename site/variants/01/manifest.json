@@ -1,0 +1,10 @@
+{
+  "id": "01",
+  "title": "Working papers",
+  "audience": "Researchers",
+  "style": "Editorial",
+  "goal": "Explain research",
+  "strengths": "Clear evidence and context",
+  "tradeoffs": "Longer reading time",
+  "rationale": "A numbered file keeps each finding beside the question that motivated it."
+}

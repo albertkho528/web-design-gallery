@@ -1,0 +1,10 @@
+{
+  "id": "04",
+  "title": "Project atlas",
+  "audience": "Explorers",
+  "style": "Playful",
+  "goal": "Explore projects",
+  "strengths": "Spatial browsing with a list alternative",
+  "tradeoffs": "Less direct for linear reading",
+  "rationale": "Three chapter markers turn the portfolio into a small navigable map."
+}

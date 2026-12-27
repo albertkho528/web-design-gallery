@@ -1,0 +1,14 @@
+{
+  "id": "16",
+  "title": "Afterglow",
+  "audience": "Visitors who enjoy a guided introduction",
+  "style": "Cinematic landscape and numbered chapters",
+  "strengths": [
+    "Immersive cover",
+    "Direct chapter jumps"
+  ],
+  "tradeoffs": [
+    "Longer scroll"
+  ],
+  "rationale": "A changing horizon and three questions introduce the work in sequence."
+}

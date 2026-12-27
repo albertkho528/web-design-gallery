@@ -1,0 +1,14 @@
+{
+  "id": "12",
+  "title": "Harbor Corner",
+  "audience": "Local shops and community groups",
+  "style": "Hand-drawn storefront, warm serif lettering and awning",
+  "strengths": [
+    "Memorable welcome",
+    "Category browsing"
+  ],
+  "tradeoffs": [
+    "Playful styling may feel informal"
+  ],
+  "rationale": "An imaginary waterfront shop turns a project list into a browsable shop window."
+}

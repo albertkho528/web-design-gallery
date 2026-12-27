@@ -1,0 +1,14 @@
+{
+  "id": "11",
+  "title": "Blueprint",
+  "audience": "Business owners with a specific website problem",
+  "style": "Technical blue, heavy sans serif and isometric illustration",
+  "strengths": [
+    "Direct entry by need",
+    "Related evidence"
+  ],
+  "tradeoffs": [
+    "Less room for personal history"
+  ],
+  "rationale": "A short diagnostic connects a business goal with relevant work."
+}

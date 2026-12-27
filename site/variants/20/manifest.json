@@ -1,0 +1,14 @@
+{
+  "id": "20",
+  "title": "Still Ridge",
+  "audience": "Readers who prefer a quiet portfolio",
+  "style": "Japanese-inspired spatial composition with an ink landscape",
+  "strengths": [
+    "Low visual noise",
+    "One project in focus"
+  ],
+  "tradeoffs": [
+    "Additional work requires selection"
+  ],
+  "rationale": "A quiet landscape balances a small numbered reading list with a single project note."
+}

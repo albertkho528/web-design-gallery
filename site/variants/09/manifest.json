@@ -1,0 +1,14 @@
+{
+  "id": "09",
+  "title": "Pocket Index",
+  "audience": "Visual browsers and small businesses",
+  "style": "Graphic Bento with oversized symbols",
+  "strengths": [
+    "Topic filters",
+    "All project types visible together"
+  ],
+  "tradeoffs": [
+    "Less space for long summaries"
+  ],
+  "rationale": "Distinctive tiles make each discipline easy to find again."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "05",
+  "title": "Benchmark desk",
+  "audience": "Analysts",
+  "style": "Dashboard",
+  "goal": "Compare evidence",
+  "strengths": "Compares tested specifications and results",
+  "tradeoffs": "More technical language",
+  "rationale": "Switching the research question changes both the graphic and its interpretation."
+}

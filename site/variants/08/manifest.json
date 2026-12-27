@@ -1,0 +1,14 @@
+{
+  "id": "08",
+  "title": "Harbor Demo",
+  "audience": "Students and product teams",
+  "style": "Bright product showcase with an embedded scenario",
+  "strengths": [
+    "Immediate hands-on example",
+    "Clear cash flow comparison"
+  ],
+  "tradeoffs": [
+    "Gives the simulation more space than other projects"
+  ],
+  "rationale": "Visitors can explore one concrete finance decision before reading the broader portfolio."
+}

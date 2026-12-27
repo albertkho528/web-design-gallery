@@ -1,0 +1,14 @@
+{
+  "id": "17",
+  "title": "The Kho Review",
+  "audience": "Readers interested in method and context",
+  "style": "Newsprint magazine with an illustrated lead",
+  "strengths": [
+    "Scannable contents",
+    "Expandable briefs"
+  ],
+  "tradeoffs": [
+    "Denser first view"
+  ],
+  "rationale": "A lead story puts the research question first while side columns surface other disciplines."
+}

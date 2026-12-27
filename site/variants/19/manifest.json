@@ -1,0 +1,14 @@
+{
+  "id": "19",
+  "title": "Hard Index",
+  "audience": "Recruiters and design-conscious clients",
+  "style": "Brutalist grid with a type-led project index",
+  "strengths": [
+    "Compact navigation",
+    "High contrast"
+  ],
+  "tradeoffs": [
+    "Visually assertive"
+  ],
+  "rationale": "A filterable project table keeps decisions fast and opens details in place."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "13",
+  "title": "Meridian",
+  "audience": "Organizations evaluating a potential collaborator",
+  "style": "Navy and brass editorial layout with a persistent contents rail",
+  "strengths": [
+    "Clear attribution",
+    "Detailed project notes"
+  ],
+  "tradeoffs": [
+    "Subdued calls to action"
+  ],
+  "rationale": "A numbered contents rail lets readers inspect methods and responsibilities at their own pace."
+}

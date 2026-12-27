@@ -1,0 +1,14 @@
+{
+  "id": "15",
+  "title": "Scope Studio",
+  "audience": "Buyers comparing website options",
+  "style": "Compact lavender configurator with diagram icons",
+  "strengths": [
+    "Transparent scope",
+    "Editable enquiry"
+  ],
+  "tradeoffs": [
+    "Requires a selection before a useful brief"
+  ],
+  "rationale": "A live summary makes proposed deliverables comparable without suggesting unverified rates."
+}

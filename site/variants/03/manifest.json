@@ -1,0 +1,10 @@
+{
+  "id": "03",
+  "title": "Quiet identity",
+  "audience": "Recruiters",
+  "style": "Minimal",
+  "goal": "Introduce yourself",
+  "strengths": "Fast introduction and optional detail",
+  "tradeoffs": "Project evidence starts collapsed",
+  "rationale": "A personal wordmark and short introduction make the first impression. Expand only the relevant projects."
+}

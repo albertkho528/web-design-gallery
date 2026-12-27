@@ -1,0 +1,14 @@
+{
+  "id": "10",
+  "title": "Working Drawing",
+  "audience": "Engineering teams and technically curious clients",
+  "style": "Cobalt drafting sheet with exploded project layers",
+  "strengths": [
+    "Interactive diagram",
+    "Readable project specification"
+  ],
+  "tradeoffs": [
+    "Diagram needs vertical room on small screens"
+  ],
+  "rationale": "The active drawing layer and the project note change together, linking spatial exploration to real work."
+}

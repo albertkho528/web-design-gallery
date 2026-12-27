@@ -1,0 +1,14 @@
+{
+  "id": "06",
+  "title": "Iris Studio",
+  "audience": "Creative founders",
+  "style": "Translucent glass and spectral line art",
+  "strengths": [
+    "Project dock",
+    "Adjustable sculpture"
+  ],
+  "tradeoffs": [
+    "Project details require a click"
+  ],
+  "rationale": "A floating work selector lets the introduction stay in view while visitors pick a project."
+}
