@@ -1,50 +1,67 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weight Shift · Design demo</title>
+<html lang="en"><meta charset="utf-8"><title>Weight Shift · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+:root{--bg:#101010;--fg:#eee;font:16px monospace}header strong{font:900 32px Arial;letter-spacing:-.07em;text-transform:uppercase}.spec{overflow:hidden;padding:12px 0;background:repeating-linear-gradient(#ffffff23 0 1px,transparent 1px 36px)}.big{font:900 19vw/.94 Arial}.line{font:18px/1.45 Arial}.axes{display:flex;flex-wrap:wrap;border-block:1px solid;margin:16px 0;align-items:center;gap:16px}.axes label{flex:1;min-width:150px}.axes input{display:block;width:100%;accent-color:white}.pins{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pins .big{font-size:9vw}.pins article{overflow:hidden}pre{color:#c1c1c1}h1{font:normal 22px monospace;text-transform:uppercase}main button{margin:6px 0}.motion{animation:wave 2s infinite}@keyframes wave{50%{opacity:.48}}@media(max-width:670px){.pins{display:block}.pins .big{font-size:18vw}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Weight Shift</strong><small>Fictional design demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><nav aria-label="Return"></nav><span>Changes apply immediately in this tab. Reload starts over. No information is sent.</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=['home','guide','plan','review'],labels=["Set type", "Contexts", "Pins", "CSS"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-70.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Weight Shift · Fictional demo\n'+text)}">${label}</a>`
+let r=0,s
 
-*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{background:var(--bg,#fff);color:var(--fg,#141414);font:18px/1.45 Arial,sans-serif}svg{width:100%;display:block}button,input,select{font:inherit;color:inherit;min-height:44px;cursor:pointer}button{background:transparent;padding:.45em .85em;border:1px solid}button:hover{text-decoration:underline;text-underline-offset:4px}main{min-width:0}small{font-size:14px}output{display:block}.demo{font:12px/1.45 Arial,sans-serif;letter-spacing:.06em}[hidden]{display:none!important}
-body{--bg:#101010;--fg:#fafafa;font:16px monospace}
-@scope (#home) {
-:scope{--bg:#101010;--fg:#fafafa;font:16px monospace}main{padding:2% 4%}header,section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}h1{font:normal 22px monospace}figure{margin:4vh 0;border-block:1px solid;overflow:hidden;padding:2vw 0}figure div{font:1000 27vw/.75 Arial;letter-spacing:-.08em;text-align:center;transform:skew(-6deg) scaleX(.85)}figure div+div{color:transparent;-webkit-text-stroke:2px white;transform:none}label{display:grid;flex:1}input{accent-color:white;min-width:0;width:100%}output{margin:20px 0}button[aria-pressed=true]{background:white;color:black}@keyframes ripple{50%{scale:.65 1}}.pulse{animation:ripple 1.8s infinite}@media(max-width:680px){figure{margin:9vh 0}label{min-width:42%}h1{font-size:18px}}
+const init=()=>({w:78,a:-6,k:-3,p:[null,null],pulse:false})
+function act(a,i){if(a==='fade')s.pulse=!s.pulse;else if(a[0]==='p')s.p[i]={w:s.w,a:s.a,k:s.k};else if(s.p[i])Object.assign(s,s.p[i])}
+const rule=o=>`display:block; transform-origin:left center; transform:skewX(${o.a}deg) scaleX(${o.w/100}); letter-spacing:${o.k/100}em;`
+const caption=o=>`Width ${o.w}% / slant ${o.a}° / tracking ${o.k/100}em`
+function sample(o){return `<div class="spec"><div class="big" style="${rule(o)}">TYPE</div><div class="line" style="${rule(o)}">TYPE / 18 px · Use this line to compare the rhythm of repeated letters in a sentence.</div></div>`}
+function panel(){
+ let text=s.p.map((o,i)=>o?`/* ${caption(o)} */\n.pin${i+1} { ${rule(o)} }`:'').join('\n')
+ if(r===3)return !s.p[0]||!s.p[1]||rule(s.p[0])===rule(s.p[1])?bad('Pin two different settings before exporting.',2):!s.p.some(o=>rule(o)===rule(s))?bad('Unpinned changes. Pin the new settings or restore a channel to discard the edit.',2):`<div class="pins">${s.p.map(o=>`<article>${sample(o)}</article>`).join('')}</div><pre>${text}</pre>${download(text,'Download CSS as text')}`
+ return `<div class="${s.pulse&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'motion':''}">${sample(s)}</div><p>${caption(s)}</p>`+(r===1?`<div class="line" style="${rule(s)};font-size:42px">Platform 12 →</div><p>Compare the sign with the smaller sample. A transform compresses the painted letters while preserving their layout box.</p>`:'')+(r===2?`<div class="pins">${s.p.map((o,i)=>`<article><h2>Pin ${i+1}</h2>${o?sample(o)+caption(o)+B('r'+i,'Restore '+(i+1)):'Empty channel'}</article>`).join('')}</div>`:'')
 }
-:focus-visible{outline:3px solid #0055ff!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+function render(){
+ let controls=rep(3,i=>{let k='wak'[i];return `<label>${['Width','Slant','Tracking'][i]}<input data-key="${k}" type="range" min="${[40,-9,-6][i]}" max="${[100,9,6][i]}" value="${s[k]}"></label>`})
+ return `<h1>${labels[r]} / optical transforms</h1><div id="panel">${panel()}</div>`+(r===3?'':`<div class="axes">${controls}${B('p0','Pin 1')+B('p1','Pin 2')}</div>${matchMedia('(prefers-reduced-motion: reduce)').matches?'Reduced motion · static':B('fade','Pulse',s.pulse)} ${A(2,'Inspect pins')} · ${A(3,'Get rules')}`)
+}
+root.oninput=e=>{s[e.target.dataset.key]=+e.target.value;$('#panel').innerHTML=panel()}
 
-a{color:inherit;text-underline-offset:4px}#rail,#end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 3vw;font:600 15px/1.35 Arial,sans-serif;border-bottom:1px solid}#rail nav,#end nav{display:flex;flex-wrap:wrap;gap:0 1.6vw}#rail a,#end a,.inner a,.more a{display:inline-flex;min-height:44px;align-items:center}#rail a:not([aria-current]),#end a{text-decoration:none}#rail a:hover,#end a:hover{text-decoration:underline}#rail>a{font:inherit;font-size:19px;letter-spacing:-.04em}#end{border-top:1px solid;border-bottom:0;margin-top:6vh;padding-block:22px}#end span{font-size:13px;max-width:39ch}#end,#rail,.more,.inner{color:var(--ink2,var(--fg,#161616));background:var(--surface,var(--bg,#fff))}.view:focus{outline:none!important;box-shadow:none!important}.inner,.more{width:min(100%,1180px);margin:4vh auto;padding:3vw;font-size:19px;font-weight:400;line-height:1.5;letter-spacing:0}.more,.essays{display:grid;grid-template-columns:1fr 1fr;gap:32px}.more>div,.essays article{border-top:2px solid;padding:22px 0}.inner h1{font-size:clamp(43px,7vw,106px);font-weight:inherit;line-height:1;letter-spacing:-.06em;margin-bottom:24px;overflow-wrap:anywhere}.inner h2,.inner h3,.more h2,.inner legend{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;line-height:1.1;margin:12px 0}.inner p,.more p,.inner label{max-width:60ch;margin:12px 0;font:18px/1.55 Arial,sans-serif}.essays,fieldset,.recap{margin:30px 0}fieldset{border:none;padding:0;min-width:0}.inner label{display:flex;border:1px solid;padding:16px;gap:14px;cursor:pointer}.inner input{width:20px;min-height:20px;flex-shrink:0;accent-color:var(--ink2,#154aa0)}.inner b{display:block}.next,.inner a.next{margin:12px 0;display:inline-flex;color:var(--surface,var(--bg,#fff));background:var(--ink2,var(--fg,#161616));padding:14px 24px;font:bold 17px/1.5 Arial;text-decoration:none;border:0;align-items:center;cursor:pointer}.recap{border-left:5px solid;padding:14px 22px;font-size:24px}.recap svg,.essays svg{max-width:420px;max-height:300px;margin:16px 0}.inner label:has(:checked){outline:2px solid}#done,#warn{font-weight:bold}.inner small{font:16px monospace}#done a{display:block}#ready{max-width:850px}
-@media(max-width:720px){.inner,.more{padding:6vw;margin:24px auto}.more,.essays{grid-template-columns:1fr;gap:10px}#rail,#end{font-size:14px;padding:10px 5%;gap:0}#rail nav,#end nav{gap:0 15px}.inner p,.more p,.inner label{font-size:17px}.inner h1{font-size:12vw}}
-body{--surface:black;--ink2:white}.inner h1,.more h2{font-family:Arial;font-weight:900;text-transform:uppercase}.essays{display:block}.essays article{border-top:1px solid;display:grid;grid-template-columns:12% 32% 56%}.inner .recap{font-family:monospace;overflow-wrap:anywhere;border:1px dashed}.inner label:has(:checked){background:white;color:black}@media(max-width:680px){.essays article{display:block}}
-#home,main[id]{scroll-margin-block-start:max(100vh,36rem)}</style>
-<body><div id="rail"><a href="#home">Weight Shift</a><nav aria-label="Site"><a href="#home">Specimen</a><a href="#guide">Axes</a><a href="#plan">Usage</a><a href="#review">Settings</a></nav></div>
- <div id="home" class="view" tabindex="-1"><main><header><h1>WEIGHT SHIFT</h1><span class="demo">Design demo · Illustrative only</span></header><figure><div>SHIFT</div><div>SHIFT</div></figure><section><label>Width<input type="range" min="45" max="100" value="85"></label><label>Slant<input type="range" min="-10" max="10" value="-6"></label><button id="move" aria-pressed="false">Pulse</button><button id="word">Change word</button></section><output>SHIFT / 85% / −6°</output></main>
-<div class="more"><div><h2>Axes</h2><p>Compare the filled word with its outline. The upper line simulates width and slant with transforms while the lower line holds its original proportions.</p><a href="#guide">Explore axes →</a></div><div><h2>Usage</h2><p>Set the two controls, choose where the wordmark will appear and collect the CSS values in a local settings sheet.</p><a href="#plan">Continue to usage →</a></div></div></div>
- <main hidden id="guide" class="view inner" tabindex="-1"><h1>Axes</h1><p>Compare the filled word with its outline. The upper line simulates width and slant with transforms while the lower line holds its original proportions.</p><div class="essays"><article><small>01</small><h3>Width</h3><p>At 100 percent the lines are equally wide. At 50 percent the upper line uses half the horizontal space. This also compresses the vertical strokes.</p></article><article><small>02</small><h3>Slant</h3><p>The pivot stays at the centre. Compare the top and bottom of a straight letter to see how a skew changes its apparent direction.</p></article><article><small>03</small><h3>Pulse</h3><p>The optional loop compresses and releases the upper line. Pause it to judge the static wordmark. The loop stays off with reduced motion.</p></article></div><a href="#plan" class="next">Usage →</a></main>
- <main hidden id="plan" class="view inner" tabindex="-1"><h1>Usage</h1><p>Set the two controls, choose where the wordmark will appear and collect the CSS values in a local settings sheet.</p><div class="recap"></div><a href="#home">Edit specimen</a><form><fieldset><legend>Where will this mark appear?</legend><label><input type="radio" name="path" value="0" required><span><b>Still poster</b>Place the lettering in a fixed frame.</span></label><label><input type="radio" name="path" value="1" required><span><b>Screen title</b>Place the lettering in a flexible header.</span></label></fieldset><button class="next">Review settings →</button><p id="warn" role="alert"></p></form></main>
- <main hidden id="review" class="view inner" tabindex="-1"><h1>Settings</h1><div id="empty"><p>Choose an option in usage to build your settings.</p><a href="#plan" class="next">Go to usage</a></div><div id="ready" hidden><div class="recap"></div><h2 id="decision"></h2><p id="detail"></p><p id="result"></p><button class="next" id="save">Prepare CSS notes</button><p role="status" id="done"></p><a href="#plan">Change selection</a></div></main>
- <div id="end" role="contentinfo"><nav><a href="#home">Specimen</a><a href="#guide">Axes</a><a href="#plan">Usage</a><a href="#review">Settings</a></nav><span>Fictional design demo · Choices last until reload. No data is sent.</span></div><script>
-const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], buttons=all('[data-i]'), out=$('output')
-function bind(fn){buttons.forEach((b,i)=>b.onclick=()=>fn(i,b))}
-function pick(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
-let ix=0;function draw(){let [w,s]=all('#home input').map(a=>a.value),word=['SHIFT','TYPE','LOOP'][ix];all('figure div').forEach(d=>d.textContent=word);$('figure div').style.transform='skew('+s+'deg) scaleX('+w/100+')';out.textContent=word+' / '+w+'% / '+s+'°'}all('#home input').forEach(a=>a.oninput=draw);$('#word').onclick=()=>{ix=(ix+1)%3;draw()};$('#move').onclick=()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches){$('#move').textContent='Motion off';return}$('#move').setAttribute('aria-pressed',$('figure div').classList.toggle('pulse'))}
 
-const routeNames=["home", "guide", "plan", "review"], pageTitle=document.title, options=[["Still poster", "Place the lettering in a fixed frame.", "Test the widest letter against the frame edge. Reserve extra space for the lean and keep the transformation origin centred."], ["Screen title", "Place the lettering in a flexible header.", "Check the word at narrow widths and remove the slant if it clips. Use a static version for reduced motion."]]
-let selected=-1
-function summary(){return out.textContent+' · transform: skew(' + all('#home input')[1].value+'deg) scaleX('+all('#home input')[0].value/100+')'}
-function invalid(){return ''}
-function refresh(){
- const name=location.hash.slice(1)||'home',id=routeNames.includes(name)?name:'home'
- all('.view').forEach(v=>v.hidden=v.id!==id)
- all('#rail a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
- document.title=id==='home'?pageTitle:$('#'+id+' h1').textContent+' · '+pageTitle
- all('.recap').forEach(el=>{el.textContent=summary();})
- $('#empty').hidden=selected>=0&&!invalid();$('#ready').hidden=!$('#empty').hidden
- if(selected>=0){$('#decision').textContent=options[selected][0];$('#detail').textContent=options[selected][1];$('#result').textContent=options[selected][2]}
- $('#done').replaceChildren();$('#warn').textContent=id==='plan'?invalid():''
- $('#'+id).focus({preventScroll:true});scrollTo(0,0)
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
 }
-$('#plan form').onchange=e=>{
- if(e.target.name==='path'){selected=Number(e.target.value);$('#done').replaceChildren()}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Weight Shift · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
 }
-$('#plan form').onsubmit=e=>{e.preventDefault();if(invalid()){$('#warn').textContent=invalid();return}selected=Number(new FormData(e.target).get('path'));location.hash='review'}
-$('#save').onclick=()=>{let link=document.createElement('a');link.href='data:text/plain;charset=utf-8,'+encodeURIComponent([pageTitle,summary(),...options[selected],'Fictional design demo'].join('\n\n'));link.download='study-70.txt';link.textContent='Download a text copy';$('#done').replaceChildren('Ready for this session. ',link)}
-window.addEventListener('hashchange',refresh);refresh()
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
 </script></body></html>

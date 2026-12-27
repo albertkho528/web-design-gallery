@@ -1,12 +1,13 @@
 {
   "id": "75",
   "features": [
-    "Open files and enlarge the reading pane",
-    "Index",
-    "Layout",
-    "Issue"
+    "Sequence four source sheets and impose a folded zine",
+    "Tray",
+    "Flat plan",
+    "Reader",
+    "Impose"
   ],
-  "flow": "Files · Choose an issue structure · Issue · Create production notes",
+  "flow": "Sequence four source sheets and impose a folded zine",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

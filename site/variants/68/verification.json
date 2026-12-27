@@ -1,12 +1,13 @@
 {
   "id": "68",
   "features": [
-    "Combine slogans and expressions",
-    "Print tips",
-    "Size",
-    "Proof"
+    "Set a face, message, contour and safe print diameter",
+    "Faces",
+    "Lettering",
+    "Contour",
+    "Run"
   ],
-  "flow": "Press · Select the sticker size · Proof · Prepare print brief",
+  "flow": "Set a face, message, contour and safe print diameter",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

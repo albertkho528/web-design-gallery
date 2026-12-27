@@ -3,21 +3,22 @@
   "title": "Hue School",
   "audience": "Design students",
   "industry": "Online courses",
-  "layout": "Lesson stage and chapter rail",
-  "style": "Gallery red and charcoal",
-  "visual_language": "Gallery red and charcoal",
-  "interaction": "Navigate lessons",
+  "layout": "Paired swatches and instrument controls",
+  "style": "Chalk white and lilac calibration marks",
+  "visual_language": "Chalk white and lilac calibration marks",
+  "interaction": "Match a target and explain it",
   "goal": "Complete a color lesson",
   "intent": "Complete a color lesson",
-  "strengths": "Interactive examples",
-  "tradeoffs": "Short module",
-  "rationale": "A changing color study makes each lesson concrete.",
-  "motion": "Static",
-  "complexity": "Moderate",
+  "strengths": "Independent attempt records",
+  "tradeoffs": "HSL only",
+  "rationale": "Numbers, control labels and differences let readers match a sample without relying on colour.",
+  "motion": "None",
+  "complexity": "Four linked workspaces",
   "research": [
     {
-      "url": "https://docs.moodle.org/en/Lesson_activity",
-      "influence": "Link a sequence of lesson pages to a check for understanding."
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl",
+      "interpretation": "Separate the angle and two percentage channels of HSL.",
+      "influence": "Separate the angle and two percentage channels of HSL."
     }
   ],
   "desktop": "desktop.png",
@@ -51,17 +52,18 @@
   ],
   "purpose": "Learn",
   "references": [
-    "https://docs.moodle.org/en/Lesson_activity"
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl"
   ],
-  "visualLanguage": "Gallery red and charcoal",
+  "visualLanguage": "Chalk white and lilac calibration marks",
   "density": "Low",
-  "desktopNotes": "Lesson stage and chapter rail · Navigate lessons",
-  "mobileNotes": "Check the studio view and the lessons controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Short module.",
-  "task": "Explore a color property, adjust a swatch, then answer a question and review feedback.",
+  "desktopNotes": "Paired swatches and instrument controls",
+  "mobileNotes": "Numeric controls with paired swatches",
+  "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+  "task": "Tune each HSL channel separately and review scored attempts by property.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Tune each HSL channel separately and review scored attempts by property."
 }

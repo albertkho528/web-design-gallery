@@ -5,13 +5,13 @@
   "audience": "Dance audiences",
   "style": "Elegant print poster",
   "visualLanguage": "Elegant print poster",
-  "layout": "Single sheet with marginal dates",
-  "interaction": "Select a performance",
+  "layout": "Three-act choreographic score with a vertical transcript",
+  "interaction": "Follow a movement and calculate a personal arrival time",
   "goal": "Explore a dance program",
   "intent": "Explore a dance program",
-  "strengths": "Quiet central image",
-  "tradeoffs": "Long titles fit less easily",
-  "rationale": "Cooper Hewitt’s poster research inspired a single visual metaphor for a duet with dates set like a printer’s margin.",
+  "strengths": "Follow a movement and calculate a personal arrival time",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "Stage coordinates link a cue to its rehearsal direction. Performance dates and preparation time determine the resulting running order.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Dates"
+      "label": "Score"
     },
     {
       "path": "index.html#guide",
-      "label": "Programme"
+      "label": "Rehearsal"
     },
     {
       "path": "index.html#plan",
-      "label": "Visit"
+      "label": "Arrival"
     },
     {
       "path": "index.html#review",
-      "label": "Invitation"
+      "label": "Programme"
     }
   ],
-  "task": "Dates · What would you like before the performance? · Invitation · Create keepsake",
+  "task": "Follow a movement and calculate a personal arrival time",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://www.cooperhewitt.org/publications/how-posters-work/"
   ],
   "density": "Low",
-  "desktopNotes": "Single sheet with marginal dates · Select a performance",
-  "mobileNotes": "Check the programme view and the dates controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Long titles fit less easily.",
+  "desktopNotes": "Three-act choreographic score with a vertical transcript · Follow a movement and calculate a personal arrival time",
+  "mobileNotes": "Use Rehearsal and Arrival from the compact menu. Stage coordinates link a cue to its rehearsal direction. Performance dates and preparation time determine the resulting running order.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

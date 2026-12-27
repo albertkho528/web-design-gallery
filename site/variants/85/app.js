@@ -1,51 +1,77 @@
-const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
-const bind=(q,fn)=>all(q).forEach((x,i)=>x.onclick=()=>fn(i,x));
-function press(q,i){all(q).forEach((x,j)=>x.setAttribute('aria-pressed',i===j))}
-const put=(q,t)=>$(q).textContent=t;
-
-const stages=['Inquiry','Proposal','Review','Won'],stage=[0,1,0,2,1,0],values=[1400,600,2800,900,1250,500];
-$('#deals').innerHTML=['Garden identity','Label refresh','Transit map','Retail display','Cafe signage','Print series'].map((x,i)=>'<div class="row"><b>'+x+'<small>$'+values[i]+'</small></b><select aria-label="'+x+' stage">'+stages.map((s,j)=>'<option '+(stage[i]===j?'selected':'')+'>'+s+'</option>').join('')+'</select></div>').join('');
-function draw(){put('output','$'+values.reduce((a,v,i)=>a+(stage[i]===3?0:v),0)+' open');$('figure').innerHTML=stages.map((s,j)=>{const n=stage.filter(x=>x===j).length;return '<div>'+s+' · '+n+'<i style="display:block;height:12px;width:'+(100*n/stage.length)+'%;background:'+['#481451','#692c81','#823589','#97456e'][j]+'"></i></div>'}).join('')}
-all('select').forEach((x,i)=>x.onchange=()=>{stage[i]=x.selectedIndex;draw()});draw()
-;(()=>{
-const pages=["Pipeline", "Opportunities", "Follow-up", "Agenda"],paths=["home", "opportunities", "follow-up", "agenda"];
-
-const home=document.querySelector('#home'),panel=document.querySelector('#panel');
-const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-function link(i,label=pages[i]){return '<a href="#'+paths[i]+'">'+esc(label)+'</a>'}
-const go=i=>{location.hash=paths[i]};
-function row(name,value){return '<div class="line"><strong>'+esc(name)+'</strong><span>'+esc(value)+'</span></div>'}
-function box(title,desc,action=''){return '<div class="unit"><h3>'+esc(title)+'</h3><p>'+esc(desc)+'</p>'+action+'</div>'}
-const choices=(name,options)=>'<label>'+esc(name)+'<select>'+options.map(x=>'<option>'+esc(x)+'</option>').join('')+'</select></label>';
-const saveBtn=t=>'<button class="go" id="save">'+esc(t)+'</button>';
-const field=(label,place='')=>'<label>'+esc(label)+'<input id="entry" maxlength="70" placeholder="'+esc(place)+'"></label><output id="error" role="alert"></output>';
-function accept(cb){const s=$('#entry').value.trim();if(s.length<3){put('#error','Enter at least three characters.');$('#entry').focus();return}cb(s)}
-function view(lead,body,wide=false){panel.innerHTML='<h1 tabindex="-1">'+pages[route]+'</h1><p class="lead">'+esc(lead)+'</p><div class="desk '+(wide?'wide':'')+'">'+body+'</div>'}
-function cols(s){return '<div class="cols">'+s+'</div>'}
-function grid(a,b){return '<div class="duo"><div class="stack">'+a+'</div><div class="stack">'+b+'</div></div>'}
-let route=0;
-function mount(render,more){
- const menu=$('#menu');menu.innerHTML=pages.map((s,i)=>link(i)).join('');
- $('#more').innerHTML=more;
- function load(){
- route=Math.max(0,paths.indexOf(location.hash.slice(1)));
- all('#menu a').forEach((x,i)=>i===route?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
- home.hidden=route!==0;panel.hidden=!route;
- if(route)render(route);
- else panel.innerHTML='';
- document.title=pages[route]+' · '+$('header b').textContent;
- const target=route?panel.querySelector('h1'):home;
- target.focus({preventScroll:true});window.scrollTo(0,0);
+'use strict';
+const site={"title": "Folio Deals", "id": 85, "paths": ["home", "opportunities", "follow-up", "agenda"], "labels": ["Pipeline", "Opportunities", "Follow-up", "Agenda"]};
+const titles=['Garden identity','Label refresh','Transit map','Retail display','Cafe signage','Print series'],cost=[1400,600,2800,900,1250,500],phases=['Inquiry','Proposal','Review','Won'],due=['Today','Tomorrow','Next week'];
+const initial={i:0,mode:0,deals:[0,1,0,2,1,0].map((stage,i)=>({stage,due:0,draft:'',events:[['Brief received for garden launch','Estimate for two sizes sent','Route list supplied','Store team marked up the proof','Sign measurements agreed','Six print concepts requested'][i]]})),tasks:[]};
+function render(r){
+ let i=s.i,f=s.deals[i],open=cost.reduce((a,b,j)=>a+(s.deals[j].stage===3?0:b),0),win=s.deals.filter(x=>x.stage===3).length;
+ let total=`<div class="stats"><strong>$${open.toLocaleString('en-US')} open</strong><span>${win} / 6 won · ${Math.round(win/6*100)}% converted</span><span>${s.tasks.filter(t=>!t.done).length} due action${s.tasks.filter(t=>!t.done).length===1?"":"s"}</span></div>`;
+ if(!r)return `<div class="line"><h1>Pipeline</h1><div>${tabs(['Board','Compact list'],s.mode,'mode')}</div></div>${total}<p>Stage count · each track spans all six projects</p><div class="${s.mode?'compact':'board'}">${phases.map((phase,j)=>{
+ let ids=titles.map((_,i)=>i).filter(i=>s.deals[i].stage===j);
+ return `<section><h2>${phase} · ${ids.length}</h2><div class="track"><div style="width:${100*ids.length/6}%"></div></div>${ids.map(k=>button('deal'+k,`<strong>${titles[k]}</strong><span>$${cost[k]}</span><small>${s.tasks.filter(t=>!t.done&&t.i===k).length} due →</small>`)).join('')||'<p>No projects</p>'}</section>`}).join('')}</div>`;
+ let selector=`<label>Project <select id="project">${opt(titles,i)}</select></label>`,suggest=['Clarify scope and timeline.','Check that the estimate covers deliverables.','Resolve feedback on the proposal.','Prepare the project handoff.'][f.stage];
+ if(r===1)return `<div class="line"><h1>${titles[i]}</h1>${selector}</div>${total}<div class="duo"><article><small>Activity / $${cost[i]}</small><ol>${f.events.map(t=>'<li>'+esc(t)+'</li>').join('')}</ol></article><section><label>${titles[i]} stage <select id="stage">${opt(phases,f.stage)}</select></label><p class="spaced">${suggest}</p>${link('follow-up','Plan action for '+titles[i])}</section></div>`;
+ if(r===2)return `<h1>Next conversation</h1><article class="sheet">${selector}<p class="spaced">${phases[f.stage]} · ${suggest}</p><label>Action for ${titles[i]}<textarea id="draft" rows="3" maxlength="160">${esc(f.draft)}</textarea></label><div class="line"><label>Due <select id="due">${opt(due,f.due)}</select></label>${button('add','Schedule locally','class="primary"')}</div>${hint}</article>`;
+ return `<h1>Agenda</h1>${total}${[...due,'Completed'].map((label,j)=>`<section class="group"><h2>${label}</h2><div>${s.tasks.map((t,k)=>(t.done?3:t.due)!==j?'':`<div class="line task"><div><b>${titles[t.i]}</b><p>${esc(t.text)}</p></div>${t.done?'':`<label>Move <select id="move${k}" aria-label="Reschedule ${titles[t.i]} action ${k+1}">${opt(due,t.due)}</select></label>`}${button('done'+k,(t.done?'Restore ':'Complete ')+titles[t.i]+' #'+(k+1))}</div>`).join('')||'No actions'}</div></section>`).join('')}${link('home','Review pipeline')}`
+}
+function edit(el){
+ let i=+el.value,f=s.deals[s.i];
+ if(el.id==='project')s.i=i;
+ if(el.id==='draft'){f.draft=el.value;return}
+ if(el.id==='due'){f.due=i;return}
+ if(el.id==='stage'){f.events.push(phases[f.stage]+' → '+phases[i]);f.stage=i}
+ if(el.id.startsWith('move')){let t=s.tasks[+el.id.slice(4)];t.due=i;s.deals[t.i].events.push('Rescheduled · '+t.text+' / '+due[i])}
+ paint('#'+el.id)
+}
+function act(a,k){
+ if(a==='mode'){s.mode=k;paint('[data-act=mode'+k+']')}
+ if(a==='deal'){s.i=k;go('opportunities')}
+ if(a==='add'){let f=s.deals[s.i],text=f.draft.trim();if(text.length<3)return fail('Describe the action in at least three characters.','#draft');
+ if(s.tasks.some(t=>t.i===s.i&&!t.done&&t.text===text))return fail('Already scheduled. Change the due date in Agenda.','#draft');
+ s.tasks.push({text,i:s.i,due:f.due,done:false});f.events.push('Scheduled · '+text+' / '+due[f.due]);f.draft='';f.due=0;go('agenda')}
+ if(a==='done'){let t=s.tasks[k];t.done=!t.done;s.deals[t.i].events.push((t.done?'Completed':'Restored')+' · '+t.text);paint('[data-act=done'+k+']')}
+}
+'use strict';
+const q=s=>document.querySelector(s),qa=s=>Array.from(document.querySelectorAll(s)),esc=v=>String(v).replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const key='study.v3.'+site.id;
+let s=structuredClone(initial),local=true,page;
+let unreadable=false;
+function compatible(record,shape){
+ if(Array.isArray(shape))return Array.isArray(record)&&(!shape.length||(((typeof shape[0]==='string')||record.length===shape.length)&&shape.every((v,i)=>compatible(record[i],v))));
+ if(typeof shape==='object')return record!==null&&typeof record==='object'&&Object.entries(shape).every(([k,v])=>compatible(record[k],v));
+ return typeof record===typeof shape;
+}
+try{
+ const raw=sessionStorage.getItem(key);
+ if(raw!==null){
+  try{const record=JSON.parse(raw);if(!compatible(record,initial))throw Error();s=record}
+  catch{unreadable=true}
  }
- window.addEventListener('hashchange',load);load()
+}catch{local=false}
+function keep(){if(unreadable){q('#storage').textContent='Saved demo cannot be read. Memory only until you reset this demo.';return}try{sessionStorage.setItem(key,JSON.stringify(s));local=true}catch{local=false}q('#storage').textContent=local?'Changes stay in this tab.':'Memory only. Reload clears changes.'}
+const button=(id,label,attrs='')=>`<button data-act="${id}" ${attrs}>${label}</button>`;
+const opt=(values,i)=>values.map((v,j)=>`<option value="${j}" ${i===j?'selected':''}>${v}</option>`).join('');
+const tabs=(arr,current,key)=>arr.map((v,i)=>button(key+i,v,'aria-pressed="'+(current===i)+'"')).join('');
+const link=(r,t)=>`<a class="cta" href="#${r}">${t} →</a>`;
+const hint='<p id="err" role="alert"></p>';
+function fail(msg,id){q('#err').textContent=msg;let a=q(id);a.setAttribute('aria-invalid','true');a.setAttribute('aria-describedby','err');a.focus()}
+function paint(focus){q('main').innerHTML=render(page);keep();if(focus){const t=q(focus)||q('h1');t.tabIndex=t.tagName==='H1'?-1:t.tabIndex;t.focus()}}
+function load(){
+ page=site.paths.indexOf(location.hash.slice(1));if(page<0)page=0;
+ qa('nav a').forEach((a,i)=>i===page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ paint();document.title=site.labels[page]+' · '+site.title;
+ q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
 }
-
-const names=all('#deals b').map(x=>x.firstChild.textContent);let selected=0,tasks=[];
-function renderPage(r){
- if(r===1){view('Choose a project to plan the next conversation.',cols(names.map((s,i)=>box(s,stages[stage[i]]+' · $'+values[i],'<button class="pick" aria-label="Plan next action · '+esc(s)+'">Plan next action</button>')).join('')),true);bind('.pick',i=>{selected=i;go(2)})
- }else if(r===2){view(names[selected]+' · '+stages[stage[selected]],box('Suggested next step',['Clarify scope and timeline.','Check that the estimate covers deliverables.','Resolve feedback on the proposal.','Prepare the project handoff.'][stage[selected]])+field('Action','Confirm delivery date')+choices('Due',['Today','Tomorrow','Next week'])+saveBtn('Add to agenda'));$('#save').onclick=()=>accept(s=>{tasks.push([names[selected],s,$('#panel select').value,false]);go(3)})
- }else{view(tasks.length?'Local agenda · '+tasks.filter(x=>!x[3]).length+' remaining':'No follow-ups scheduled.',tasks.map(([name,s,d,c])=>box(name,s+' · '+d,'<button class="finish">'+(c?'Completed':'Mark done')+'</button>')).join('')+link(1,'Plan another action'));bind('.finish',i=>{tasks[i][3]=!tasks[i][3];renderPage(3);all('.finish')[i].focus()})}
-}
-
-mount(renderPage,cols(box('Next conversations','Turn a proposal or inquiry into a concrete follow-up.',link(1))+box('Daily agenda','Track actions without sending messages.',link(3))));
-})();
+function go(id){keep();if(location.hash==='#'+id)load();else location.hash=id}
+history.scrollRestoration='manual';
+window.addEventListener('hashchange',load);
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]');if(!b)return;
+ let id=b.dataset.act,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
+ if(id==='reset'){q('dialog').showModal();return}
+ if(id==='clear'){unreadable=false;s=structuredClone(initial);q('dialog').close();go('home');return}
+ if(id==='cancel'){q('dialog').close();return}
+ act(a,k,b);keep()
+});
+document.addEventListener('input',e=>{if(e.target.matches('select'))return;if(typeof edit==='function')edit(e.target);keep()});
+document.addEventListener('change',e=>{if(e.target.matches('select')){edit(e.target);keep()}});
+load();

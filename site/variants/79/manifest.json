@@ -5,13 +5,13 @@
   "audience": "Nature journal keepers",
   "style": "Biomorphic paper forms",
   "visualLanguage": "Biomorphic paper forms",
-  "layout": "Botanical wheel and observation prompts",
-  "interaction": "Change the focus of a field sketch",
+  "layout": "Timed garden journal with linked observations",
+  "interaction": "Revisit three observation times and compare notes by medium",
   "goal": "Start a field journal",
   "intent": "Start a field journal",
-  "strengths": "Prompts encourage slow looking",
-  "tradeoffs": "Stylized plant shapes",
-  "rationale": "The relation between positive and negative shapes in MoMA’s cut-out material inspired an observation wheel that shifts the focus of a sketch.",
+  "strengths": "Revisit three observation times and compare notes by medium",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The specimen changes from contour to rhythm to negative space. Each time keeps its own words and drawing medium while the visitor moves freely between them.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Observe"
+      "label": "Field clock"
     },
     {
       "path": "index.html#guide",
-      "label": "Walk"
+      "label": "Look closely"
     },
     {
       "path": "index.html#plan",
-      "label": "Medium"
+      "label": "Sketchbook"
     },
     {
       "path": "index.html#review",
-      "label": "Notebook"
+      "label": "Specimen sheet"
     }
   ],
-  "task": "Observe · What will you draw with? · Notebook · Create notebook entry",
+  "task": "Revisit three observation times and compare notes by medium",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html"
   ],
   "density": "Low",
-  "desktopNotes": "Botanical wheel and observation prompts · Change the focus of a field sketch",
-  "mobileNotes": "Check the walk view and the observe controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Stylized plant shapes.",
+  "desktopNotes": "Timed garden journal with linked observations · Revisit three observation times and compare notes by medium",
+  "mobileNotes": "Use Look closely and Sketchbook from the compact menu. The specimen changes from contour to rhythm to negative space. Each time keeps its own words and drawing medium while the visitor moves freely between them.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

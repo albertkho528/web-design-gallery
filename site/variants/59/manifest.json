@@ -1,23 +1,24 @@
 {
   "title": "Odd angle",
   "audience": "Creative readers",
-  "style": "Avant-garde",
+  "style": "Vermilion notes and book typography",
   "goal": "Explore essays",
-  "strengths": "Cross-disciplinary pairings",
-  "tradeoffs": "Nonlinear reading",
-  "rationale": "Editorial disciplines frame an issue that connects visual art with sound and architecture.",
+  "strengths": "Reader-authored links",
+  "tradeoffs": "One small issue",
+  "rationale": "Shared annotations connect short passages across disciplines and preserve the reader’s interpretation.",
   "industry": "Magazine",
-  "layout": "Oversized type and staggered index",
-  "visualLanguage": "Optical stripes and serif",
-  "interaction": "Follow related essays",
+  "layout": "Annotated facing pages",
+  "visualLanguage": "Vermilion notes and book typography",
+  "interaction": "Connect two readings",
   "intent": "Read",
-  "complexity": "Multi-view · 4 routes",
+  "complexity": "Four linked workspaces",
   "id": "59",
-  "motion": "Static",
+  "motion": "None",
   "research": [
     {
       "url": "https://www.itsnicethat.com/",
-      "interpretation": "Editorial disciplines frame an issue that connects visual art with sound and architecture."
+      "interpretation": "Use disciplines as distinct entrances into related editorial work.",
+      "influence": "Use disciplines as distinct entrances into related editorial work."
     }
   ],
   "routes": [
@@ -38,14 +39,7 @@
       "label": "Reading queue"
     }
   ],
-  "flow": [
-    "#essays a:nth-child(2)",
-    "#essay a",
-    "#queue",
-    "=The crooked room",
-    "#queueList button",
-    "=drummer"
-  ],
+  "flow": "Pair two passages, write a reason and reorder a revisitable reading path.",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Information & learning",
@@ -62,10 +56,10 @@
     "https://www.itsnicethat.com/"
   ],
   "density": "Medium",
-  "desktopNotes": "Oversized type and staggered index · Follow related essays",
-  "mobileNotes": "Check the pairings view and the issue controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Nonlinear reading.",
-  "task": "Follow related essays → Essay → Pairings → Reading queue",
+  "desktopNotes": "Annotated facing pages",
+  "mobileNotes": "Sequential reading leaves",
+  "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+  "task": "Pair two passages, write a reason and reorder a revisitable reading path.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

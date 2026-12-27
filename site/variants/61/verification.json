@@ -1,12 +1,13 @@
 {
   "id": "61",
   "features": [
-    "Build a personal running order",
-    "Talks",
-    "Arrival",
-    "Day plan"
+    "Build a programme with timed walks",
+    "Timetable",
+    "Book",
+    "Entrances",
+    "My day"
   ],
-  "flow": "Schedule · How will you arrive? · Day plan · Prepare itinerary",
+  "flow": "Build a programme with timed walks",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

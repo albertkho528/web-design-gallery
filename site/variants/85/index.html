@@ -1,8 +1,5 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Folio Deals · Design demo</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
-<body><main><header><b>Folio Deals</b><small>Design demo · Sample data · Local only</small></header><div id="menu" role="navigation" aria-label="Main"></div><div id="home" tabindex="-1">
-
-<div class="grid"><aside><small>STUDIO PIPELINE</small><h1>Open work</h1><output aria-live="polite"></output><figure></figure><p>Bar width shows deal count by stage.</p></aside>
-<section><h2>Opportunities</h2><p>Update a project’s stage below.</p><div id="deals"></div></section></div>
-<div id="more"></div></div><div id="panel" hidden></div><footer><span>Fictional demo · No account or backend · Changes reset on reload</span><a href="#home">Pipeline</a></footer></main><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Folio Deals</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">Folio / Deals</div><nav id="menu" aria-label="Site"><a href="#home">Pipeline</a><a href="#opportunities">Opportunities</a><a href="#follow-up">Follow-up</a><a href="#agenda">Agenda</a></nav><small>Fictional demo · Local only</small></header>
+<main></main><footer><a href="#home">↑ Pipeline</a><span id="storage"></span><button data-act="reset">Reset demo</button></footer>
+<dialog aria-labelledby="confirm"><h2 id="confirm">Reset Folio Deals?</h2><p>This clears only this demo’s changes in this tab and restores the sample data.</p><button data-act="cancel" autofocus>Cancel</button><button data-act="clear">Reset demo</button></dialog>
+<script src="app.js"></script></body></html>

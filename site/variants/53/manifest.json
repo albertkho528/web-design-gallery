@@ -1,23 +1,24 @@
 {
   "title": "Studio register",
   "audience": "Students",
-  "style": "Academic",
+  "style": "Forest ink and ruled cream stock",
   "goal": "Compare courses",
-  "strengths": "Prerequisites sit with course codes",
-  "tradeoffs": "Only one term",
-  "rationale": "Subject codes and school groupings guide a compact elective register with expandable requirements.",
+  "strengths": "Explicit prior-study checks",
+  "tradeoffs": "Single term",
+  "rationale": "The timetable places dependencies and deferrals directly in the study plan.",
   "industry": "School",
-  "layout": "Department index and syllabus rows",
-  "visualLanguage": "Ruled register and red tabs",
-  "interaction": "Filter and expand courses",
+  "layout": "Five-day timetable and prerequisite folios",
+  "visualLanguage": "Forest ink and ruled cream stock",
+  "interaction": "Compare syllabi and clear prerequisites",
   "intent": "Compare",
-  "complexity": "Multi-view · 4 routes",
+  "complexity": "Four linked workspaces",
   "id": "53",
-  "motion": "Static",
+  "motion": "None",
   "research": [
     {
       "url": "https://explorecourses.stanford.edu/",
-      "interpretation": "Subject codes and school groupings guide a compact elective register with expandable requirements."
+      "interpretation": "Department codes organise linked syllabi and prerequisites.",
+      "influence": "Department codes organise linked syllabi and prerequisites."
     }
   ],
   "routes": [
@@ -38,12 +39,7 @@
       "label": "Study rules"
     }
   ],
-  "flow": [
-    "details summary",
-    "details button",
-    "#save",
-    "=Drawing on site"
-  ],
+  "flow": "Schedule Soil systems and verify or defer the SCI 110 requirement.",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Information & learning",
@@ -55,15 +51,15 @@
     "Desktop",
     "Mobile"
   ],
-  "purpose": "Plan a visit",
+  "purpose": "Learn",
   "references": [
     "https://explorecourses.stanford.edu/"
   ],
   "density": "High",
-  "desktopNotes": "Department index and syllabus rows · Filter and expand courses",
-  "mobileNotes": "Check the course detail view and the catalog controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Only one term.",
-  "task": "Filter and expand courses → Course detail → Course plan → Study rules",
+  "desktopNotes": "Five-day timetable and prerequisite folios",
+  "mobileNotes": "Day-by-day folios",
+  "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+  "task": "Schedule Soil systems and verify or defer the SCI 110 requirement.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

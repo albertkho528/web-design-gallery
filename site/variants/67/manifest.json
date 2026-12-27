@@ -5,13 +5,13 @@
   "audience": "Photography learners",
   "style": "Tactile instrument",
   "visualLanguage": "Tactile instrument",
-  "layout": "Recessed gauge and paired control banks",
-  "interaction": "Adjust aperture and shutter in stops",
+  "layout": "Photographic contact sheet and exposure simulator",
+  "interaction": "Capture and compare equivalent exposures",
   "goal": "Balance an exposure",
   "intent": "Balance an exposure",
-  "strengths": "Immediate stop comparison",
-  "tradeoffs": "Simplified fixed light model",
-  "rationale": "Compact hardware controls inspired one button pair per parameter. Carbon’s dashboard hierarchy keeps the combined reading above its inputs.",
+  "strengths": "Capture and compare equivalent exposures",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "Two retained frames carry the shutter and aperture at capture time. The illustrative meter and tonal bars make the tradeoff inspectable.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Meter"
-    },
-    {
-      "path": "index.html#guide",
-      "label": "Lessons"
-    },
-    {
-      "path": "index.html#plan",
       "label": "Scene"
     },
     {
+      "path": "index.html#guide",
+      "label": "Meter"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Contact sheet"
+    },
+    {
       "path": "index.html#review",
-      "label": "Shot log"
+      "label": "Analysis"
     }
   ],
-  "task": "Meter · What is in the frame? · Shot log · Prepare shot log",
+  "task": "Capture and compare equivalent exposures",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
   ],
   "density": "Medium",
-  "desktopNotes": "Recessed gauge and paired control banks · Adjust aperture and shutter in stops",
-  "mobileNotes": "Check the lessons view and the meter controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Simplified fixed light model.",
+  "desktopNotes": "Photographic contact sheet and exposure simulator · Capture and compare equivalent exposures",
+  "mobileNotes": "Use Meter and Contact sheet from the compact menu. Two retained frames carry the shutter and aperture at capture time. The illustrative meter and tonal bars make the tradeoff inspectable.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

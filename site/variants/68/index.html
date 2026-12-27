@@ -1,50 +1,68 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Loud Label · Design demo</title>
+<html lang="en"><meta charset="utf-8"><title>Loud Label · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+:root{--bg:#fbdaee;--fg:#1a141d;font-weight:bold}header{border-width:4px}header strong,h1{font-weight:1000;text-transform:uppercase;letter-spacing:-.07em}.belt{display:flex;background:repeating-linear-gradient(-45deg,#fff 0 18px,#c8bdff 18px 36px);border-block:6px solid;padding:30px 0}.belt button{flex:1;border:none;display:block}.belt button[aria-pressed=true]{background:#231b37}.machine{display:grid;grid-template-columns:50% 1fr;gap:4vw;align-items:center}.machine svg{max-height:48vh}button{border:3px solid}section button{margin:4px}aside{display:grid;grid-template-columns:repeat(var(--n),1fr);border:2px dashed;padding:12px;background:white;max-width:610px}.row{margin:24px 0}@media(max-width:670px){.machine{display:block}.belt{flex-wrap:wrap}.belt button{flex-basis:50%}section{margin-top:26px}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Loud Label</strong><small>Fictional design demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><nav aria-label="Return"></nav><span>Changes apply immediately in this tab. Reload starts over. No information is sent.</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=['home','guide','plan','review'],labels=["Faces", "Lettering", "Contour", "Run"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-68.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Loud Label · Fictional demo\n'+text)}">${label}</a>`
+let r=0,s
 
-*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{background:var(--bg,#fff);color:var(--fg,#141414);font:18px/1.45 Arial,sans-serif}svg{width:100%;display:block}button,input,select{font:inherit;color:inherit;min-height:44px;cursor:pointer}button{background:transparent;padding:.45em .85em;border:1px solid}button:hover{text-decoration:underline;text-underline-offset:4px}main{min-width:0}small{font-size:14px}output{display:block}.demo{font:12px/1.45 Arial,sans-serif;letter-spacing:.06em}[hidden]{display:none!important}
-body{--bg:#fc997c;font:bold 17px monospace}
-@scope (#home) {
-:scope{--bg:#fc997c;padding:3vw;font:bold 17px monospace}header,main{display:flex;align-items:center;justify-content:space-between;gap:3vw}h1{font:bold 8vw/.94 Arial;letter-spacing:-.09em}main{margin:4vw auto}aside{width:22%}button{display:block;background:white;border:4px solid;width:100%;margin:18px 0;box-shadow:6px 6px;padding:16px 0;font:bold 2vw Arial}button[aria-pressed=true]{background:#8ef8bc;transform:translate(4px,4px);box-shadow:2px 2px}figure{width:46%;background:repeating-conic-gradient(#dabffb 0 25%,#ad90ff 0 50%) 0 0/70px 70px;border:4px solid;padding:1vw}svg{transform:rotate(-12deg);filter:drop-shadow(8px 8px #171717)}output{text-align:center}@media(max-width:700px){:scope{padding:5vw}header,main{flex-wrap:wrap}h1{font-size:13vw}figure{order:-1;width:100%;padding:5vw}aside{width:46%;font-size:14px}button{font-size:17px;padding:8px 0;margin:10px 0}}
+const init=()=>({face:0,msg:0,cut:0,d:0}),moods=['Sunny','Wry','Sour','Wow'],words=['TRY AGAIN','OK','BE KIND'],sizes=[30,50,90],forms=['Round','Squircle']
+function act(a,i){s[{f:'face',m:'msg',c:'cut',d:'d'}[a[0]]]=i}
+function render(){
+ let {face,msg,cut,d}=s,mm=sizes[d],margin=(mm-(words[msg].length*3.2))/2,ok=margin>=3,n=Math.floor(200/(mm+4)),rows=Math.floor(280/(mm+4))
+ function die(i,guide=false){return svg(`<rect x="14" y="14" width="272" height="272" fill="${['#fbef57','#78e7c4','#f99870','#c6b6ff'][i]}" stroke="black" stroke-width="7" rx="${cut?58:136}"/><path d="M105 93v16m90 -16v16" stroke="black" stroke-width="20" stroke-linecap="round"/><path d="${['M94 128Q150 200 206 128','M95 156L209 134','M96 164Q150 113 204 164','M130 151a20 20 0 1 1 40 0a20 20 0 1 1 -40 0'][i]}" fill="none" stroke="black" stroke-width="10"/><text x="150" y="207" font-weight="900" font-size="31" text-anchor="middle" textLength="${Math.min(268,words[msg].length*3.2*272/mm)}" lengthAdjust="spacingAndGlyphs">${words[msg]}</text>`+(guide?`<rect x="${14+816/mm}" y="${14+816/mm}" width="${272-1632/mm}" height="${272-1632/mm}" rx="${cut?35:118}" stroke="${ok?'#12512c':'#ab1313'}" stroke-width="3" stroke-dasharray="5" fill="none"/>`:''),300,300)}
+ let label=`${moods[face]} / ${words[msg]} / ${forms[cut]} / ${mm} mm`,meter=`${margin.toFixed(1)} mm horizontal clearance · ${ok?'Pass':'Too close to edge. Choose a larger size or shorter phrase.'}`,count=n*rows
+ if(!r)return `<h1>Pick a face.</h1><div class="belt">${rep(4,i=>B('f'+i,die(i)+moods[i],face===i))}</div><div class="row">${label} ${A(1,'Set the type →')}</div><p>One face per run. The press fits whole stickers on a 200 × 280 mm sheet with a 4 mm gap.</p>`
+ if(r===3)return !ok?bad(meter,2):`<div class="machine"><aside style="--n:${n}">${rep(count,()=>die(face))}</aside><section><h1>${count} copies</h1><p>${label}</p>${n} across × ${rows} rows<hr>${download(label+' / '+count+' copies · '+meter,'Download run list')}</section></div>`
+ return `<div class="machine">${die(face,r===2)}<section><h1>${r===1?'Say it.':'Clear cut?'}</h1>${r===1?`<p>Letter strip</p>${group(words,'m',msg)}<p>Die shape</p>${group(forms,'c',cut)}`:`<p>Diameter · minimum side margin 3 mm</p>${group(sizes.map(x=>x+' mm'),'d',d)}<p aria-live="polite">${meter}</p>`}<p>${label}</p>${A(r+1)}</section></div>`
 }
-:focus-visible{outline:3px solid #0055ff!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-a{color:inherit;text-underline-offset:4px}#rail,#end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 3vw;font:600 15px/1.35 Arial,sans-serif;border-bottom:1px solid}#rail nav,#end nav{display:flex;flex-wrap:wrap;gap:0 1.6vw}#rail a,#end a,.inner a,.more a{display:inline-flex;min-height:44px;align-items:center}#rail a:not([aria-current]),#end a{text-decoration:none}#rail a:hover,#end a:hover{text-decoration:underline}#rail>a{font:inherit;font-size:19px;letter-spacing:-.04em}#end{border-top:1px solid;border-bottom:0;margin-top:6vh;padding-block:22px}#end span{font-size:13px;max-width:39ch}#end,#rail,.more,.inner{color:var(--ink2,var(--fg,#161616));background:var(--surface,var(--bg,#fff))}.view:focus{outline:none!important;box-shadow:none!important}.inner,.more{width:min(100%,1180px);margin:4vh auto;padding:3vw;font-size:19px;font-weight:400;line-height:1.5;letter-spacing:0}.more,.essays{display:grid;grid-template-columns:1fr 1fr;gap:32px}.more>div,.essays article{border-top:2px solid;padding:22px 0}.inner h1{font-size:clamp(43px,7vw,106px);font-weight:inherit;line-height:1;letter-spacing:-.06em;margin-bottom:24px;overflow-wrap:anywhere}.inner h2,.inner h3,.more h2,.inner legend{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;line-height:1.1;margin:12px 0}.inner p,.more p,.inner label{max-width:60ch;margin:12px 0;font:18px/1.55 Arial,sans-serif}.essays,fieldset,.recap{margin:30px 0}fieldset{border:none;padding:0;min-width:0}.inner label{display:flex;border:1px solid;padding:16px;gap:14px;cursor:pointer}.inner input{width:20px;min-height:20px;flex-shrink:0;accent-color:var(--ink2,#154aa0)}.inner b{display:block}.next,.inner a.next{margin:12px 0;display:inline-flex;color:var(--surface,var(--bg,#fff));background:var(--ink2,var(--fg,#161616));padding:14px 24px;font:bold 17px/1.5 Arial;text-decoration:none;border:0;align-items:center;cursor:pointer}.recap{border-left:5px solid;padding:14px 22px;font-size:24px}.recap svg,.essays svg{max-width:420px;max-height:300px;margin:16px 0}.inner label:has(:checked){outline:2px solid}#done,#warn{font-weight:bold}.inner small{font:16px monospace}#done a{display:block}#ready{max-width:850px}
-@media(max-width:720px){.inner,.more{padding:6vw;margin:24px auto}.more,.essays{grid-template-columns:1fr;gap:10px}#rail,#end{font-size:14px;padding:10px 5%;gap:0}#rail nav,#end nav{gap:0 15px}.inner p,.more p,.inner label{font-size:17px}.inner h1{font-size:12vw}}
-body{--surface:#fff;--ink2:#111}.inner,.more{border:4px solid;width:92%;box-shadow:7px 7px}.inner h1{font:bold 9vw/.95 Arial;text-transform:uppercase}.essays article,.inner label{padding:16px;border:4px solid;background:#a0f4cc;box-shadow:4px 4px}.essays article:nth-child(2),.inner label:has(:checked){background:#fff762}.recap{background:#c3a2ff;border:4px solid}.inner .next{color:white}
-#home,main[id]{scroll-margin-block-start:max(100vh,36rem)}</style>
-<body><div id="rail"><a href="#home">Loud Label</a><nav aria-label="Site"><a href="#home">Press</a><a href="#guide">Print tips</a><a href="#plan">Size</a><a href="#review">Proof</a></nav></div>
- <div id="home" class="view" tabindex="-1"><header><h1>LOUD LABEL.</h1><span class="demo">Design demo · Illustrative only</span></header><main><aside>01 / MESSAGE<button data-i="0">BE KIND</button><button data-i="1">TRY AGAIN</button><button data-i="2">STAY ODD</button></aside><figure><svg viewBox="0 0 500 500" aria-hidden="true" ><path d="M440.0 250.0 483.4 296.4 425.5 322.7 447.9 382.2 384.4 384.4 382.2 447.9 322.7 425.5 296.4 483.4 250.0 440.0 203.6 483.4 177.3 425.5 117.8 447.9 115.6 384.4 52.1 382.2 74.5 322.7 16.6 296.4 60.0 250.0 16.6 203.6 74.5 177.3 52.1 117.8 115.6 115.6 117.8 52.1 177.3 74.5 203.6 16.6 250.0 60.0 296.4 16.6 322.7 74.5 382.2 52.1 384.4 115.6 447.9 117.8 425.5 177.3 483.4 203.6Z" fill="#f8ec42" stroke="black" stroke-width="8"/><circle cx="202" cy="184" r="19" fill="black"/><circle cx="298" cy="184" r="19" fill="black"/><path id="mouth" d="M170 213 Q250 300 330 213" stroke="black" stroke-width="14" fill="none"/><text x="250" y="342" text-anchor="middle" font-family="Arial" font-size="52" font-weight="bold">BE KIND</text></svg></figure><aside>02 / MOOD<button data-i="0">Happy</button><button data-i="1">Unsure</button><button data-i="2">Grumpy</button></aside></main><output>BE KIND / Happy</output>
-<div class="more"><div><h2>Print tips</h2><p>Three quick checks before the sticker leaves your screen. Test the message, mood and edge together.</p><a href="#guide">Explore print tips →</a></div><div><h2>Size</h2><p>Set your slogan and expression, then choose a print format. You can take a text brief away without placing an order.</p><a href="#plan">Continue to size →</a></div></div></div>
- <main hidden id="guide" class="view inner" tabindex="-1"><h1>Print tips</h1><p>Three quick checks before the sticker leaves your screen. Test the message, mood and edge together.</p><div class="essays"><article><small>01</small><h3>Read at a glance</h3><p>Stand back from the screen. If the slogan needs a second look, use fewer letters or a larger sticker.</p></article><article><small>02</small><h3>Keep the face clear</h3><p>The mouth carries the mood. Check that it stays above the wordmark at the smallest size.</p></article><article><small>03</small><h3>Make room for the cut</h3><p>Follow the stars with your finger. A margin beyond the black line helps keep the points intact during trimming.</p></article></div><a href="#plan" class="next">Size →</a></main>
- <main hidden id="plan" class="view inner" tabindex="-1"><h1>Size</h1><p>Set your slogan and expression, then choose a print format. You can take a text brief away without placing an order.</p><div class="recap"></div><a href="#home">Edit press</a><form><fieldset><legend>Select the sticker size</legend><label><input type="radio" name="path" value="0" required><span><b>Pocket · 45 mm</b>For notebooks and small envelopes.</span></label><label><input type="radio" name="path" value="1" required><span><b>Poster · 110 mm</b>For club signs and display boards.</span></label></fieldset><button class="next">Review proof →</button><p id="warn" role="alert"></p></form></main>
- <main hidden id="review" class="view inner" tabindex="-1"><h1>Proof</h1><div id="empty"><p>Choose an option in size to build your proof.</p><a href="#plan" class="next">Go to size</a></div><div id="ready" hidden><div class="recap"></div><h2 id="decision"></h2><p id="detail"></p><p id="result"></p><button class="next" id="save">Prepare print brief</button><p role="status" id="done"></p><a href="#plan">Change selection</a></div></main>
- <div id="end" role="contentinfo"><nav><a href="#home">Press</a><a href="#guide">Print tips</a><a href="#plan">Size</a><a href="#review">Proof</a></nav><span>Fictional design demo · Choices last until reload. No data is sent.</span></div><script>
-const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], buttons=all('[data-i]'), out=$('output')
-function bind(fn){buttons.forEach((b,i)=>b.onclick=()=>fn(i,b))}
-function pick(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
-let word=0,mood=3;function press(i){if(i<3)word=i;else mood=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===word||j===mood));$('text').textContent=buttons[word].textContent;$('#mouth').setAttribute('d',['M170 213 Q250 300 330 213','M170 239 L330 225','M170 260 Q250 179 330 260'][mood-3]);out.textContent=buttons[word].textContent+' / '+buttons[mood].textContent}bind(press);press(0)
 
-const routeNames=["home", "guide", "plan", "review"], pageTitle=document.title, options=[["Pocket \u00b7 45 mm", "For notebooks and small envelopes.", "Test a paper circle at actual size. Leave a clear border and check that the face reads at arm\u2019s length."], ["Poster \u00b7 110 mm", "For club signs and display boards.", "Tape up a paper proof and walk across the room. Keep type clear of the pointed edge."]]
-let selected=-1
-function summary(){return out.textContent}
-function invalid(){return ''}
-function refresh(){
- const name=location.hash.slice(1)||'home',id=routeNames.includes(name)?name:'home'
- all('.view').forEach(v=>v.hidden=v.id!==id)
- all('#rail a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
- document.title=id==='home'?pageTitle:$('#'+id+' h1').textContent+' · '+pageTitle
- all('.recap').forEach(el=>{el.textContent=summary();el.append($('#home svg').cloneNode(true))})
- $('#empty').hidden=selected>=0&&!invalid();$('#ready').hidden=!$('#empty').hidden
- if(selected>=0){$('#decision').textContent=options[selected][0];$('#detail').textContent=options[selected][1];$('#result').textContent=options[selected][2]}
- $('#done').replaceChildren();$('#warn').textContent=id==='plan'?invalid():''
- $('#'+id).focus({preventScroll:true});scrollTo(0,0)
+function draw(focus){
+ root.innerHTML=render()
+ if(!root.querySelector('h1')){
+  const heading=document.createElement('h1')
+  heading.className='sr'
+  heading.textContent=document.querySelector('header strong').textContent+' · '+labels[r]
+  root.prepend(heading)
+ }
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
 }
-$('#plan form').onchange=e=>{
- if(e.target.name==='path'){selected=Number(e.target.value);$('#done').replaceChildren()}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Loud Label · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
 }
-$('#plan form').onsubmit=e=>{e.preventDefault();if(invalid()){$('#warn').textContent=invalid();return}selected=Number(new FormData(e.target).get('path'));location.hash='review'}
-$('#save').onclick=()=>{let link=document.createElement('a');link.href='data:text/plain;charset=utf-8,'+encodeURIComponent([pageTitle,summary(),...options[selected],'Fictional design demo'].join('\n\n'));link.download='study-68.txt';link.textContent='Download a text copy';$('#done').replaceChildren('Ready for this session. ',link)}
-window.addEventListener('hashchange',refresh);refresh()
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
 </script></body></html>

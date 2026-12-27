@@ -5,13 +5,13 @@
   "audience": "Design students",
   "style": "Bauhaus workshop",
   "visualLanguage": "Bauhaus workshop",
-  "layout": "Square modular canvas with tool rail",
-  "interaction": "Rotate, recolor and swap shapes",
+  "layout": "Paired studio pinboard with geometric rulers",
+  "interaction": "Freeze a baseline and annotate a revision",
   "goal": "Study balance",
   "intent": "Study balance",
-  "strengths": "Immediate visual feedback",
-  "tradeoffs": "Fixed shape set",
-  "rationale": "The Bauhaus archive’s hands-on preliminary exercises suggested a canvas for testing changes to colour and balance.",
+  "strengths": "Freeze a baseline and annotate a revision",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,11 +25,11 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Canvas"
+      "label": "Challenges"
     },
     {
       "path": "index.html#guide",
-      "label": "Exercises"
+      "label": "Easel"
     },
     {
       "path": "index.html#plan",
@@ -37,10 +37,10 @@
     },
     {
       "path": "index.html#review",
-      "label": "Study"
+      "label": "Pin-up"
     }
   ],
-  "task": "Canvas · What do you want to compare? · Study · File exercise",
+  "task": "Freeze a baseline and annotate a revision",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
   ],
   "density": "Medium",
-  "desktopNotes": "Square modular canvas with tool rail · Rotate, recolor and swap shapes",
-  "mobileNotes": "Check the exercises view and the canvas controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Fixed shape set.",
+  "desktopNotes": "Paired studio pinboard with geometric rulers · Freeze a baseline and annotate a revision",
+  "mobileNotes": "Use Easel and Critique from the compact menu. The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

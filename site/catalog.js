@@ -3872,23 +3872,24 @@ const catalog = [
   {
     "title": "Studio register",
     "audience": "Students",
-    "style": "Academic",
+    "style": "Forest ink and ruled cream stock",
     "goal": "Compare courses",
-    "strengths": "Prerequisites sit with course codes",
-    "tradeoffs": "Only one term",
-    "rationale": "Subject codes and school groupings guide a compact elective register with expandable requirements.",
+    "strengths": "Explicit prior-study checks",
+    "tradeoffs": "Single term",
+    "rationale": "The timetable places dependencies and deferrals directly in the study plan.",
     "industry": "School",
-    "layout": "Department index and syllabus rows",
-    "visualLanguage": "Ruled register and red tabs",
-    "interaction": "Filter and expand courses",
+    "layout": "Five-day timetable and prerequisite folios",
+    "visualLanguage": "Forest ink and ruled cream stock",
+    "interaction": "Compare syllabi and clear prerequisites",
     "intent": "Compare",
-    "complexity": "Multi-view · 4 routes",
+    "complexity": "Four linked workspaces",
     "id": "53",
-    "motion": "Static",
+    "motion": "None",
     "research": [
       {
         "url": "https://explorecourses.stanford.edu/",
-        "interpretation": "Subject codes and school groupings guide a compact elective register with expandable requirements."
+        "interpretation": "Department codes organise linked syllabi and prerequisites.",
+        "influence": "Department codes organise linked syllabi and prerequisites."
       }
     ],
     "routes": [
@@ -3909,12 +3910,7 @@ const catalog = [
         "label": "Study rules"
       }
     ],
-    "flow": [
-      "details summary",
-      "details button",
-      "#save",
-      "=Drawing on site"
-    ],
+    "flow": "Schedule Soil systems and verify or defer the SCI 110 requirement.",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Information & learning",
@@ -3926,15 +3922,15 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "purpose": "Plan a visit",
+    "purpose": "Learn",
     "references": [
       "https://explorecourses.stanford.edu/"
     ],
     "density": "High",
-    "desktopNotes": "Department index and syllabus rows · Filter and expand courses",
-    "mobileNotes": "Check the course detail view and the catalog controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Only one term.",
-    "task": "Filter and expand courses → Course detail → Course plan → Study rules",
+    "desktopNotes": "Five-day timetable and prerequisite folios",
+    "mobileNotes": "Day-by-day folios",
+    "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+    "task": "Schedule Soil systems and verify or defer the SCI 110 requirement.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4270,23 +4266,24 @@ const catalog = [
   {
     "title": "Lantern weekend",
     "audience": "Festival visitors",
-    "style": "Poster",
+    "style": "Electric marquee lettering on midnight plum",
     "goal": "Plan a programme",
-    "strengths": "Day by day schedule",
-    "tradeoffs": "Small programme",
-    "rationale": "Festival planning becomes a date switch with venue-specific programme notes.",
+    "strengths": "Visible changeovers",
+    "tradeoffs": "Two fictional venues",
+    "rationale": "A venue map and equivalent list lead to an ordered walk between performances.",
     "industry": "Culture",
-    "layout": "Poster beside ticket stubs",
-    "visualLanguage": "Screenprint loops and cobalt",
-    "interaction": "Choose a day",
+    "layout": "Street diagram with stage rail",
+    "visualLanguage": "Electric marquee lettering on midnight plum",
+    "interaction": "Sequence a venue walk",
     "intent": "Attend",
-    "complexity": "Multi-view · 4 routes",
+    "complexity": "Four linked workspaces",
     "id": "58",
-    "motion": "Static",
+    "motion": "None",
     "research": [
       {
         "url": "https://www.edfringe.com/",
-        "interpretation": "Festival planning becomes a date switch with venue-specific programme notes."
+        "interpretation": "Separate planning a visit from programme browsing.",
+        "influence": "Separate planning a visit from programme browsing."
       }
     ],
     "routes": [
@@ -4307,12 +4304,7 @@ const catalog = [
         "label": "Venues"
       }
     ],
-    "flow": [
-      "[data-choice]:nth-child(2)",
-      "#shows button",
-      "#save",
-      "=Shadow kitchen"
-    ],
+    "flow": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Information & learning",
@@ -4329,10 +4321,10 @@ const catalog = [
       "https://www.edfringe.com/"
     ],
     "density": "Low",
-    "desktopNotes": "Poster beside ticket stubs · Choose a day",
-    "mobileNotes": "Check the show notes view and the programme controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Small programme.",
-    "task": "Choose a day → Show notes → My weekend → Venues",
+    "desktopNotes": "Street diagram with stage rail",
+    "mobileNotes": "Map with an equivalent stage list",
+    "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+    "task": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4344,23 +4336,24 @@ const catalog = [
   {
     "title": "Odd angle",
     "audience": "Creative readers",
-    "style": "Avant-garde",
+    "style": "Vermilion notes and book typography",
     "goal": "Explore essays",
-    "strengths": "Cross-disciplinary pairings",
-    "tradeoffs": "Nonlinear reading",
-    "rationale": "Editorial disciplines frame an issue that connects visual art with sound and architecture.",
+    "strengths": "Reader-authored links",
+    "tradeoffs": "One small issue",
+    "rationale": "Shared annotations connect short passages across disciplines and preserve the reader’s interpretation.",
     "industry": "Magazine",
-    "layout": "Oversized type and staggered index",
-    "visualLanguage": "Optical stripes and serif",
-    "interaction": "Follow related essays",
+    "layout": "Annotated facing pages",
+    "visualLanguage": "Vermilion notes and book typography",
+    "interaction": "Connect two readings",
     "intent": "Read",
-    "complexity": "Multi-view · 4 routes",
+    "complexity": "Four linked workspaces",
     "id": "59",
-    "motion": "Static",
+    "motion": "None",
     "research": [
       {
         "url": "https://www.itsnicethat.com/",
-        "interpretation": "Editorial disciplines frame an issue that connects visual art with sound and architecture."
+        "interpretation": "Use disciplines as distinct entrances into related editorial work.",
+        "influence": "Use disciplines as distinct entrances into related editorial work."
       }
     ],
     "routes": [
@@ -4381,14 +4374,7 @@ const catalog = [
         "label": "Reading queue"
       }
     ],
-    "flow": [
-      "#essays a:nth-child(2)",
-      "#essay a",
-      "#queue",
-      "=The crooked room",
-      "#queueList button",
-      "=drummer"
-    ],
+    "flow": "Pair two passages, write a reason and reorder a revisitable reading path.",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Information & learning",
@@ -4405,10 +4391,10 @@ const catalog = [
       "https://www.itsnicethat.com/"
     ],
     "density": "Medium",
-    "desktopNotes": "Oversized type and staggered index · Follow related essays",
-    "mobileNotes": "Check the pairings view and the issue controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Nonlinear reading.",
-    "task": "Follow related essays → Essay → Pairings → Reading queue",
+    "desktopNotes": "Annotated facing pages",
+    "mobileNotes": "Sequential reading leaves",
+    "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+    "task": "Pair two passages, write a reason and reorder a revisitable reading path.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4503,13 +4489,13 @@ const catalog = [
     "audience": "Conference visitors",
     "style": "Swiss typography",
     "visualLanguage": "Swiss typography",
-    "layout": "Asymmetric timetable",
-    "interaction": "Build a personal running order",
+    "layout": "Room and time matrix",
+    "interaction": "Build a programme with timed walks",
     "goal": "Plan a visit",
     "intent": "Plan a visit",
-    "strengths": "Times and room labels align",
-    "tradeoffs": "Sparse event descriptions",
-    "rationale": "Swiss typographic restraint keeps each time on one baseline. The task-list pattern lets visitors assemble a schedule without registration.",
+    "strengths": "Build a programme with timed walks",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4525,22 +4511,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Schedule"
+        "label": "Timetable"
       },
       {
         "path": "index.html#guide",
-        "label": "Talks"
+        "label": "Book"
       },
       {
         "path": "index.html#plan",
-        "label": "Arrival"
+        "label": "Entrances"
       },
       {
         "path": "index.html#review",
-        "label": "Day plan"
+        "label": "My day"
       }
     ],
-    "task": "Schedule · How will you arrive? · Day plan · Prepare itinerary",
+    "task": "Build a programme with timed walks",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4556,9 +4542,9 @@ const catalog = [
       "https://design-system.service.gov.uk/patterns/"
     ],
     "density": "High",
-    "desktopNotes": "Asymmetric timetable · Build a personal running order",
-    "mobileNotes": "Check the talks view and the schedule controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Sparse event descriptions.",
+    "desktopNotes": "Room and time matrix · Build a programme with timed walks",
+    "mobileNotes": "Use Book and Entrances from the compact menu. The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4574,13 +4560,13 @@ const catalog = [
     "audience": "Filmgoers",
     "style": "Art Deco geometry",
     "visualLanguage": "Art Deco geometry",
-    "layout": "Centered marquee and ticket stub",
-    "interaction": "Choose a screening and preview a ticket",
+    "layout": "Illustrated cinema calendar with showtime rail",
+    "interaction": "Match a film, performance and sightline",
     "goal": "Compare showtimes",
     "intent": "Compare showtimes",
-    "strengths": "One film per choice",
-    "tradeoffs": "Space for a limited program",
-    "rationale": "The museum references describe geometric ornament and multiple Deco influences. Radiating lines frame an original skyline above a tear-off ticket.",
+    "strengths": "Match a film, performance and sightline",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Frame illustrations identify the film across the schedule, projection notes, auditorium section and perforated ticket.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4596,7 +4582,7 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Showtimes"
+        "label": "Repertory"
       },
       {
         "path": "index.html#guide",
@@ -4604,14 +4590,14 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Seating"
+        "label": "Hall"
       },
       {
         "path": "index.html#review",
         "label": "Ticket"
       }
     ],
-    "task": "Showtimes · Which part of the theatre? · Ticket · Make sample ticket",
+    "task": "Match a film, performance and sightline",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4627,9 +4613,9 @@ const catalog = [
       "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
     ],
     "density": "Low",
-    "desktopNotes": "Centered marquee and ticket stub · Choose a screening and preview a ticket",
-    "mobileNotes": "Check the films view and the showtimes controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Space for a limited program.",
+    "desktopNotes": "Illustrated cinema calendar with showtime rail · Match a film, performance and sightline",
+    "mobileNotes": "Use Films and Hall from the compact menu. Frame illustrations identify the film across the schedule, projection notes, auditorium section and perforated ticket.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4645,13 +4631,13 @@ const catalog = [
     "audience": "Design students",
     "style": "Bauhaus workshop",
     "visualLanguage": "Bauhaus workshop",
-    "layout": "Square modular canvas with tool rail",
-    "interaction": "Rotate, recolor and swap shapes",
+    "layout": "Paired studio pinboard with geometric rulers",
+    "interaction": "Freeze a baseline and annotate a revision",
     "goal": "Study balance",
     "intent": "Study balance",
-    "strengths": "Immediate visual feedback",
-    "tradeoffs": "Fixed shape set",
-    "rationale": "The Bauhaus archive’s hands-on preliminary exercises suggested a canvas for testing changes to colour and balance.",
+    "strengths": "Freeze a baseline and annotate a revision",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4665,11 +4651,11 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Canvas"
+        "label": "Challenges"
       },
       {
         "path": "index.html#guide",
-        "label": "Exercises"
+        "label": "Easel"
       },
       {
         "path": "index.html#plan",
@@ -4677,10 +4663,10 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "Study"
+        "label": "Pin-up"
       }
     ],
-    "task": "Canvas · What do you want to compare? · Study · File exercise",
+    "task": "Freeze a baseline and annotate a revision",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4695,9 +4681,9 @@ const catalog = [
       "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
     ],
     "density": "Medium",
-    "desktopNotes": "Square modular canvas with tool rail · Rotate, recolor and swap shapes",
-    "mobileNotes": "Check the exercises view and the canvas controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Fixed shape set.",
+    "desktopNotes": "Paired studio pinboard with geometric rulers · Freeze a baseline and annotate a revision",
+    "mobileNotes": "Use Easel and Critique from the compact menu. The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4713,13 +4699,13 @@ const catalog = [
     "audience": "Surface designers",
     "style": "Memphis pop",
     "visualLanguage": "Memphis pop",
-    "layout": "Full bleed repeating fabric and floating ruler",
-    "interaction": "Scale and turn a repeat",
+    "layout": "Continuous textile table with selvedge ruler",
+    "interaction": "Fit a repeat to cloth and calculate complete panels",
     "goal": "Preview a textile",
     "intent": "Preview a textile",
-    "strengths": "Large uninterrupted swatch",
-    "tradeoffs": "Screen colours are approximate",
-    "rationale": "The Design Museum’s account of Memphis patterns informed the collision of squiggles and angular marks. A large repeat shows the effect of spacing.",
+    "strengths": "Fit a repeat to cloth and calculate complete panels",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "A live tile feeds the bolt, simulated weave and cut grid. A rotated square uses its bounding box for conservative spacing.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4733,22 +4719,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Print"
+        "label": "Tile"
       },
       {
         "path": "index.html#guide",
-        "label": "Playbook"
+        "label": "Bolt"
       },
       {
         "path": "index.html#plan",
-        "label": "Material"
+        "label": "Cloths"
       },
       {
         "path": "index.html#review",
-        "label": "Sample"
+        "label": "Cut sheet"
       }
     ],
-    "task": "Print · Choose a swatch base · Sample · Prepare swatch",
+    "task": "Fit a repeat to cloth and calculate complete panels",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4763,9 +4749,9 @@ const catalog = [
       "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
     ],
     "density": "Medium",
-    "desktopNotes": "Full bleed repeating fabric and floating ruler · Scale and turn a repeat",
-    "mobileNotes": "Check the playbook view and the print controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Screen colours are approximate.",
+    "desktopNotes": "Continuous textile table with selvedge ruler · Fit a repeat to cloth and calculate complete panels",
+    "mobileNotes": "Use Bolt and Cloths from the compact menu. A live tile feeds the bolt, simulated weave and cut grid. A rotated square uses its bounding box for conservative spacing.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4781,13 +4767,13 @@ const catalog = [
     "audience": "Puzzle players",
     "style": "Retro pixel web",
     "visualLanguage": "Retro pixel web",
-    "layout": "Arcade screen with command deck",
-    "interaction": "Program a delivery in three moves",
+    "layout": "Mission console, depot map and flight recorder",
+    "interaction": "Make three jumps under parcel-specific rules",
     "goal": "Solve a puzzle",
     "intent": "Solve a puzzle",
-    "strengths": "Retry without a timer",
-    "tradeoffs": "One short level",
-    "rationale": "The Smithsonian’s focus on game art prompted a low-resolution landscape where each command visibly moves the courier.",
+    "strengths": "Make three jumps under parcel-specific rules",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Failed jumps stay in the log alongside successful deliveries. Each new parcel sets a different distance to reach.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4801,22 +4787,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Play"
+        "label": "Launch"
       },
       {
         "path": "index.html#guide",
-        "label": "Manual"
+        "label": "Rehearse"
       },
       {
         "path": "index.html#plan",
-        "label": "Parcel"
+        "label": "Depot"
       },
       {
         "path": "index.html#review",
-        "label": "Receipt"
+        "label": "Log"
       }
     ],
-    "task": "Play · What goes through the door? · Receipt · Stamp receipt",
+    "task": "Make three jumps under parcel-specific rules",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4831,9 +4817,9 @@ const catalog = [
       "https://americanart.si.edu/exhibitions/games"
     ],
     "density": "Low",
-    "desktopNotes": "Arcade screen with command deck · Program a delivery in three moves",
-    "mobileNotes": "Check the manual view and the play controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. One short level.",
+    "desktopNotes": "Mission console, depot map and flight recorder · Make three jumps under parcel-specific rules",
+    "mobileNotes": "Use Rehearse and Depot from the compact menu. Failed jumps stay in the log alongside successful deliveries. Each new parcel sets a different distance to reach.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4849,13 +4835,13 @@ const catalog = [
     "audience": "Journal readers",
     "style": "Paper scrapbook",
     "visualLanguage": "Paper scrapbook",
-    "layout": "Scattered ephemera with a lined memo",
-    "interaction": "Turn over keepsakes",
+    "layout": "Trip calendar and open album",
+    "interaction": "Pin souvenirs, move them between leaves and read in page order",
     "goal": "Explore a diary",
     "intent": "Explore a diary",
-    "strengths": "Objects give context to memories",
-    "tradeoffs": "Loose arrangement limits density",
-    "rationale": "The Library of Congress describes how different objects share one album. Each piece of paper here carries a different part of the same trip.",
+    "strengths": "Pin souvenirs, move them between leaves and read in page order",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The two leaves hold multiple objects. Turning one uncovers its note, and moving one updates both the index and transcript.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4869,22 +4855,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Album"
+        "label": "Dates"
       },
       {
         "path": "index.html#guide",
-        "label": "Places"
+        "label": "Turn over"
       },
       {
         "path": "index.html#plan",
-        "label": "Binding"
+        "label": "Bind"
       },
       {
         "path": "index.html#review",
-        "label": "Page"
+        "label": "Journal"
       }
     ],
-    "task": "Album · How should the note sit on the page? · Page · Prepare journal page",
+    "task": "Pin souvenirs, move them between leaves and read in page order",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4899,9 +4885,9 @@ const catalog = [
       "https://guides.loc.gov/preserving-scrapbooks/introduction"
     ],
     "density": "Medium",
-    "desktopNotes": "Scattered ephemera with a lined memo · Turn over keepsakes",
-    "mobileNotes": "Check the places view and the album controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Loose arrangement limits density.",
+    "desktopNotes": "Trip calendar and open album · Pin souvenirs, move them between leaves and read in page order",
+    "mobileNotes": "Use Turn over and Bind from the compact menu. The two leaves hold multiple objects. Turning one uncovers its note, and moving one updates both the index and transcript.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4917,13 +4903,13 @@ const catalog = [
     "audience": "Photography learners",
     "style": "Tactile instrument",
     "visualLanguage": "Tactile instrument",
-    "layout": "Recessed gauge and paired control banks",
-    "interaction": "Adjust aperture and shutter in stops",
+    "layout": "Photographic contact sheet and exposure simulator",
+    "interaction": "Capture and compare equivalent exposures",
     "goal": "Balance an exposure",
     "intent": "Balance an exposure",
-    "strengths": "Immediate stop comparison",
-    "tradeoffs": "Simplified fixed light model",
-    "rationale": "Compact hardware controls inspired one button pair per parameter. Carbon’s dashboard hierarchy keeps the combined reading above its inputs.",
+    "strengths": "Capture and compare equivalent exposures",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Two retained frames carry the shutter and aperture at capture time. The illustrative meter and tonal bars make the tradeoff inspectable.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -4939,22 +4925,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Meter"
-      },
-      {
-        "path": "index.html#guide",
-        "label": "Lessons"
-      },
-      {
-        "path": "index.html#plan",
         "label": "Scene"
       },
       {
+        "path": "index.html#guide",
+        "label": "Meter"
+      },
+      {
+        "path": "index.html#plan",
+        "label": "Contact sheet"
+      },
+      {
         "path": "index.html#review",
-        "label": "Shot log"
+        "label": "Analysis"
       }
     ],
-    "task": "Meter · What is in the frame? · Shot log · Prepare shot log",
+    "task": "Capture and compare equivalent exposures",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4970,9 +4956,9 @@ const catalog = [
       "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
     ],
     "density": "Medium",
-    "desktopNotes": "Recessed gauge and paired control banks · Adjust aperture and shutter in stops",
-    "mobileNotes": "Check the lessons view and the meter controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Simplified fixed light model.",
+    "desktopNotes": "Photographic contact sheet and exposure simulator · Capture and compare equivalent exposures",
+    "mobileNotes": "Use Meter and Contact sheet from the compact menu. Two retained frames carry the shutter and aperture at capture time. The illustrative meter and tonal bars make the tradeoff inspectable.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4988,13 +4974,13 @@ const catalog = [
     "audience": "Club organizers",
     "style": "Playful neo-brutalism",
     "visualLanguage": "Playful neo-brutalism",
-    "layout": "Sticker press with vertical word banks",
-    "interaction": "Combine slogans and expressions",
+    "layout": "Sticker conveyor and die-cut gauge",
+    "interaction": "Set a face, message, contour and safe print diameter",
     "goal": "Design a sticker",
     "intent": "Design a sticker",
-    "strengths": "Tangible personalization",
-    "tradeoffs": "Preset words only",
-    "rationale": "Poster design’s economy of word and image meets the Webflow interaction category in a two-part sticker press.",
+    "strengths": "Set a face, message, contour and safe print diameter",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "A proof is released only when its measured lettering clears the cut line. Sheet capacity depends on the selected diameter.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5010,22 +4996,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Press"
+        "label": "Faces"
       },
       {
         "path": "index.html#guide",
-        "label": "Print tips"
+        "label": "Lettering"
       },
       {
         "path": "index.html#plan",
-        "label": "Size"
+        "label": "Contour"
       },
       {
         "path": "index.html#review",
-        "label": "Proof"
+        "label": "Run"
       }
     ],
-    "task": "Press · Select the sticker size · Proof · Prepare print brief",
+    "task": "Set a face, message, contour and safe print diameter",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5041,9 +5027,9 @@ const catalog = [
       "https://webflow.com/made-in-webflow/popular"
     ],
     "density": "Medium",
-    "desktopNotes": "Sticker press with vertical word banks · Combine slogans and expressions",
-    "mobileNotes": "Check the print tips view and the press controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Preset words only.",
+    "desktopNotes": "Sticker conveyor and die-cut gauge · Set a face, message, contour and safe print diameter",
+    "mobileNotes": "Use Lettering and Contour from the compact menu. A proof is released only when its measured lettering clears the cut line. Sheet capacity depends on the selected diameter.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5059,13 +5045,13 @@ const catalog = [
     "audience": "Dance audiences",
     "style": "Elegant print poster",
     "visualLanguage": "Elegant print poster",
-    "layout": "Single sheet with marginal dates",
-    "interaction": "Select a performance",
+    "layout": "Three-act choreographic score with a vertical transcript",
+    "interaction": "Follow a movement and calculate a personal arrival time",
     "goal": "Explore a dance program",
     "intent": "Explore a dance program",
-    "strengths": "Quiet central image",
-    "tradeoffs": "Long titles fit less easily",
-    "rationale": "Cooper Hewitt’s poster research inspired a single visual metaphor for a duet with dates set like a printer’s margin.",
+    "strengths": "Follow a movement and calculate a personal arrival time",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Stage coordinates link a cue to its rehearsal direction. Performance dates and preparation time determine the resulting running order.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5079,22 +5065,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Dates"
+        "label": "Score"
       },
       {
         "path": "index.html#guide",
-        "label": "Programme"
+        "label": "Rehearsal"
       },
       {
         "path": "index.html#plan",
-        "label": "Visit"
+        "label": "Arrival"
       },
       {
         "path": "index.html#review",
-        "label": "Invitation"
+        "label": "Programme"
       }
     ],
-    "task": "Dates · What would you like before the performance? · Invitation · Create keepsake",
+    "task": "Follow a movement and calculate a personal arrival time",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5109,9 +5095,9 @@ const catalog = [
       "https://www.cooperhewitt.org/publications/how-posters-work/"
     ],
     "density": "Low",
-    "desktopNotes": "Single sheet with marginal dates · Select a performance",
-    "mobileNotes": "Check the programme view and the dates controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Long titles fit less easily.",
+    "desktopNotes": "Three-act choreographic score with a vertical transcript · Follow a movement and calculate a personal arrival time",
+    "mobileNotes": "Use Rehearsal and Arrival from the compact menu. Stage coordinates link a cue to its rehearsal direction. Performance dates and preparation time determine the resulting running order.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5127,14 +5113,14 @@ const catalog = [
     "audience": "Lettering artists",
     "style": "Monochrome kinetic type",
     "visualLanguage": "Monochrome kinetic type",
-    "layout": "Full width optical test strip",
-    "interaction": "Tune width and shear",
+    "layout": "Persistent type bench with two comparison channels",
+    "interaction": "Pin two specimens and export their exact CSS",
     "goal": "Test a wordmark",
     "intent": "Test a wordmark",
-    "strengths": "Direct comparison at scale",
-    "tradeoffs": "Only one base face",
-    "rationale": "Variable type axis demonstrations inspired static controls for two independent transformations. Motion is optional and the outlines are simulated with CSS.",
-    "motion": "Subtle",
+    "strengths": "Pin two specimens and export their exact CSS",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "A live signage sample, paragraph and compact label share a rule. Both comparison channels retain their own transform and spacing values.",
+    "motion": "Static",
     "complexity": "Moderate",
     "research": [
       "https://codelabs.developers.google.com/migrating-variable-fonts?hl=en",
@@ -5149,22 +5135,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Specimen"
+        "label": "Set type"
       },
       {
         "path": "index.html#guide",
-        "label": "Axes"
+        "label": "Contexts"
       },
       {
         "path": "index.html#plan",
-        "label": "Usage"
+        "label": "Pins"
       },
       {
         "path": "index.html#review",
-        "label": "Settings"
+        "label": "CSS"
       }
     ],
-    "task": "Specimen · Where will this mark appear? · Settings · Prepare CSS notes",
+    "task": "Pin two specimens and export their exact CSS",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5180,9 +5166,9 @@ const catalog = [
       "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40font-face/font-stretch"
     ],
     "density": "Low",
-    "desktopNotes": "Full width optical test strip · Tune width and shear",
-    "mobileNotes": "Check the axes view and the specimen controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Only one base face.",
+    "desktopNotes": "Persistent type bench with two comparison channels · Pin two specimens and export their exact CSS",
+    "mobileNotes": "Use Contexts and Pins from the compact menu. A live signage sample, paragraph and compact label share a rule. Both comparison channels retain their own transform and spacing values.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5198,13 +5184,13 @@ const catalog = [
     "audience": "Exhibition visitors",
     "style": "Museum object narrative",
     "visualLanguage": "Museum object narrative",
-    "layout": "Dark vitrine with detail lenses",
-    "interaction": "Inspect a vessel by zone",
+    "layout": "Annotated specimen register and cut section",
+    "interaction": "Separate observations from inferences and write a public label",
     "goal": "Interpret an object",
     "intent": "Interpret an object",
-    "strengths": "Close viewing with context",
-    "tradeoffs": "One fictional object",
-    "rationale": "The Met’s object records keep material and description close to a work. This invented teaching piece shows how a line can explain a making process.",
+    "strengths": "Separate observations from inferences and write a public label",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Region markers track the same rim, band or foot from physical section through evidence and label editing.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5218,22 +5204,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Object"
+        "label": "Survey"
       },
       {
         "path": "index.html#guide",
-        "label": "Catalogue"
+        "label": "Section"
       },
       {
         "path": "index.html#plan",
-        "label": "Lens"
+        "label": "Evidence"
       },
       {
         "path": "index.html#review",
         "label": "Label"
       }
     ],
-    "task": "Object · Who will read the label? · Label · Prepare gallery label",
+    "task": "Separate observations from inferences and write a public label",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5248,9 +5234,9 @@ const catalog = [
       "https://www.metmuseum.org/art/collection/search/327477"
     ],
     "density": "Low",
-    "desktopNotes": "Dark vitrine with detail lenses · Inspect a vessel by zone",
-    "mobileNotes": "Check the catalogue view and the object controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. One fictional object.",
+    "desktopNotes": "Annotated specimen register and cut section · Separate observations from inferences and write a public label",
+    "mobileNotes": "Use Section and Evidence from the compact menu. Region markers track the same rim, band or foot from physical section through evidence and label editing.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5266,13 +5252,13 @@ const catalog = [
     "audience": "Slow travellers",
     "style": "Illustrated cartography",
     "visualLanguage": "Illustrated cartography",
-    "layout": "Map with floating numbered waypoints",
-    "interaction": "Explore stops and route notes",
+    "layout": "Ferry departures with route map and synchronised trail",
+    "interaction": "Set a ferry, destination and return leg",
     "goal": "Plan a day walk",
     "intent": "Plan a day walk",
-    "strengths": "Spatial context",
-    "tradeoffs": "Schematic distances",
-    "rationale": "StoryMaps guided tours connect a location with a narrative. Numbered buttons keep this fictional island navigable without dragging.",
+    "strengths": "Set a ferry, destination and return leg",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "A changing path lights the numbered stops and writes the walking legs in travel order. Times belong to the fictional ferry timetable.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5288,7 +5274,7 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Map"
+        "label": "Sailings"
       },
       {
         "path": "index.html#guide",
@@ -5296,14 +5282,14 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Pace"
+        "label": "Turnaround"
       },
       {
         "path": "index.html#review",
-        "label": "Route"
+        "label": "Legs"
       }
     ],
-    "task": "Map · How far would you like to explore? · Route · Pack route notes",
+    "task": "Set a ferry, destination and return leg",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5319,9 +5305,9 @@ const catalog = [
       "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
     ],
     "density": "Medium",
-    "desktopNotes": "Map with floating numbered waypoints · Explore stops and route notes",
-    "mobileNotes": "Check the trail view and the map controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Schematic distances.",
+    "desktopNotes": "Ferry departures with route map and synchronised trail · Set a ferry, destination and return leg",
+    "mobileNotes": "Use Trail and Turnaround from the compact menu. A changing path lights the numbered stops and writes the walking legs in travel order. Times belong to the fictional ferry timetable.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5337,13 +5323,13 @@ const catalog = [
     "audience": "Collectors",
     "style": "Panoramic print gallery",
     "visualLanguage": "Panoramic print gallery",
-    "layout": "Horizontal filmstrip with a fixed scrubber",
-    "interaction": "Scrub between editions",
+    "layout": "Dimensioned wall with active print tray",
+    "interaction": "Order selected editions with individual sizes and frames",
     "goal": "Compare prints",
     "intent": "Compare prints",
-    "strengths": "Adjacent works stay in view",
-    "tradeoffs": "Partial frames at edges",
-    "rationale": "WAI carousel guidance informed manual controls and a readable position indicator. The Webflow portfolio category suggested showing adjacent work.",
+    "strengths": "Order selected editions with individual sizes and frames",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The full wall stays visible at every width. A selected work carries its size and mount through reordering, scale comparison and framing notes.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5359,22 +5345,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Prints"
+        "label": "Hanging room"
       },
       {
         "path": "index.html#guide",
-        "label": "Series"
+        "label": "Scale"
       },
       {
         "path": "index.html#plan",
-        "label": "Frame"
+        "label": "Mounts"
       },
       {
         "path": "index.html#review",
-        "label": "Mockup"
+        "label": "Wall proof"
       }
     ],
-    "task": "Prints · Choose the surround · Mockup · Make framing brief",
+    "task": "Order selected editions with individual sizes and frames",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5390,9 +5376,9 @@ const catalog = [
       "https://webflow.com/made-in-webflow/popular"
     ],
     "density": "Medium",
-    "desktopNotes": "Horizontal filmstrip with a fixed scrubber · Scrub between editions",
-    "mobileNotes": "Check the series view and the prints controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Partial frames at edges.",
+    "desktopNotes": "Dimensioned wall with active print tray · Order selected editions with individual sizes and frames",
+    "mobileNotes": "Use Scale and Mounts from the compact menu. The full wall stays visible at every width. A selected work carries its size and mount through reordering, scale comparison and framing notes.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5408,13 +5394,13 @@ const catalog = [
     "audience": "Weaving students",
     "style": "Split scroll storytelling",
     "visualLanguage": "Split scroll storytelling",
-    "layout": "Sticky loom beside long chapters",
-    "interaction": "Scroll or jump between weaving stages",
+    "layout": "Repair loom with a directional shuttle",
+    "interaction": "Repair a float and pass a shuttle through each row",
     "goal": "Learn a process",
     "intent": "Learn a process",
-    "strengths": "Diagram follows reading position",
-    "tradeoffs": "Long page",
-    "rationale": "ArcGIS StoryMaps sidecars pair persistent visuals with changing passages. Chapter buttons make every change available without scrolling.",
+    "strengths": "Repair a float and pass a shuttle through each row",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5430,22 +5416,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Loom"
+        "label": "Lesson"
       },
       {
         "path": "index.html#guide",
-        "label": "Method"
+        "label": "Loom"
       },
       {
         "path": "index.html#plan",
-        "label": "Repeat"
+        "label": "Inspect"
       },
       {
         "path": "index.html#review",
         "label": "Draft"
       }
     ],
-    "task": "Loom · Choose a weft sequence · Draft · Save weaving instructions",
+    "task": "Repair a float and pass a shuttle through each row",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5461,9 +5447,9 @@ const catalog = [
       "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
     ],
     "density": "Medium",
-    "desktopNotes": "Sticky loom beside long chapters · Scroll or jump between weaving stages",
-    "mobileNotes": "Check the method view and the loom controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Long page.",
+    "desktopNotes": "Repair loom with a directional shuttle · Repair a float and pass a shuttle through each row",
+    "mobileNotes": "Use Loom and Inspect from the compact menu. Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5479,13 +5465,13 @@ const catalog = [
     "audience": "Zine editors",
     "style": "Windowed desktop",
     "visualLanguage": "Windowed desktop",
-    "layout": "Folder dock and resizable reader",
-    "interaction": "Open files and enlarge the reading pane",
+    "layout": "Zine desk with source tray and signature strip",
+    "interaction": "Sequence four source sheets and impose a folded zine",
     "goal": "Assemble an issue",
     "intent": "Assemble an issue",
-    "strengths": "Folders expose source material",
-    "tradeoffs": "Small screens stack windows",
-    "rationale": "A Smithsonian account of desktop-like internet art suggested treating navigation as opening an archive. The files and interface are original.",
+    "strengths": "Sequence four source sheets and impose a folded zine",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "A numbered flat plan, one-page reader and outside and inside pairs preserve a credit with its original source when the cover changes.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5501,22 +5487,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Files"
+        "label": "Tray"
       },
       {
         "path": "index.html#guide",
-        "label": "Index"
+        "label": "Flat plan"
       },
       {
         "path": "index.html#plan",
-        "label": "Layout"
+        "label": "Reader"
       },
       {
         "path": "index.html#review",
-        "label": "Issue"
+        "label": "Impose"
       }
     ],
-    "task": "Files · Choose an issue structure · Issue · Create production notes",
+    "task": "Sequence four source sheets and impose a folded zine",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5532,9 +5518,9 @@ const catalog = [
       "https://sites.rhizome.org/artbase-re-design/docs/1_Report_ARTBASE-HISTORY_2020.pdf#page=4"
     ],
     "density": "High",
-    "desktopNotes": "Folder dock and resizable reader · Open files and enlarge the reading pane",
-    "mobileNotes": "Check the index view and the files controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Small screens stack windows.",
+    "desktopNotes": "Zine desk with source tray and signature strip · Sequence four source sheets and impose a folded zine",
+    "mobileNotes": "Use Flat plan and Reader from the compact menu. A numbered flat plan, one-page reader and outside and inside pairs preserve a credit with its original source when the cover changes.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5550,13 +5536,13 @@ const catalog = [
     "audience": "Workshop facilitators",
     "style": "Interactive diagram",
     "visualLanguage": "Interactive diagram",
-    "layout": "Process graph with a live inspector",
-    "interaction": "Follow four connected process nodes",
+    "layout": "Live circulation loop with synchronized count table",
+    "interaction": "Inject delays or losses and reconcile a classroom stock ledger",
     "goal": "Explain a materials loop",
     "intent": "Explain a materials loop",
-    "strengths": "Connections stay visible",
-    "tradeoffs": "Simplified process boundaries",
-    "rationale": "Carbon’s linked data views informed a diagram with a single detail inspector. The focus follows the selected process step.",
+    "strengths": "Inject delays or losses and reconcile a classroom stock ledger",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "Every round moves tokens clockwise. A queue holds returns, a loss transfers one token into a separate account, and the before and after table reconciles the total.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5570,22 +5556,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Loop"
+        "label": "Stations"
       },
       {
         "path": "index.html#guide",
-        "label": "Model"
+        "label": "Events"
       },
       {
         "path": "index.html#plan",
-        "label": "Test"
+        "label": "Rounds"
       },
       {
         "path": "index.html#review",
-        "label": "Brief"
+        "label": "Discussion"
       }
     ],
-    "task": "Loop · Which constraint will you test? · Brief · Prepare facilitator brief",
+    "task": "Inject delays or losses and reconcile a classroom stock ledger",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5600,9 +5586,9 @@ const catalog = [
       "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
     ],
     "density": "Medium",
-    "desktopNotes": "Process graph with a live inspector · Follow four connected process nodes",
-    "mobileNotes": "Check the model view and the loop controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Simplified process boundaries.",
+    "desktopNotes": "Live circulation loop with synchronized count table · Inject delays or losses and reconcile a classroom stock ledger",
+    "mobileNotes": "Use Events and Rounds from the compact menu. Every round moves tokens clockwise. A queue holds returns, a loss transfers one token into a separate account, and the before and after table reconciles the total.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5618,13 +5604,13 @@ const catalog = [
     "audience": "Short fiction readers",
     "style": "Typographic book spread",
     "visualLanguage": "Typographic book spread",
-    "layout": "Facing leaves with a reading rail",
-    "interaction": "Turn spreads and adjust type",
+    "layout": "Continuous reader with spine index and line-level annotations",
+    "interaction": "Bookmark passages and return to the exact line with a sound or image note",
     "goal": "Read an original story",
     "intent": "Read an original story",
-    "strengths": "Long-form reading with simple controls",
-    "tradeoffs": "Short single story",
-    "rationale": "The Library of Congress block-book collection and British Library digitisation work inspired paired leaves with stable page numbers and scalable text.",
+    "strengths": "Bookmark passages and return to the exact line with a sound or image note",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The index preserves reading position through type changes. Notes belong to passages and reopen in the original story.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5640,7 +5626,7 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Read"
+        "label": "Story"
       },
       {
         "path": "index.html#guide",
@@ -5648,14 +5634,14 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Bookmark"
+        "label": "Margins"
       },
       {
         "path": "index.html#review",
-        "label": "Reading log"
+        "label": "Notebook"
       }
     ],
-    "task": "Read · What will you return to? · Reading log · Make reading slip",
+    "task": "Bookmark passages and return to the exact line with a sound or image note",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5671,9 +5657,9 @@ const catalog = [
       "https://www.bl.uk/collection/digitised-manuscripts-archives"
     ],
     "density": "High",
-    "desktopNotes": "Facing leaves with a reading rail · Turn spreads and adjust type",
-    "mobileNotes": "Check the afterword view and the read controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Short single story.",
+    "desktopNotes": "Continuous reader with spine index and line-level annotations · Bookmark passages and return to the exact line with a sound or image note",
+    "mobileNotes": "Use Afterword and Margins from the compact menu. The index preserves reading position through type changes. Notes belong to passages and reopen in the original story.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5689,13 +5675,13 @@ const catalog = [
     "audience": "Collage makers",
     "style": "Maximalist cut paper",
     "visualLanguage": "Maximalist cut paper",
-    "layout": "Overlapping pasteboard with layer switches",
-    "interaction": "Toggle three independent cutouts",
+    "layout": "Two-ink registration bed and edition wall",
+    "interaction": "Stack ink layers, move the register and compare cropped proofs",
     "goal": "Compose a print",
     "intent": "Compose a print",
-    "strengths": "Combinations are reversible",
-    "tradeoffs": "Limited to a curated set",
-    "rationale": "MoMA’s cut paper material and the Design Museum’s discussion of clashing patterns prompted a layered field of original paper shapes.",
+    "strengths": "Stack ink layers, move the register and compare cropped proofs",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The same two ink plates feed both crops. Numbered impressions preserve their own layer order while the live proof follows new edits.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5711,22 +5697,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Layers"
+        "label": "Plates"
       },
       {
         "path": "index.html#guide",
-        "label": "Workshop"
+        "label": "Register"
       },
       {
         "path": "index.html#plan",
-        "label": "Format"
+        "label": "Proofs"
       },
       {
         "path": "index.html#review",
         "label": "Edition"
       }
     ],
-    "task": "Layers · Choose the final crop · Edition · Prepare edition notes",
+    "task": "Stack ink layers, move the register and compare cropped proofs",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5742,9 +5728,9 @@ const catalog = [
       "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
     ],
     "density": "Medium",
-    "desktopNotes": "Overlapping pasteboard with layer switches · Toggle three independent cutouts",
-    "mobileNotes": "Check the workshop view and the layers controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Limited to a curated set.",
+    "desktopNotes": "Two-ink registration bed and edition wall · Stack ink layers, move the register and compare cropped proofs",
+    "mobileNotes": "Use Register and Proofs from the compact menu. The same two ink plates feed both crops. Numbered impressions preserve their own layer order while the live proof follows new edits.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5760,13 +5746,13 @@ const catalog = [
     "audience": "Nature journal keepers",
     "style": "Biomorphic paper forms",
     "visualLanguage": "Biomorphic paper forms",
-    "layout": "Botanical wheel and observation prompts",
-    "interaction": "Change the focus of a field sketch",
+    "layout": "Timed garden journal with linked observations",
+    "interaction": "Revisit three observation times and compare notes by medium",
     "goal": "Start a field journal",
     "intent": "Start a field journal",
-    "strengths": "Prompts encourage slow looking",
-    "tradeoffs": "Stylized plant shapes",
-    "rationale": "The relation between positive and negative shapes in MoMA’s cut-out material inspired an observation wheel that shifts the focus of a sketch.",
+    "strengths": "Revisit three observation times and compare notes by medium",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The specimen changes from contour to rhythm to negative space. Each time keeps its own words and drawing medium while the visitor moves freely between them.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5780,22 +5766,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Observe"
+        "label": "Field clock"
       },
       {
         "path": "index.html#guide",
-        "label": "Walk"
+        "label": "Look closely"
       },
       {
         "path": "index.html#plan",
-        "label": "Medium"
+        "label": "Sketchbook"
       },
       {
         "path": "index.html#review",
-        "label": "Notebook"
+        "label": "Specimen sheet"
       }
     ],
-    "task": "Observe · What will you draw with? · Notebook · Create notebook entry",
+    "task": "Revisit three observation times and compare notes by medium",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5810,9 +5796,9 @@ const catalog = [
       "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html"
     ],
     "density": "Low",
-    "desktopNotes": "Botanical wheel and observation prompts · Change the focus of a field sketch",
-    "mobileNotes": "Check the walk view and the observe controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Stylized plant shapes.",
+    "desktopNotes": "Timed garden journal with linked observations · Revisit three observation times and compare notes by medium",
+    "mobileNotes": "Use Look closely and Sketchbook from the compact menu. The specimen changes from contour to rhythm to negative space. Each time keeps its own words and drawing medium while the visitor moves freely between them.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -5828,13 +5814,13 @@ const catalog = [
     "audience": "Residential clients",
     "style": "Minimal whitespace",
     "visualLanguage": "Minimal whitespace",
-    "layout": "Architectural plate with annotation margin",
-    "interaction": "Switch between axonometric and plan",
+    "layout": "Linked architectural drawing register",
+    "interaction": "Mark privacy and daylight questions room by room",
     "goal": "Understand a spatial proposal",
     "intent": "Understand a spatial proposal",
-    "strengths": "Drawing leads the reading",
-    "tradeoffs": "Only conceptual dimensions",
-    "rationale": "An architect’s published plan and section illustrated the benefit of parallel views. A new fictional courtyard house pairs a roof view with a plan.",
+    "strengths": "Mark privacy and daylight questions room by room",
+    "tradeoffs": "Local session only. Reload clears the work.",
+    "rationale": "The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
@@ -5848,22 +5834,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Drawings"
+        "label": "Room plan"
       },
       {
         "path": "index.html#guide",
-        "label": "House"
+        "label": "Section"
       },
       {
         "path": "index.html#plan",
-        "label": "Priority"
+        "label": "Daylight"
       },
       {
         "path": "index.html#review",
-        "label": "Brief"
+        "label": "Agenda"
       }
     ],
-    "task": "Drawings · Which question comes first? · Brief · Create discussion brief",
+    "task": "Mark privacy and daylight questions room by room",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5878,9 +5864,9 @@ const catalog = [
       "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
     ],
     "density": "Medium",
-    "desktopNotes": "Architectural plate with annotation margin · Switch between axonometric and plan",
-    "mobileNotes": "Check the house view and the drawings controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Only conceptual dimensions.",
+    "desktopNotes": "Linked architectural drawing register · Mark privacy and daylight questions room by room",
+    "mobileNotes": "Use Section and Daylight from the compact menu. The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
+    "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -6170,21 +6156,22 @@ const catalog = [
     "title": "Folio Deals",
     "audience": "Studio leads",
     "industry": "Sales",
-    "layout": "Funnel and deal register",
-    "style": "Plum geometry",
-    "visual_language": "Plum geometry",
-    "interaction": "Change deal stage",
+    "layout": "Stage board and activity ledger",
+    "style": "Marine blue and ledger grid",
+    "visual_language": "Marine blue and ledger grid",
+    "interaction": "Move deals and schedule work",
     "goal": "Manage opportunities",
     "intent": "Manage opportunities",
-    "strengths": "Stage totals follow edits",
-    "tradeoffs": "Small pipeline only",
-    "rationale": "Funnel widths count opportunities while a register keeps deal values comparable.",
-    "motion": "Static",
-    "complexity": "Moderate",
+    "strengths": "Comparable totals and due groups",
+    "tradeoffs": "Six sample projects",
+    "rationale": "Stage columns share a fixed count scale and project-specific activity histories.",
+    "motion": "None",
+    "complexity": "Four linked workspaces",
     "research": [
       {
-        "url": "https://knowledge.hubspot.com/records/manage-records-in-board-view",
-        "influence": "Make stage changes reflect immediately in grouped records."
+        "url": "https://www.atlassian.com/agile/kanban/boards",
+        "interpretation": "Make work visible at each stage and allow direct stage changes.",
+        "influence": "Make work visible at each stage and allow direct stage changes."
       }
     ],
     "desktop": "desktop.png",
@@ -6218,19 +6205,20 @@ const catalog = [
     ],
     "purpose": "Plan a project",
     "references": [
-      "https://knowledge.hubspot.com/records/manage-records-in-board-view"
+      "https://www.atlassian.com/agile/kanban/boards"
     ],
-    "visualLanguage": "Plum geometry",
+    "visualLanguage": "Marine blue and ledger grid",
     "density": "High",
-    "desktopNotes": "Funnel and deal register · Change deal stage",
-    "mobileNotes": "Check the opportunities view and the pipeline controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Small pipeline only.",
-    "task": "Select a deal, assign a next action and mark it complete in the local sales agenda.",
+    "desktopNotes": "Stage board and activity ledger",
+    "mobileNotes": "Compact project rows",
+    "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+    "task": "Move an opportunity, plan a dated action and reschedule or complete it in the agenda.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Move an opportunity, plan a dated action and reschedule or complete it in the agenda.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -6860,21 +6848,22 @@ const catalog = [
     "title": "Hue School",
     "audience": "Design students",
     "industry": "Online courses",
-    "layout": "Lesson stage and chapter rail",
-    "style": "Gallery red and charcoal",
-    "visual_language": "Gallery red and charcoal",
-    "interaction": "Navigate lessons",
+    "layout": "Paired swatches and instrument controls",
+    "style": "Chalk white and lilac calibration marks",
+    "visual_language": "Chalk white and lilac calibration marks",
+    "interaction": "Match a target and explain it",
     "goal": "Complete a color lesson",
     "intent": "Complete a color lesson",
-    "strengths": "Interactive examples",
-    "tradeoffs": "Short module",
-    "rationale": "A changing color study makes each lesson concrete.",
-    "motion": "Static",
-    "complexity": "Moderate",
+    "strengths": "Independent attempt records",
+    "tradeoffs": "HSL only",
+    "rationale": "Numbers, control labels and differences let readers match a sample without relying on colour.",
+    "motion": "None",
+    "complexity": "Four linked workspaces",
     "research": [
       {
-        "url": "https://docs.moodle.org/en/Lesson_activity",
-        "influence": "Link a sequence of lesson pages to a check for understanding."
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl",
+        "interpretation": "Separate the angle and two percentage channels of HSL.",
+        "influence": "Separate the angle and two percentage channels of HSL."
       }
     ],
     "desktop": "desktop.png",
@@ -6908,19 +6897,20 @@ const catalog = [
     ],
     "purpose": "Learn",
     "references": [
-      "https://docs.moodle.org/en/Lesson_activity"
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl"
     ],
-    "visualLanguage": "Gallery red and charcoal",
+    "visualLanguage": "Chalk white and lilac calibration marks",
     "density": "Low",
-    "desktopNotes": "Lesson stage and chapter rail · Navigate lessons",
-    "mobileNotes": "Check the studio view and the lessons controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Short module.",
-    "task": "Explore a color property, adjust a swatch, then answer a question and review feedback.",
+    "desktopNotes": "Paired swatches and instrument controls",
+    "mobileNotes": "Numeric controls with paired swatches",
+    "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+    "task": "Tune each HSL channel separately and review scored attempts by property.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Tune each HSL channel separately and review scored attempts by property.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -6998,21 +6988,22 @@ const catalog = [
     "title": "Parcel Desk",
     "audience": "Support agents",
     "industry": "Customer service",
-    "layout": "Queue and ticket inspector",
-    "style": "Verdigris service desk",
-    "visual_language": "Verdigris service desk",
-    "interaction": "Filter and triage",
+    "layout": "Exception lanes and scanned labels",
+    "style": "Carbon ink and amber dockets",
+    "visual_language": "Carbon ink and amber dockets",
+    "interaction": "Investigate parcel exceptions",
     "goal": "Resolve a ticket",
     "intent": "Resolve a ticket",
-    "strengths": "Status and context together",
-    "tradeoffs": "Simulated delivery cases",
-    "rationale": "A narrow queue keeps the selected conversation in view.",
-    "motion": "Static",
-    "complexity": "Moderate",
+    "strengths": "Ticket-level review history",
+    "tradeoffs": "Fixed illustrative clock",
+    "rationale": "Aging and priority determine the queue while every ticket keeps its own evidence and resolution trail.",
+    "motion": "None",
+    "complexity": "Four linked workspaces",
     "research": [
       {
-        "url": "https://support.freshdesk.com/support/solutions/articles/37588-understand-the-ticket-details-view",
-        "influence": "Keep ticket state, conversation and action together."
+        "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/",
+        "interpretation": "One queue per priority keeps aging visible during review.",
+        "influence": "One queue per priority keeps aging visible during review."
       }
     ],
     "desktop": "desktop.png",
@@ -7046,19 +7037,20 @@ const catalog = [
     ],
     "purpose": "Manage work",
     "references": [
-      "https://support.freshdesk.com/support/solutions/articles/37588-understand-the-ticket-details-view"
+      "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/"
     ],
-    "visualLanguage": "Verdigris service desk",
+    "visualLanguage": "Carbon ink and amber dockets",
     "density": "High",
-    "desktopNotes": "Queue and ticket inspector · Filter and triage",
-    "mobileNotes": "Check the triage view and the queue controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Simulated delivery cases.",
-    "task": "Triage a sample support ticket, draft an answer and resolve it in the local queue.",
+    "desktopNotes": "Exception lanes and scanned labels",
+    "mobileNotes": "Single column case timeline",
+    "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+    "task": "Check evidence, route an urgent exception through simulated review, close it locally and reopen it.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Check evidence, route an urgent exception through simulated review, close it locally and reopen it.",
     "sector": "General studies",
     "keywords": ""
   },

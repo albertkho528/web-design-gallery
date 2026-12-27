@@ -3,21 +3,22 @@
   "title": "Folio Deals",
   "audience": "Studio leads",
   "industry": "Sales",
-  "layout": "Funnel and deal register",
-  "style": "Plum geometry",
-  "visual_language": "Plum geometry",
-  "interaction": "Change deal stage",
+  "layout": "Stage board and activity ledger",
+  "style": "Marine blue and ledger grid",
+  "visual_language": "Marine blue and ledger grid",
+  "interaction": "Move deals and schedule work",
   "goal": "Manage opportunities",
   "intent": "Manage opportunities",
-  "strengths": "Stage totals follow edits",
-  "tradeoffs": "Small pipeline only",
-  "rationale": "Funnel widths count opportunities while a register keeps deal values comparable.",
-  "motion": "Static",
-  "complexity": "Moderate",
+  "strengths": "Comparable totals and due groups",
+  "tradeoffs": "Six sample projects",
+  "rationale": "Stage columns share a fixed count scale and project-specific activity histories.",
+  "motion": "None",
+  "complexity": "Four linked workspaces",
   "research": [
     {
-      "url": "https://knowledge.hubspot.com/records/manage-records-in-board-view",
-      "influence": "Make stage changes reflect immediately in grouped records."
+      "url": "https://www.atlassian.com/agile/kanban/boards",
+      "interpretation": "Make work visible at each stage and allow direct stage changes.",
+      "influence": "Make work visible at each stage and allow direct stage changes."
     }
   ],
   "desktop": "desktop.png",
@@ -51,17 +52,18 @@
   ],
   "purpose": "Plan a project",
   "references": [
-    "https://knowledge.hubspot.com/records/manage-records-in-board-view"
+    "https://www.atlassian.com/agile/kanban/boards"
   ],
-  "visualLanguage": "Plum geometry",
+  "visualLanguage": "Marine blue and ledger grid",
   "density": "High",
-  "desktopNotes": "Funnel and deal register · Change deal stage",
-  "mobileNotes": "Check the opportunities view and the pipeline controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Small pipeline only.",
-  "task": "Select a deal, assign a next action and mark it complete in the local sales agenda.",
+  "desktopNotes": "Stage board and activity ledger",
+  "mobileNotes": "Compact project rows",
+  "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+  "task": "Move an opportunity, plan a dated action and reschedule or complete it in the agenda.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Move an opportunity, plan a dated action and reschedule or complete it in the agenda."
 }

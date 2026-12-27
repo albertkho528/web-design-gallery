@@ -1,12 +1,12 @@
 {
   "id": "59",
   "features": [
-    "Follow related essays",
+    "Connect two readings",
     "Essay",
     "Pairings",
     "Reading queue"
   ],
-  "flow": "Follow related essays → Essay → Pairings → Reading queue",
+  "flow": "Pair two passages, write a reason and reorder a revisitable reading path.",
   "views": [
     {
       "path": "index.html#home",
@@ -14,39 +14,151 @@
       "pass": true
     },
     {
+      "path": "index.html#essay",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pair",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#shelf",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#essay",
-      "width": 390,
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pair",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#shelf",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#essay",
-      "width": 1440,
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#pair",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#shelf",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#essay",
+      "width": 768,
       "pass": true
     },
     {
       "path": "index.html#pair",
-      "width": 1440,
+      "width": 768,
       "pass": true
     },
     {
       "path": "index.html#shelf",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "path": "index.html#essay",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "path": "index.html#pair",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "path": "index.html#shelf",
+      "width": 1024,
+      "pass": true
+    }
+  ],
+  "journeys": [
+    {
       "width": 390,
-      "pass": true
+      "input": "touch",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
     },
     {
-      "path": "index.html#shelf",
       "width": 1440,
-      "pass": true
+      "input": "keyboard activation",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 320,
+      "input": "touch",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 768,
+      "input": "keyboard activation",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 1024,
+      "input": "keyboard activation",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
     }
   ],
   "tasks": [
@@ -57,6 +169,18 @@
     {
       "width": 1440,
       "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "pass": true
     }
   ],
   "keyboard": true,
@@ -65,11 +189,6 @@
   "consoleClean": true,
   "localOnly": true,
   "steps": [
-    "#essays a:nth-child(2)",
-    "#essay a",
-    "#queue",
-    "=The crooked room",
-    "#queueList button",
-    "=drummer"
+    "See public.py branch 59"
   ]
 }

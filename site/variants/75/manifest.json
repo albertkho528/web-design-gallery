@@ -5,13 +5,13 @@
   "audience": "Zine editors",
   "style": "Windowed desktop",
   "visualLanguage": "Windowed desktop",
-  "layout": "Folder dock and resizable reader",
-  "interaction": "Open files and enlarge the reading pane",
+  "layout": "Zine desk with source tray and signature strip",
+  "interaction": "Sequence four source sheets and impose a folded zine",
   "goal": "Assemble an issue",
   "intent": "Assemble an issue",
-  "strengths": "Folders expose source material",
-  "tradeoffs": "Small screens stack windows",
-  "rationale": "A Smithsonian account of desktop-like internet art suggested treating navigation as opening an archive. The files and interface are original.",
+  "strengths": "Sequence four source sheets and impose a folded zine",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "A numbered flat plan, one-page reader and outside and inside pairs preserve a credit with its original source when the cover changes.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Files"
+      "label": "Tray"
     },
     {
       "path": "index.html#guide",
-      "label": "Index"
+      "label": "Flat plan"
     },
     {
       "path": "index.html#plan",
-      "label": "Layout"
+      "label": "Reader"
     },
     {
       "path": "index.html#review",
-      "label": "Issue"
+      "label": "Impose"
     }
   ],
-  "task": "Files · Choose an issue structure · Issue · Create production notes",
+  "task": "Sequence four source sheets and impose a folded zine",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://sites.rhizome.org/artbase-re-design/docs/1_Report_ARTBASE-HISTORY_2020.pdf#page=4"
   ],
   "density": "High",
-  "desktopNotes": "Folder dock and resizable reader · Open files and enlarge the reading pane",
-  "mobileNotes": "Check the index view and the files controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Small screens stack windows.",
+  "desktopNotes": "Zine desk with source tray and signature strip · Sequence four source sheets and impose a folded zine",
+  "mobileNotes": "Use Flat plan and Reader from the compact menu. A numbered flat plan, one-page reader and outside and inside pairs preserve a credit with its original source when the cover changes.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

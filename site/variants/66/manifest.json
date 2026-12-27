@@ -5,13 +5,13 @@
   "audience": "Journal readers",
   "style": "Paper scrapbook",
   "visualLanguage": "Paper scrapbook",
-  "layout": "Scattered ephemera with a lined memo",
-  "interaction": "Turn over keepsakes",
+  "layout": "Trip calendar and open album",
+  "interaction": "Pin souvenirs, move them between leaves and read in page order",
   "goal": "Explore a diary",
   "intent": "Explore a diary",
-  "strengths": "Objects give context to memories",
-  "tradeoffs": "Loose arrangement limits density",
-  "rationale": "The Library of Congress describes how different objects share one album. Each piece of paper here carries a different part of the same trip.",
+  "strengths": "Pin souvenirs, move them between leaves and read in page order",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The two leaves hold multiple objects. Turning one uncovers its note, and moving one updates both the index and transcript.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Album"
+      "label": "Dates"
     },
     {
       "path": "index.html#guide",
-      "label": "Places"
+      "label": "Turn over"
     },
     {
       "path": "index.html#plan",
-      "label": "Binding"
+      "label": "Bind"
     },
     {
       "path": "index.html#review",
-      "label": "Page"
+      "label": "Journal"
     }
   ],
-  "task": "Album · How should the note sit on the page? · Page · Prepare journal page",
+  "task": "Pin souvenirs, move them between leaves and read in page order",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://guides.loc.gov/preserving-scrapbooks/introduction"
   ],
   "density": "Medium",
-  "desktopNotes": "Scattered ephemera with a lined memo · Turn over keepsakes",
-  "mobileNotes": "Check the places view and the album controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Loose arrangement limits density.",
+  "desktopNotes": "Trip calendar and open album · Pin souvenirs, move them between leaves and read in page order",
+  "mobileNotes": "Use Turn over and Bind from the compact menu. The two leaves hold multiple objects. Turning one uncovers its note, and moving one updates both the index and transcript.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

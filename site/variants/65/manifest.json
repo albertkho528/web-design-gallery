@@ -5,13 +5,13 @@
   "audience": "Puzzle players",
   "style": "Retro pixel web",
   "visualLanguage": "Retro pixel web",
-  "layout": "Arcade screen with command deck",
-  "interaction": "Program a delivery in three moves",
+  "layout": "Mission console, depot map and flight recorder",
+  "interaction": "Make three jumps under parcel-specific rules",
   "goal": "Solve a puzzle",
   "intent": "Solve a puzzle",
-  "strengths": "Retry without a timer",
-  "tradeoffs": "One short level",
-  "rationale": "The Smithsonian’s focus on game art prompted a low-resolution landscape where each command visibly moves the courier.",
+  "strengths": "Make three jumps under parcel-specific rules",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "Failed jumps stay in the log alongside successful deliveries. Each new parcel sets a different distance to reach.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Play"
+      "label": "Launch"
     },
     {
       "path": "index.html#guide",
-      "label": "Manual"
+      "label": "Rehearse"
     },
     {
       "path": "index.html#plan",
-      "label": "Parcel"
+      "label": "Depot"
     },
     {
       "path": "index.html#review",
-      "label": "Receipt"
+      "label": "Log"
     }
   ],
-  "task": "Play · What goes through the door? · Receipt · Stamp receipt",
+  "task": "Make three jumps under parcel-specific rules",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://americanart.si.edu/exhibitions/games"
   ],
   "density": "Low",
-  "desktopNotes": "Arcade screen with command deck · Program a delivery in three moves",
-  "mobileNotes": "Check the manual view and the play controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. One short level.",
+  "desktopNotes": "Mission console, depot map and flight recorder · Make three jumps under parcel-specific rules",
+  "mobileNotes": "Use Rehearse and Depot from the compact menu. Failed jumps stay in the log alongside successful deliveries. Each new parcel sets a different distance to reach.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

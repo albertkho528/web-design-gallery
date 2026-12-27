@@ -1,50 +1,70 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wiggle Works · Design demo</title>
+<html lang="en"><meta charset="utf-8"><title>Wiggle Works · Design demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);color:var(--fg);font:18px/1.48 Arial,sans-serif}body{margin:0 auto;max-width:1850px}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;margin:0 4%;padding:18px 0;border-bottom:1px solid}header strong{font-size:26px;letter-spacing:-.045em;line-height:1.1}.brand{display:grid}small,footer,nav{font:14px/1.45 Arial,sans-serif}footer{border-top:1px solid;margin-top:4vh;border-bottom:0;padding-bottom:5vh}footer span{max-width:42ch}nav{gap:8px}a,button,input,textarea,select{font:inherit;color:inherit}button,a,select,input{min-height:44px;cursor:pointer}a,button{display:inline-flex;align-items:center;justify-content:center;text-underline-offset:4px}a{text-decoration-thickness:1px}nav a{padding:6px 9px;text-decoration:none}nav a[aria-current]{border-bottom:3px solid;font-weight:bold}a:hover,button:hover{text-decoration:underline}button,.dl,select,input,textarea{background:transparent;border:1px solid;padding:9px 15px;line-height:1.28}button[aria-pressed=true],.dl,.hot{background:var(--fg);color:var(--bg);border-color:var(--fg)}option,input,textarea,select{background:var(--bg);color:var(--fg)}.dl{font-weight:bold}input,textarea{max-width:100%}textarea{display:block;width:100%;margin:12px 0}main{padding:3.6vw 4%;min-height:70svh}h1,h2,h3,figure,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.04;margin-bottom:20px}h1{font-size:clamp(44px,6vw,105px)}h2{font-size:clamp(27px,3vw,50px)}p{max-width:58ch;margin:12px 0}svg{display:block;width:100%}hr{border:0;border-top:1px solid;margin:24px 0}pre{font:16px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 5px;border-bottom:1px solid}label{display:block;margin:10px 0}.stack{display:grid;gap:16px}.note{font-size:16px;border-left:4px solid;padding:10px 16px;max-width:63ch}.error{background:#fff1c7;color:#51240d;border:2px solid;padding:18px;margin:16px 0;max-width:55ch}.error a{display:flex;justify-content:start}.skip{position:fixed;left:-1000px;background:white;color:black;padding:12px;z-index:100}.skip:focus{left:10px;top:10px}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:710px){html{font-size:16px}main{padding:26px 5%}header,footer{margin:0 5%;padding:14px 0}nav{gap:0 10px}nav a{padding:4px 1px}header strong{font-size:23px}.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px}h1{font-size:clamp(37px,10vw,62px)}button,.dl{padding:10px 12px}.row{gap:8px}footer{margin-top:5vh}}
+:root{--bg:#fff7ef;--fg:#201540}header{border-bottom:6px dotted}header strong{background:#ffe748;transform:rotate(-3deg);padding:10px 22px;border-radius:60%}main{display:grid;grid-template-columns:1fr 28%;gap:4vw}section svg{border:3px solid;max-height:65vh}aside{padding:20px;background:#fbd0e8;border-radius:18px}input{display:block;width:100%;accent-color:#201540}label{font-weight:bold}button{border-radius:32px}.cloth{display:grid;grid-template-columns:1fr 1fr;gap:12px}h1{font-size:4.6vw}@media(max-width:740px){main{display:block}aside{margin-top:20px}h1{font-size:10vw}}
+:focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+</style><body>
+<button class="skip" data-act="skip">Skip to content</button>
+<header><div class="brand"><strong>Wiggle Works</strong><small>Fictional design demo</small></div><nav aria-label="Main"></nav></header>
+<main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
+<footer><nav aria-label="Return"></nav><span>Changes apply immediately in this tab. Reload starts over. No information is sent.</span><button data-act="reset">Reset demo</button></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
+const ids=['home','guide','plan','review'],labels=["Tile", "Bolt", "Cloths", "Cut sheet"]
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
+const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
+const bad=(t,i)=>`<div class="error" role="alert">${t}${A(i,'Return to '+labels[i])}</div>`
+const svg=(shapes,w=600,h=400,label='')=>`<svg viewBox="0 0 ${w} ${h}" ${label?'role="img" aria-label="'+esc(label)+'"':'aria-hidden="true"'}>${shapes}</svg>`
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const download=(text,label='Download notes')=>`<a class="dl" download="study-64.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Wiggle Works · Fictional demo\n'+text)}">${label}</a>`
+let r=0,s
 
-*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{background:var(--bg,#fff);color:var(--fg,#141414);font:18px/1.45 Arial,sans-serif}svg{width:100%;display:block}button,input,select{font:inherit;color:inherit;min-height:44px;cursor:pointer}button{background:transparent;padding:.45em .85em;border:1px solid}button:hover{text-decoration:underline;text-underline-offset:4px}main{min-width:0}small{font-size:14px}output{display:block}.demo{font:12px/1.45 Arial,sans-serif;letter-spacing:.06em}[hidden]{display:none!important}
-body{--bg:#ff91ca;--fg:#1b104b}
-@scope (#home) {
-:scope{--bg:#ff91ca;--fg:#1b104b}figure{position:absolute;inset:0;z-index:-1}svg{height:100%}h1{font:1000 9vw/.83 Arial;letter-spacing:-.085em;background:#fff972;display:inline-block;padding:3vw 5vw 4vw;transform:rotate(-7deg);border-radius:50%;border:5px solid;margin:8vh 6vw;box-shadow:8px 10px}aside{position:absolute;right:6%;bottom:7%;padding:28px;background:#fffdf2;border:4px solid;box-shadow:9px 9px;transform:rotate(2deg);width:min(86%,370px)}b{font-size:25px;letter-spacing:-.04em}label,input{display:block;width:100%;accent-color:#1b104b}label{margin-top:20px}button{background:#a8f2ce;border:3px solid;font-weight:bold;border-radius:36px}output{margin:14px 0 4px;font:bold 16px monospace}@media(max-width:690px),(max-height:590px){main{padding:6%;display:grid;align-content:space-between;min-height:100svh;gap:60px}aside,h1{position:static;margin:0}h1{font-size:16vw;padding:22px;text-align:center}aside{width:100%;padding:18px}}
+const fabrics=['Canvas','Poplin'],init=()=>({size:12,deg:0,f:0})
+function act(a,i){s.f=i}
+function fabric(k,w,h,uid,cut=false){
+ let dd=Number(s.deg),u=Number(s.size),pitch=u*(Math.cos(dd*Math.PI/180)+Math.sin(dd*Math.PI/180)),id='pat'+uid
+ return svg(`<defs><pattern id="${id}" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="scale(${u/10}) rotate(${dd})"><rect width="10" height="10" fill="${k?'#ffb0dc':'#78d3ce'}"/><path d="M1 1L6 3L2 5Z" fill="#273a95"/><circle cx="7" cy="7" r="2" fill="#ffe750"/><path d="M1 8l1 -2 1 2 1 -2" fill="none" stroke="#190f37" stroke-width=".7"/></pattern><pattern id="weave${uid}" patternUnits="userSpaceOnUse" width="${k?.45:1}" height="${k?.45:1}"><path d="M0 0H1M0 0V1" stroke="#161042" stroke-opacity=".28" stroke-width=".12"/></pattern></defs><rect width="100%" height="100%" fill="url(#${id})"/><rect width="100%" height="100%" fill="url(#weave${uid})"/>`+(cut?rep(Math.floor(w/pitch),x=>rep(Math.floor(h/pitch),y=>`<rect x="${pitch*x}" y="${pitch*y}" width="${pitch}" height="${pitch}" fill="none" stroke="#1c1f3e" stroke-width=".24" stroke-dasharray=".8 .4"/>`)):''),w,h)
 }
-:focus-visible{outline:3px solid #0055ff!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+function info(){
+ let d=s.deg*Math.PI/180,p=s.size*(Math.cos(d)+Math.sin(d)),a=Math.floor(120/p),b=Math.floor(80/p)
+ return `${fabrics[s.f]} · ${s.size} cm · ${s.deg}°\n120 × 80 cm / ${p.toFixed(2)} cm pitch\n${a} across × ${b} down = ${a*b} complete squares`
+}
+const issue=()=>s.size<6||s.size>30||s.deg===''||s.deg>45||s.deg<0||s.size%1||s.deg%1
+function table(){
+ if(issue())return bad('Use whole centimetres from 6 to 30 and angles from 0 to 45 degrees.',0)
+ let cloth=k=>`<figure>${fabric(k,44,66,k)}${B('f'+k,fabrics[k],s.f===k)}<p>${k?'Fine weave for folds':'Heavy weave for bags'}</p></figure>`
+ return (r===2?`<div class="cloth">${cloth(0)+cloth(1)}</div>`:fabric(s.f,r?120:35,r?80:35,3,r===3))+`<pre>${info()}</pre>`+(r===3?download(info(),'Download swatch record'):A(r+1))
+}
+function render(){return `<section><h1>${['Test the repeat','Selvedge / 120 cm','Feel the weave','Registration sheet'][r]}</h1><div id="fabric">${table()}</div></section><aside>${[['size','Repeat · cm',6,30],['deg','Rotation · °',0,45]].map(([k,t,l,h])=>`<label>${t}<input aria-label="${k} number" type="number" min="${l}" max="${h}" value="${s[k]}" data-key="${k}"><input aria-label="${k} slider" type="range" min="${l}" max="${h}" value="${s[k]}" data-key="${k}"></label>`).join('')}<p>Each cut square allows for the full diagonal projection. Dashed marks show cut lines, without seam allowances.</p></aside>`}
+root.oninput=e=>{let k=e.target.dataset.key;s[k]=e.target.value;all('[data-key='+k+']').forEach(x=>{if(x!==e.target)x.value=s[k]});$('#fabric').innerHTML=table()}
 
-a{color:inherit;text-underline-offset:4px}#rail,#end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 3vw;font:600 15px/1.35 Arial,sans-serif;border-bottom:1px solid}#rail nav,#end nav{display:flex;flex-wrap:wrap;gap:0 1.6vw}#rail a,#end a,.inner a,.more a{display:inline-flex;min-height:44px;align-items:center}#rail a:not([aria-current]),#end a{text-decoration:none}#rail a:hover,#end a:hover{text-decoration:underline}#rail>a{font:inherit;font-size:19px;letter-spacing:-.04em}#end{border-top:1px solid;border-bottom:0;margin-top:6vh;padding-block:22px}#end span{font-size:13px;max-width:39ch}#end,#rail,.more,.inner{color:var(--ink2,var(--fg,#161616));background:var(--surface,var(--bg,#fff))}.view:focus{outline:none!important;box-shadow:none!important}.inner,.more{width:min(100%,1180px);margin:4vh auto;padding:3vw;font-size:19px;font-weight:400;line-height:1.5;letter-spacing:0}.more,.essays{display:grid;grid-template-columns:1fr 1fr;gap:32px}.more>div,.essays article{border-top:2px solid;padding:22px 0}.inner h1{font-size:clamp(43px,7vw,106px);font-weight:inherit;line-height:1;letter-spacing:-.06em;margin-bottom:24px;overflow-wrap:anywhere}.inner h2,.inner h3,.more h2,.inner legend{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;line-height:1.1;margin:12px 0}.inner p,.more p,.inner label{max-width:60ch;margin:12px 0;font:18px/1.55 Arial,sans-serif}.essays,fieldset,.recap{margin:30px 0}fieldset{border:none;padding:0;min-width:0}.inner label{display:flex;border:1px solid;padding:16px;gap:14px;cursor:pointer}.inner input{width:20px;min-height:20px;flex-shrink:0;accent-color:var(--ink2,#154aa0)}.inner b{display:block}.next,.inner a.next{margin:12px 0;display:inline-flex;color:var(--surface,var(--bg,#fff));background:var(--ink2,var(--fg,#161616));padding:14px 24px;font:bold 17px/1.5 Arial;text-decoration:none;border:0;align-items:center;cursor:pointer}.recap{border-left:5px solid;padding:14px 22px;font-size:24px}.recap svg,.essays svg{max-width:420px;max-height:300px;margin:16px 0}.inner label:has(:checked){outline:2px solid}#done,#warn{font-weight:bold}.inner small{font:16px monospace}#done a{display:block}#ready{max-width:850px}
-@media(max-width:720px){.inner,.more{padding:6vw;margin:24px auto}.more,.essays{grid-template-columns:1fr;gap:10px}#rail,#end{font-size:14px;padding:10px 5%;gap:0}#rail nav,#end nav{gap:0 15px}.inner p,.more p,.inner label{font-size:17px}.inner h1{font-size:12vw}}
-body{--surface:#fffdf2;--ink2:#1b104b}.more,.inner{border:4px solid;box-shadow:6px 6px;width:min(92%,1050px)}.inner h1{font-weight:900}.inner label,.next{border-radius:24px}.essays article{padding:22px;background:#fdf575;border:3px solid}.essays article:nth-child(2){background:#a8f2ce}
-#home main{position:relative;isolation:isolate;min-height:90svh}#home,main[id]{scroll-margin-block-start:max(100vh,36rem)}</style>
-<body><div id="rail"><a href="#home">Wiggle Works</a><nav aria-label="Site"><a href="#home">Print</a><a href="#guide">Playbook</a><a href="#plan">Material</a><a href="#review">Sample</a></nav></div>
- <div id="home" class="view" tabindex="-1"><main><figure><svg viewBox="0 0 900 640" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><defs><pattern id="tile" width="180" height="160" patternUnits="userSpaceOnUse"><rect width="180" height="160" fill="#ff91ca"/><path d="M10 111l16 -27 28 20 13 -27 27 22" stroke="#181446" fill="none" stroke-width="9"/><circle cx="137" cy="103" r="29" fill="#f5f354"/><path d="M18 12L86 24L35 59Z" fill="#1842bf"/><path d="M116 18L176 58" stroke="#15ebbd" stroke-width="20"/><circle cx="80" cy="132" r="8"/><circle cx="99" cy="27" r="6"/></pattern></defs><rect width="900" height="640" fill="url(#tile)"/></svg></figure><h1>Wiggle<br>Works!</h1><aside><b>Fabric № 04 / Confetti</b><label>Repeat size<input type="range" min="5" max="18" value="10"></label><button>Turn print ↻</button><output>10 cm · 0°</output><span class="demo">Design demo · Illustrative only</span></aside></main>
-<div class="more"><div><h2>Playbook</h2><p>What makes a repeat disappear into a texture? Try changing the scale first and then turning the fabric.</p><a href="#guide">Explore playbook →</a></div><div><h2>Material</h2><p>Choose a base cloth to pair with your print. The sample sheet records repeat size, direction and a suggested use.</p><a href="#plan">Continue to material →</a></div></div></div>
- <main hidden id="guide" class="view inner" tabindex="-1"><h1>Playbook</h1><p>What makes a repeat disappear into a texture? Try changing the scale first and then turning the fabric.</p><div class="essays"><article><small>01</small><h3>Scale</h3><p>At five centimetres the zigzags read as a trail. At eighteen they become separate gestures. Compare both on the same imagined cushion.</p></article><article><small>02</small><h3>Direction</h3><p>Turn the print forty-five degrees. The marks now form diagonal lines, making a straight seam easier to spot.</p></article><article><small>03</small><h3>Cutting</h3><p>For two matching panels, start both at the same point in the pattern. Leave extra cloth if you want the circles to align across the join.</p></article></div><a href="#plan" class="next">Material →</a></main>
- <main hidden id="plan" class="view inner" tabindex="-1"><h1>Material</h1><p>Choose a base cloth to pair with your print. The sample sheet records repeat size, direction and a suggested use.</p><div class="recap"></div><a href="#home">Edit print</a><form><fieldset><legend>Choose a swatch base</legend><label><input type="radio" name="path" value="0" required><span><b>Canvas</b>Structured cotton for a tote or seat cover.</span></label><label><input type="radio" name="path" value="1" required><span><b>Poplin</b>A lighter cloth for loose folds.</span></label></fieldset><button class="next">Review sample →</button><p id="warn" role="alert"></p></form></main>
- <main hidden id="review" class="view inner" tabindex="-1"><h1>Sample</h1><div id="empty"><p>Choose an option in material to build your sample.</p><a href="#plan" class="next">Go to material</a></div><div id="ready" hidden><div class="recap"></div><h2 id="decision"></h2><p id="detail"></p><p id="result"></p><button class="next" id="save">Prepare swatch</button><p role="status" id="done"></p><a href="#plan">Change selection</a></div></main>
- <div id="end" role="contentinfo"><nav><a href="#home">Print</a><a href="#guide">Playbook</a><a href="#plan">Material</a><a href="#review">Sample</a></nav><span>Fictional design demo · Choices last until reload. No data is sent.</span></div><script>
-const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], buttons=all('[data-i]'), out=$('output')
-function bind(fn){buttons.forEach((b,i)=>b.onclick=()=>fn(i,b))}
-function pick(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
-let turn=0;function draw(){let size=$('input').value;$('#tile').setAttribute('patternTransform','rotate('+turn+') scale('+size/10+')');out.textContent=size+' cm · '+turn+'°'}$('button').onclick=()=>{turn=(turn+45)%360;draw()};$('input').oninput=draw
 
-const routeNames=["home", "guide", "plan", "review"], pageTitle=document.title, options=[["Canvas", "Structured cotton for a tote or seat cover.", "Mock up the repeat on a flat bag front first. Centre a yellow circle between the handles."], ["Poplin", "A lighter cloth for loose folds.", "Cut a paper strip and fold it into pleats to see which marks remain visible in the valleys."]]
-let selected=-1
-function summary(){return out.textContent}
-function invalid(){return ''}
-function refresh(){
- const name=location.hash.slice(1)||'home',id=routeNames.includes(name)?name:'home'
- all('.view').forEach(v=>v.hidden=v.id!==id)
- all('#rail a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
- document.title=id==='home'?pageTitle:$('#'+id+' h1').textContent+' · '+pageTitle
- all('.recap').forEach(el=>{el.textContent=summary();let art=$('#home svg').cloneNode(true);art.querySelector('pattern').id='tile'+el.parentNode.id;art.lastChild.setAttribute('fill','url(#tile'+el.parentNode.id+')');el.append(art)})
- $('#empty').hidden=selected>=0&&!invalid();$('#ready').hidden=!$('#empty').hidden
- if(selected>=0){$('#decision').textContent=options[selected][0];$('#detail').textContent=options[selected][1];$('#result').textContent=options[selected][2]}
- $('#done').replaceChildren();$('#warn').textContent=id==='plan'?invalid():''
- $('#'+id).focus({preventScroll:true});scrollTo(0,0)
+function draw(focus){
+ root.innerHTML=render()
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
 }
-$('#plan form').onchange=e=>{
- if(e.target.name==='path'){selected=Number(e.target.value);$('#done').replaceChildren()}
+function route(){
+ r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ document.title=labels[r]+' · Wiggle Works · Design demo'
+ document.body.dataset.route=ids[r]
+ all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
+ draw();root.focus({preventScroll:true});scrollTo(0,0)
 }
-$('#plan form').onsubmit=e=>{e.preventDefault();if(invalid()){$('#warn').textContent=invalid();return}selected=Number(new FormData(e.target).get('path'));location.hash='review'}
-$('#save').onclick=()=>{let link=document.createElement('a');link.href='data:text/plain;charset=utf-8,'+encodeURIComponent([pageTitle,summary(),...options[selected],'Fictional design demo'].join('\n\n'));link.download='study-64.txt';link.textContent='Download a text copy';$('#done').replaceChildren('Ready for this session. ',link)}
-window.addEventListener('hashchange',refresh);refresh()
+document.addEventListener('click',e=>{
+ let b=e.target.closest('[data-act]')
+ if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
+ let a=b.dataset.act
+ if(a==='skip'){root.focus();return}
+ if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
+ if(a==='print'){window.print();return}
+ let m=act(a,Number(a.slice(1)))
+ draw(a);$('#status').textContent=m||b.innerText+' updated'
+})
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
 </script></body></html>

@@ -5,13 +5,13 @@
   "audience": "Slow travellers",
   "style": "Illustrated cartography",
   "visualLanguage": "Illustrated cartography",
-  "layout": "Map with floating numbered waypoints",
-  "interaction": "Explore stops and route notes",
+  "layout": "Ferry departures with route map and synchronised trail",
+  "interaction": "Set a ferry, destination and return leg",
   "goal": "Plan a day walk",
   "intent": "Plan a day walk",
-  "strengths": "Spatial context",
-  "tradeoffs": "Schematic distances",
-  "rationale": "StoryMaps guided tours connect a location with a narrative. Numbered buttons keep this fictional island navigable without dragging.",
+  "strengths": "Set a ferry, destination and return leg",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "A changing path lights the numbered stops and writes the walking legs in travel order. Times belong to the fictional ferry timetable.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,7 +27,7 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Map"
+      "label": "Sailings"
     },
     {
       "path": "index.html#guide",
@@ -35,14 +35,14 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Pace"
+      "label": "Turnaround"
     },
     {
       "path": "index.html#review",
-      "label": "Route"
+      "label": "Legs"
     }
   ],
-  "task": "Map · How far would you like to explore? · Route · Pack route notes",
+  "task": "Set a ferry, destination and return leg",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
   ],
   "density": "Medium",
-  "desktopNotes": "Map with floating numbered waypoints · Explore stops and route notes",
-  "mobileNotes": "Check the trail view and the map controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Schematic distances.",
+  "desktopNotes": "Ferry departures with route map and synchronised trail · Set a ferry, destination and return leg",
+  "mobileNotes": "Use Trail and Turnaround from the compact menu. A changing path lights the numbered stops and writes the walking legs in travel order. Times belong to the fictional ferry timetable.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

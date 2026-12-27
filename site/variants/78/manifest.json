@@ -5,13 +5,13 @@
   "audience": "Collage makers",
   "style": "Maximalist cut paper",
   "visualLanguage": "Maximalist cut paper",
-  "layout": "Overlapping pasteboard with layer switches",
-  "interaction": "Toggle three independent cutouts",
+  "layout": "Two-ink registration bed and edition wall",
+  "interaction": "Stack ink layers, move the register and compare cropped proofs",
   "goal": "Compose a print",
   "intent": "Compose a print",
-  "strengths": "Combinations are reversible",
-  "tradeoffs": "Limited to a curated set",
-  "rationale": "MoMA’s cut paper material and the Design Museum’s discussion of clashing patterns prompted a layered field of original paper shapes.",
+  "strengths": "Stack ink layers, move the register and compare cropped proofs",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The same two ink plates feed both crops. Numbered impressions preserve their own layer order while the live proof follows new edits.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Layers"
+      "label": "Plates"
     },
     {
       "path": "index.html#guide",
-      "label": "Workshop"
+      "label": "Register"
     },
     {
       "path": "index.html#plan",
-      "label": "Format"
+      "label": "Proofs"
     },
     {
       "path": "index.html#review",
       "label": "Edition"
     }
   ],
-  "task": "Layers · Choose the final crop · Edition · Prepare edition notes",
+  "task": "Stack ink layers, move the register and compare cropped proofs",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
   ],
   "density": "Medium",
-  "desktopNotes": "Overlapping pasteboard with layer switches · Toggle three independent cutouts",
-  "mobileNotes": "Check the workshop view and the layers controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Limited to a curated set.",
+  "desktopNotes": "Two-ink registration bed and edition wall · Stack ink layers, move the register and compare cropped proofs",
+  "mobileNotes": "Use Register and Proofs from the compact menu. The same two ink plates feed both crops. Numbered impressions preserve their own layer order while the live proof follows new edits.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

@@ -1,8 +1,5 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Parcel Desk · Design demo</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
-<body><main><header><b>Parcel Desk</b><small>Design demo · Sample data · Local only</small></header><div id="menu" role="navigation" aria-label="Main"></div><div id="home" tabindex="-1">
-
-<div class="row"><h1>Support desk</h1><nav><button aria-pressed="true">All</button><button aria-pressed="false">Open</button><button aria-pressed="false">Resolved</button></nav></div>
-<div class="grid"><section id="queue"></section><article class="stack" aria-live="polite"></article></div>
-<div id="more"></div></div><div id="panel" hidden></div><footer><span>Fictional demo · No account or backend · Changes reset on reload</span><a href="#home">Queue</a></footer></main><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Parcel Desk</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">PD ⁄ Parcel Desk</div><nav id="menu" aria-label="Site"><a href="#home">Queue</a><a href="#triage">Triage</a><a href="#response">Response</a><a href="#log">Log</a></nav><small>Fictional demo · Local only</small></header>
+<main></main><footer><a href="#home">↑ Queue</a><span id="storage"></span><button data-act="reset">Reset demo</button></footer>
+<dialog aria-labelledby="confirm"><h2 id="confirm">Reset Parcel Desk?</h2><p>This clears only this demo’s changes in this tab and restores the sample data.</p><button data-act="cancel" autofocus>Cancel</button><button data-act="clear">Reset demo</button></dialog>
+<script src="app.js"></script></body></html>

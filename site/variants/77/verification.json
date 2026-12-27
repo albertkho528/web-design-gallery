@@ -1,12 +1,13 @@
 {
   "id": "77",
   "features": [
-    "Turn spreads and adjust type",
+    "Bookmark passages and return to the exact line with a sound or image note",
+    "Story",
     "Afterword",
-    "Bookmark",
-    "Reading log"
+    "Margins",
+    "Notebook"
   ],
-  "flow": "Read · What will you return to? · Reading log · Make reading slip",
+  "flow": "Bookmark passages and return to the exact line with a sound or image note",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

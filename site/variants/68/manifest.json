@@ -5,13 +5,13 @@
   "audience": "Club organizers",
   "style": "Playful neo-brutalism",
   "visualLanguage": "Playful neo-brutalism",
-  "layout": "Sticker press with vertical word banks",
-  "interaction": "Combine slogans and expressions",
+  "layout": "Sticker conveyor and die-cut gauge",
+  "interaction": "Set a face, message, contour and safe print diameter",
   "goal": "Design a sticker",
   "intent": "Design a sticker",
-  "strengths": "Tangible personalization",
-  "tradeoffs": "Preset words only",
-  "rationale": "Poster design’s economy of word and image meets the Webflow interaction category in a two-part sticker press.",
+  "strengths": "Set a face, message, contour and safe print diameter",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "A proof is released only when its measured lettering clears the cut line. Sheet capacity depends on the selected diameter.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Press"
+      "label": "Faces"
     },
     {
       "path": "index.html#guide",
-      "label": "Print tips"
+      "label": "Lettering"
     },
     {
       "path": "index.html#plan",
-      "label": "Size"
+      "label": "Contour"
     },
     {
       "path": "index.html#review",
-      "label": "Proof"
+      "label": "Run"
     }
   ],
-  "task": "Press · Select the sticker size · Proof · Prepare print brief",
+  "task": "Set a face, message, contour and safe print diameter",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://webflow.com/made-in-webflow/popular"
   ],
   "density": "Medium",
-  "desktopNotes": "Sticker press with vertical word banks · Combine slogans and expressions",
-  "mobileNotes": "Check the print tips view and the press controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Preset words only.",
+  "desktopNotes": "Sticker conveyor and die-cut gauge · Set a face, message, contour and safe print diameter",
+  "mobileNotes": "Use Lettering and Contour from the compact menu. A proof is released only when its measured lettering clears the cut line. Sheet capacity depends on the selected diameter.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

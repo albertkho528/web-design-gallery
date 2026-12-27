@@ -5,14 +5,14 @@
   "audience": "Lettering artists",
   "style": "Monochrome kinetic type",
   "visualLanguage": "Monochrome kinetic type",
-  "layout": "Full width optical test strip",
-  "interaction": "Tune width and shear",
+  "layout": "Persistent type bench with two comparison channels",
+  "interaction": "Pin two specimens and export their exact CSS",
   "goal": "Test a wordmark",
   "intent": "Test a wordmark",
-  "strengths": "Direct comparison at scale",
-  "tradeoffs": "Only one base face",
-  "rationale": "Variable type axis demonstrations inspired static controls for two independent transformations. Motion is optional and the outlines are simulated with CSS.",
-  "motion": "Subtle",
+  "strengths": "Pin two specimens and export their exact CSS",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "A live signage sample, paragraph and compact label share a rule. Both comparison channels retain their own transform and spacing values.",
+  "motion": "Static",
   "complexity": "Moderate",
   "research": [
     "https://codelabs.developers.google.com/migrating-variable-fonts?hl=en",
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Specimen"
+      "label": "Set type"
     },
     {
       "path": "index.html#guide",
-      "label": "Axes"
+      "label": "Contexts"
     },
     {
       "path": "index.html#plan",
-      "label": "Usage"
+      "label": "Pins"
     },
     {
       "path": "index.html#review",
-      "label": "Settings"
+      "label": "CSS"
     }
   ],
-  "task": "Specimen · Where will this mark appear? · Settings · Prepare CSS notes",
+  "task": "Pin two specimens and export their exact CSS",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40font-face/font-stretch"
   ],
   "density": "Low",
-  "desktopNotes": "Full width optical test strip · Tune width and shear",
-  "mobileNotes": "Check the axes view and the specimen controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Only one base face.",
+  "desktopNotes": "Persistent type bench with two comparison channels · Pin two specimens and export their exact CSS",
+  "mobileNotes": "Use Contexts and Pins from the compact menu. A live signage sample, paragraph and compact label share a rule. Both comparison channels retain their own transform and spacing values.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

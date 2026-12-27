@@ -5,13 +5,13 @@
   "audience": "Workshop facilitators",
   "style": "Interactive diagram",
   "visualLanguage": "Interactive diagram",
-  "layout": "Process graph with a live inspector",
-  "interaction": "Follow four connected process nodes",
+  "layout": "Live circulation loop with synchronized count table",
+  "interaction": "Inject delays or losses and reconcile a classroom stock ledger",
   "goal": "Explain a materials loop",
   "intent": "Explain a materials loop",
-  "strengths": "Connections stay visible",
-  "tradeoffs": "Simplified process boundaries",
-  "rationale": "Carbon’s linked data views informed a diagram with a single detail inspector. The focus follows the selected process step.",
+  "strengths": "Inject delays or losses and reconcile a classroom stock ledger",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "Every round moves tokens clockwise. A queue holds returns, a loss transfers one token into a separate account, and the before and after table reconciles the total.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Loop"
+      "label": "Stations"
     },
     {
       "path": "index.html#guide",
-      "label": "Model"
+      "label": "Events"
     },
     {
       "path": "index.html#plan",
-      "label": "Test"
+      "label": "Rounds"
     },
     {
       "path": "index.html#review",
-      "label": "Brief"
+      "label": "Discussion"
     }
   ],
-  "task": "Loop · Which constraint will you test? · Brief · Prepare facilitator brief",
+  "task": "Inject delays or losses and reconcile a classroom stock ledger",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
   ],
   "density": "Medium",
-  "desktopNotes": "Process graph with a live inspector · Follow four connected process nodes",
-  "mobileNotes": "Check the model view and the loop controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Simplified process boundaries.",
+  "desktopNotes": "Live circulation loop with synchronized count table · Inject delays or losses and reconcile a classroom stock ledger",
+  "mobileNotes": "Use Events and Rounds from the compact menu. Every round moves tokens clockwise. A queue holds returns, a loss transfers one token into a separate account, and the before and after table reconciles the total.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

@@ -1,23 +1,24 @@
 {
   "title": "Lantern weekend",
   "audience": "Festival visitors",
-  "style": "Poster",
+  "style": "Electric marquee lettering on midnight plum",
   "goal": "Plan a programme",
-  "strengths": "Day by day schedule",
-  "tradeoffs": "Small programme",
-  "rationale": "Festival planning becomes a date switch with venue-specific programme notes.",
+  "strengths": "Visible changeovers",
+  "tradeoffs": "Two fictional venues",
+  "rationale": "A venue map and equivalent list lead to an ordered walk between performances.",
   "industry": "Culture",
-  "layout": "Poster beside ticket stubs",
-  "visualLanguage": "Screenprint loops and cobalt",
-  "interaction": "Choose a day",
+  "layout": "Street diagram with stage rail",
+  "visualLanguage": "Electric marquee lettering on midnight plum",
+  "interaction": "Sequence a venue walk",
   "intent": "Attend",
-  "complexity": "Multi-view · 4 routes",
+  "complexity": "Four linked workspaces",
   "id": "58",
-  "motion": "Static",
+  "motion": "None",
   "research": [
     {
       "url": "https://www.edfringe.com/",
-      "interpretation": "Festival planning becomes a date switch with venue-specific programme notes."
+      "interpretation": "Separate planning a visit from programme browsing.",
+      "influence": "Separate planning a visit from programme browsing."
     }
   ],
   "routes": [
@@ -38,12 +39,7 @@
       "label": "Venues"
     }
   ],
-  "flow": [
-    "[data-choice]:nth-child(2)",
-    "#shows button",
-    "#save",
-    "=Shadow kitchen"
-  ],
+  "flow": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Information & learning",
@@ -60,10 +56,10 @@
     "https://www.edfringe.com/"
   ],
   "density": "Low",
-  "desktopNotes": "Poster beside ticket stubs · Choose a day",
-  "mobileNotes": "Check the show notes view and the programme controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Small programme.",
-  "task": "Choose a day → Show notes → My weekend → Venues",
+  "desktopNotes": "Street diagram with stage rail",
+  "mobileNotes": "Map with an equivalent stage list",
+  "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+  "task": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

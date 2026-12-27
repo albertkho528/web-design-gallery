@@ -5,13 +5,13 @@
   "audience": "Conference visitors",
   "style": "Swiss typography",
   "visualLanguage": "Swiss typography",
-  "layout": "Asymmetric timetable",
-  "interaction": "Build a personal running order",
+  "layout": "Room and time matrix",
+  "interaction": "Build a programme with timed walks",
   "goal": "Plan a visit",
   "intent": "Plan a visit",
-  "strengths": "Times and room labels align",
-  "tradeoffs": "Sparse event descriptions",
-  "rationale": "Swiss typographic restraint keeps each time on one baseline. The task-list pattern lets visitors assemble a schedule without registration.",
+  "strengths": "Build a programme with timed walks",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Schedule"
+      "label": "Timetable"
     },
     {
       "path": "index.html#guide",
-      "label": "Talks"
+      "label": "Book"
     },
     {
       "path": "index.html#plan",
-      "label": "Arrival"
+      "label": "Entrances"
     },
     {
       "path": "index.html#review",
-      "label": "Day plan"
+      "label": "My day"
     }
   ],
-  "task": "Schedule · How will you arrive? · Day plan · Prepare itinerary",
+  "task": "Build a programme with timed walks",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://design-system.service.gov.uk/patterns/"
   ],
   "density": "High",
-  "desktopNotes": "Asymmetric timetable · Build a personal running order",
-  "mobileNotes": "Check the talks view and the schedule controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Sparse event descriptions.",
+  "desktopNotes": "Room and time matrix · Build a programme with timed walks",
+  "mobileNotes": "Use Book and Entrances from the compact menu. The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

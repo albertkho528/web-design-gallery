@@ -1,12 +1,13 @@
 {
   "id": "78",
   "features": [
-    "Toggle three independent cutouts",
-    "Workshop",
-    "Format",
+    "Stack ink layers, move the register and compare cropped proofs",
+    "Plates",
+    "Register",
+    "Proofs",
     "Edition"
   ],
-  "flow": "Layers · Choose the final crop · Edition · Prepare edition notes",
+  "flow": "Stack ink layers, move the register and compare cropped proofs",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

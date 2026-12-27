@@ -5,13 +5,13 @@
   "audience": "Weaving students",
   "style": "Split scroll storytelling",
   "visualLanguage": "Split scroll storytelling",
-  "layout": "Sticky loom beside long chapters",
-  "interaction": "Scroll or jump between weaving stages",
+  "layout": "Repair loom with a directional shuttle",
+  "interaction": "Repair a float and pass a shuttle through each row",
   "goal": "Learn a process",
   "intent": "Learn a process",
-  "strengths": "Diagram follows reading position",
-  "tradeoffs": "Long page",
-  "rationale": "ArcGIS StoryMaps sidecars pair persistent visuals with changing passages. Chapter buttons make every change available without scrolling.",
+  "strengths": "Repair a float and pass a shuttle through each row",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Loom"
+      "label": "Lesson"
     },
     {
       "path": "index.html#guide",
-      "label": "Method"
+      "label": "Loom"
     },
     {
       "path": "index.html#plan",
-      "label": "Repeat"
+      "label": "Inspect"
     },
     {
       "path": "index.html#review",
       "label": "Draft"
     }
   ],
-  "task": "Loom · Choose a weft sequence · Draft · Save weaving instructions",
+  "task": "Repair a float and pass a shuttle through each row",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
   ],
   "density": "Medium",
-  "desktopNotes": "Sticky loom beside long chapters · Scroll or jump between weaving stages",
-  "mobileNotes": "Check the method view and the loom controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Long page.",
+  "desktopNotes": "Repair loom with a directional shuttle · Repair a float and pass a shuttle through each row",
+  "mobileNotes": "Use Loom and Inspect from the compact menu. Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

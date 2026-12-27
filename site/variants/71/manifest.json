@@ -5,13 +5,13 @@
   "audience": "Exhibition visitors",
   "style": "Museum object narrative",
   "visualLanguage": "Museum object narrative",
-  "layout": "Dark vitrine with detail lenses",
-  "interaction": "Inspect a vessel by zone",
+  "layout": "Annotated specimen register and cut section",
+  "interaction": "Separate observations from inferences and write a public label",
   "goal": "Interpret an object",
   "intent": "Interpret an object",
-  "strengths": "Close viewing with context",
-  "tradeoffs": "One fictional object",
-  "rationale": "The Met’s object records keep material and description close to a work. This invented teaching piece shows how a line can explain a making process.",
+  "strengths": "Separate observations from inferences and write a public label",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "Region markers track the same rim, band or foot from physical section through evidence and label editing.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Object"
+      "label": "Survey"
     },
     {
       "path": "index.html#guide",
-      "label": "Catalogue"
+      "label": "Section"
     },
     {
       "path": "index.html#plan",
-      "label": "Lens"
+      "label": "Evidence"
     },
     {
       "path": "index.html#review",
       "label": "Label"
     }
   ],
-  "task": "Object · Who will read the label? · Label · Prepare gallery label",
+  "task": "Separate observations from inferences and write a public label",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://www.metmuseum.org/art/collection/search/327477"
   ],
   "density": "Low",
-  "desktopNotes": "Dark vitrine with detail lenses · Inspect a vessel by zone",
-  "mobileNotes": "Check the catalogue view and the object controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. One fictional object.",
+  "desktopNotes": "Annotated specimen register and cut section · Separate observations from inferences and write a public label",
+  "mobileNotes": "Use Section and Evidence from the compact menu. Region markers track the same rim, band or foot from physical section through evidence and label editing.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

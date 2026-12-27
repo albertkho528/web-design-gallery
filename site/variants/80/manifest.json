@@ -5,13 +5,13 @@
   "audience": "Residential clients",
   "style": "Minimal whitespace",
   "visualLanguage": "Minimal whitespace",
-  "layout": "Architectural plate with annotation margin",
-  "interaction": "Switch between axonometric and plan",
+  "layout": "Linked architectural drawing register",
+  "interaction": "Mark privacy and daylight questions room by room",
   "goal": "Understand a spatial proposal",
   "intent": "Understand a spatial proposal",
-  "strengths": "Drawing leads the reading",
-  "tradeoffs": "Only conceptual dimensions",
-  "rationale": "An architect’s published plan and section illustrated the benefit of parallel views. A new fictional courtyard house pairs a roof view with a plan.",
+  "strengths": "Mark privacy and daylight questions room by room",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Drawings"
+      "label": "Room plan"
     },
     {
       "path": "index.html#guide",
-      "label": "House"
+      "label": "Section"
     },
     {
       "path": "index.html#plan",
-      "label": "Priority"
+      "label": "Daylight"
     },
     {
       "path": "index.html#review",
-      "label": "Brief"
+      "label": "Agenda"
     }
   ],
-  "task": "Drawings · Which question comes first? · Brief · Create discussion brief",
+  "task": "Mark privacy and daylight questions room by room",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
   ],
   "density": "Medium",
-  "desktopNotes": "Architectural plate with annotation margin · Switch between axonometric and plan",
-  "mobileNotes": "Check the house view and the drawings controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Only conceptual dimensions.",
+  "desktopNotes": "Linked architectural drawing register · Mark privacy and daylight questions room by room",
+  "mobileNotes": "Use Section and Daylight from the compact menu. The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

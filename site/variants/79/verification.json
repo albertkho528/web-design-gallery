@@ -1,12 +1,13 @@
 {
   "id": "79",
   "features": [
-    "Change the focus of a field sketch",
-    "Walk",
-    "Medium",
-    "Notebook"
+    "Revisit three observation times and compare notes by medium",
+    "Field clock",
+    "Look closely",
+    "Sketchbook",
+    "Specimen sheet"
   ],
-  "flow": "Observe · What will you draw with? · Notebook · Create notebook entry",
+  "flow": "Revisit three observation times and compare notes by medium",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

@@ -1,12 +1,13 @@
 {
   "id": "66",
   "features": [
-    "Turn over keepsakes",
-    "Places",
-    "Binding",
-    "Page"
+    "Pin souvenirs, move them between leaves and read in page order",
+    "Dates",
+    "Turn over",
+    "Bind",
+    "Journal"
   ],
-  "flow": "Album · How should the note sit on the page? · Page · Prepare journal page",
+  "flow": "Pin souvenirs, move them between leaves and read in page order",
   "views": [
     {
       "path": "index.html#home",
@@ -14,33 +15,33 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
       "pass": true
     },
     {

@@ -5,13 +5,13 @@
   "audience": "Surface designers",
   "style": "Memphis pop",
   "visualLanguage": "Memphis pop",
-  "layout": "Full bleed repeating fabric and floating ruler",
-  "interaction": "Scale and turn a repeat",
+  "layout": "Continuous textile table with selvedge ruler",
+  "interaction": "Fit a repeat to cloth and calculate complete panels",
   "goal": "Preview a textile",
   "intent": "Preview a textile",
-  "strengths": "Large uninterrupted swatch",
-  "tradeoffs": "Screen colours are approximate",
-  "rationale": "The Design Museum’s account of Memphis patterns informed the collision of squiggles and angular marks. A large repeat shows the effect of spacing.",
+  "strengths": "Fit a repeat to cloth and calculate complete panels",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "A live tile feeds the bolt, simulated weave and cut grid. A rotated square uses its bounding box for conservative spacing.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -25,22 +25,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Print"
+      "label": "Tile"
     },
     {
       "path": "index.html#guide",
-      "label": "Playbook"
+      "label": "Bolt"
     },
     {
       "path": "index.html#plan",
-      "label": "Material"
+      "label": "Cloths"
     },
     {
       "path": "index.html#review",
-      "label": "Sample"
+      "label": "Cut sheet"
     }
   ],
-  "task": "Print · Choose a swatch base · Sample · Prepare swatch",
+  "task": "Fit a repeat to cloth and calculate complete panels",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -55,9 +55,9 @@
     "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
   ],
   "density": "Medium",
-  "desktopNotes": "Full bleed repeating fabric and floating ruler · Scale and turn a repeat",
-  "mobileNotes": "Check the playbook view and the print controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Screen colours are approximate.",
+  "desktopNotes": "Continuous textile table with selvedge ruler · Fit a repeat to cloth and calculate complete panels",
+  "mobileNotes": "Use Bolt and Cloths from the compact menu. A live tile feeds the bolt, simulated weave and cut grid. A rotated square uses its bounding box for conservative spacing.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

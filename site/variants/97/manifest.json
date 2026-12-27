@@ -3,21 +3,22 @@
   "title": "Parcel Desk",
   "audience": "Support agents",
   "industry": "Customer service",
-  "layout": "Queue and ticket inspector",
-  "style": "Verdigris service desk",
-  "visual_language": "Verdigris service desk",
-  "interaction": "Filter and triage",
+  "layout": "Exception lanes and scanned labels",
+  "style": "Carbon ink and amber dockets",
+  "visual_language": "Carbon ink and amber dockets",
+  "interaction": "Investigate parcel exceptions",
   "goal": "Resolve a ticket",
   "intent": "Resolve a ticket",
-  "strengths": "Status and context together",
-  "tradeoffs": "Simulated delivery cases",
-  "rationale": "A narrow queue keeps the selected conversation in view.",
-  "motion": "Static",
-  "complexity": "Moderate",
+  "strengths": "Ticket-level review history",
+  "tradeoffs": "Fixed illustrative clock",
+  "rationale": "Aging and priority determine the queue while every ticket keeps its own evidence and resolution trail.",
+  "motion": "None",
+  "complexity": "Four linked workspaces",
   "research": [
     {
-      "url": "https://support.freshdesk.com/support/solutions/articles/37588-understand-the-ticket-details-view",
-      "influence": "Keep ticket state, conversation and action together."
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/",
+      "interpretation": "One queue per priority keeps aging visible during review.",
+      "influence": "One queue per priority keeps aging visible during review."
     }
   ],
   "desktop": "desktop.png",
@@ -51,17 +52,18 @@
   ],
   "purpose": "Manage work",
   "references": [
-    "https://support.freshdesk.com/support/solutions/articles/37588-understand-the-ticket-details-view"
+    "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/"
   ],
-  "visualLanguage": "Verdigris service desk",
+  "visualLanguage": "Carbon ink and amber dockets",
   "density": "High",
-  "desktopNotes": "Queue and ticket inspector · Filter and triage",
-  "mobileNotes": "Check the triage view and the queue controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Simulated delivery cases.",
-  "task": "Triage a sample support ticket, draft an answer and resolve it in the local queue.",
+  "desktopNotes": "Exception lanes and scanned labels",
+  "mobileNotes": "Single column case timeline",
+  "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
+  "task": "Check evidence, route an urgent exception through simulated review, close it locally and reopen it.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Check evidence, route an urgent exception through simulated review, close it locally and reopen it."
 }

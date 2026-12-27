@@ -1,12 +1,12 @@
 {
   "id": "95",
   "features": [
-    "Navigate lessons",
+    "Match a target and explain it",
     "Studio",
     "Knowledge check",
     "Progress"
   ],
-  "flow": "Explore a color property, adjust a swatch, then answer a question and review feedback.",
+  "flow": "Tune each HSL channel separately and review scored attempts by property.",
   "views": [
     {
       "path": "index.html#home",
@@ -14,39 +14,151 @@
       "pass": true
     },
     {
+      "path": "index.html#studio",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#knowledge-check",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#progress",
+      "width": 390,
+      "pass": true
+    },
+    {
       "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#studio",
-      "width": 390,
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#knowledge-check",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#progress",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#studio",
-      "width": 1440,
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#knowledge-check",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#progress",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#studio",
+      "width": 768,
       "pass": true
     },
     {
       "path": "index.html#knowledge-check",
-      "width": 1440,
+      "width": 768,
       "pass": true
     },
     {
       "path": "index.html#progress",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "path": "index.html#studio",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "path": "index.html#knowledge-check",
+      "width": 1024,
+      "pass": true
+    },
+    {
+      "path": "index.html#progress",
+      "width": 1024,
+      "pass": true
+    }
+  ],
+  "journeys": [
+    {
       "width": 390,
-      "pass": true
+      "input": "touch",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
     },
     {
-      "path": "index.html#progress",
       "width": 1440,
-      "pass": true
+      "input": "keyboard activation",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 320,
+      "input": "touch",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 768,
+      "input": "keyboard activation",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 1024,
+      "input": "keyboard activation",
+      "errors": [],
+      "passed": true,
+      "reset": true,
+      "focus": true,
+      "back": true,
+      "reducedMotion": true
     }
   ],
   "tasks": [
@@ -57,6 +169,18 @@
     {
       "width": 1440,
       "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "pass": true
     }
   ],
   "keyboard": true,
@@ -65,22 +189,6 @@
   "consoleClean": true,
   "localOnly": true,
   "steps": [
-    [
-      1
-    ],
-    [
-      2
-    ],
-    [
-      ".answer",
-      "Try the studio"
-    ],
-    [
-      2
-    ],
-    [
-      ".answer:last-child",
-      "Lesson complete"
-    ]
+    "See apps.py branch 95"
   ]
 }

@@ -5,13 +5,13 @@
   "audience": "Short fiction readers",
   "style": "Typographic book spread",
   "visualLanguage": "Typographic book spread",
-  "layout": "Facing leaves with a reading rail",
-  "interaction": "Turn spreads and adjust type",
+  "layout": "Continuous reader with spine index and line-level annotations",
+  "interaction": "Bookmark passages and return to the exact line with a sound or image note",
   "goal": "Read an original story",
   "intent": "Read an original story",
-  "strengths": "Long-form reading with simple controls",
-  "tradeoffs": "Short single story",
-  "rationale": "The Library of Congress block-book collection and British Library digitisation work inspired paired leaves with stable page numbers and scalable text.",
+  "strengths": "Bookmark passages and return to the exact line with a sound or image note",
+  "tradeoffs": "Local session only. Reload clears the work.",
+  "rationale": "The index preserves reading position through type changes. Notes belong to passages and reopen in the original story.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
@@ -27,7 +27,7 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Read"
+      "label": "Story"
     },
     {
       "path": "index.html#guide",
@@ -35,14 +35,14 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Bookmark"
+      "label": "Margins"
     },
     {
       "path": "index.html#review",
-      "label": "Reading log"
+      "label": "Notebook"
     }
   ],
-  "task": "Read · What will you return to? · Reading log · Make reading slip",
+  "task": "Bookmark passages and return to the exact line with a sound or image note",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -58,9 +58,9 @@
     "https://www.bl.uk/collection/digitised-manuscripts-archives"
   ],
   "density": "High",
-  "desktopNotes": "Facing leaves with a reading rail · Turn spreads and adjust type",
-  "mobileNotes": "Check the afterword view and the read controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Short single story.",
+  "desktopNotes": "Continuous reader with spine index and line-level annotations · Bookmark passages and return to the exact line with a sound or image note",
+  "mobileNotes": "Use Afterword and Margins from the compact menu. The index preserves reading position through type changes. Notes belong to passages and reopen in the original story.",
+  "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
