@@ -1,53 +1,361 @@
 {
   "id": "22",
-  "features": [
-    "Text search with simultaneous price and shade filters",
-    "Light details",
-    "Desk guide",
-    "Shortlist"
-  ],
-  "flow": "Text search with simultaneous price and shade filters → Light details → Desk guide → Shortlist",
+  "browser": "156.0.8078.79",
+  "source": "e0b275e8386e5ed5fe4cfc2d9fcc874705be16c5f0352995edf936707c721a0d",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#query =Ash~1 light",
+          "home"
+        ],
+        [
+          "#lamp4~Ash brown",
+          "explore"
+        ],
+        [
+          "#add~Desk fit",
+          "review"
+        ],
+        [
+          "#depth Home~Needs 9",
+          "review"
+        ],
+        [
+          "#depth End~Fits both",
+          "review"
+        ],
+        [
+          "home~1 light",
+          "home"
+        ],
+        [
+          "#clear~6 light",
+          "home"
+        ],
+        [
+          "#lamp1~Bay blue",
+          "explore"
+        ],
+        [
+          "#add~Over budget",
+          "review"
+        ],
+        [
+          "#limit End~$105",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#query =Ash~1 light",
+          "home"
+        ],
+        [
+          "#lamp4~Ash brown",
+          "explore"
+        ],
+        [
+          "#add~Desk fit",
+          "review"
+        ],
+        [
+          "#depth Home~Needs 9",
+          "review"
+        ],
+        [
+          "#depth End~Fits both",
+          "review"
+        ],
+        [
+          "home~1 light",
+          "home"
+        ],
+        [
+          "#clear~6 light",
+          "home"
+        ],
+        [
+          "#lamp1~Bay blue",
+          "explore"
+        ],
+        [
+          "#add~Over budget",
+          "review"
+        ],
+        [
+          "#limit End~$105",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#query =Ash~1 light",
+          "home"
+        ],
+        [
+          "#lamp4~Ash brown",
+          "explore"
+        ],
+        [
+          "#add~Desk fit",
+          "review"
+        ],
+        [
+          "#depth Home~Needs 9",
+          "review"
+        ],
+        [
+          "#depth End~Fits both",
+          "review"
+        ],
+        [
+          "home~1 light",
+          "home"
+        ],
+        [
+          "#clear~6 light",
+          "home"
+        ],
+        [
+          "#lamp1~Bay blue",
+          "explore"
+        ],
+        [
+          "#add~Over budget",
+          "review"
+        ],
+        [
+          "#limit End~$105",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#query =Ash~1 light",
+          "home"
+        ],
+        [
+          "#lamp4~Ash brown",
+          "explore"
+        ],
+        [
+          "#add~Desk fit",
+          "review"
+        ],
+        [
+          "#depth Home~Needs 9",
+          "review"
+        ],
+        [
+          "#depth End~Fits both",
+          "review"
+        ],
+        [
+          "home~1 light",
+          "home"
+        ],
+        [
+          "#clear~6 light",
+          "home"
+        ],
+        [
+          "#lamp1~Bay blue",
+          "explore"
+        ],
+        [
+          "#add~Over budget",
+          "review"
+        ],
+        [
+          "#limit End~$105",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Catalog",
+    "Lamp drawing",
+    "Measure desk",
+    "Fit comparison",
+    "Compare base clearance and price against editable limits",
+    "Side-by-side fit verdicts with retained filters"
+  ],
+  "flow": "Compare base clearance and price against editable limits \u2192 Side-by-side fit verdicts with retained filters",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +364,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

@@ -3,26 +3,26 @@
   "title": "Harbor Corner",
   "audience": "Small businesses",
   "style": "Illustrated",
-  "strengths": "Memorable welcome · Category browsing",
-  "tradeoffs": "Playful styling may feel informal",
-  "rationale": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey.",
+  "strengths": "Three illustrated shops · Printable shop window",
+  "tradeoffs": "The street takes more scrolling on a narrow phone",
+  "rationale": "Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Professional services",
-  "layout": "Grid",
-  "interaction": "Filtering",
+  "layout": "Illustrated street",
+  "interaction": "Window arrangement",
   "density": "Medium",
   "motion": "Static",
-  "mobileNotes": "The storefront stacks above the collection",
-  "accessibility": "The storefront metaphor can obscure the portfolio purpose.",
+  "mobileNotes": "Shops stack down the street. Shelf controls wrap below the illustration.",
+  "accessibility": "Use Tab to reach each action. Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
   "collection": "Portfolio studies",
   "visualLanguage": "Illustrated",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Grid with filtering",
+  "desktopNotes": "Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Hand-drawn storefront, warm serif lettering and awning",
@@ -32,7 +32,9 @@
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
   ],
   "scope": "Full website",
   "routes": [
@@ -46,7 +48,7 @@
     },
     {
       "path": "workshop.html",
-      "label": "Workshop"
+      "label": "Window"
     },
     {
       "path": "parcel.html",
@@ -64,5 +66,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey."
+  "task": "Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop."
 }

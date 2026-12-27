@@ -5,19 +5,23 @@
   "audience": "Home renovators",
   "style": "Oak drafting board",
   "visualLanguage": "Oak drafting board",
-  "layout": "Scaled room preview beside dimension sliders",
-  "interaction": "Adjust room dimensions and allowance",
+  "layout": "Staggered flooring courses with a surplus ledger",
+  "interaction": "Edit room dimensions and cut reserve",
   "goal": "Estimate flooring cartons",
   "intent": "Estimate flooring cartons",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Visible rounding and overage",
   "tradeoffs": "Rectangular rooms only",
-  "rationale": "Showing area, allowance and rounded cartons separately makes the flooring estimation stages auditable.",
+  "rationale": "Rounding complete cartons after adding cutting allowance keeps extra material visible.",
   "research": [
     {
       "url": "https://www.homedepot.com/hdus/en_US/DTCCOM/HomePage/Brand_Pages/Armstrong/Docs/armstrong_flooring_guide.pdf#page=2",
       "application": "Showing area, allowance and rounded cartons separately makes the flooring estimation stages auditable."
+    },
+    {
+      "url": "https://www.homedepot.com/hdus/en_US/DTCCOM/HomePage/Brand_Pages/Armstrong/Docs/armstrong_flooring_guide.pdf#page=2",
+      "application": "Rounding complete cartons after adding cutting allowance keeps extra material visible."
     }
   ],
   "researchRefs": [
@@ -28,26 +32,28 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Measure"
+      "label": "Survey"
     },
     {
       "path": "index.html#explore",
-      "label": "Cartons"
+      "label": "Board layout"
     },
     {
       "path": "index.html#guide",
-      "label": "Method"
+      "label": "Allowance"
     },
     {
       "path": "index.html#review",
-      "label": "Estimate"
+      "label": "Materials estimate"
     }
   ],
   "features": [
-    "Adjust room dimensions and allowance",
-    "Cartons",
-    "Method",
-    "Estimate"
+    "Survey",
+    "Board layout",
+    "Allowance",
+    "Materials estimate",
+    "Edit room dimensions and cut reserve",
+    "Itemized carton estimate"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -63,13 +69,14 @@
     "https://www.homedepot.com/hdus/en_US/DTCCOM/HomePage/Brand_Pages/Armstrong/Docs/armstrong_flooring_guide.pdf#page=2"
   ],
   "density": "Medium",
-  "desktopNotes": "Scaled room preview beside dimension sliders · Adjust room dimensions and allowance",
-  "mobileNotes": "Check the cartons view and the measure controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Rectangular rooms only.",
-  "task": "Adjust room dimensions and allowance → Cartons → Method → Estimate",
+  "desktopNotes": "Staggered flooring courses with a surplus ledger",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Edit room dimensions and cut reserve → Itemized carton estimate",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Itemized carton estimate"
 }

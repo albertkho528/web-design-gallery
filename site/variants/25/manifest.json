@@ -5,23 +5,28 @@
   "audience": "Groups planning a retreat",
   "style": "Layered sunset landscapes",
   "visualLanguage": "Layered sunset landscapes",
-  "layout": "Panoramic masthead and floating search ribbon",
-  "interaction": "Guest capacity and amenity matching with stay totals",
+  "layout": "Lakefront calendar and cabin ledger",
+  "interaction": "Match a group to a dock and dated stay, then attach a trail",
   "goal": "Find a cabin",
   "intent": "Find a cabin",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Cost for entire stay · Explicit no-match state",
   "tradeoffs": "No date inventory",
-  "rationale": "Capacity and amenity filters narrow stays together while the number of nights adjusts the full price.",
+  "rationale": "Availability is a date decision. Compare capacity, dock access and trip totals before matching a walk to the cabin.",
   "research": [
     {
       "url": "https://www.airbnb.com/help/article/479",
       "application": "Capacity and amenity filters narrow stays together while the number of nights adjusts the full price."
+    },
+    {
+      "url": "https://www.recreation.gov/camping/campsites/92108",
+      "application": "Availability is a date decision. Compare capacity, dock access and trip totals before matching a walk to the cabin."
     }
   ],
   "researchRefs": [
-    "https://www.airbnb.com/help/article/479"
+    "https://www.airbnb.com/help/article/479",
+    "https://www.recreation.gov/camping/campsites/92108"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
@@ -32,22 +37,24 @@
     },
     {
       "path": "index.html#explore",
-      "label": "Cabin tour"
+      "label": "Cabin calendar"
     },
     {
       "path": "index.html#guide",
-      "label": "Lake walks"
+      "label": "Trailheads"
     },
     {
       "path": "index.html#review",
-      "label": "Stay plan"
+      "label": "Itinerary"
     }
   ],
   "features": [
-    "Guest capacity and amenity matching with stay totals",
-    "Cabin tour",
-    "Lake walks",
-    "Stay plan"
+    "Find a stay",
+    "Cabin calendar",
+    "Trailheads",
+    "Itinerary",
+    "Match a group to a dock and dated stay, then attach a trail",
+    "Editable dated itinerary with arrival"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://www.airbnb.com/help/article/479"
+    "https://www.airbnb.com/help/article/479",
+    "https://www.recreation.gov/camping/campsites/92108"
   ],
   "density": "Medium",
-  "desktopNotes": "Panoramic masthead and floating search ribbon · Guest capacity and amenity matching with stay totals",
-  "mobileNotes": "Check the cabin tour view and the find a stay controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No date inventory.",
-  "task": "Guest capacity and amenity matching with stay totals → Cabin tour → Lake walks → Stay plan",
+  "desktopNotes": "Lakefront calendar and cabin ledger",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Match a group to a dock and dated stay, then attach a trail → Editable dated itinerary with arrival",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Editable dated itinerary with arrival"
 }

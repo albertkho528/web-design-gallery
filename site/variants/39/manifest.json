@@ -5,30 +5,35 @@
   "audience": "Independent day trippers",
   "style": "Postcard map and dotted route",
   "visualLanguage": "Postcard map and dotted route",
-  "layout": "Illustrated island and stop picker",
-  "interaction": "Add stops and reorder timed itinerary",
+  "layout": "Numbered island map and time budget",
+  "interaction": "Reorder stops and reconcile walking time",
   "goal": "Organize a day trip",
   "intent": "Organize a day trip",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Reordering without dragging",
   "tradeoffs": "No transport estimates",
-  "rationale": "Multiple stops can be rearranged by keyboard so visitors can make their own sequence instead of following a fixed tour.",
+  "rationale": "A written itinerary needs destinations and expected times so the route can be checked against a return window.",
   "research": [
     {
       "url": "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
       "application": "Multiple stops can be rearranged by keyboard so visitors can make their own sequence instead of following a fixed tour."
+    },
+    {
+      "url": "https://www.nps.gov/articles/gtgtripplan.htm/index.htm",
+      "application": "A written itinerary needs destinations and expected times so the route can be checked against a return window."
     }
   ],
   "researchRefs": [
-    "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en"
+    "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
+    "https://www.nps.gov/articles/gtgtripplan.htm/index.htm"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Island"
+      "label": "Gull Key"
     },
     {
       "path": "index.html#explore",
@@ -40,14 +45,16 @@
     },
     {
       "path": "index.html#review",
-      "label": "Day plan"
+      "label": "Daylight"
     }
   ],
   "features": [
-    "Add stops and reorder timed itinerary",
+    "Gull Key",
     "Route order",
     "Field notes",
-    "Day plan"
+    "Daylight",
+    "Reorder stops and reconcile walking time",
+    "Clocked route with travel separated"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Plan a visit",
   "references": [
-    "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en"
+    "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
+    "https://www.nps.gov/articles/gtgtripplan.htm/index.htm"
   ],
   "density": "Medium",
-  "desktopNotes": "Illustrated island and stop picker · Add stops and reorder timed itinerary",
-  "mobileNotes": "Check the route order view and the island controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No transport estimates.",
-  "task": "Add stops and reorder timed itinerary → Route order → Field notes → Day plan",
+  "desktopNotes": "Numbered island map and time budget",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Reorder stops and reconcile walking time → Clocked route with travel separated",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Clocked route with travel separated"
 }

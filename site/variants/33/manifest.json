@@ -5,19 +5,23 @@
   "audience": "People planning routine visits",
   "style": "High-contrast civic wayfinding",
   "visualLanguage": "High-contrast civic wayfinding",
-  "layout": "Visit directory with split contact pathways",
-  "interaction": "Choose contact channel and access arrangements",
+  "layout": "Plain language access checklist",
+  "interaction": "Switch request channels and prepare for arrival",
   "goal": "Prepare for a routine appointment",
   "intent": "Prepare for a routine appointment",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "No health data requested",
   "tradeoffs": "No actual appointments",
-  "rationale": "Separate phone and online pathways make appointment access options explicit without gathering personal information.",
+  "rationale": "Phone windows and online appointment preferences require different preparation and both need confirmation.",
   "research": [
     {
       "url": "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/",
       "application": "Separate phone and online pathways make appointment access options explicit without gathering personal information."
+    },
+    {
+      "url": "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/",
+      "application": "Phone windows and online appointment preferences require different preparation and both need confirmation."
     }
   ],
   "researchRefs": [
@@ -28,26 +32,28 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Appointments"
+      "label": "Reception"
     },
     {
       "path": "index.html#explore",
-      "label": "Access options"
+      "label": "Contact options"
     },
     {
       "path": "index.html#guide",
-      "label": "Arrival guide"
+      "label": "Access"
     },
     {
       "path": "index.html#review",
-      "label": "My checklist"
+      "label": "Arrival list"
     }
   ],
   "features": [
-    "Choose contact channel and access arrangements",
-    "Access options",
-    "Arrival guide",
-    "My checklist"
+    "Reception",
+    "Contact options",
+    "Access",
+    "Arrival list",
+    "Switch request channels and prepare for arrival",
+    "Large print arrival instructions"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -63,13 +69,14 @@
     "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/"
   ],
   "density": "Medium",
-  "desktopNotes": "Visit directory with split contact pathways · Choose contact channel and access arrangements",
-  "mobileNotes": "Check the access options view and the appointments controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No actual appointments.",
-  "task": "Choose contact channel and access arrangements → Access options → Arrival guide → My checklist",
+  "desktopNotes": "Plain language access checklist",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Switch request channels and prepare for arrival → Large print arrival instructions",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Large print arrival instructions"
 }

@@ -3,36 +3,38 @@
   "title": "Scope Studio",
   "audience": "Founders",
   "style": "Product",
-  "strengths": "Transparent scope · Editable enquiry",
-  "tradeoffs": "Requires a selection before a useful brief",
-  "rationale": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
+  "strengths": "Live totals · Explicit ownership of each language review",
+  "tradeoffs": "Detailed inventory takes more space on mobile",
+  "rationale": "Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
   "goal": "Plan a website",
   "desktop": "desktop.png",
   "purpose": "Services",
   "industry": "Professional services",
-  "layout": "Guided steps",
-  "interaction": "Configurator",
+  "layout": "Editable inventory",
+  "interaction": "Work allocation",
   "density": "Medium",
   "motion": "Static",
-  "mobileNotes": "Choices precede the enquiry summary",
-  "accessibility": "Review the summary after changing an option.",
+  "mobileNotes": "Each inventory record becomes a labeled block.",
+  "accessibility": "Use Tab to reach each action. Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
   "collection": "Portfolio studies",
   "visualLanguage": "Product",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Guided steps with configurator",
+  "desktopNotes": "Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
-  "description": "Compact lavender configurator with diagram icons",
+  "description": "Lavender production inventory with diagram icons and reviewer queues",
   "intendedAudience": "Buyers comparing website options",
   "references": [
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://www.w3.org/WAI/tutorials/tables/"
   ],
   "scope": "Full website",
   "routes": [
@@ -46,11 +48,11 @@
     },
     {
       "path": "inventory.html",
-      "label": "Inventory"
+      "label": "Coverage"
     },
     {
       "path": "delivery.html",
-      "label": "Delivery"
+      "label": "Review queue"
     },
     {
       "path": "scope.html",
@@ -64,5 +66,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate."
+  "task": "Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues."
 }

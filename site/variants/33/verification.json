@@ -1,53 +1,345 @@
 {
   "id": "33",
-  "features": [
-    "Choose contact channel and access arrangements",
-    "Access options",
-    "Arrival guide",
-    "My checklist"
-  ],
-  "flow": "Choose contact channel and access arrangements → Access options → Arrival guide → My checklist",
+  "browser": "156.0.8078.79",
+  "source": "d7451d0123dcebb2859faa972c21d6fe8f00160e6d70411ef560b26ee97e1c37",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          ".pathways_button~Call preparation",
+          "explore"
+        ],
+        [
+          "#time0~Weekday",
+          "explore"
+        ],
+        [
+          "#how1~Time cleared",
+          "explore"
+        ],
+        [
+          "#time1~Thursday",
+          "explore"
+        ],
+        [
+          "guide~Getting inside",
+          "guide"
+        ],
+        [
+          "#seat1~Quiet",
+          "guide"
+        ],
+        [
+          "review~Thursday 2 pm",
+          "review"
+        ],
+        [
+          "#print1~Quiet room",
+          "review"
+        ],
+        [
+          ".paper_input Space~reception",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          ".pathways_button~Call preparation",
+          "explore"
+        ],
+        [
+          "#time0~Weekday",
+          "explore"
+        ],
+        [
+          "#how1~Time cleared",
+          "explore"
+        ],
+        [
+          "#time1~Thursday",
+          "explore"
+        ],
+        [
+          "guide~Getting inside",
+          "guide"
+        ],
+        [
+          "#seat1~Quiet",
+          "guide"
+        ],
+        [
+          "review~Thursday 2 pm",
+          "review"
+        ],
+        [
+          "#print1~Quiet room",
+          "review"
+        ],
+        [
+          ".paper_input Space~reception",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          ".pathways_button~Call preparation",
+          "explore"
+        ],
+        [
+          "#time0~Weekday",
+          "explore"
+        ],
+        [
+          "#how1~Time cleared",
+          "explore"
+        ],
+        [
+          "#time1~Thursday",
+          "explore"
+        ],
+        [
+          "guide~Getting inside",
+          "guide"
+        ],
+        [
+          "#seat1~Quiet",
+          "guide"
+        ],
+        [
+          "review~Thursday 2 pm",
+          "review"
+        ],
+        [
+          "#print1~Quiet room",
+          "review"
+        ],
+        [
+          ".paper_input Space~reception",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          ".pathways_button~Call preparation",
+          "explore"
+        ],
+        [
+          "#time0~Weekday",
+          "explore"
+        ],
+        [
+          "#how1~Time cleared",
+          "explore"
+        ],
+        [
+          "#time1~Thursday",
+          "explore"
+        ],
+        [
+          "guide~Getting inside",
+          "guide"
+        ],
+        [
+          "#seat1~Quiet",
+          "guide"
+        ],
+        [
+          "review~Thursday 2 pm",
+          "review"
+        ],
+        [
+          "#print1~Quiet room",
+          "review"
+        ],
+        [
+          ".paper_input Space~reception",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Reception",
+    "Contact options",
+    "Access",
+    "Arrival list",
+    "Switch request channels and prepare for arrival",
+    "Large print arrival instructions"
+  ],
+  "flow": "Switch request channels and prepare for arrival \u2192 Large print arrival instructions",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +348,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

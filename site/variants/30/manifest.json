@@ -5,49 +5,56 @@
   "audience": "Studio members",
   "style": "Lime typography and orbit drawing",
   "visualLanguage": "Lime typography and orbit drawing",
-  "layout": "Day tabs over timetable",
-  "interaction": "Choose a day and join a class or waitlist preview",
+  "layout": "Seven day training grid",
+  "interaction": "Filter sessions and mix waitlists with open classes",
   "goal": "Plan a class",
   "intent": "Plan a class",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Full classes explicitly identified",
   "tradeoffs": "Three-day sample",
-  "rationale": "Day and time browsing lead to a class detail check before the reservation preview.",
+  "rationale": "Class discovery needs a timetable alongside equipment and arrival details.",
   "research": [
     {
       "url": "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
       "application": "Day and time browsing lead to a class detail check before the reservation preview."
+    },
+    {
+      "url": "https://classpass.com/studios/new-york-pilates---flatiron?search-id=40308447101020305",
+      "application": "Class discovery needs a timetable alongside equipment and arrival details."
     }
   ],
   "researchRefs": [
-    "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation"
+    "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
+    "https://classpass.com/studios/new-york-pilates---flatiron?search-id=40308447101020305"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Timetable"
+      "label": "Today"
     },
     {
       "path": "index.html#explore",
-      "label": "Class details"
+      "label": "Seven days"
     },
     {
       "path": "index.html#guide",
-      "label": "First visit"
+      "label": "Class lab"
     },
     {
       "path": "index.html#review",
-      "label": "My session"
+      "label": "My week"
     }
   ],
   "features": [
-    "Choose a day and join a class or waitlist preview",
-    "Class details",
-    "First visit",
-    "My session"
+    "Today",
+    "Seven days",
+    "Class lab",
+    "My week",
+    "Filter sessions and mix waitlists with open classes",
+    "Personal kit and attendance schedule"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation"
+    "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
+    "https://classpass.com/studios/new-york-pilates---flatiron?search-id=40308447101020305"
   ],
   "density": "Medium",
-  "desktopNotes": "Day tabs over timetable · Choose a day and join a class or waitlist preview",
-  "mobileNotes": "Check the class details view and the timetable controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Three-day sample.",
-  "task": "Choose a day and join a class or waitlist preview → Class details → First visit → My session",
+  "desktopNotes": "Seven day training grid",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Filter sessions and mix waitlists with open classes → Personal kit and attendance schedule",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Personal kit and attendance schedule"
 }

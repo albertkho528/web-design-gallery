@@ -5,49 +5,56 @@
   "audience": "Neighborhood customers",
   "style": "Bright printshop signage",
   "visualLanguage": "Bright printshop signage",
-  "layout": "Opening-hours directory with service switches",
-  "interaction": "Match service and visit time to branches",
+  "layout": "Print production job ticket and hours strips",
+  "interaction": "Match paper format, finish and pickup window to equipped counters",
   "goal": "Choose a pickup counter",
   "intent": "Choose a pickup counter",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Hours and services visible together",
   "tradeoffs": "No real location data",
-  "rationale": "Location details combine services and operating hours to help someone choose a branch without relying on a map.",
+  "rationale": "Document size and finishing options determine which print counter can handle a job. A visible exclusion reason offers a way to revise.",
   "research": [
     {
       "url": "https://developers.google.com/maps/architecture/store-locator",
       "application": "Location details combine services and operating hours to help someone choose a branch without relying on a map."
+    },
+    {
+      "url": "https://www.office.fedex.com/default/document-printing",
+      "application": "Document size and finishing options determine which print counter can handle a job. A visible exclusion reason offers a way to revise."
     }
   ],
   "researchRefs": [
-    "https://developers.google.com/maps/architecture/store-locator"
+    "https://developers.google.com/maps/architecture/store-locator",
+    "https://www.office.fedex.com/default/document-printing"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Directory"
+      "label": "Print ticket"
     },
     {
       "path": "index.html#explore",
-      "label": "Branch"
+      "label": "Counter match"
     },
     {
       "path": "index.html#guide",
-      "label": "Print guide"
+      "label": "Finishing guide"
     },
     {
       "path": "index.html#review",
-      "label": "Visit slip"
+      "label": "Pickup card"
     }
   ],
   "features": [
-    "Match service and visit time to branches",
-    "Branch",
-    "Print guide",
-    "Visit slip"
+    "Print ticket",
+    "Counter match",
+    "Finishing guide",
+    "Pickup card",
+    "Match paper format, finish and pickup window to equipped counters",
+    "Branch-specific preparation card"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://developers.google.com/maps/architecture/store-locator"
+    "https://developers.google.com/maps/architecture/store-locator",
+    "https://www.office.fedex.com/default/document-printing"
   ],
   "density": "Medium",
-  "desktopNotes": "Opening-hours directory with service switches · Match service and visit time to branches",
-  "mobileNotes": "Check the branch view and the directory controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No real location data.",
-  "task": "Match service and visit time to branches → Branch → Print guide → Visit slip",
+  "desktopNotes": "Print production job ticket and hours strips",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Match paper format, finish and pickup window to equipped counters → Branch-specific preparation card",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Branch-specific preparation card"
 }

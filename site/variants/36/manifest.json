@@ -5,23 +5,28 @@
   "audience": "Procurement staff",
   "style": "Technical tables and dimension marks",
   "visualLanguage": "Technical tables and dimension marks",
-  "layout": "Parametric SKU table with filter rail",
-  "interaction": "Filter stock and calculate bulk packs",
+  "layout": "Parameter table with highlighted dimension drawing",
+  "interaction": "Track a filtered bolt through surplus and supply calculations",
   "goal": "Draft a supply request",
   "intent": "Draft a supply request",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Units beside specifications",
   "tradeoffs": "Small fictional SKU set",
-  "rationale": "Parametric narrowing by diameter and finish lets buyers compare only relevant SKUs before checking pack multiples.",
+  "rationale": "Product codes tie finish and length to the same dimensional record. Changing a filter visibly updates the active part.",
   "research": [
     {
       "url": "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
       "application": "Parametric narrowing by diameter and finish lets buyers compare only relevant SKUs before checking pack multiples."
+    },
+    {
+      "url": "https://www.fastenal.com/product/details/10209",
+      "application": "Product codes tie finish and length to the same dimensional record. Changing a filter visibly updates the active part."
     }
   ],
   "researchRefs": [
-    "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745"
+    "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
+    "https://www.fastenal.com/product/details/10209"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
@@ -32,22 +37,24 @@
     },
     {
       "path": "index.html#explore",
-      "label": "Specification"
+      "label": "Dimension drawing"
     },
     {
       "path": "index.html#guide",
-      "label": "Supply terms"
+      "label": "Pack breakdown"
     },
     {
       "path": "index.html#review",
-      "label": "Request"
+      "label": "Requisition"
     }
   ],
   "features": [
-    "Filter stock and calculate bulk packs",
-    "Specification",
-    "Supply terms",
-    "Request"
+    "Parts",
+    "Dimension drawing",
+    "Pack breakdown",
+    "Requisition",
+    "Track a filtered bolt through surplus and supply calculations",
+    "SKU-specific requisition with requested and supplied units"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Shop",
   "references": [
-    "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745"
+    "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
+    "https://www.fastenal.com/product/details/10209"
   ],
   "density": "High",
-  "desktopNotes": "Parametric SKU table with filter rail · Filter stock and calculate bulk packs",
-  "mobileNotes": "Check the specification view and the parts controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Small fictional SKU set.",
-  "task": "Filter stock and calculate bulk packs → Specification → Supply terms → Request",
+  "desktopNotes": "Parameter table with highlighted dimension drawing",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Track a filtered bolt through surplus and supply calculations → SKU-specific requisition with requested and supplied units",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "SKU-specific requisition with requested and supplied units"
 }

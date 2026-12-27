@@ -1,53 +1,345 @@
 {
   "id": "26",
-  "features": [
-    "Linked map pins and rent list",
-    "Home details",
-    "Area guide",
-    "Tour"
-  ],
-  "flow": "Linked map pins and rent list → Home details → Area guide → Tour",
+  "browser": "156.0.8078.79",
+  "source": "471282d1adacf5e945f04e4961b6df204f7233534a1ff086257d738d2a2c2a7b",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#homes_button:nth-child(2)~$1280",
+          "home"
+        ],
+        [
+          "explore~Canal loft",
+          "explore"
+        ],
+        [
+          ".tour26~Pin at least",
+          "review"
+        ],
+        [
+          "explore~Floor plans",
+          "explore"
+        ],
+        [
+          "#pin1~Plan a tour",
+          "explore"
+        ],
+        [
+          "#place2~Park house",
+          "explore"
+        ],
+        [
+          "#pin2~$1540",
+          "explore"
+        ],
+        [
+          ".tour26~10 min transfer",
+          "review"
+        ],
+        [
+          "#first2~09:00\u201309:30 \u00b7 Park house",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#homes_button:nth-child(2)~$1280",
+          "home"
+        ],
+        [
+          "explore~Canal loft",
+          "explore"
+        ],
+        [
+          ".tour26~Pin at least",
+          "review"
+        ],
+        [
+          "explore~Floor plans",
+          "explore"
+        ],
+        [
+          "#pin1~Plan a tour",
+          "explore"
+        ],
+        [
+          "#place2~Park house",
+          "explore"
+        ],
+        [
+          "#pin2~$1540",
+          "explore"
+        ],
+        [
+          ".tour26~10 min transfer",
+          "review"
+        ],
+        [
+          "#first2~09:00\u201309:30 \u00b7 Park house",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#homes_button:nth-child(2)~$1280",
+          "home"
+        ],
+        [
+          "explore~Canal loft",
+          "explore"
+        ],
+        [
+          ".tour26~Pin at least",
+          "review"
+        ],
+        [
+          "explore~Floor plans",
+          "explore"
+        ],
+        [
+          "#pin1~Plan a tour",
+          "explore"
+        ],
+        [
+          "#place2~Park house",
+          "explore"
+        ],
+        [
+          "#pin2~$1540",
+          "explore"
+        ],
+        [
+          ".tour26~10 min transfer",
+          "review"
+        ],
+        [
+          "#first2~09:00\u201309:30 \u00b7 Park house",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#homes_button:nth-child(2)~$1280",
+          "home"
+        ],
+        [
+          "explore~Canal loft",
+          "explore"
+        ],
+        [
+          ".tour26~Pin at least",
+          "review"
+        ],
+        [
+          "explore~Floor plans",
+          "explore"
+        ],
+        [
+          "#pin1~Plan a tour",
+          "explore"
+        ],
+        [
+          "#place2~Park house",
+          "explore"
+        ],
+        [
+          "#pin2~$1540",
+          "explore"
+        ],
+        [
+          ".tour26~10 min transfer",
+          "review"
+        ],
+        [
+          "#first2~09:00\u201309:30 \u00b7 Park house",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Map & list",
+    "Floor plans",
+    "Neighborhoods",
+    "Viewing day",
+    "Pin properties from synchronized map or list and order a visit",
+    "Viewing schedule with travel gaps"
+  ],
+  "flow": "Pin properties from synchronized map or list and order a visit \u2192 Viewing schedule with travel gaps",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +348,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

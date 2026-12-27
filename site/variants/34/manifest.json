@@ -5,49 +5,56 @@
   "audience": "People exploring consultation formats",
   "style": "Letterpress docket and numbered tabs",
   "visualLanguage": "Letterpress docket and numbered tabs",
-  "layout": "Single-question interview",
-  "interaction": "Branching topic and meeting agenda",
+  "layout": "Editable matter folders and rankable agenda slips",
+  "interaction": "Arrange topics, prioritize questions and classify preparation documents",
   "goal": "Prepare an enquiry outline",
   "intent": "Prepare an enquiry outline",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "No free-text case data",
   "tradeoffs": "No case-specific advice",
-  "rationale": "One question per step keeps the consultation topic separate from meeting goals and review.",
+  "rationale": "Meeting preparation starts with a visitor’s questions and the documents available to discuss. No legal decisions or free text enter the demo.",
   "research": [
     {
       "url": "https://design-system.service.gov.uk/patterns/question-pages/",
       "application": "One question per step keeps the consultation topic separate from meeting goals and review."
+    },
+    {
+      "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/representing-myself/dealing-with-my-lawyer/meeting-with-your-lawyer",
+      "application": "Meeting preparation starts with a visitor’s questions and the documents available to discuss. No legal decisions or free text enter the demo."
     }
   ],
   "researchRefs": [
-    "https://design-system.service.gov.uk/patterns/question-pages/"
+    "https://design-system.service.gov.uk/patterns/question-pages/",
+    "https://www.legalaid.nsw.gov.au/ways-to-get-help/representing-myself/dealing-with-my-lawyer/meeting-with-your-lawyer"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Topic"
+      "label": "Agenda desk"
     },
     {
       "path": "index.html#explore",
-      "label": "Meeting goal"
+      "label": "Question order"
     },
     {
       "path": "index.html#guide",
-      "label": "Office guide"
+      "label": "Document file"
     },
     {
       "path": "index.html#review",
-      "label": "Outline"
+      "label": "Conversation plan"
     }
   ],
   "features": [
-    "Branching topic and meeting agenda",
-    "Meeting goal",
-    "Office guide",
-    "Outline"
+    "Agenda desk",
+    "Question order",
+    "Document file",
+    "Conversation plan",
+    "Arrange topics, prioritize questions and classify preparation documents",
+    "Printable meeting outline with explicit exclusions"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Plan a project",
   "references": [
-    "https://design-system.service.gov.uk/patterns/question-pages/"
+    "https://design-system.service.gov.uk/patterns/question-pages/",
+    "https://www.legalaid.nsw.gov.au/ways-to-get-help/representing-myself/dealing-with-my-lawyer/meeting-with-your-lawyer"
   ],
   "density": "Medium",
-  "desktopNotes": "Single-question interview · Branching topic and meeting agenda",
-  "mobileNotes": "Check the meeting goal view and the topic controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No case-specific advice.",
-  "task": "Branching topic and meeting agenda → Meeting goal → Office guide → Outline",
+  "desktopNotes": "Editable matter folders and rankable agenda slips",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Arrange topics, prioritize questions and classify preparation documents → Printable meeting outline with explicit exclusions",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Printable meeting outline with explicit exclusions"
 }

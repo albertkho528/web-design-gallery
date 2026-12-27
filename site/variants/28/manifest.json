@@ -5,23 +5,28 @@
   "audience": "Wardrobe planners",
   "style": "Editorial color blocking",
   "visualLanguage": "Editorial color blocking",
-  "layout": "Triptych runway with numbered garments",
-  "interaction": "Open a look and coordinate layers",
+  "layout": "Wardrobe rail and layered garment plate",
+  "interaction": "Style a trench and check ease",
   "goal": "Compose an outfit",
   "intent": "Compose an outfit",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Side-by-side silhouettes",
   "tradeoffs": "Limited capsule",
-  "rationale": "Complementary-item recommendations become a styling room where a visitor pairs a coat with another piece.",
+  "rationale": "Layering a work shirt under outerwear makes shoulder ease a practical styling decision.",
   "research": [
     {
       "url": "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
       "application": "Complementary-item recommendations become a styling room where a visitor pairs a coat with another piece."
+    },
+    {
+      "url": "https://www.patagonia.com/worn-wear/product/used-mens-shop-shirt/53295WW-NENA.html?cgid=worn-wear-new-arrivals",
+      "application": "Layering a work shirt under outerwear makes shoulder ease a practical styling decision."
     }
   ],
   "researchRefs": [
-    "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations"
+    "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
+    "https://www.patagonia.com/worn-wear/product/used-mens-shop-shirt/53295WW-NENA.html?cgid=worn-wear-new-arrivals"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
@@ -32,7 +37,7 @@
     },
     {
       "path": "index.html#explore",
-      "label": "Styling room"
+      "label": "Wardrobe"
     },
     {
       "path": "index.html#guide",
@@ -40,14 +45,16 @@
     },
     {
       "path": "index.html#review",
-      "label": "My look"
+      "label": "Outfit"
     }
   ],
   "features": [
-    "Open a look and coordinate layers",
-    "Styling room",
+    "Collection",
+    "Wardrobe",
     "Fit notes",
-    "My look"
+    "Outfit",
+    "Style a trench and check ease",
+    "Editable illustrated outfit"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Shop",
   "references": [
-    "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations"
+    "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
+    "https://www.patagonia.com/worn-wear/product/used-mens-shop-shirt/53295WW-NENA.html?cgid=worn-wear-new-arrivals"
   ],
   "density": "Medium",
-  "desktopNotes": "Triptych runway with numbered garments · Open a look and coordinate layers",
-  "mobileNotes": "Check the styling room view and the collection controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Limited capsule.",
-  "task": "Open a look and coordinate layers → Styling room → Fit notes → My look",
+  "desktopNotes": "Wardrobe rail and layered garment plate",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Style a trench and check ease → Editable illustrated outfit",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Editable illustrated outfit"
 }

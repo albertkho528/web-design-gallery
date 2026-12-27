@@ -5,49 +5,56 @@
   "audience": "Direct shoppers",
   "style": "Citrus pop art",
   "visualLanguage": "Citrus pop art",
-  "layout": "Oversized wordmark and tilted pack",
-  "interaction": "Flavor preview and pack builder",
+  "layout": "Numbered case tray with individual editable cans",
+  "interaction": "Fill, swap and recount cans before packing",
   "goal": "Configure a drink",
   "intent": "Configure a drink",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Immediate visual feedback · Named flavors",
   "tradeoffs": "One product family",
-  "rationale": "A separate visual and tasting note for each variant lets shoppers compare flavors before choosing a pack.",
+  "rationale": "A flavor range becomes a capacity decision. The tray exposes remaining space and a textual count for every flavor.",
   "research": [
     {
       "url": "https://help.shopify.com/en/manual/products/variants/",
       "application": "A separate visual and tasting note for each variant lets shoppers compare flavors before choosing a pack."
+    },
+    {
+      "url": "https://drinkolipop.com/products/",
+      "application": "A flavor range becomes a capacity decision. The tray exposes remaining space and a textual count for every flavor."
     }
   ],
   "researchRefs": [
-    "https://help.shopify.com/en/manual/products/variants/"
+    "https://help.shopify.com/en/manual/products/variants/",
+    "https://drinkolipop.com/products/"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Mix"
+      "label": "Choose a case"
     },
     {
       "path": "index.html#explore",
-      "label": "Tasting notes"
+      "label": "Mix tray"
     },
     {
       "path": "index.html#guide",
-      "label": "Serve book"
+      "label": "Serving lab"
     },
     {
       "path": "index.html#review",
-      "label": "My pack"
+      "label": "Packed case"
     }
   ],
   "features": [
-    "Flavor preview and pack builder",
-    "Tasting notes",
-    "Serve book",
-    "My pack"
+    "Choose a case",
+    "Mix tray",
+    "Serving lab",
+    "Packed case",
+    "Fill, swap and recount cans before packing",
+    "Labeled case map and serving quantities"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Shop",
   "references": [
-    "https://help.shopify.com/en/manual/products/variants/"
+    "https://help.shopify.com/en/manual/products/variants/",
+    "https://drinkolipop.com/products/"
   ],
   "density": "Medium",
-  "desktopNotes": "Oversized wordmark and tilted pack · Flavor preview and pack builder",
-  "mobileNotes": "Check the tasting notes view and the mix controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. One product family.",
-  "task": "Flavor preview and pack builder → Tasting notes → Serve book → My pack",
+  "desktopNotes": "Numbered case tray with individual editable cans",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Fill, swap and recount cans before packing → Labeled case map and serving quantities",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Labeled case map and serving quantities"
 }

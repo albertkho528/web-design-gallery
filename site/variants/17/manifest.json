@@ -3,26 +3,26 @@
   "title": "The Kho Review",
   "audience": "Researchers",
   "style": "Editorial",
-  "strengths": "Scannable contents · Expandable briefs",
-  "tradeoffs": "Denser first view",
-  "rationale": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
+  "strengths": "Passage-level editing · Ordered edition export",
+  "tradeoffs": "Repeated marks add controls to the reading column",
+  "rationale": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
   "goal": "Explain research",
   "desktop": "desktop.png",
   "purpose": "Research",
   "industry": "Finance",
-  "layout": "Columns",
-  "interaction": "Disclosure",
+  "layout": "Newspaper",
+  "interaction": "Passage editing",
   "density": "High",
   "motion": "Static",
-  "mobileNotes": "Articles stack in reading order",
-  "accessibility": "Expand each brief to read the complete notes.",
+  "mobileNotes": "Passages stack with move controls beneath each clipping.",
+  "accessibility": "Use Tab to reach each action. Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
   "collection": "Portfolio studies",
   "visualLanguage": "Editorial",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Columns with disclosure",
+  "desktopNotes": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Newsprint magazine with an illustrated lead",
@@ -32,7 +32,9 @@
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/"
   ],
   "scope": "Full website",
   "routes": [
@@ -64,5 +66,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading."
+  "task": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links."
 }

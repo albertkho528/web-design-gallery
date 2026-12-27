@@ -3,26 +3,26 @@
   "title": "Meridian",
   "audience": "Recruiters",
   "style": "Editorial",
-  "strengths": "Clear attribution · Detailed project notes",
-  "tradeoffs": "Subdued calls to action",
-  "rationale": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
+  "strengths": "Named responsibilities · Automatic time allocation",
+  "tradeoffs": "Long exhibit notes take space on small screens",
+  "rationale": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
   "goal": "Introduce yourself",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Finance",
-  "layout": "Long page",
-  "interaction": "Section links",
+  "layout": "Agenda rail",
+  "interaction": "Time allocation",
   "density": "High",
   "motion": "Static",
-  "mobileNotes": "Sections form a continuous reading column",
-  "accessibility": "Section links help readers skip longer passages.",
+  "mobileNotes": "Compact agenda links precede the timetable.",
+  "accessibility": "Use Tab to reach each action. Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
   "collection": "Portfolio studies",
   "visualLanguage": "Editorial",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Long page with section links",
+  "desktopNotes": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Navy and brass editorial layout with a persistent contents rail",
@@ -32,7 +32,9 @@
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://www.w3.org/WAI/tutorials/tables/"
   ],
   "scope": "Full website",
   "routes": [
@@ -64,5 +66,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review."
+  "task": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic."
 }

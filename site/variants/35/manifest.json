@@ -5,38 +5,43 @@
   "audience": "Small sellers",
   "style": "Dispatch labels in cobalt and safety orange",
   "visualLanguage": "Dispatch labels in cobalt and safety orange",
-  "layout": "Origin-to-destination strip above dispatch desk",
-  "interaction": "Zone and weight rate comparison",
+  "layout": "Parallel dispatch tracks",
+  "interaction": "Recover invalid routes and choose freight speed",
   "goal": "Prepare shipment quote",
   "intent": "Prepare shipment quote",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Transparent rate arithmetic",
   "tradeoffs": "Sample routes only",
-  "rationale": "Origin, destination and parcel weight precede the service comparison so changes in zone affect both rates.",
+  "rationale": "Origin, destination and shipment weight jointly determine which services to compare.",
   "research": [
     {
       "url": "https://wwwapps.ups.com/ctc/reque",
       "application": "Origin, destination and parcel weight precede the service comparison so changes in zone affect both rates."
+    },
+    {
+      "url": "https://wwwapps.ups.com/ctc/request?appid=ctc&loc=en_US&st=1788198803770",
+      "application": "Origin, destination and shipment weight jointly determine which services to compare."
     }
   ],
   "researchRefs": [
-    "https://wwwapps.ups.com/ctc/reque"
+    "https://wwwapps.ups.com/ctc/reque",
+    "https://wwwapps.ups.com/ctc/request?appid=ctc&loc=en_US&st=1788198803770"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Parcel"
+      "label": "Rate desk"
     },
     {
       "path": "index.html#explore",
-      "label": "Service levels"
+      "label": "Service lanes"
     },
     {
       "path": "index.html#guide",
-      "label": "Rate guide"
+      "label": "Tariff"
     },
     {
       "path": "index.html#review",
@@ -44,10 +49,12 @@
     }
   ],
   "features": [
-    "Zone and weight rate comparison",
-    "Service levels",
-    "Rate guide",
-    "Dispatch note"
+    "Rate desk",
+    "Service lanes",
+    "Tariff",
+    "Dispatch note",
+    "Recover invalid routes and choose freight speed",
+    "Handover note with fee breakdown"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Plan a project",
   "references": [
-    "https://wwwapps.ups.com/ctc/reque"
+    "https://wwwapps.ups.com/ctc/reque",
+    "https://wwwapps.ups.com/ctc/request?appid=ctc&loc=en_US&st=1788198803770"
   ],
   "density": "Medium",
-  "desktopNotes": "Origin-to-destination strip above dispatch desk · Zone and weight rate comparison",
-  "mobileNotes": "Check the service levels view and the parcel controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Sample routes only.",
-  "task": "Zone and weight rate comparison → Service levels → Rate guide → Dispatch note",
+  "desktopNotes": "Parallel dispatch tracks",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Recover invalid routes and choose freight speed → Handover note with fee breakdown",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Handover note with fee breakdown"
 }

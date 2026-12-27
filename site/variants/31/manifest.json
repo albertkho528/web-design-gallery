@@ -5,19 +5,23 @@
   "audience": "Drivers",
   "style": "Graphite gauges and mechanic stencils",
   "visualLanguage": "Graphite gauges and mechanic stencils",
-  "layout": "Work order console",
-  "interaction": "Vehicle class and itemized labor calculator",
+  "layout": "Vehicle elevation with synchronized workbench",
+  "interaction": "Assign jobs and quantities to two scopes, compare labor and export one",
   "goal": "Review a service estimate",
   "intent": "Review a service estimate",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Explicit parts and labor",
   "tradeoffs": "No diagnostic recommendations",
-  "rationale": "Selecting a vehicle category before a repair gives an estimate tied to a specific sample configuration.",
+  "rationale": "A repair estimate depends on the selected vehicle. A system diagram opens the relevant parts and labor instead of presenting unrelated appointment times.",
   "research": [
     {
       "url": "https://repairpal.com/estimator",
       "application": "Selecting a vehicle category before a repair gives an estimate tied to a specific sample configuration."
+    },
+    {
+      "url": "https://repairpal.com/estimator",
+      "application": "A repair estimate depends on the selected vehicle. A system diagram opens the relevant parts and labor instead of presenting unrelated appointment times."
     }
   ],
   "researchRefs": [
@@ -28,26 +32,28 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Garage"
+      "label": "System map"
     },
     {
       "path": "index.html#explore",
-      "label": "Line items"
+      "label": "Parts & labor"
     },
     {
       "path": "index.html#guide",
-      "label": "Workshop"
+      "label": "Scope comparison"
     },
     {
       "path": "index.html#review",
-      "label": "Visit"
+      "label": "Work order"
     }
   ],
   "features": [
-    "Vehicle class and itemized labor calculator",
-    "Line items",
-    "Workshop",
-    "Visit"
+    "System map",
+    "Parts & labor",
+    "Scope comparison",
+    "Work order",
+    "Assign jobs and quantities to two scopes, compare labor and export one",
+    "Itemized text work order"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -63,13 +69,14 @@
     "https://repairpal.com/estimator"
   ],
   "density": "High",
-  "desktopNotes": "Work order console · Vehicle class and itemized labor calculator",
-  "mobileNotes": "Check the line items view and the garage controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No diagnostic recommendations.",
-  "task": "Vehicle class and itemized labor calculator → Line items → Workshop → Visit",
+  "desktopNotes": "Vehicle elevation with synchronized workbench",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Assign jobs and quantities to two scopes, compare labor and export one → Itemized text work order",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Itemized text work order"
 }

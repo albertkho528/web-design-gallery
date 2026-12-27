@@ -5,49 +5,56 @@
   "audience": "Independent publishers",
   "style": "Retro software labels",
   "visualLanguage": "Retro software labels",
-  "layout": "Billing switch above comparative feature matrix",
-  "interaction": "Change billing cycle and compare plan limits",
+  "layout": "Editorial capacity proof",
+  "interaction": "Find first plan limit under a sample workload",
   "goal": "Review a sample subscription",
   "intent": "Review a sample subscription",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Annual totals transparent",
   "tradeoffs": "Only two plans",
-  "rationale": "Showing billing period beside full-year cost makes the difference between monthly and annual plans explicit.",
+  "rationale": "Editorial seat limits and payment cadence are separate decisions. Show both annual totals at once.",
   "research": [
     {
       "url": "https://stripe.com/billing/subscriptions/pricing",
       "application": "Showing billing period beside full-year cost makes the difference between monthly and annual plans explicit."
+    },
+    {
+      "url": "https://ghost.org/pricing/",
+      "application": "Editorial seat limits and payment cadence are separate decisions. Show both annual totals at once."
     }
   ],
   "researchRefs": [
-    "https://stripe.com/billing/subscriptions/pricing"
+    "https://stripe.com/billing/subscriptions/pricing",
+    "https://ghost.org/pricing/"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Compare"
+      "label": "Plans"
     },
     {
       "path": "index.html#explore",
-      "label": "Plan details"
+      "label": "Test workload"
     },
     {
       "path": "index.html#guide",
-      "label": "Billing FAQ"
+      "label": "Yearly cost"
     },
     {
       "path": "index.html#review",
-      "label": "Preview"
+      "label": "Publication budget"
     }
   ],
   "features": [
-    "Change billing cycle and compare plan limits",
-    "Plan details",
-    "Billing FAQ",
-    "Preview"
+    "Plans",
+    "Test workload",
+    "Yearly cost",
+    "Publication budget",
+    "Find first plan limit under a sample workload",
+    "One year publishing budget with both billing cadences"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Shop",
   "references": [
-    "https://stripe.com/billing/subscriptions/pricing"
+    "https://stripe.com/billing/subscriptions/pricing",
+    "https://ghost.org/pricing/"
   ],
   "density": "Medium",
-  "desktopNotes": "Billing switch above comparative feature matrix · Change billing cycle and compare plan limits",
-  "mobileNotes": "Check the plan details view and the compare controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Only two plans.",
-  "task": "Change billing cycle and compare plan limits → Plan details → Billing FAQ → Preview",
+  "desktopNotes": "Editorial capacity proof",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Find first plan limit under a sample workload → One year publishing budget with both billing cadences",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "One year publishing budget with both billing cadences"
 }

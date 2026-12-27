@@ -5,19 +5,23 @@
   "audience": "Prospective commissioners",
   "style": "Restrained architectural monograph",
   "visualLanguage": "Restrained architectural monograph",
-  "layout": "Wide elevation with switchable plan",
-  "interaction": "Drawing switch and project brief",
+  "layout": "Measured drawing index",
+  "interaction": "Mark individual room priorities on a plan",
   "goal": "Prepare a project conversation",
   "intent": "Prepare a project conversation",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Spatial reasoning",
   "tradeoffs": "Single featured commission",
-  "rationale": "Pairing an elevation with a plan translates technical drawings into a legible walkthrough for non-specialists.",
+  "rationale": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines.",
   "research": [
     {
       "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
       "application": "Pairing an elevation with a plan translates technical drawings into a legible walkthrough for non-specialists."
+    },
+    {
+      "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+      "application": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines."
     }
   ],
   "researchRefs": [
@@ -28,26 +32,28 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Project"
+      "label": "No. 3"
     },
     {
       "path": "index.html#explore",
-      "label": "Design notes"
+      "label": "01 Plan"
     },
     {
       "path": "index.html#guide",
-      "label": "Practice"
+      "label": "02 Sections"
     },
     {
       "path": "index.html#review",
-      "label": "Brief"
+      "label": "03 Brief"
     }
   ],
   "features": [
-    "Drawing switch and project brief",
-    "Design notes",
-    "Practice",
-    "Brief"
+    "No. 3",
+    "01 Plan",
+    "02 Sections",
+    "03 Brief",
+    "Mark individual room priorities on a plan",
+    "Space by space survey brief"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -63,13 +69,14 @@
     "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
   ],
   "density": "Medium",
-  "desktopNotes": "Wide elevation with switchable plan · Drawing switch and project brief",
-  "mobileNotes": "Check the design notes view and the project controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Single featured commission.",
-  "task": "Drawing switch and project brief → Design notes → Practice → Brief",
+  "desktopNotes": "Measured drawing index",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Mark individual room priorities on a plan → Space by space survey brief",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Space by space survey brief"
 }

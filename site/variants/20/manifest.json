@@ -3,26 +3,26 @@
   "title": "Still Ridge",
   "audience": "Explorers",
   "style": "Minimal",
-  "strengths": "Low visual noise · One project in focus",
-  "tradeoffs": "Additional work requires selection",
-  "rationale": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
+  "strengths": "Quiet landscape walk · Private journal",
+  "tradeoffs": "Written reflections require working tab storage",
+  "rationale": "Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
   "goal": "Introduce yourself",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Design",
-  "layout": "Showcase",
-  "interaction": "Project switcher",
+  "layout": "Landscape walk",
+  "interaction": "Reflection journal",
   "density": "Low",
   "motion": "Static",
-  "mobileNotes": "Landscape and project text stack",
-  "accessibility": "Only one project is visible at a time.",
+  "mobileNotes": "Each observation follows its landscape.",
+  "accessibility": "Use Tab to reach each action. Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
   "collection": "Portfolio studies",
   "visualLanguage": "Minimal",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Showcase with project switcher",
+  "desktopNotes": "Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Japanese-inspired spatial composition with an ink landscape",
@@ -32,7 +32,10 @@
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://www.nps.gov/cabr/learn/education/upload/Nature-s-Nurseries-Lesson-Plans.pdf#page=17"
   ],
   "scope": "Full website",
   "routes": [
@@ -64,5 +67,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away."
+  "task": "Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place."
 }

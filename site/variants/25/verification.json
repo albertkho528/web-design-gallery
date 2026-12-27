@@ -1,53 +1,393 @@
 {
   "id": "25",
-  "features": [
-    "Guest capacity and amenity matching with stay totals",
-    "Cabin tour",
-    "Lake walks",
-    "Stay plan"
-  ],
-  "flow": "Guest capacity and amenity matching with stay totals → Cabin tour → Lake walks → Stay plan",
+  "browser": "156.0.8078.79",
+  "source": "2f22c92a4a3d56b626825135835496c7653c7336bd0478eb61bea0c0ac0abc86",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#guests End~West lodge",
+          "home"
+        ],
+        [
+          "#nights End~$960",
+          "home"
+        ],
+        [
+          "#tour2~June at",
+          "explore"
+        ],
+        [
+          "#day10~June 14",
+          "explore"
+        ],
+        [
+          "guide~Walks from",
+          "guide"
+        ],
+        [
+          "#trail2~Remove walk",
+          "guide"
+        ],
+        [
+          "#guide_a[href=\"#review\"]~West ridge",
+          "review"
+        ],
+        [
+          "#confirm~Choose an arrival",
+          "review"
+        ],
+        [
+          "#choice ArrowDown~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~Demo only",
+          "review"
+        ],
+        [
+          "#choice End~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~After 7 pm",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#guests End~West lodge",
+          "home"
+        ],
+        [
+          "#nights End~$960",
+          "home"
+        ],
+        [
+          "#tour2~June at",
+          "explore"
+        ],
+        [
+          "#day10~June 14",
+          "explore"
+        ],
+        [
+          "guide~Walks from",
+          "guide"
+        ],
+        [
+          "#trail2~Remove walk",
+          "guide"
+        ],
+        [
+          "#guide_a[href=\"#review\"]~West ridge",
+          "review"
+        ],
+        [
+          "#confirm~Choose an arrival",
+          "review"
+        ],
+        [
+          "#choice ArrowDown~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~Demo only",
+          "review"
+        ],
+        [
+          "#choice End~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~After 7 pm",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#guests End~West lodge",
+          "home"
+        ],
+        [
+          "#nights End~$960",
+          "home"
+        ],
+        [
+          "#tour2~June at",
+          "explore"
+        ],
+        [
+          "#day10~June 14",
+          "explore"
+        ],
+        [
+          "guide~Walks from",
+          "guide"
+        ],
+        [
+          "#trail2~Remove walk",
+          "guide"
+        ],
+        [
+          "#guide_a[href=\"#review\"]~West ridge",
+          "review"
+        ],
+        [
+          "#confirm~Choose an arrival",
+          "review"
+        ],
+        [
+          "#choice ArrowDown~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~Demo only",
+          "review"
+        ],
+        [
+          "#choice End~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~After 7 pm",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#guests End~West lodge",
+          "home"
+        ],
+        [
+          "#nights End~$960",
+          "home"
+        ],
+        [
+          "#tour2~June at",
+          "explore"
+        ],
+        [
+          "#day10~June 14",
+          "explore"
+        ],
+        [
+          "guide~Walks from",
+          "guide"
+        ],
+        [
+          "#trail2~Remove walk",
+          "guide"
+        ],
+        [
+          "#guide_a[href=\"#review\"]~West ridge",
+          "review"
+        ],
+        [
+          "#confirm~Choose an arrival",
+          "review"
+        ],
+        [
+          "#choice ArrowDown~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~Demo only",
+          "review"
+        ],
+        [
+          "#choice End~Arrival",
+          "review"
+        ],
+        [
+          "#confirm~After 7 pm",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Find a stay",
+    "Cabin calendar",
+    "Trailheads",
+    "Itinerary",
+    "Match a group to a dock and dated stay, then attach a trail",
+    "Editable dated itinerary with arrival"
+  ],
+  "flow": "Match a group to a dock and dated stay, then attach a trail \u2192 Editable dated itinerary with arrival",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +396,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

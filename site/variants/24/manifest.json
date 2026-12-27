@@ -5,49 +5,56 @@
   "audience": "Dinner guests",
   "style": "Chili ink and gingham",
   "visualLanguage": "Chili ink and gingham",
-  "layout": "Folded menu beside a reservation slip",
-  "interaction": "Review courses and find a sample seating time",
+  "layout": "Round tasting table",
+  "interaction": "Compose courses and match seats to party size",
   "goal": "Plan a meal",
   "intent": "Plan a meal",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Party-aware times · Menu visible during planning",
   "tradeoffs": "One sample evening",
-  "rationale": "Party size changes seating options and table duration, making turn times visible before previewing a reservation.",
+  "rationale": "Pair a special menu with its seating window so time and dishes can be planned together.",
   "research": [
     {
       "url": "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
       "application": "Party size changes seating options and table duration, making turn times visible before previewing a reservation."
+    },
+    {
+      "url": "https://help.opentable.com/s/article/Book-Unique-Restaurant-Experiences-with-OpenTable?language=en_US",
+      "application": "Pair a special menu with its seating window so time and dishes can be planned together."
     }
   ],
   "researchRefs": [
-    "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc"
+    "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
+    "https://help.opentable.com/s/article/Book-Unique-Restaurant-Experiences-with-OpenTable?language=en_US"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Dinner"
+      "label": "Friday"
     },
     {
       "path": "index.html#explore",
-      "label": "Full menu"
+      "label": "Set the table"
     },
     {
       "path": "index.html#guide",
-      "label": "Visit"
+      "label": "Dining room"
     },
     {
       "path": "index.html#review",
-      "label": "Table plan"
+      "label": "My evening"
     }
   ],
   "features": [
-    "Review courses and find a sample seating time",
-    "Full menu",
-    "Visit",
-    "Table plan"
+    "Friday",
+    "Set the table",
+    "Dining room",
+    "My evening",
+    "Compose courses and match seats to party size",
+    "Editable dinner timeline"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc"
+    "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
+    "https://help.opentable.com/s/article/Book-Unique-Restaurant-Experiences-with-OpenTable?language=en_US"
   ],
   "density": "Low",
-  "desktopNotes": "Folded menu beside a reservation slip · Review courses and find a sample seating time",
-  "mobileNotes": "Check the full menu view and the dinner controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. One sample evening.",
-  "task": "Review courses and find a sample seating time → Full menu → Visit → Table plan",
+  "desktopNotes": "Round tasting table",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Compose courses and match seats to party size → Editable dinner timeline",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Editable dinner timeline"
 }

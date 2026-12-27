@@ -1,12 +1,38 @@
 {
   "id": "13",
   "features": [
-    "Section links",
-    "Mandate",
-    "Agenda"
+    "Timed meeting clock",
+    "Weighted topics",
+    "Evidence and unresolved questions",
+    "Minute-by-minute export"
   ],
-  "flow": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
+  "flow": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
   "views": [
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "mandate.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "evidence.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "interview.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "agenda.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -33,38 +59,85 @@
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "index.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "mandate.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "evidence.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "interview.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "path": "agenda.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "mandate.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "evidence.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "interview.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "agenda.html",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
+      "width": 1440,
+      "storage": "normal",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "storage": "denied",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "full",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "normal",
       "pass": true
     }
   ],
@@ -72,5 +145,13 @@
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "engine": "Chromium 156.0.8078.79",
+  "accessibilityChecks": "Skip navigation, visible keyboard focus and axe-core 4.14.1 on 320 and 1440 direct routes plus 390 and 1440 completed results. No screen reader certification.",
+  "continuity": {
+    "id": 13,
+    "legacy": true,
+    "linkIsolation": true,
+    "corruptProtection": true
+  }
 }

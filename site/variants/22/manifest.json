@@ -5,23 +5,28 @@
   "audience": "Lighting shoppers",
   "style": "Swiss retail with color blocks",
   "visualLanguage": "Swiss retail with color blocks",
-  "layout": "Search bar above a facet rail and stock grid",
-  "interaction": "Text search with simultaneous price and shade filters",
+  "layout": "Filtered collection with dimensioned desktop profiles",
+  "interaction": "Compare base clearance and price against editable limits",
   "goal": "Narrow a catalog",
   "intent": "Narrow a catalog",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Counts update instantly · Reset from empty state",
   "tradeoffs": "Small inventory",
-  "rationale": "Visible facet controls keep search terms in place while shoppers narrow by shade and budget.",
+  "rationale": "A desk lamp specification is meaningful only in relation to a desk. Carry the available depth through every model check.",
   "research": [
     {
       "url": "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
       "application": "Visible facet controls keep search terms in place while shoppers narrow by shade and budget."
+    },
+    {
+      "url": "https://www.ikea.com/gb/en/p/naevlinge-led-work-lamp-white-90404921/?openPopup=fiche",
+      "application": "A desk lamp specification is meaningful only in relation to a desk. Carry the available depth through every model check."
     }
   ],
   "researchRefs": [
-    "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component"
+    "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
+    "https://www.ikea.com/gb/en/p/naevlinge-led-work-lamp-white-90404921/?openPopup=fiche"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
@@ -32,22 +37,24 @@
     },
     {
       "path": "index.html#explore",
-      "label": "Light details"
+      "label": "Lamp drawing"
     },
     {
       "path": "index.html#guide",
-      "label": "Desk guide"
+      "label": "Measure desk"
     },
     {
       "path": "index.html#review",
-      "label": "Shortlist"
+      "label": "Fit comparison"
     }
   ],
   "features": [
-    "Text search with simultaneous price and shade filters",
-    "Light details",
-    "Desk guide",
-    "Shortlist"
+    "Catalog",
+    "Lamp drawing",
+    "Measure desk",
+    "Fit comparison",
+    "Compare base clearance and price against editable limits",
+    "Side-by-side fit verdicts with retained filters"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Shop",
   "references": [
-    "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component"
+    "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
+    "https://www.ikea.com/gb/en/p/naevlinge-led-work-lamp-white-90404921/?openPopup=fiche"
   ],
   "density": "High",
-  "desktopNotes": "Search bar above a facet rail and stock grid · Text search with simultaneous price and shade filters",
-  "mobileNotes": "Check the light details view and the catalog controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Small inventory.",
-  "task": "Text search with simultaneous price and shade filters → Light details → Desk guide → Shortlist",
+  "desktopNotes": "Filtered collection with dimensioned desktop profiles",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Compare base clearance and price against editable limits → Side-by-side fit verdicts with retained filters",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Side-by-side fit verdicts with retained filters"
 }

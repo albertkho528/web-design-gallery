@@ -1,12 +1,38 @@
 {
   "id": "17",
   "features": [
-    "Disclosure",
-    "Method",
-    "Clippings"
+    "Passage-level marks",
+    "Reorder controls",
+    "Running reading time",
+    "Ordered source citations"
   ],
-  "flow": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
+  "flow": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
   "views": [
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "method.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "dispatch.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "design.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "clippings.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -33,38 +59,85 @@
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "index.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "method.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "dispatch.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "design.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "path": "clippings.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "method.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "dispatch.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "design.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "clippings.html",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
+      "width": 1440,
+      "storage": "normal",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "storage": "denied",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "full",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "normal",
       "pass": true
     }
   ],
@@ -72,5 +145,13 @@
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "engine": "Chromium 156.0.8078.79",
+  "accessibilityChecks": "Skip navigation, visible keyboard focus and axe-core 4.14.1 on 320 and 1440 direct routes plus 390 and 1440 completed results. No screen reader certification.",
+  "continuity": {
+    "id": 17,
+    "legacy": true,
+    "linkIsolation": true,
+    "corruptProtection": true
+  }
 }

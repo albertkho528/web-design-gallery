@@ -1,53 +1,329 @@
 {
   "id": "37",
-  "features": [
-    "Change billing cycle and compare plan limits",
-    "Plan details",
-    "Billing FAQ",
-    "Preview"
-  ],
-  "flow": "Change billing cycle and compare plan limits → Plan details → Billing FAQ → Preview",
+  "browser": "156.0.8078.79",
+  "source": "cc5ef774acb9e5a84ca2b849b31bb921ee7d41c9d67803cb69ca10e384b35f88",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          ".matrix_button~Run a sample",
+          "explore"
+        ],
+        [
+          "#n0 =3~Writers exceeds",
+          "explore"
+        ],
+        [
+          "#plan1~fits this workload",
+          "explore"
+        ],
+        [
+          "guide~$264",
+          "guide"
+        ],
+        [
+          "#freq1~Monthly journal",
+          "guide"
+        ],
+        [
+          "#cycle1~Annual",
+          "guide"
+        ],
+        [
+          "review~Budget $220",
+          "review"
+        ],
+        [
+          "#cycle0~Budget $264",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          ".matrix_button~Run a sample",
+          "explore"
+        ],
+        [
+          "#n0 =3~Writers exceeds",
+          "explore"
+        ],
+        [
+          "#plan1~fits this workload",
+          "explore"
+        ],
+        [
+          "guide~$264",
+          "guide"
+        ],
+        [
+          "#freq1~Monthly journal",
+          "guide"
+        ],
+        [
+          "#cycle1~Annual",
+          "guide"
+        ],
+        [
+          "review~Budget $220",
+          "review"
+        ],
+        [
+          "#cycle0~Budget $264",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          ".matrix_button~Run a sample",
+          "explore"
+        ],
+        [
+          "#n0 =3~Writers exceeds",
+          "explore"
+        ],
+        [
+          "#plan1~fits this workload",
+          "explore"
+        ],
+        [
+          "guide~$264",
+          "guide"
+        ],
+        [
+          "#freq1~Monthly journal",
+          "guide"
+        ],
+        [
+          "#cycle1~Annual",
+          "guide"
+        ],
+        [
+          "review~Budget $220",
+          "review"
+        ],
+        [
+          "#cycle0~Budget $264",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          ".matrix_button~Run a sample",
+          "explore"
+        ],
+        [
+          "#n0 =3~Writers exceeds",
+          "explore"
+        ],
+        [
+          "#plan1~fits this workload",
+          "explore"
+        ],
+        [
+          "guide~$264",
+          "guide"
+        ],
+        [
+          "#freq1~Monthly journal",
+          "guide"
+        ],
+        [
+          "#cycle1~Annual",
+          "guide"
+        ],
+        [
+          "review~Budget $220",
+          "review"
+        ],
+        [
+          "#cycle0~Budget $264",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Plans",
+    "Test workload",
+    "Yearly cost",
+    "Publication budget",
+    "Find first plan limit under a sample workload",
+    "One year publishing budget with both billing cadences"
+  ],
+  "flow": "Find first plan limit under a sample workload \u2192 One year publishing budget with both billing cadences",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +332,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

@@ -1,12 +1,38 @@
 {
   "id": "11",
   "features": [
-    "Questionnaire",
-    "Journey",
-    "Brief"
+    "Project finder",
+    "Linked evidence diagram",
+    "Goal-specific launch criteria",
+    "Text brief"
   ],
-  "flow": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
+  "flow": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
   "views": [
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "journey.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "materials.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "launch.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "brief.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -33,38 +59,85 @@
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "index.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "journey.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "materials.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "launch.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "path": "brief.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "journey.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "materials.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "launch.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "brief.html",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
+      "width": 1440,
+      "storage": "normal",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "storage": "denied",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "full",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "normal",
       "pass": true
     }
   ],
@@ -72,5 +145,13 @@
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "engine": "Chromium 156.0.8078.79",
+  "accessibilityChecks": "Skip navigation, visible keyboard focus and axe-core 4.14.1 on 320 and 1440 direct routes plus 390 and 1440 completed results. No screen reader certification.",
+  "continuity": {
+    "id": 11,
+    "legacy": true,
+    "linkIsolation": true,
+    "corruptProtection": true
+  }
 }

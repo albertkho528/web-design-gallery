@@ -3,9 +3,9 @@
   "title": "Blueprint",
   "audience": "Small businesses",
   "style": "Industrial",
-  "strengths": "Direct entry by need · Related evidence",
-  "tradeoffs": "Less room for personal history",
-  "rationale": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
+  "strengths": "Linked visitor journey · Specific acceptance checks",
+  "tradeoffs": "Only one primary visitor goal per brief",
+  "rationale": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
   "goal": "Plan a website",
   "desktop": "desktop.png",
   "purpose": "Services",
@@ -14,15 +14,15 @@
   "interaction": "Questionnaire",
   "density": "Medium",
   "motion": "Static",
-  "mobileNotes": "Questions stack above related projects",
-  "accessibility": "Read the related evidence after choosing a need.",
+  "mobileNotes": "The route wraps into linked rows above the fieldset.",
+  "accessibility": "Use Tab to reach each action. Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
   "collection": "Portfolio studies",
   "visualLanguage": "Industrial",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Guided steps with questionnaire",
+  "desktopNotes": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
   "description": "Technical blue, heavy sans serif and isometric illustration",
@@ -32,7 +32,9 @@
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://design-system.service.gov.uk/components/task-list/"
   ],
   "scope": "Full website",
   "routes": [
@@ -64,5 +66,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief."
+  "task": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test."
 }

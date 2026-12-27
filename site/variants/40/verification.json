@@ -1,53 +1,361 @@
 {
   "id": "40",
-  "features": [
-    "Match service and visit time to branches",
-    "Branch",
-    "Print guide",
-    "Visit slip"
-  ],
-  "flow": "Match service and visit time to branches → Branch → Print guide → Visit slip",
+  "browser": "156.0.8078.79",
+  "source": "b4c793b23f83484349261830e792b13d326f5ea5ecd921166658598cf2070fb0",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#paper End~2 compatible",
+          "home"
+        ],
+        [
+          "#binding End~Posters must",
+          "home"
+        ],
+        [
+          "#match~Remove binding",
+          "home"
+        ],
+        [
+          "#binding Home~compatible",
+          "home"
+        ],
+        [
+          "#time End~1 compatible",
+          "home"
+        ],
+        [
+          "#match~Depot Square",
+          "explore"
+        ],
+        [
+          "guide~Finish samples",
+          "guide"
+        ],
+        [
+          "explore~Depot Square",
+          "explore"
+        ],
+        [
+          "#counter1~platform two",
+          "review"
+        ],
+        [
+          "#help End~swatch",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#paper End~2 compatible",
+          "home"
+        ],
+        [
+          "#binding End~Posters must",
+          "home"
+        ],
+        [
+          "#match~Remove binding",
+          "home"
+        ],
+        [
+          "#binding Home~compatible",
+          "home"
+        ],
+        [
+          "#time End~1 compatible",
+          "home"
+        ],
+        [
+          "#match~Depot Square",
+          "explore"
+        ],
+        [
+          "guide~Finish samples",
+          "guide"
+        ],
+        [
+          "explore~Depot Square",
+          "explore"
+        ],
+        [
+          "#counter1~platform two",
+          "review"
+        ],
+        [
+          "#help End~swatch",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#paper End~2 compatible",
+          "home"
+        ],
+        [
+          "#binding End~Posters must",
+          "home"
+        ],
+        [
+          "#match~Remove binding",
+          "home"
+        ],
+        [
+          "#binding Home~compatible",
+          "home"
+        ],
+        [
+          "#time End~1 compatible",
+          "home"
+        ],
+        [
+          "#match~Depot Square",
+          "explore"
+        ],
+        [
+          "guide~Finish samples",
+          "guide"
+        ],
+        [
+          "explore~Depot Square",
+          "explore"
+        ],
+        [
+          "#counter1~platform two",
+          "review"
+        ],
+        [
+          "#help End~swatch",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#paper End~2 compatible",
+          "home"
+        ],
+        [
+          "#binding End~Posters must",
+          "home"
+        ],
+        [
+          "#match~Remove binding",
+          "home"
+        ],
+        [
+          "#binding Home~compatible",
+          "home"
+        ],
+        [
+          "#time End~1 compatible",
+          "home"
+        ],
+        [
+          "#match~Depot Square",
+          "explore"
+        ],
+        [
+          "guide~Finish samples",
+          "guide"
+        ],
+        [
+          "explore~Depot Square",
+          "explore"
+        ],
+        [
+          "#counter1~platform two",
+          "review"
+        ],
+        [
+          "#help End~swatch",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Print ticket",
+    "Counter match",
+    "Finishing guide",
+    "Pickup card",
+    "Match paper format, finish and pickup window to equipped counters",
+    "Branch-specific preparation card"
+  ],
+  "flow": "Match paper format, finish and pickup window to equipped counters \u2192 Branch-specific preparation card",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +364,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

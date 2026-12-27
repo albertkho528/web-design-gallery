@@ -5,34 +5,39 @@
   "audience": "Theater audiences",
   "style": "Deco stage poster and perforated tickets",
   "visualLanguage": "Deco stage poster and perforated tickets",
-  "layout": "Show poster and seat map",
-  "interaction": "Choose performance and toggle priced seats",
+  "layout": "Auditorium and perforated ticket strip",
+  "interaction": "Switch shows and select seats on a map or named list",
   "goal": "Plan a theater visit",
   "intent": "Plan a theater visit",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Seat IDs and prices announced",
   "tradeoffs": "No live availability",
-  "rationale": "A stage-oriented seat map makes distance and availability visible before the local ticket summary.",
+  "rationale": "Describe sightlines and adjacency in text alongside spatial seating so people can plan seating together.",
   "research": [
     {
       "url": "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
       "application": "A stage-oriented seat map makes distance and availability visible before the local ticket summary."
+    },
+    {
+      "url": "https://www.sydneyoperahouse.com/visit/accessibility",
+      "application": "Describe sightlines and adjacency in text alongside spatial seating so people can plan seating together."
     }
   ],
   "researchRefs": [
-    "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map"
+    "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
+    "https://www.sydneyoperahouse.com/visit/accessibility"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Show"
+      "label": "Performances"
     },
     {
       "path": "index.html#explore",
-      "label": "Seats"
+      "label": "House map"
     },
     {
       "path": "index.html#guide",
@@ -44,10 +49,12 @@
     }
   ],
   "features": [
-    "Choose performance and toggle priced seats",
-    "Seats",
+    "Performances",
+    "House map",
     "Program",
-    "Ticket plan"
+    "Ticket plan",
+    "Switch shows and select seats on a map or named list",
+    "Per-seat line prices with sightlines"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map"
+    "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
+    "https://www.sydneyoperahouse.com/visit/accessibility"
   ],
   "density": "Medium",
-  "desktopNotes": "Show poster and seat map · Choose performance and toggle priced seats",
-  "mobileNotes": "Check the seats view and the show controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. No live availability.",
-  "task": "Choose performance and toggle priced seats → Seats → Program → Ticket plan",
+  "desktopNotes": "Auditorium and perforated ticket strip",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Switch shows and select seats on a map or named list → Per-seat line prices with sightlines",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Per-seat line prices with sightlines"
 }

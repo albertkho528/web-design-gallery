@@ -3,36 +3,38 @@
   "title": "Cutout",
   "audience": "Founders",
   "style": "Collage",
-  "strengths": "High visual recognition · Fast case switching",
-  "tradeoffs": "One project visible at a time",
-  "rationale": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
+  "strengths": "Visible crop and type treatments · Vector export",
+  "tradeoffs": "Image adjustment is easier on a larger display",
+  "rationale": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Design",
-  "layout": "Showcase",
-  "interaction": "Carousel",
+  "layout": "Proofing wall",
+  "interaction": "Crop and compare",
   "density": "Low",
   "motion": "Static",
-  "mobileNotes": "Use the case selector above the detail",
-  "accessibility": "Use the case list to bypass sequential navigation.",
+  "mobileNotes": "Crop controls move under the frame. Proofs stack vertically.",
+  "accessibility": "Use Tab to reach each action. Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
   "collection": "Portfolio studies",
   "visualLanguage": "Collage",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Showcase with carousel",
+  "desktopNotes": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
   "mobile": "mobile.png",
   "schemaVersion": 2,
-  "description": "Oversized grotesque headlines and graphic poster carousel",
+  "description": "Oversized grotesque headlines, an original poster wall and a live print frame",
   "intendedAudience": "Creative teams looking for work samples",
   "references": [
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://www.pentagram.com/work",
     "https://pudding.cool/",
-    "https://www.nngroup.com/articles/ux-design-portfolios/"
+    "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+    "https://helpx.adobe.com/indesign/using/printers-marks-bleeds.html"
   ],
   "scope": "Full website",
   "routes": [
@@ -54,7 +56,7 @@
     },
     {
       "path": "art-brief.html",
-      "label": "Art Brief"
+      "label": "Proof"
     }
   ],
   "thumbs": {
@@ -64,5 +66,5 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review."
+  "task": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof."
 }

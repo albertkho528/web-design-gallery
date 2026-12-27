@@ -1,53 +1,361 @@
 {
   "id": "31",
-  "features": [
-    "Vehicle class and itemized labor calculator",
-    "Line items",
-    "Workshop",
-    "Visit"
-  ],
-  "flow": "Vehicle class and itemized labor calculator → Line items → Workshop → Visit",
+  "browser": "156.0.8078.79",
+  "source": "ea0811dd5edbb55c7a1329d2d3b0e8250003873dc01e087135023d7fede80ff4",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#vehicles_button:last-child~Van",
+          "home"
+        ],
+        [
+          "#car0~Parts $45",
+          "explore"
+        ],
+        [
+          "#less0~0 to 4",
+          "explore"
+        ],
+        [
+          "#plus0~$81",
+          "explore"
+        ],
+        [
+          "#system1~Labor $30",
+          "explore"
+        ],
+        [
+          "#plus0~$30",
+          "explore"
+        ],
+        [
+          "guide~$111",
+          "guide"
+        ],
+        [
+          "#issue0~Subtotal $111",
+          "review"
+        ],
+        [
+          "#slot End~Midday slot",
+          "review"
+        ],
+        [
+          "#download~Local work order",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#vehicles_button:last-child~Van",
+          "home"
+        ],
+        [
+          "#car0~Parts $45",
+          "explore"
+        ],
+        [
+          "#less0~0 to 4",
+          "explore"
+        ],
+        [
+          "#plus0~$81",
+          "explore"
+        ],
+        [
+          "#system1~Labor $30",
+          "explore"
+        ],
+        [
+          "#plus0~$30",
+          "explore"
+        ],
+        [
+          "guide~$111",
+          "guide"
+        ],
+        [
+          "#issue0~Subtotal $111",
+          "review"
+        ],
+        [
+          "#slot End~Midday slot",
+          "review"
+        ],
+        [
+          "#download~Local work order",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#vehicles_button:last-child~Van",
+          "home"
+        ],
+        [
+          "#car0~Parts $45",
+          "explore"
+        ],
+        [
+          "#less0~0 to 4",
+          "explore"
+        ],
+        [
+          "#plus0~$81",
+          "explore"
+        ],
+        [
+          "#system1~Labor $30",
+          "explore"
+        ],
+        [
+          "#plus0~$30",
+          "explore"
+        ],
+        [
+          "guide~$111",
+          "guide"
+        ],
+        [
+          "#issue0~Subtotal $111",
+          "review"
+        ],
+        [
+          "#slot End~Midday slot",
+          "review"
+        ],
+        [
+          "#download~Local work order",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#vehicles_button:last-child~Van",
+          "home"
+        ],
+        [
+          "#car0~Parts $45",
+          "explore"
+        ],
+        [
+          "#less0~0 to 4",
+          "explore"
+        ],
+        [
+          "#plus0~$81",
+          "explore"
+        ],
+        [
+          "#system1~Labor $30",
+          "explore"
+        ],
+        [
+          "#plus0~$30",
+          "explore"
+        ],
+        [
+          "guide~$111",
+          "guide"
+        ],
+        [
+          "#issue0~Subtotal $111",
+          "review"
+        ],
+        [
+          "#slot End~Midday slot",
+          "review"
+        ],
+        [
+          "#download~Local work order",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "System map",
+    "Parts & labor",
+    "Scope comparison",
+    "Work order",
+    "Assign jobs and quantities to two scopes, compare labor and export one",
+    "Itemized text work order"
+  ],
+  "flow": "Assign jobs and quantities to two scopes, compare labor and export one \u2192 Itemized text work order",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +364,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

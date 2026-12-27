@@ -1,53 +1,329 @@
 {
   "id": "39",
-  "features": [
-    "Add stops and reorder timed itinerary",
-    "Route order",
-    "Field notes",
-    "Day plan"
-  ],
-  "flow": "Add stops and reorder timed itinerary → Route order → Field notes → Day plan",
+  "browser": "156.0.8078.79",
+  "source": "5e1e3975a5a251a58ac522b94af9c501b2db9950ecc8180d0137b78d4f688920",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#stops_button~60 min",
+          "home"
+        ],
+        [
+          "explore~Walk the key",
+          "explore"
+        ],
+        [
+          "#map1~Over by 25",
+          "explore"
+        ],
+        [
+          "#map2~25 walking",
+          "explore"
+        ],
+        [
+          "#up1~35 walking",
+          "explore"
+        ],
+        [
+          "#cap End~40 min spare",
+          "explore"
+        ],
+        [
+          "review~Walk 25",
+          "review"
+        ],
+        [
+          "#begin1~13:00",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#stops_button~60 min",
+          "home"
+        ],
+        [
+          "explore~Walk the key",
+          "explore"
+        ],
+        [
+          "#map1~Over by 25",
+          "explore"
+        ],
+        [
+          "#map2~25 walking",
+          "explore"
+        ],
+        [
+          "#up1~35 walking",
+          "explore"
+        ],
+        [
+          "#cap End~40 min spare",
+          "explore"
+        ],
+        [
+          "review~Walk 25",
+          "review"
+        ],
+        [
+          "#begin1~13:00",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#stops_button~60 min",
+          "home"
+        ],
+        [
+          "explore~Walk the key",
+          "explore"
+        ],
+        [
+          "#map1~Over by 25",
+          "explore"
+        ],
+        [
+          "#map2~25 walking",
+          "explore"
+        ],
+        [
+          "#up1~35 walking",
+          "explore"
+        ],
+        [
+          "#cap End~40 min spare",
+          "explore"
+        ],
+        [
+          "review~Walk 25",
+          "review"
+        ],
+        [
+          "#begin1~13:00",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#stops_button~60 min",
+          "home"
+        ],
+        [
+          "explore~Walk the key",
+          "explore"
+        ],
+        [
+          "#map1~Over by 25",
+          "explore"
+        ],
+        [
+          "#map2~25 walking",
+          "explore"
+        ],
+        [
+          "#up1~35 walking",
+          "explore"
+        ],
+        [
+          "#cap End~40 min spare",
+          "explore"
+        ],
+        [
+          "review~Walk 25",
+          "review"
+        ],
+        [
+          "#begin1~13:00",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Gull Key",
+    "Route order",
+    "Field notes",
+    "Daylight",
+    "Reorder stops and reconcile walking time",
+    "Clocked route with travel separated"
+  ],
+  "flow": "Reorder stops and reconcile walking time \u2192 Clocked route with travel separated",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +332,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

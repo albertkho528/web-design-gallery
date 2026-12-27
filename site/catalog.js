@@ -692,9 +692,9 @@ const catalog = [
     "title": "Blueprint",
     "audience": "Small businesses",
     "style": "Industrial",
-    "strengths": "Direct entry by need · Related evidence",
-    "tradeoffs": "Less room for personal history",
-    "rationale": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
+    "strengths": "Linked visitor journey · Specific acceptance checks",
+    "tradeoffs": "Only one primary visitor goal per brief",
+    "rationale": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
     "goal": "Plan a website",
     "desktop": "desktop.png",
     "purpose": "Services",
@@ -703,15 +703,15 @@ const catalog = [
     "interaction": "Questionnaire",
     "density": "Medium",
     "motion": "Static",
-    "mobileNotes": "Questions stack above related projects",
-    "accessibility": "Read the related evidence after choosing a need.",
+    "mobileNotes": "The route wraps into linked rows above the fieldset.",
+    "accessibility": "Use Tab to reach each action. Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
     "collection": "Portfolio studies",
     "visualLanguage": "Industrial",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Guided steps with questionnaire",
+    "desktopNotes": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Technical blue, heavy sans serif and isometric illustration",
@@ -721,7 +721,9 @@ const catalog = [
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://design-system.service.gov.uk/components/task-list/"
     ],
     "scope": "Full website",
     "routes": [
@@ -753,7 +755,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
+    "task": "Trace a visitor through named destinations, connect each to portfolio evidence and generate a goal-specific acceptance test.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -762,26 +764,26 @@ const catalog = [
     "title": "Harbor Corner",
     "audience": "Small businesses",
     "style": "Illustrated",
-    "strengths": "Memorable welcome · Category browsing",
-    "tradeoffs": "Playful styling may feel informal",
-    "rationale": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey.",
+    "strengths": "Three illustrated shops · Printable shop window",
+    "tradeoffs": "The street takes more scrolling on a narrow phone",
+    "rationale": "Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Professional services",
-    "layout": "Grid",
-    "interaction": "Filtering",
+    "layout": "Illustrated street",
+    "interaction": "Window arrangement",
     "density": "Medium",
     "motion": "Static",
-    "mobileNotes": "The storefront stacks above the collection",
-    "accessibility": "The storefront metaphor can obscure the portfolio purpose.",
+    "mobileNotes": "Shops stack down the street. Shelf controls wrap below the illustration.",
+    "accessibility": "Use Tab to reach each action. Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
     "collection": "Portfolio studies",
     "visualLanguage": "Illustrated",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Grid with filtering",
+    "desktopNotes": "Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Hand-drawn storefront, warm serif lettering and awning",
@@ -791,7 +793,9 @@ const catalog = [
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
     ],
     "scope": "Full website",
     "routes": [
@@ -805,7 +809,7 @@ const catalog = [
       },
       {
         "path": "workshop.html",
-        "label": "Workshop"
+        "label": "Window"
       },
       {
         "path": "parcel.html",
@@ -823,7 +827,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey.",
+    "task": "Choose a fictional storefront, place three objects on the window shelf and print a two-sided postcard of your shop.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -832,26 +836,26 @@ const catalog = [
     "title": "Meridian",
     "audience": "Recruiters",
     "style": "Editorial",
-    "strengths": "Clear attribution · Detailed project notes",
-    "tradeoffs": "Subdued calls to action",
-    "rationale": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
+    "strengths": "Named responsibilities · Automatic time allocation",
+    "tradeoffs": "Long exhibit notes take space on small screens",
+    "rationale": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Finance",
-    "layout": "Long page",
-    "interaction": "Section links",
+    "layout": "Agenda rail",
+    "interaction": "Time allocation",
     "density": "High",
     "motion": "Static",
-    "mobileNotes": "Sections form a continuous reading column",
-    "accessibility": "Section links help readers skip longer passages.",
+    "mobileNotes": "Compact agenda links precede the timetable.",
+    "accessibility": "Use Tab to reach each action. Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
     "collection": "Portfolio studies",
     "visualLanguage": "Editorial",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Long page with section links",
+    "desktopNotes": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Navy and brass editorial layout with a persistent contents rail",
@@ -861,7 +865,9 @@ const catalog = [
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://www.w3.org/WAI/tutorials/tables/"
     ],
     "scope": "Full website",
     "routes": [
@@ -893,7 +899,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
+    "task": "Build a timed interview with exhibits and open questions. Adjust the total duration and emphasis to rebalance each topic.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -902,36 +908,38 @@ const catalog = [
     "title": "Cutout",
     "audience": "Founders",
     "style": "Collage",
-    "strengths": "High visual recognition · Fast case switching",
-    "tradeoffs": "One project visible at a time",
-    "rationale": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
+    "strengths": "Visible crop and type treatments · Vector export",
+    "tradeoffs": "Image adjustment is easier on a larger display",
+    "rationale": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Design",
-    "layout": "Showcase",
-    "interaction": "Carousel",
+    "layout": "Proofing wall",
+    "interaction": "Crop and compare",
     "density": "Low",
     "motion": "Static",
-    "mobileNotes": "Use the case selector above the detail",
-    "accessibility": "Use the case list to bypass sequential navigation.",
+    "mobileNotes": "Crop controls move under the frame. Proofs stack vertically.",
+    "accessibility": "Use Tab to reach each action. Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
     "collection": "Portfolio studies",
     "visualLanguage": "Collage",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Showcase with carousel",
+    "desktopNotes": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
-    "description": "Oversized grotesque headlines and graphic poster carousel",
+    "description": "Oversized grotesque headlines, an original poster wall and a live print frame",
     "intendedAudience": "Creative teams looking for work samples",
     "references": [
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://helpx.adobe.com/indesign/using/printers-marks-bleeds.html"
     ],
     "scope": "Full website",
     "routes": [
@@ -953,7 +961,7 @@ const catalog = [
       },
       {
         "path": "art-brief.html",
-        "label": "Art Brief"
+        "label": "Proof"
       }
     ],
     "thumbs": {
@@ -963,7 +971,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
+    "task": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -972,36 +980,38 @@ const catalog = [
     "title": "Scope Studio",
     "audience": "Founders",
     "style": "Product",
-    "strengths": "Transparent scope · Editable enquiry",
-    "tradeoffs": "Requires a selection before a useful brief",
-    "rationale": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
+    "strengths": "Live totals · Explicit ownership of each language review",
+    "tradeoffs": "Detailed inventory takes more space on mobile",
+    "rationale": "Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
     "goal": "Plan a website",
     "desktop": "desktop.png",
     "purpose": "Services",
     "industry": "Professional services",
-    "layout": "Guided steps",
-    "interaction": "Configurator",
+    "layout": "Editable inventory",
+    "interaction": "Work allocation",
     "density": "Medium",
     "motion": "Static",
-    "mobileNotes": "Choices precede the enquiry summary",
-    "accessibility": "Review the summary after changing an option.",
+    "mobileNotes": "Each inventory record becomes a labeled block.",
+    "accessibility": "Use Tab to reach each action. Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
     "collection": "Portfolio studies",
     "visualLanguage": "Product",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Guided steps with configurator",
+    "desktopNotes": "Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
-    "description": "Compact lavender configurator with diagram icons",
+    "description": "Lavender production inventory with diagram icons and reviewer queues",
     "intendedAudience": "Buyers comparing website options",
     "references": [
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://www.w3.org/WAI/tutorials/tables/"
     ],
     "scope": "Full website",
     "routes": [
@@ -1015,11 +1025,11 @@ const catalog = [
       },
       {
         "path": "inventory.html",
-        "label": "Inventory"
+        "label": "Coverage"
       },
       {
         "path": "delivery.html",
-        "label": "Delivery"
+        "label": "Review queue"
       },
       {
         "path": "scope.html",
@@ -1033,7 +1043,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
+    "task": "Edit a multilingual inventory, assign reviewers and reconcile a delivery scope with its owner queues.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1112,26 +1122,26 @@ const catalog = [
     "title": "The Kho Review",
     "audience": "Researchers",
     "style": "Editorial",
-    "strengths": "Scannable contents · Expandable briefs",
-    "tradeoffs": "Denser first view",
-    "rationale": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
+    "strengths": "Passage-level editing · Ordered edition export",
+    "tradeoffs": "Repeated marks add controls to the reading column",
+    "rationale": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
     "goal": "Explain research",
     "desktop": "desktop.png",
     "purpose": "Research",
     "industry": "Finance",
-    "layout": "Columns",
-    "interaction": "Disclosure",
+    "layout": "Newspaper",
+    "interaction": "Passage editing",
     "density": "High",
     "motion": "Static",
-    "mobileNotes": "Articles stack in reading order",
-    "accessibility": "Expand each brief to read the complete notes.",
+    "mobileNotes": "Passages stack with move controls beneath each clipping.",
+    "accessibility": "Use Tab to reach each action. Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
     "collection": "Portfolio studies",
     "visualLanguage": "Editorial",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Columns with disclosure",
+    "desktopNotes": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Newsprint magazine with an illustrated lead",
@@ -1141,7 +1151,9 @@ const catalog = [
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/"
     ],
     "scope": "Full website",
     "routes": [
@@ -1173,7 +1185,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
+    "task": "Mark individual paragraphs, reorder clippings and export a pocket edition with a reading time and source links.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1322,26 +1334,26 @@ const catalog = [
     "title": "Still Ridge",
     "audience": "Explorers",
     "style": "Minimal",
-    "strengths": "Low visual noise · One project in focus",
-    "tradeoffs": "Additional work requires selection",
-    "rationale": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
+    "strengths": "Quiet landscape walk · Private journal",
+    "tradeoffs": "Written reflections require working tab storage",
+    "rationale": "Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Design",
-    "layout": "Showcase",
-    "interaction": "Project switcher",
+    "layout": "Landscape walk",
+    "interaction": "Reflection journal",
     "density": "Low",
     "motion": "Static",
-    "mobileNotes": "Landscape and project text stack",
-    "accessibility": "Only one project is visible at a time.",
+    "mobileNotes": "Each observation follows its landscape.",
+    "accessibility": "Use Tab to reach each action. Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
     "collection": "Portfolio studies",
     "visualLanguage": "Minimal",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Showcase with project switcher",
+    "desktopNotes": "Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
     "mobile": "mobile.png",
     "schemaVersion": 2,
     "description": "Japanese-inspired spatial composition with an ink landscape",
@@ -1351,7 +1363,10 @@ const catalog = [
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://www.pentagram.com/work",
       "https://pudding.cool/",
-      "https://www.nngroup.com/articles/ux-design-portfolios/"
+      "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://www.nps.gov/cabr/learn/education/upload/Nature-s-Nurseries-Lesson-Plans.pdf#page=17"
     ],
     "scope": "Full website",
     "routes": [
@@ -1383,7 +1398,7 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
+    "task": "Walk through three landscape studies, collect questions and keep local reflections in a journal organized by place.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1394,49 +1409,56 @@ const catalog = [
     "audience": "Direct shoppers",
     "style": "Citrus pop art",
     "visualLanguage": "Citrus pop art",
-    "layout": "Oversized wordmark and tilted pack",
-    "interaction": "Flavor preview and pack builder",
+    "layout": "Numbered case tray with individual editable cans",
+    "interaction": "Fill, swap and recount cans before packing",
     "goal": "Configure a drink",
     "intent": "Configure a drink",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Immediate visual feedback · Named flavors",
     "tradeoffs": "One product family",
-    "rationale": "A separate visual and tasting note for each variant lets shoppers compare flavors before choosing a pack.",
+    "rationale": "A flavor range becomes a capacity decision. The tray exposes remaining space and a textual count for every flavor.",
     "research": [
       {
         "url": "https://help.shopify.com/en/manual/products/variants/",
         "application": "A separate visual and tasting note for each variant lets shoppers compare flavors before choosing a pack."
+      },
+      {
+        "url": "https://drinkolipop.com/products/",
+        "application": "A flavor range becomes a capacity decision. The tray exposes remaining space and a textual count for every flavor."
       }
     ],
     "researchRefs": [
-      "https://help.shopify.com/en/manual/products/variants/"
+      "https://help.shopify.com/en/manual/products/variants/",
+      "https://drinkolipop.com/products/"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Mix"
+        "label": "Choose a case"
       },
       {
         "path": "index.html#explore",
-        "label": "Tasting notes"
+        "label": "Mix tray"
       },
       {
         "path": "index.html#guide",
-        "label": "Serve book"
+        "label": "Serving lab"
       },
       {
         "path": "index.html#review",
-        "label": "My pack"
+        "label": "Packed case"
       }
     ],
     "features": [
-      "Flavor preview and pack builder",
-      "Tasting notes",
-      "Serve book",
-      "My pack"
+      "Choose a case",
+      "Mix tray",
+      "Serving lab",
+      "Packed case",
+      "Fill, swap and recount cans before packing",
+      "Labeled case map and serving quantities"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1449,18 +1471,20 @@ const catalog = [
     ],
     "purpose": "Shop",
     "references": [
-      "https://help.shopify.com/en/manual/products/variants/"
+      "https://help.shopify.com/en/manual/products/variants/",
+      "https://drinkolipop.com/products/"
     ],
     "density": "Medium",
-    "desktopNotes": "Oversized wordmark and tilted pack · Flavor preview and pack builder",
-    "mobileNotes": "Check the tasting notes view and the mix controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. One product family.",
-    "task": "Flavor preview and pack builder → Tasting notes → Serve book → My pack",
+    "desktopNotes": "Numbered case tray with individual editable cans",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Fill, swap and recount cans before packing → Labeled case map and serving quantities",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Labeled case map and serving quantities",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1471,23 +1495,28 @@ const catalog = [
     "audience": "Lighting shoppers",
     "style": "Swiss retail with color blocks",
     "visualLanguage": "Swiss retail with color blocks",
-    "layout": "Search bar above a facet rail and stock grid",
-    "interaction": "Text search with simultaneous price and shade filters",
+    "layout": "Filtered collection with dimensioned desktop profiles",
+    "interaction": "Compare base clearance and price against editable limits",
     "goal": "Narrow a catalog",
     "intent": "Narrow a catalog",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Counts update instantly · Reset from empty state",
     "tradeoffs": "Small inventory",
-    "rationale": "Visible facet controls keep search terms in place while shoppers narrow by shade and budget.",
+    "rationale": "A desk lamp specification is meaningful only in relation to a desk. Carry the available depth through every model check.",
     "research": [
       {
         "url": "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
         "application": "Visible facet controls keep search terms in place while shoppers narrow by shade and budget."
+      },
+      {
+        "url": "https://www.ikea.com/gb/en/p/naevlinge-led-work-lamp-white-90404921/?openPopup=fiche",
+        "application": "A desk lamp specification is meaningful only in relation to a desk. Carry the available depth through every model check."
       }
     ],
     "researchRefs": [
-      "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component"
+      "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
+      "https://www.ikea.com/gb/en/p/naevlinge-led-work-lamp-white-90404921/?openPopup=fiche"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
@@ -1498,22 +1527,24 @@ const catalog = [
       },
       {
         "path": "index.html#explore",
-        "label": "Light details"
+        "label": "Lamp drawing"
       },
       {
         "path": "index.html#guide",
-        "label": "Desk guide"
+        "label": "Measure desk"
       },
       {
         "path": "index.html#review",
-        "label": "Shortlist"
+        "label": "Fit comparison"
       }
     ],
     "features": [
-      "Text search with simultaneous price and shade filters",
-      "Light details",
-      "Desk guide",
-      "Shortlist"
+      "Catalog",
+      "Lamp drawing",
+      "Measure desk",
+      "Fit comparison",
+      "Compare base clearance and price against editable limits",
+      "Side-by-side fit verdicts with retained filters"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1526,18 +1557,20 @@ const catalog = [
     ],
     "purpose": "Shop",
     "references": [
-      "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component"
+      "https://www.algolia.com/developers/code-exchange/refinement-list-mobile-component",
+      "https://www.ikea.com/gb/en/p/naevlinge-led-work-lamp-white-90404921/?openPopup=fiche"
     ],
     "density": "High",
-    "desktopNotes": "Search bar above a facet rail and stock grid · Text search with simultaneous price and shade filters",
-    "mobileNotes": "Check the light details view and the catalog controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Small inventory.",
-    "task": "Text search with simultaneous price and shade filters → Light details → Desk guide → Shortlist",
+    "desktopNotes": "Filtered collection with dimensioned desktop profiles",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Compare base clearance and price against editable limits → Side-by-side fit verdicts with retained filters",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Side-by-side fit verdicts with retained filters",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1548,23 +1581,28 @@ const catalog = [
     "audience": "Ceramics collectors",
     "style": "Folk motifs on deckled tones",
     "visualLanguage": "Folk motifs on deckled tones",
-    "layout": "Asymmetric maker fair with collection tray",
-    "interaction": "Save handmade pieces and isolate favorites",
+    "layout": "Kiln log with illustrated shelf and firing labels",
+    "interaction": "Browse batches and collect vessels with their maker history",
     "goal": "Collect pieces",
     "intent": "Collect pieces",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Maker-led browsing · Reversible choices",
     "tradeoffs": "Collection resets on reload",
-    "rationale": "A temporary collection separates saving an object from buying it, inspired by marketplace favorites.",
+    "rationale": "A firing record connects a surface to a process. The collection keeps the maker, firing and technique together.",
     "research": [
       {
         "url": "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
         "application": "A temporary collection separates saving an object from buying it, inspired by marketplace favorites."
+      },
+      {
+        "url": "https://ceramicartsnetwork.org/docs/default-source/uploadedfiles/wp-content/uploads/2015/03/fg17-5-glazingtechniques.pdf#page=20",
+        "application": "A firing record connects a surface to a process. The collection keeps the maker, firing and technique together."
       }
     ],
     "researchRefs": [
-      "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love"
+      "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
+      "https://ceramicartsnetwork.org/docs/default-source/uploadedfiles/wp-content/uploads/2015/03/fg17-5-glazingtechniques.pdf#page=20"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
@@ -1575,22 +1613,24 @@ const catalog = [
       },
       {
         "path": "index.html#explore",
-        "label": "Makers"
+        "label": "Maker studios"
       },
       {
         "path": "index.html#guide",
-        "label": "Studio visits"
+        "label": "Firing book"
       },
       {
         "path": "index.html#review",
-        "label": "Collection"
+        "label": "Collection shelf"
       }
     ],
     "features": [
-      "Save handmade pieces and isolate favorites",
-      "Makers",
-      "Studio visits",
-      "Collection"
+      "Market",
+      "Maker studios",
+      "Firing book",
+      "Collection shelf",
+      "Browse batches and collect vessels with their maker history",
+      "Provenance comparison and pickup note"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1603,18 +1643,20 @@ const catalog = [
     ],
     "purpose": "Shop",
     "references": [
-      "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love"
+      "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
+      "https://ceramicartsnetwork.org/docs/default-source/uploadedfiles/wp-content/uploads/2015/03/fg17-5-glazingtechniques.pdf#page=20"
     ],
     "density": "Medium",
-    "desktopNotes": "Asymmetric maker fair with collection tray · Save handmade pieces and isolate favorites",
-    "mobileNotes": "Check the makers view and the market controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Collection resets on reload.",
-    "task": "Save handmade pieces and isolate favorites → Makers → Studio visits → Collection",
+    "desktopNotes": "Kiln log with illustrated shelf and firing labels",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Browse batches and collect vessels with their maker history → Provenance comparison and pickup note",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Provenance comparison and pickup note",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1625,49 +1667,56 @@ const catalog = [
     "audience": "Dinner guests",
     "style": "Chili ink and gingham",
     "visualLanguage": "Chili ink and gingham",
-    "layout": "Folded menu beside a reservation slip",
-    "interaction": "Review courses and find a sample seating time",
+    "layout": "Round tasting table",
+    "interaction": "Compose courses and match seats to party size",
     "goal": "Plan a meal",
     "intent": "Plan a meal",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Party-aware times · Menu visible during planning",
     "tradeoffs": "One sample evening",
-    "rationale": "Party size changes seating options and table duration, making turn times visible before previewing a reservation.",
+    "rationale": "Pair a special menu with its seating window so time and dishes can be planned together.",
     "research": [
       {
         "url": "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
         "application": "Party size changes seating options and table duration, making turn times visible before previewing a reservation."
+      },
+      {
+        "url": "https://help.opentable.com/s/article/Book-Unique-Restaurant-Experiences-with-OpenTable?language=en_US",
+        "application": "Pair a special menu with its seating window so time and dishes can be planned together."
       }
     ],
     "researchRefs": [
-      "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc"
+      "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
+      "https://help.opentable.com/s/article/Book-Unique-Restaurant-Experiences-with-OpenTable?language=en_US"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Dinner"
+        "label": "Friday"
       },
       {
         "path": "index.html#explore",
-        "label": "Full menu"
+        "label": "Set the table"
       },
       {
         "path": "index.html#guide",
-        "label": "Visit"
+        "label": "Dining room"
       },
       {
         "path": "index.html#review",
-        "label": "Table plan"
+        "label": "My evening"
       }
     ],
     "features": [
-      "Review courses and find a sample seating time",
-      "Full menu",
-      "Visit",
-      "Table plan"
+      "Friday",
+      "Set the table",
+      "Dining room",
+      "My evening",
+      "Compose courses and match seats to party size",
+      "Editable dinner timeline"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1680,18 +1729,20 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc"
+      "https://helpdesk.resy.com/en_us/turn-times-B1K2bIGXc",
+      "https://help.opentable.com/s/article/Book-Unique-Restaurant-Experiences-with-OpenTable?language=en_US"
     ],
     "density": "Low",
-    "desktopNotes": "Folded menu beside a reservation slip · Review courses and find a sample seating time",
-    "mobileNotes": "Check the full menu view and the dinner controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. One sample evening.",
-    "task": "Review courses and find a sample seating time → Full menu → Visit → Table plan",
+    "desktopNotes": "Round tasting table",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Compose courses and match seats to party size → Editable dinner timeline",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Editable dinner timeline",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1702,23 +1753,28 @@ const catalog = [
     "audience": "Groups planning a retreat",
     "style": "Layered sunset landscapes",
     "visualLanguage": "Layered sunset landscapes",
-    "layout": "Panoramic masthead and floating search ribbon",
-    "interaction": "Guest capacity and amenity matching with stay totals",
+    "layout": "Lakefront calendar and cabin ledger",
+    "interaction": "Match a group to a dock and dated stay, then attach a trail",
     "goal": "Find a cabin",
     "intent": "Find a cabin",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Cost for entire stay · Explicit no-match state",
     "tradeoffs": "No date inventory",
-    "rationale": "Capacity and amenity filters narrow stays together while the number of nights adjusts the full price.",
+    "rationale": "Availability is a date decision. Compare capacity, dock access and trip totals before matching a walk to the cabin.",
     "research": [
       {
         "url": "https://www.airbnb.com/help/article/479",
         "application": "Capacity and amenity filters narrow stays together while the number of nights adjusts the full price."
+      },
+      {
+        "url": "https://www.recreation.gov/camping/campsites/92108",
+        "application": "Availability is a date decision. Compare capacity, dock access and trip totals before matching a walk to the cabin."
       }
     ],
     "researchRefs": [
-      "https://www.airbnb.com/help/article/479"
+      "https://www.airbnb.com/help/article/479",
+      "https://www.recreation.gov/camping/campsites/92108"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
@@ -1729,22 +1785,24 @@ const catalog = [
       },
       {
         "path": "index.html#explore",
-        "label": "Cabin tour"
+        "label": "Cabin calendar"
       },
       {
         "path": "index.html#guide",
-        "label": "Lake walks"
+        "label": "Trailheads"
       },
       {
         "path": "index.html#review",
-        "label": "Stay plan"
+        "label": "Itinerary"
       }
     ],
     "features": [
-      "Guest capacity and amenity matching with stay totals",
-      "Cabin tour",
-      "Lake walks",
-      "Stay plan"
+      "Find a stay",
+      "Cabin calendar",
+      "Trailheads",
+      "Itinerary",
+      "Match a group to a dock and dated stay, then attach a trail",
+      "Editable dated itinerary with arrival"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1757,18 +1815,20 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://www.airbnb.com/help/article/479"
+      "https://www.airbnb.com/help/article/479",
+      "https://www.recreation.gov/camping/campsites/92108"
     ],
     "density": "Medium",
-    "desktopNotes": "Panoramic masthead and floating search ribbon · Guest capacity and amenity matching with stay totals",
-    "mobileNotes": "Check the cabin tour view and the find a stay controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No date inventory.",
-    "task": "Guest capacity and amenity matching with stay totals → Cabin tour → Lake walks → Stay plan",
+    "desktopNotes": "Lakefront calendar and cabin ledger",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Match a group to a dock and dated stay, then attach a trail → Editable dated itinerary with arrival",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Editable dated itinerary with arrival",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1779,49 +1839,56 @@ const catalog = [
     "audience": "Renters",
     "style": "Soft urban cartography",
     "visualLanguage": "Soft urban cartography",
-    "layout": "Interactive neighborhood map and listing rail",
-    "interaction": "Linked map pins and rent list",
+    "layout": "Pinned floor plans and timed viewing path",
+    "interaction": "Pin properties from synchronized map or list and order a visit",
     "goal": "Plan a property tour",
     "intent": "Plan a property tour",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Geographic context · Keyboard alternatives",
     "tradeoffs": "Illustrative blocks only",
-    "rationale": "Pairing map search with a matching list lets renters explore a neighborhood without relying on spatial controls.",
+    "rationale": "A side-by-side home comparison keeps a selected listing visible while checking floor area, bedroom count and rent.",
     "research": [
       {
         "url": "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
         "application": "Pairing map search with a matching list lets renters explore a neighborhood without relying on spatial controls."
+      },
+      {
+        "url": "https://www.zillow.com/product-releases/fall-2026/",
+        "application": "A side-by-side home comparison keeps a selected listing visible while checking floor area, bedroom count and rent."
       }
     ],
     "researchRefs": [
-      "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties"
+      "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
+      "https://www.zillow.com/product-releases/fall-2026/"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Map"
+        "label": "Map & list"
       },
       {
         "path": "index.html#explore",
-        "label": "Home details"
+        "label": "Floor plans"
       },
       {
         "path": "index.html#guide",
-        "label": "Area guide"
+        "label": "Neighborhoods"
       },
       {
         "path": "index.html#review",
-        "label": "Tour"
+        "label": "Viewing day"
       }
     ],
     "features": [
-      "Linked map pins and rent list",
-      "Home details",
-      "Area guide",
-      "Tour"
+      "Map & list",
+      "Floor plans",
+      "Neighborhoods",
+      "Viewing day",
+      "Pin properties from synchronized map or list and order a visit",
+      "Viewing schedule with travel gaps"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1834,18 +1901,20 @@ const catalog = [
     ],
     "purpose": "Plan a project",
     "references": [
-      "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties"
+      "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
+      "https://www.zillow.com/product-releases/fall-2026/"
     ],
     "density": "Medium",
-    "desktopNotes": "Interactive neighborhood map and listing rail · Linked map pins and rent list",
-    "mobileNotes": "Check the home details view and the map controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Illustrative blocks only.",
-    "task": "Linked map pins and rent list → Home details → Area guide → Tour",
+    "desktopNotes": "Pinned floor plans and timed viewing path",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Pin properties from synchronized map or list and order a visit → Viewing schedule with travel gaps",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Viewing schedule with travel gaps",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1856,19 +1925,23 @@ const catalog = [
     "audience": "Prospective commissioners",
     "style": "Restrained architectural monograph",
     "visualLanguage": "Restrained architectural monograph",
-    "layout": "Wide elevation with switchable plan",
-    "interaction": "Drawing switch and project brief",
+    "layout": "Measured drawing index",
+    "interaction": "Mark individual room priorities on a plan",
     "goal": "Prepare a project conversation",
     "intent": "Prepare a project conversation",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Spatial reasoning",
     "tradeoffs": "Single featured commission",
-    "rationale": "Pairing an elevation with a plan translates technical drawings into a legible walkthrough for non-specialists.",
+    "rationale": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines.",
     "research": [
       {
         "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
         "application": "Pairing an elevation with a plan translates technical drawings into a legible walkthrough for non-specialists."
+      },
+      {
+        "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+        "application": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines."
       }
     ],
     "researchRefs": [
@@ -1879,26 +1952,28 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Project"
+        "label": "No. 3"
       },
       {
         "path": "index.html#explore",
-        "label": "Design notes"
+        "label": "01 Plan"
       },
       {
         "path": "index.html#guide",
-        "label": "Practice"
+        "label": "02 Sections"
       },
       {
         "path": "index.html#review",
-        "label": "Brief"
+        "label": "03 Brief"
       }
     ],
     "features": [
-      "Drawing switch and project brief",
-      "Design notes",
-      "Practice",
-      "Brief"
+      "No. 3",
+      "01 Plan",
+      "02 Sections",
+      "03 Brief",
+      "Mark individual room priorities on a plan",
+      "Space by space survey brief"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1914,15 +1989,16 @@ const catalog = [
       "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
     ],
     "density": "Medium",
-    "desktopNotes": "Wide elevation with switchable plan · Drawing switch and project brief",
-    "mobileNotes": "Check the design notes view and the project controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Single featured commission.",
-    "task": "Drawing switch and project brief → Design notes → Practice → Brief",
+    "desktopNotes": "Measured drawing index",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Mark individual room priorities on a plan → Space by space survey brief",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Space by space survey brief",
     "sector": "General studies",
     "keywords": ""
   },
@@ -1933,23 +2009,28 @@ const catalog = [
     "audience": "Wardrobe planners",
     "style": "Editorial color blocking",
     "visualLanguage": "Editorial color blocking",
-    "layout": "Triptych runway with numbered garments",
-    "interaction": "Open a look and coordinate layers",
+    "layout": "Wardrobe rail and layered garment plate",
+    "interaction": "Style a trench and check ease",
     "goal": "Compose an outfit",
     "intent": "Compose an outfit",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Side-by-side silhouettes",
     "tradeoffs": "Limited capsule",
-    "rationale": "Complementary-item recommendations become a styling room where a visitor pairs a coat with another piece.",
+    "rationale": "Layering a work shirt under outerwear makes shoulder ease a practical styling decision.",
     "research": [
       {
         "url": "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
         "application": "Complementary-item recommendations become a styling room where a visitor pairs a coat with another piece."
+      },
+      {
+        "url": "https://www.patagonia.com/worn-wear/product/used-mens-shop-shirt/53295WW-NENA.html?cgid=worn-wear-new-arrivals",
+        "application": "Layering a work shirt under outerwear makes shoulder ease a practical styling decision."
       }
     ],
     "researchRefs": [
-      "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations"
+      "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
+      "https://www.patagonia.com/worn-wear/product/used-mens-shop-shirt/53295WW-NENA.html?cgid=worn-wear-new-arrivals"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
@@ -1960,7 +2041,7 @@ const catalog = [
       },
       {
         "path": "index.html#explore",
-        "label": "Styling room"
+        "label": "Wardrobe"
       },
       {
         "path": "index.html#guide",
@@ -1968,14 +2049,16 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "My look"
+        "label": "Outfit"
       }
     ],
     "features": [
-      "Open a look and coordinate layers",
-      "Styling room",
+      "Collection",
+      "Wardrobe",
       "Fit notes",
-      "My look"
+      "Outfit",
+      "Style a trench and check ease",
+      "Editable illustrated outfit"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -1988,18 +2071,20 @@ const catalog = [
     ],
     "purpose": "Shop",
     "references": [
-      "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations"
+      "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
+      "https://www.patagonia.com/worn-wear/product/used-mens-shop-shirt/53295WW-NENA.html?cgid=worn-wear-new-arrivals"
     ],
     "density": "Medium",
-    "desktopNotes": "Triptych runway with numbered garments · Open a look and coordinate layers",
-    "mobileNotes": "Check the styling room view and the collection controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Limited capsule.",
-    "task": "Open a look and coordinate layers → Styling room → Fit notes → My look",
+    "desktopNotes": "Wardrobe rail and layered garment plate",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Style a trench and check ease → Editable illustrated outfit",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Editable illustrated outfit",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2010,49 +2095,56 @@ const catalog = [
     "audience": "Salon visitors",
     "style": "Blush linework and calligraphic serif",
     "visualLanguage": "Blush linework and calligraphic serif",
-    "layout": "Service ledger with portrait vignette",
-    "interaction": "Combine treatments and select stylist availability",
+    "layout": "Saturday availability matrix",
+    "interaction": "Fit several treatments into a stylist shift",
     "goal": "Schedule a salon visit",
     "intent": "Schedule a salon visit",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Total duration visible",
     "tradeoffs": "Fictional calendar",
-    "rationale": "Combining services before showing a stylist schedule keeps appointment duration and availability connected.",
+    "rationale": "Staff availability and combined processing time govern which appointment windows can be shown.",
     "research": [
       {
         "url": "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
         "application": "Combining services before showing a stylist schedule keeps appointment duration and availability connected."
+      },
+      {
+        "url": "https://squareup.com/us/en/appointments/pricing",
+        "application": "Staff availability and combined processing time govern which appointment windows can be shown."
       }
     ],
     "researchRefs": [
-      "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling"
+      "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
+      "https://squareup.com/us/en/appointments/pricing"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Services"
+        "label": "Treatments"
       },
       {
         "path": "index.html#explore",
-        "label": "Stylist & time"
+        "label": "Open chairs"
       },
       {
         "path": "index.html#guide",
-        "label": "Studio"
+        "label": "Stylists"
       },
       {
         "path": "index.html#review",
-        "label": "Visit plan"
+        "label": "Visit clock"
       }
     ],
     "features": [
-      "Combine treatments and select stylist availability",
-      "Stylist & time",
-      "Studio",
-      "Visit plan"
+      "Treatments",
+      "Open chairs",
+      "Stylists",
+      "Visit clock",
+      "Fit several treatments into a stylist shift",
+      "Timed visit with preparation"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2065,18 +2157,20 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling"
+      "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
+      "https://squareup.com/us/en/appointments/pricing"
     ],
     "density": "High",
-    "desktopNotes": "Service ledger with portrait vignette · Combine treatments and select stylist availability",
-    "mobileNotes": "Check the stylist & time view and the services controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Fictional calendar.",
-    "task": "Combine treatments and select stylist availability → Stylist & time → Studio → Visit plan",
+    "desktopNotes": "Saturday availability matrix",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Fit several treatments into a stylist shift → Timed visit with preparation",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Timed visit with preparation",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2087,49 +2181,56 @@ const catalog = [
     "audience": "Studio members",
     "style": "Lime typography and orbit drawing",
     "visualLanguage": "Lime typography and orbit drawing",
-    "layout": "Day tabs over timetable",
-    "interaction": "Choose a day and join a class or waitlist preview",
+    "layout": "Seven day training grid",
+    "interaction": "Filter sessions and mix waitlists with open classes",
     "goal": "Plan a class",
     "intent": "Plan a class",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Full classes explicitly identified",
     "tradeoffs": "Three-day sample",
-    "rationale": "Day and time browsing lead to a class detail check before the reservation preview.",
+    "rationale": "Class discovery needs a timetable alongside equipment and arrival details.",
     "research": [
       {
         "url": "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
         "application": "Day and time browsing lead to a class detail check before the reservation preview."
+      },
+      {
+        "url": "https://classpass.com/studios/new-york-pilates---flatiron?search-id=40308447101020305",
+        "application": "Class discovery needs a timetable alongside equipment and arrival details."
       }
     ],
     "researchRefs": [
-      "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation"
+      "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
+      "https://classpass.com/studios/new-york-pilates---flatiron?search-id=40308447101020305"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Timetable"
+        "label": "Today"
       },
       {
         "path": "index.html#explore",
-        "label": "Class details"
+        "label": "Seven days"
       },
       {
         "path": "index.html#guide",
-        "label": "First visit"
+        "label": "Class lab"
       },
       {
         "path": "index.html#review",
-        "label": "My session"
+        "label": "My week"
       }
     ],
     "features": [
-      "Choose a day and join a class or waitlist preview",
-      "Class details",
-      "First visit",
-      "My session"
+      "Today",
+      "Seven days",
+      "Class lab",
+      "My week",
+      "Filter sessions and mix waitlists with open classes",
+      "Personal kit and attendance schedule"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2142,18 +2243,20 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation"
+      "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
+      "https://classpass.com/studios/new-york-pilates---flatiron?search-id=40308447101020305"
     ],
     "density": "Medium",
-    "desktopNotes": "Day tabs over timetable · Choose a day and join a class or waitlist preview",
-    "mobileNotes": "Check the class details view and the timetable controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Three-day sample.",
-    "task": "Choose a day and join a class or waitlist preview → Class details → First visit → My session",
+    "desktopNotes": "Seven day training grid",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Filter sessions and mix waitlists with open classes → Personal kit and attendance schedule",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Personal kit and attendance schedule",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2164,19 +2267,23 @@ const catalog = [
     "audience": "Drivers",
     "style": "Graphite gauges and mechanic stencils",
     "visualLanguage": "Graphite gauges and mechanic stencils",
-    "layout": "Work order console",
-    "interaction": "Vehicle class and itemized labor calculator",
+    "layout": "Vehicle elevation with synchronized workbench",
+    "interaction": "Assign jobs and quantities to two scopes, compare labor and export one",
     "goal": "Review a service estimate",
     "intent": "Review a service estimate",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Explicit parts and labor",
     "tradeoffs": "No diagnostic recommendations",
-    "rationale": "Selecting a vehicle category before a repair gives an estimate tied to a specific sample configuration.",
+    "rationale": "A repair estimate depends on the selected vehicle. A system diagram opens the relevant parts and labor instead of presenting unrelated appointment times.",
     "research": [
       {
         "url": "https://repairpal.com/estimator",
         "application": "Selecting a vehicle category before a repair gives an estimate tied to a specific sample configuration."
+      },
+      {
+        "url": "https://repairpal.com/estimator",
+        "application": "A repair estimate depends on the selected vehicle. A system diagram opens the relevant parts and labor instead of presenting unrelated appointment times."
       }
     ],
     "researchRefs": [
@@ -2187,26 +2294,28 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Garage"
+        "label": "System map"
       },
       {
         "path": "index.html#explore",
-        "label": "Line items"
+        "label": "Parts & labor"
       },
       {
         "path": "index.html#guide",
-        "label": "Workshop"
+        "label": "Scope comparison"
       },
       {
         "path": "index.html#review",
-        "label": "Visit"
+        "label": "Work order"
       }
     ],
     "features": [
-      "Vehicle class and itemized labor calculator",
-      "Line items",
-      "Workshop",
-      "Visit"
+      "System map",
+      "Parts & labor",
+      "Scope comparison",
+      "Work order",
+      "Assign jobs and quantities to two scopes, compare labor and export one",
+      "Itemized text work order"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2222,15 +2331,16 @@ const catalog = [
       "https://repairpal.com/estimator"
     ],
     "density": "High",
-    "desktopNotes": "Work order console · Vehicle class and itemized labor calculator",
-    "mobileNotes": "Check the line items view and the garage controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No diagnostic recommendations.",
-    "task": "Vehicle class and itemized labor calculator → Line items → Workshop → Visit",
+    "desktopNotes": "Vehicle elevation with synchronized workbench",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Assign jobs and quantities to two scopes, compare labor and export one → Itemized text work order",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Itemized text work order",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2241,19 +2351,23 @@ const catalog = [
     "audience": "Home renovators",
     "style": "Oak drafting board",
     "visualLanguage": "Oak drafting board",
-    "layout": "Scaled room preview beside dimension sliders",
-    "interaction": "Adjust room dimensions and allowance",
+    "layout": "Staggered flooring courses with a surplus ledger",
+    "interaction": "Edit room dimensions and cut reserve",
     "goal": "Estimate flooring cartons",
     "intent": "Estimate flooring cartons",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Visible rounding and overage",
     "tradeoffs": "Rectangular rooms only",
-    "rationale": "Showing area, allowance and rounded cartons separately makes the flooring estimation stages auditable.",
+    "rationale": "Rounding complete cartons after adding cutting allowance keeps extra material visible.",
     "research": [
       {
         "url": "https://www.homedepot.com/hdus/en_US/DTCCOM/HomePage/Brand_Pages/Armstrong/Docs/armstrong_flooring_guide.pdf#page=2",
         "application": "Showing area, allowance and rounded cartons separately makes the flooring estimation stages auditable."
+      },
+      {
+        "url": "https://www.homedepot.com/hdus/en_US/DTCCOM/HomePage/Brand_Pages/Armstrong/Docs/armstrong_flooring_guide.pdf#page=2",
+        "application": "Rounding complete cartons after adding cutting allowance keeps extra material visible."
       }
     ],
     "researchRefs": [
@@ -2264,26 +2378,28 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Measure"
+        "label": "Survey"
       },
       {
         "path": "index.html#explore",
-        "label": "Cartons"
+        "label": "Board layout"
       },
       {
         "path": "index.html#guide",
-        "label": "Method"
+        "label": "Allowance"
       },
       {
         "path": "index.html#review",
-        "label": "Estimate"
+        "label": "Materials estimate"
       }
     ],
     "features": [
-      "Adjust room dimensions and allowance",
-      "Cartons",
-      "Method",
-      "Estimate"
+      "Survey",
+      "Board layout",
+      "Allowance",
+      "Materials estimate",
+      "Edit room dimensions and cut reserve",
+      "Itemized carton estimate"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2299,15 +2415,16 @@ const catalog = [
       "https://www.homedepot.com/hdus/en_US/DTCCOM/HomePage/Brand_Pages/Armstrong/Docs/armstrong_flooring_guide.pdf#page=2"
     ],
     "density": "Medium",
-    "desktopNotes": "Scaled room preview beside dimension sliders · Adjust room dimensions and allowance",
-    "mobileNotes": "Check the cartons view and the measure controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Rectangular rooms only.",
-    "task": "Adjust room dimensions and allowance → Cartons → Method → Estimate",
+    "desktopNotes": "Staggered flooring courses with a surplus ledger",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Edit room dimensions and cut reserve → Itemized carton estimate",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Itemized carton estimate",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2318,19 +2435,23 @@ const catalog = [
     "audience": "People planning routine visits",
     "style": "High-contrast civic wayfinding",
     "visualLanguage": "High-contrast civic wayfinding",
-    "layout": "Visit directory with split contact pathways",
-    "interaction": "Choose contact channel and access arrangements",
+    "layout": "Plain language access checklist",
+    "interaction": "Switch request channels and prepare for arrival",
     "goal": "Prepare for a routine appointment",
     "intent": "Prepare for a routine appointment",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "No health data requested",
     "tradeoffs": "No actual appointments",
-    "rationale": "Separate phone and online pathways make appointment access options explicit without gathering personal information.",
+    "rationale": "Phone windows and online appointment preferences require different preparation and both need confirmation.",
     "research": [
       {
         "url": "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/",
         "application": "Separate phone and online pathways make appointment access options explicit without gathering personal information."
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/",
+        "application": "Phone windows and online appointment preferences require different preparation and both need confirmation."
       }
     ],
     "researchRefs": [
@@ -2341,26 +2462,28 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Appointments"
+        "label": "Reception"
       },
       {
         "path": "index.html#explore",
-        "label": "Access options"
+        "label": "Contact options"
       },
       {
         "path": "index.html#guide",
-        "label": "Arrival guide"
+        "label": "Access"
       },
       {
         "path": "index.html#review",
-        "label": "My checklist"
+        "label": "Arrival list"
       }
     ],
     "features": [
-      "Choose contact channel and access arrangements",
-      "Access options",
-      "Arrival guide",
-      "My checklist"
+      "Reception",
+      "Contact options",
+      "Access",
+      "Arrival list",
+      "Switch request channels and prepare for arrival",
+      "Large print arrival instructions"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2376,15 +2499,16 @@ const catalog = [
       "https://www.nhs.uk/nhs-services/gps/gp-appointments-and-bookings/"
     ],
     "density": "Medium",
-    "desktopNotes": "Visit directory with split contact pathways · Choose contact channel and access arrangements",
-    "mobileNotes": "Check the access options view and the appointments controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No actual appointments.",
-    "task": "Choose contact channel and access arrangements → Access options → Arrival guide → My checklist",
+    "desktopNotes": "Plain language access checklist",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Switch request channels and prepare for arrival → Large print arrival instructions",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Large print arrival instructions",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2395,49 +2519,56 @@ const catalog = [
     "audience": "People exploring consultation formats",
     "style": "Letterpress docket and numbered tabs",
     "visualLanguage": "Letterpress docket and numbered tabs",
-    "layout": "Single-question interview",
-    "interaction": "Branching topic and meeting agenda",
+    "layout": "Editable matter folders and rankable agenda slips",
+    "interaction": "Arrange topics, prioritize questions and classify preparation documents",
     "goal": "Prepare an enquiry outline",
     "intent": "Prepare an enquiry outline",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "No free-text case data",
     "tradeoffs": "No case-specific advice",
-    "rationale": "One question per step keeps the consultation topic separate from meeting goals and review.",
+    "rationale": "Meeting preparation starts with a visitor’s questions and the documents available to discuss. No legal decisions or free text enter the demo.",
     "research": [
       {
         "url": "https://design-system.service.gov.uk/patterns/question-pages/",
         "application": "One question per step keeps the consultation topic separate from meeting goals and review."
+      },
+      {
+        "url": "https://www.legalaid.nsw.gov.au/ways-to-get-help/representing-myself/dealing-with-my-lawyer/meeting-with-your-lawyer",
+        "application": "Meeting preparation starts with a visitor’s questions and the documents available to discuss. No legal decisions or free text enter the demo."
       }
     ],
     "researchRefs": [
-      "https://design-system.service.gov.uk/patterns/question-pages/"
+      "https://design-system.service.gov.uk/patterns/question-pages/",
+      "https://www.legalaid.nsw.gov.au/ways-to-get-help/representing-myself/dealing-with-my-lawyer/meeting-with-your-lawyer"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Topic"
+        "label": "Agenda desk"
       },
       {
         "path": "index.html#explore",
-        "label": "Meeting goal"
+        "label": "Question order"
       },
       {
         "path": "index.html#guide",
-        "label": "Office guide"
+        "label": "Document file"
       },
       {
         "path": "index.html#review",
-        "label": "Outline"
+        "label": "Conversation plan"
       }
     ],
     "features": [
-      "Branching topic and meeting agenda",
-      "Meeting goal",
-      "Office guide",
-      "Outline"
+      "Agenda desk",
+      "Question order",
+      "Document file",
+      "Conversation plan",
+      "Arrange topics, prioritize questions and classify preparation documents",
+      "Printable meeting outline with explicit exclusions"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2450,18 +2581,20 @@ const catalog = [
     ],
     "purpose": "Plan a project",
     "references": [
-      "https://design-system.service.gov.uk/patterns/question-pages/"
+      "https://design-system.service.gov.uk/patterns/question-pages/",
+      "https://www.legalaid.nsw.gov.au/ways-to-get-help/representing-myself/dealing-with-my-lawyer/meeting-with-your-lawyer"
     ],
     "density": "Medium",
-    "desktopNotes": "Single-question interview · Branching topic and meeting agenda",
-    "mobileNotes": "Check the meeting goal view and the topic controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No case-specific advice.",
-    "task": "Branching topic and meeting agenda → Meeting goal → Office guide → Outline",
+    "desktopNotes": "Editable matter folders and rankable agenda slips",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Arrange topics, prioritize questions and classify preparation documents → Printable meeting outline with explicit exclusions",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Printable meeting outline with explicit exclusions",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2472,38 +2605,43 @@ const catalog = [
     "audience": "Small sellers",
     "style": "Dispatch labels in cobalt and safety orange",
     "visualLanguage": "Dispatch labels in cobalt and safety orange",
-    "layout": "Origin-to-destination strip above dispatch desk",
-    "interaction": "Zone and weight rate comparison",
+    "layout": "Parallel dispatch tracks",
+    "interaction": "Recover invalid routes and choose freight speed",
     "goal": "Prepare shipment quote",
     "intent": "Prepare shipment quote",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Transparent rate arithmetic",
     "tradeoffs": "Sample routes only",
-    "rationale": "Origin, destination and parcel weight precede the service comparison so changes in zone affect both rates.",
+    "rationale": "Origin, destination and shipment weight jointly determine which services to compare.",
     "research": [
       {
         "url": "https://wwwapps.ups.com/ctc/reque",
         "application": "Origin, destination and parcel weight precede the service comparison so changes in zone affect both rates."
+      },
+      {
+        "url": "https://wwwapps.ups.com/ctc/request?appid=ctc&loc=en_US&st=1788198803770",
+        "application": "Origin, destination and shipment weight jointly determine which services to compare."
       }
     ],
     "researchRefs": [
-      "https://wwwapps.ups.com/ctc/reque"
+      "https://wwwapps.ups.com/ctc/reque",
+      "https://wwwapps.ups.com/ctc/request?appid=ctc&loc=en_US&st=1788198803770"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Parcel"
+        "label": "Rate desk"
       },
       {
         "path": "index.html#explore",
-        "label": "Service levels"
+        "label": "Service lanes"
       },
       {
         "path": "index.html#guide",
-        "label": "Rate guide"
+        "label": "Tariff"
       },
       {
         "path": "index.html#review",
@@ -2511,10 +2649,12 @@ const catalog = [
       }
     ],
     "features": [
-      "Zone and weight rate comparison",
-      "Service levels",
-      "Rate guide",
-      "Dispatch note"
+      "Rate desk",
+      "Service lanes",
+      "Tariff",
+      "Dispatch note",
+      "Recover invalid routes and choose freight speed",
+      "Handover note with fee breakdown"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2527,18 +2667,20 @@ const catalog = [
     ],
     "purpose": "Plan a project",
     "references": [
-      "https://wwwapps.ups.com/ctc/reque"
+      "https://wwwapps.ups.com/ctc/reque",
+      "https://wwwapps.ups.com/ctc/request?appid=ctc&loc=en_US&st=1788198803770"
     ],
     "density": "Medium",
-    "desktopNotes": "Origin-to-destination strip above dispatch desk · Zone and weight rate comparison",
-    "mobileNotes": "Check the service levels view and the parcel controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Sample routes only.",
-    "task": "Zone and weight rate comparison → Service levels → Rate guide → Dispatch note",
+    "desktopNotes": "Parallel dispatch tracks",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Recover invalid routes and choose freight speed → Handover note with fee breakdown",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Handover note with fee breakdown",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2549,23 +2691,28 @@ const catalog = [
     "audience": "Procurement staff",
     "style": "Technical tables and dimension marks",
     "visualLanguage": "Technical tables and dimension marks",
-    "layout": "Parametric SKU table with filter rail",
-    "interaction": "Filter stock and calculate bulk packs",
+    "layout": "Parameter table with highlighted dimension drawing",
+    "interaction": "Track a filtered bolt through surplus and supply calculations",
     "goal": "Draft a supply request",
     "intent": "Draft a supply request",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Units beside specifications",
     "tradeoffs": "Small fictional SKU set",
-    "rationale": "Parametric narrowing by diameter and finish lets buyers compare only relevant SKUs before checking pack multiples.",
+    "rationale": "Product codes tie finish and length to the same dimensional record. Changing a filter visibly updates the active part.",
     "research": [
       {
         "url": "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
         "application": "Parametric narrowing by diameter and finish lets buyers compare only relevant SKUs before checking pack multiples."
+      },
+      {
+        "url": "https://www.fastenal.com/product/details/10209",
+        "application": "Product codes tie finish and length to the same dimensional record. Changing a filter visibly updates the active part."
       }
     ],
     "researchRefs": [
-      "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745"
+      "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
+      "https://www.fastenal.com/product/details/10209"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
@@ -2576,22 +2723,24 @@ const catalog = [
       },
       {
         "path": "index.html#explore",
-        "label": "Specification"
+        "label": "Dimension drawing"
       },
       {
         "path": "index.html#guide",
-        "label": "Supply terms"
+        "label": "Pack breakdown"
       },
       {
         "path": "index.html#review",
-        "label": "Request"
+        "label": "Requisition"
       }
     ],
     "features": [
-      "Filter stock and calculate bulk packs",
-      "Specification",
-      "Supply terms",
-      "Request"
+      "Parts",
+      "Dimension drawing",
+      "Pack breakdown",
+      "Requisition",
+      "Track a filtered bolt through surplus and supply calculations",
+      "SKU-specific requisition with requested and supplied units"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2604,18 +2753,20 @@ const catalog = [
     ],
     "purpose": "Shop",
     "references": [
-      "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745"
+      "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
+      "https://www.fastenal.com/product/details/10209"
     ],
     "density": "High",
-    "desktopNotes": "Parametric SKU table with filter rail · Filter stock and calculate bulk packs",
-    "mobileNotes": "Check the specification view and the parts controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Small fictional SKU set.",
-    "task": "Filter stock and calculate bulk packs → Specification → Supply terms → Request",
+    "desktopNotes": "Parameter table with highlighted dimension drawing",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Track a filtered bolt through surplus and supply calculations → SKU-specific requisition with requested and supplied units",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "SKU-specific requisition with requested and supplied units",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2626,49 +2777,56 @@ const catalog = [
     "audience": "Independent publishers",
     "style": "Retro software labels",
     "visualLanguage": "Retro software labels",
-    "layout": "Billing switch above comparative feature matrix",
-    "interaction": "Change billing cycle and compare plan limits",
+    "layout": "Editorial capacity proof",
+    "interaction": "Find first plan limit under a sample workload",
     "goal": "Review a sample subscription",
     "intent": "Review a sample subscription",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Annual totals transparent",
     "tradeoffs": "Only two plans",
-    "rationale": "Showing billing period beside full-year cost makes the difference between monthly and annual plans explicit.",
+    "rationale": "Editorial seat limits and payment cadence are separate decisions. Show both annual totals at once.",
     "research": [
       {
         "url": "https://stripe.com/billing/subscriptions/pricing",
         "application": "Showing billing period beside full-year cost makes the difference between monthly and annual plans explicit."
+      },
+      {
+        "url": "https://ghost.org/pricing/",
+        "application": "Editorial seat limits and payment cadence are separate decisions. Show both annual totals at once."
       }
     ],
     "researchRefs": [
-      "https://stripe.com/billing/subscriptions/pricing"
+      "https://stripe.com/billing/subscriptions/pricing",
+      "https://ghost.org/pricing/"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Compare"
+        "label": "Plans"
       },
       {
         "path": "index.html#explore",
-        "label": "Plan details"
+        "label": "Test workload"
       },
       {
         "path": "index.html#guide",
-        "label": "Billing FAQ"
+        "label": "Yearly cost"
       },
       {
         "path": "index.html#review",
-        "label": "Preview"
+        "label": "Publication budget"
       }
     ],
     "features": [
-      "Change billing cycle and compare plan limits",
-      "Plan details",
-      "Billing FAQ",
-      "Preview"
+      "Plans",
+      "Test workload",
+      "Yearly cost",
+      "Publication budget",
+      "Find first plan limit under a sample workload",
+      "One year publishing budget with both billing cadences"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2681,18 +2839,20 @@ const catalog = [
     ],
     "purpose": "Shop",
     "references": [
-      "https://stripe.com/billing/subscriptions/pricing"
+      "https://stripe.com/billing/subscriptions/pricing",
+      "https://ghost.org/pricing/"
     ],
     "density": "Medium",
-    "desktopNotes": "Billing switch above comparative feature matrix · Change billing cycle and compare plan limits",
-    "mobileNotes": "Check the plan details view and the compare controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Only two plans.",
-    "task": "Change billing cycle and compare plan limits → Plan details → Billing FAQ → Preview",
+    "desktopNotes": "Editorial capacity proof",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Find first plan limit under a sample workload → One year publishing budget with both billing cadences",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "One year publishing budget with both billing cadences",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2703,34 +2863,39 @@ const catalog = [
     "audience": "Theater audiences",
     "style": "Deco stage poster and perforated tickets",
     "visualLanguage": "Deco stage poster and perforated tickets",
-    "layout": "Show poster and seat map",
-    "interaction": "Choose performance and toggle priced seats",
+    "layout": "Auditorium and perforated ticket strip",
+    "interaction": "Switch shows and select seats on a map or named list",
     "goal": "Plan a theater visit",
     "intent": "Plan a theater visit",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Seat IDs and prices announced",
     "tradeoffs": "No live availability",
-    "rationale": "A stage-oriented seat map makes distance and availability visible before the local ticket summary.",
+    "rationale": "Describe sightlines and adjacency in text alongside spatial seating so people can plan seating together.",
     "research": [
       {
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
         "application": "A stage-oriented seat map makes distance and availability visible before the local ticket summary."
+      },
+      {
+        "url": "https://www.sydneyoperahouse.com/visit/accessibility",
+        "application": "Describe sightlines and adjacency in text alongside spatial seating so people can plan seating together."
       }
     ],
     "researchRefs": [
-      "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map"
+      "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
+      "https://www.sydneyoperahouse.com/visit/accessibility"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Show"
+        "label": "Performances"
       },
       {
         "path": "index.html#explore",
-        "label": "Seats"
+        "label": "House map"
       },
       {
         "path": "index.html#guide",
@@ -2742,10 +2907,12 @@ const catalog = [
       }
     ],
     "features": [
-      "Choose performance and toggle priced seats",
-      "Seats",
+      "Performances",
+      "House map",
       "Program",
-      "Ticket plan"
+      "Ticket plan",
+      "Switch shows and select seats on a map or named list",
+      "Per-seat line prices with sightlines"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2758,18 +2925,20 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map"
+      "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
+      "https://www.sydneyoperahouse.com/visit/accessibility"
     ],
     "density": "Medium",
-    "desktopNotes": "Show poster and seat map · Choose performance and toggle priced seats",
-    "mobileNotes": "Check the seats view and the show controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No live availability.",
-    "task": "Choose performance and toggle priced seats → Seats → Program → Ticket plan",
+    "desktopNotes": "Auditorium and perforated ticket strip",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Switch shows and select seats on a map or named list → Per-seat line prices with sightlines",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Per-seat line prices with sightlines",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2780,30 +2949,35 @@ const catalog = [
     "audience": "Independent day trippers",
     "style": "Postcard map and dotted route",
     "visualLanguage": "Postcard map and dotted route",
-    "layout": "Illustrated island and stop picker",
-    "interaction": "Add stops and reorder timed itinerary",
+    "layout": "Numbered island map and time budget",
+    "interaction": "Reorder stops and reconcile walking time",
     "goal": "Organize a day trip",
     "intent": "Organize a day trip",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Reordering without dragging",
     "tradeoffs": "No transport estimates",
-    "rationale": "Multiple stops can be rearranged by keyboard so visitors can make their own sequence instead of following a fixed tour.",
+    "rationale": "A written itinerary needs destinations and expected times so the route can be checked against a return window.",
     "research": [
       {
         "url": "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
         "application": "Multiple stops can be rearranged by keyboard so visitors can make their own sequence instead of following a fixed tour."
+      },
+      {
+        "url": "https://www.nps.gov/articles/gtgtripplan.htm/index.htm",
+        "application": "A written itinerary needs destinations and expected times so the route can be checked against a return window."
       }
     ],
     "researchRefs": [
-      "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en"
+      "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
+      "https://www.nps.gov/articles/gtgtripplan.htm/index.htm"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Island"
+        "label": "Gull Key"
       },
       {
         "path": "index.html#explore",
@@ -2815,14 +2989,16 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "Day plan"
+        "label": "Daylight"
       }
     ],
     "features": [
-      "Add stops and reorder timed itinerary",
+      "Gull Key",
       "Route order",
       "Field notes",
-      "Day plan"
+      "Daylight",
+      "Reorder stops and reconcile walking time",
+      "Clocked route with travel separated"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2835,18 +3011,20 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
-      "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en"
+      "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
+      "https://www.nps.gov/articles/gtgtripplan.htm/index.htm"
     ],
     "density": "Medium",
-    "desktopNotes": "Illustrated island and stop picker · Add stops and reorder timed itinerary",
-    "mobileNotes": "Check the route order view and the island controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No transport estimates.",
-    "task": "Add stops and reorder timed itinerary → Route order → Field notes → Day plan",
+    "desktopNotes": "Numbered island map and time budget",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Reorder stops and reconcile walking time → Clocked route with travel separated",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Clocked route with travel separated",
     "sector": "General studies",
     "keywords": ""
   },
@@ -2857,49 +3035,56 @@ const catalog = [
     "audience": "Neighborhood customers",
     "style": "Bright printshop signage",
     "visualLanguage": "Bright printshop signage",
-    "layout": "Opening-hours directory with service switches",
-    "interaction": "Match service and visit time to branches",
+    "layout": "Print production job ticket and hours strips",
+    "interaction": "Match paper format, finish and pickup window to equipped counters",
     "goal": "Choose a pickup counter",
     "intent": "Choose a pickup counter",
     "motion": "Static",
     "complexity": "Multi-view",
     "strengths": "Hours and services visible together",
     "tradeoffs": "No real location data",
-    "rationale": "Location details combine services and operating hours to help someone choose a branch without relying on a map.",
+    "rationale": "Document size and finishing options determine which print counter can handle a job. A visible exclusion reason offers a way to revise.",
     "research": [
       {
         "url": "https://developers.google.com/maps/architecture/store-locator",
         "application": "Location details combine services and operating hours to help someone choose a branch without relying on a map."
+      },
+      {
+        "url": "https://www.office.fedex.com/default/document-printing",
+        "application": "Document size and finishing options determine which print counter can handle a job. A visible exclusion reason offers a way to revise."
       }
     ],
     "researchRefs": [
-      "https://developers.google.com/maps/architecture/store-locator"
+      "https://developers.google.com/maps/architecture/store-locator",
+      "https://www.office.fedex.com/default/document-printing"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Directory"
+        "label": "Print ticket"
       },
       {
         "path": "index.html#explore",
-        "label": "Branch"
+        "label": "Counter match"
       },
       {
         "path": "index.html#guide",
-        "label": "Print guide"
+        "label": "Finishing guide"
       },
       {
         "path": "index.html#review",
-        "label": "Visit slip"
+        "label": "Pickup card"
       }
     ],
     "features": [
-      "Match service and visit time to branches",
-      "Branch",
-      "Print guide",
-      "Visit slip"
+      "Print ticket",
+      "Counter match",
+      "Finishing guide",
+      "Pickup card",
+      "Match paper format, finish and pickup window to equipped counters",
+      "Branch-specific preparation card"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2912,18 +3097,20 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://developers.google.com/maps/architecture/store-locator"
+      "https://developers.google.com/maps/architecture/store-locator",
+      "https://www.office.fedex.com/default/document-printing"
     ],
     "density": "Medium",
-    "desktopNotes": "Opening-hours directory with service switches · Match service and visit time to branches",
-    "mobileNotes": "Check the branch view and the directory controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. No real location data.",
-    "task": "Match service and visit time to branches → Branch → Print guide → Visit slip",
+    "desktopNotes": "Print production job ticket and hours strips",
+    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+    "task": "Match paper format, finish and pickup window to equipped counters → Branch-specific preparation card",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "description": "Branch-specific preparation card",
     "sector": "General studies",
     "keywords": ""
   },

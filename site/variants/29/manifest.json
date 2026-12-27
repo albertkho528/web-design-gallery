@@ -5,49 +5,56 @@
   "audience": "Salon visitors",
   "style": "Blush linework and calligraphic serif",
   "visualLanguage": "Blush linework and calligraphic serif",
-  "layout": "Service ledger with portrait vignette",
-  "interaction": "Combine treatments and select stylist availability",
+  "layout": "Saturday availability matrix",
+  "interaction": "Fit several treatments into a stylist shift",
   "goal": "Schedule a salon visit",
   "intent": "Schedule a salon visit",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Total duration visible",
   "tradeoffs": "Fictional calendar",
-  "rationale": "Combining services before showing a stylist schedule keeps appointment duration and availability connected.",
+  "rationale": "Staff availability and combined processing time govern which appointment windows can be shown.",
   "research": [
     {
       "url": "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
       "application": "Combining services before showing a stylist schedule keeps appointment duration and availability connected."
+    },
+    {
+      "url": "https://squareup.com/us/en/appointments/pricing",
+      "application": "Staff availability and combined processing time govern which appointment windows can be shown."
     }
   ],
   "researchRefs": [
-    "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling"
+    "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
+    "https://squareup.com/us/en/appointments/pricing"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Services"
+      "label": "Treatments"
     },
     {
       "path": "index.html#explore",
-      "label": "Stylist & time"
+      "label": "Open chairs"
     },
     {
       "path": "index.html#guide",
-      "label": "Studio"
+      "label": "Stylists"
     },
     {
       "path": "index.html#review",
-      "label": "Visit plan"
+      "label": "Visit clock"
     }
   ],
   "features": [
-    "Combine treatments and select stylist availability",
-    "Stylist & time",
-    "Studio",
-    "Visit plan"
+    "Treatments",
+    "Open chairs",
+    "Stylists",
+    "Visit clock",
+    "Fit several treatments into a stylist shift",
+    "Timed visit with preparation"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling"
+    "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
+    "https://squareup.com/us/en/appointments/pricing"
   ],
   "density": "High",
-  "desktopNotes": "Service ledger with portrait vignette · Combine treatments and select stylist availability",
-  "mobileNotes": "Check the stylist & time view and the services controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Fictional calendar.",
-  "task": "Combine treatments and select stylist availability → Stylist & time → Studio → Visit plan",
+  "desktopNotes": "Saturday availability matrix",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Fit several treatments into a stylist shift → Timed visit with preparation",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Timed visit with preparation"
 }

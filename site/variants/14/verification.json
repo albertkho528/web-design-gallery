@@ -1,12 +1,38 @@
 {
   "id": "14",
   "features": [
-    "Carousel",
-    "Posters",
-    "Art Brief"
+    "Proof wall",
+    "Image scale and inset",
+    "A/B type controls",
+    "SVG and text proof"
   ],
-  "flow": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
+  "flow": "Pick an original poster, nudge the image behind the trim line and compare type treatments before exporting your print proof.",
   "views": [
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "posters.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "crop.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "type.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "art-brief.html",
+      "pass": true
+    },
     {
       "width": 390,
       "path": "index.html",
@@ -33,38 +59,85 @@
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "index.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "posters.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "crop.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
       "path": "type.html",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "path": "art-brief.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "posters.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "crop.html",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "type.html",
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "art-brief.html",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
+      "width": 1440,
+      "storage": "normal",
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 320,
+      "storage": "denied",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "full",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "storage": "normal",
       "pass": true
     }
   ],
@@ -72,5 +145,13 @@
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "engine": "Chromium 156.0.8078.79",
+  "accessibilityChecks": "Skip navigation, visible keyboard focus and axe-core 4.14.1 on 320 and 1440 direct routes plus 390 and 1440 completed results. No screen reader certification.",
+  "continuity": {
+    "id": 14,
+    "legacy": true,
+    "linkIsolation": true,
+    "corruptProtection": true
+  }
 }

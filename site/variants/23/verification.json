@@ -1,53 +1,345 @@
 {
   "id": "23",
-  "features": [
-    "Save handmade pieces and isolate favorites",
-    "Makers",
-    "Studio visits",
-    "Collection"
-  ],
-  "flow": "Save handmade pieces and isolate favorites → Makers → Studio visits → Collection",
+  "browser": "156.0.8078.79",
+  "source": "247496ec52475bbc4a33763b0dfafb6344c21842c9c8abf61f317e2605dc2a6f",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#view~Show all",
+          "home"
+        ],
+        [
+          "#view~View collection",
+          "home"
+        ],
+        [
+          "#studio0~Loam House",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "guide~Firing book",
+          "guide"
+        ],
+        [
+          "#batch2~Visit Bay",
+          "guide"
+        ],
+        [
+          "#visit2~cream waves",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "#explore_a~2 piece",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#view~Show all",
+          "home"
+        ],
+        [
+          "#view~View collection",
+          "home"
+        ],
+        [
+          "#studio0~Loam House",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "guide~Firing book",
+          "guide"
+        ],
+        [
+          "#batch2~Visit Bay",
+          "guide"
+        ],
+        [
+          "#visit2~cream waves",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "#explore_a~2 piece",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#view~Show all",
+          "home"
+        ],
+        [
+          "#view~View collection",
+          "home"
+        ],
+        [
+          "#studio0~Loam House",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "guide~Firing book",
+          "guide"
+        ],
+        [
+          "#batch2~Visit Bay",
+          "guide"
+        ],
+        [
+          "#visit2~cream waves",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "#explore_a~2 piece",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#view~Show all",
+          "home"
+        ],
+        [
+          "#view~View collection",
+          "home"
+        ],
+        [
+          "#studio0~Loam House",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "guide~Firing book",
+          "guide"
+        ],
+        [
+          "#batch2~Visit Bay",
+          "guide"
+        ],
+        [
+          "#visit2~cream waves",
+          "explore"
+        ],
+        [
+          "#collect~Remove from",
+          "explore"
+        ],
+        [
+          "#explore_a~2 piece",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Market",
+    "Maker studios",
+    "Firing book",
+    "Collection shelf",
+    "Browse batches and collect vessels with their maker history",
+    "Provenance comparison and pickup note"
+  ],
+  "flow": "Browse batches and collect vessels with their maker history \u2192 Provenance comparison and pickup note",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +348,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

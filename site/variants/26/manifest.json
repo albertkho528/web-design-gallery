@@ -5,49 +5,56 @@
   "audience": "Renters",
   "style": "Soft urban cartography",
   "visualLanguage": "Soft urban cartography",
-  "layout": "Interactive neighborhood map and listing rail",
-  "interaction": "Linked map pins and rent list",
+  "layout": "Pinned floor plans and timed viewing path",
+  "interaction": "Pin properties from synchronized map or list and order a visit",
   "goal": "Plan a property tour",
   "intent": "Plan a property tour",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Geographic context · Keyboard alternatives",
   "tradeoffs": "Illustrative blocks only",
-  "rationale": "Pairing map search with a matching list lets renters explore a neighborhood without relying on spatial controls.",
+  "rationale": "A side-by-side home comparison keeps a selected listing visible while checking floor area, bedroom count and rent.",
   "research": [
     {
       "url": "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
       "application": "Pairing map search with a matching list lets renters explore a neighborhood without relying on spatial controls."
+    },
+    {
+      "url": "https://www.zillow.com/product-releases/fall-2026/",
+      "application": "A side-by-side home comparison keeps a selected listing visible while checking floor area, bedroom count and rent."
     }
   ],
   "researchRefs": [
-    "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties"
+    "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
+    "https://www.zillow.com/product-releases/fall-2026/"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Map"
+      "label": "Map & list"
     },
     {
       "path": "index.html#explore",
-      "label": "Home details"
+      "label": "Floor plans"
     },
     {
       "path": "index.html#guide",
-      "label": "Area guide"
+      "label": "Neighborhoods"
     },
     {
       "path": "index.html#review",
-      "label": "Tour"
+      "label": "Viewing day"
     }
   ],
   "features": [
-    "Linked map pins and rent list",
-    "Home details",
-    "Area guide",
-    "Tour"
+    "Map & list",
+    "Floor plans",
+    "Neighborhoods",
+    "Viewing day",
+    "Pin properties from synchronized map or list and order a visit",
+    "Viewing schedule with travel gaps"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Plan a project",
   "references": [
-    "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties"
+    "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
+    "https://www.zillow.com/product-releases/fall-2026/"
   ],
   "density": "Medium",
-  "desktopNotes": "Interactive neighborhood map and listing rail · Linked map pins and rent list",
-  "mobileNotes": "Check the home details view and the map controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Illustrative blocks only.",
-  "task": "Linked map pins and rent list → Home details → Area guide → Tour",
+  "desktopNotes": "Pinned floor plans and timed viewing path",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Pin properties from synchronized map or list and order a visit → Viewing schedule with travel gaps",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Viewing schedule with travel gaps"
 }

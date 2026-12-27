@@ -1,53 +1,361 @@
 {
   "id": "24",
-  "features": [
-    "Review courses and find a sample seating time",
-    "Full menu",
-    "Visit",
-    "Table plan"
-  ],
-  "flow": "Review courses and find a sample seating time → Full menu → Visit → Table plan",
+  "browser": "156.0.8078.79",
+  "source": "65ac229a9f15c456d9d0bd58a16fa83839c17a94d9f5406928d087db443e25de",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "explore~share",
+          "explore"
+        ],
+        [
+          "#plate2~Menu $4",
+          "explore"
+        ],
+        [
+          "#guest2~120 minutes",
+          "explore"
+        ],
+        [
+          "review~Evening for 6",
+          "review"
+        ],
+        [
+          "#check~Pick a seating",
+          "review"
+        ],
+        [
+          "guide~lantern",
+          "guide"
+        ],
+        [
+          "#garden~bench",
+          "guide"
+        ],
+        [
+          "review~Evening",
+          "review"
+        ],
+        [
+          "#start End~20:40",
+          "review"
+        ],
+        [
+          "#check~Finish 22:30",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "explore~share",
+          "explore"
+        ],
+        [
+          "#plate2~Menu $4",
+          "explore"
+        ],
+        [
+          "#guest2~120 minutes",
+          "explore"
+        ],
+        [
+          "review~Evening for 6",
+          "review"
+        ],
+        [
+          "#check~Pick a seating",
+          "review"
+        ],
+        [
+          "guide~lantern",
+          "guide"
+        ],
+        [
+          "#garden~bench",
+          "guide"
+        ],
+        [
+          "review~Evening",
+          "review"
+        ],
+        [
+          "#start End~20:40",
+          "review"
+        ],
+        [
+          "#check~Finish 22:30",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "explore~share",
+          "explore"
+        ],
+        [
+          "#plate2~Menu $4",
+          "explore"
+        ],
+        [
+          "#guest2~120 minutes",
+          "explore"
+        ],
+        [
+          "review~Evening for 6",
+          "review"
+        ],
+        [
+          "#check~Pick a seating",
+          "review"
+        ],
+        [
+          "guide~lantern",
+          "guide"
+        ],
+        [
+          "#garden~bench",
+          "guide"
+        ],
+        [
+          "review~Evening",
+          "review"
+        ],
+        [
+          "#start End~20:40",
+          "review"
+        ],
+        [
+          "#check~Finish 22:30",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "explore~share",
+          "explore"
+        ],
+        [
+          "#plate2~Menu $4",
+          "explore"
+        ],
+        [
+          "#guest2~120 minutes",
+          "explore"
+        ],
+        [
+          "review~Evening for 6",
+          "review"
+        ],
+        [
+          "#check~Pick a seating",
+          "review"
+        ],
+        [
+          "guide~lantern",
+          "guide"
+        ],
+        [
+          "#garden~bench",
+          "guide"
+        ],
+        [
+          "review~Evening",
+          "review"
+        ],
+        [
+          "#start End~20:40",
+          "review"
+        ],
+        [
+          "#check~Finish 22:30",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Friday",
+    "Set the table",
+    "Dining room",
+    "My evening",
+    "Compose courses and match seats to party size",
+    "Editable dinner timeline"
+  ],
+  "flow": "Compose courses and match seats to party size \u2192 Editable dinner timeline",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +364,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

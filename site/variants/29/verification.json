@@ -1,53 +1,329 @@
 {
   "id": "29",
-  "features": [
-    "Combine treatments and select stylist availability",
-    "Stylist & time",
-    "Studio",
-    "Visit plan"
-  ],
-  "flow": "Combine treatments and select stylist availability → Stylist & time → Studio → Visit plan",
+  "browser": "156.0.8078.79",
+  "source": "b4f2158482f5e18c499aa857464cc82b8f52c398fb94168e1fc18fc9bd5f2f42",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "explore~minutes",
+          "explore"
+        ],
+        [
+          "#seat14~17:00",
+          "explore"
+        ],
+        [
+          "home~Gloss",
+          "home"
+        ],
+        [
+          "#services_label:nth-child(2)_input Space~no longer fits",
+          "home"
+        ],
+        [
+          "explore~Too late",
+          "explore"
+        ],
+        [
+          "#seat11~12:45",
+          "explore"
+        ],
+        [
+          "review~12:45",
+          "review"
+        ],
+        [
+          "#pref1~Finish \u00b7 Quiet corner",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "explore~minutes",
+          "explore"
+        ],
+        [
+          "#seat14~17:00",
+          "explore"
+        ],
+        [
+          "home~Gloss",
+          "home"
+        ],
+        [
+          "#services_label:nth-child(2)_input Space~no longer fits",
+          "home"
+        ],
+        [
+          "explore~Too late",
+          "explore"
+        ],
+        [
+          "#seat11~12:45",
+          "explore"
+        ],
+        [
+          "review~12:45",
+          "review"
+        ],
+        [
+          "#pref1~Finish \u00b7 Quiet corner",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "explore~minutes",
+          "explore"
+        ],
+        [
+          "#seat14~17:00",
+          "explore"
+        ],
+        [
+          "home~Gloss",
+          "home"
+        ],
+        [
+          "#services_label:nth-child(2)_input Space~no longer fits",
+          "home"
+        ],
+        [
+          "explore~Too late",
+          "explore"
+        ],
+        [
+          "#seat11~12:45",
+          "explore"
+        ],
+        [
+          "review~12:45",
+          "review"
+        ],
+        [
+          "#pref1~Finish \u00b7 Quiet corner",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "explore~minutes",
+          "explore"
+        ],
+        [
+          "#seat14~17:00",
+          "explore"
+        ],
+        [
+          "home~Gloss",
+          "home"
+        ],
+        [
+          "#services_label:nth-child(2)_input Space~no longer fits",
+          "home"
+        ],
+        [
+          "explore~Too late",
+          "explore"
+        ],
+        [
+          "#seat11~12:45",
+          "explore"
+        ],
+        [
+          "review~12:45",
+          "review"
+        ],
+        [
+          "#pref1~Finish \u00b7 Quiet corner",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Treatments",
+    "Open chairs",
+    "Stylists",
+    "Visit clock",
+    "Fit several treatments into a stylist shift",
+    "Timed visit with preparation"
+  ],
+  "flow": "Fit several treatments into a stylist shift \u2192 Timed visit with preparation",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +332,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

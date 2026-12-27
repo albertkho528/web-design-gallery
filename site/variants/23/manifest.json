@@ -5,23 +5,28 @@
   "audience": "Ceramics collectors",
   "style": "Folk motifs on deckled tones",
   "visualLanguage": "Folk motifs on deckled tones",
-  "layout": "Asymmetric maker fair with collection tray",
-  "interaction": "Save handmade pieces and isolate favorites",
+  "layout": "Kiln log with illustrated shelf and firing labels",
+  "interaction": "Browse batches and collect vessels with their maker history",
   "goal": "Collect pieces",
   "intent": "Collect pieces",
   "motion": "Static",
   "complexity": "Multi-view",
   "strengths": "Maker-led browsing · Reversible choices",
   "tradeoffs": "Collection resets on reload",
-  "rationale": "A temporary collection separates saving an object from buying it, inspired by marketplace favorites.",
+  "rationale": "A firing record connects a surface to a process. The collection keeps the maker, firing and technique together.",
   "research": [
     {
       "url": "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
       "application": "A temporary collection separates saving an object from buying it, inspired by marketplace favorites."
+    },
+    {
+      "url": "https://ceramicartsnetwork.org/docs/default-source/uploadedfiles/wp-content/uploads/2015/03/fg17-5-glazingtechniques.pdf#page=20",
+      "application": "A firing record connects a surface to a process. The collection keeps the maker, firing and technique together."
     }
   ],
   "researchRefs": [
-    "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love"
+    "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
+    "https://ceramicartsnetwork.org/docs/default-source/uploadedfiles/wp-content/uploads/2015/03/fg17-5-glazingtechniques.pdf#page=20"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
@@ -32,22 +37,24 @@
     },
     {
       "path": "index.html#explore",
-      "label": "Makers"
+      "label": "Maker studios"
     },
     {
       "path": "index.html#guide",
-      "label": "Studio visits"
+      "label": "Firing book"
     },
     {
       "path": "index.html#review",
-      "label": "Collection"
+      "label": "Collection shelf"
     }
   ],
   "features": [
-    "Save handmade pieces and isolate favorites",
-    "Makers",
-    "Studio visits",
-    "Collection"
+    "Market",
+    "Maker studios",
+    "Firing book",
+    "Collection shelf",
+    "Browse batches and collect vessels with their maker history",
+    "Provenance comparison and pickup note"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -60,16 +67,18 @@
   ],
   "purpose": "Shop",
   "references": [
-    "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love"
+    "https://help.etsy.com/hc/en-us/articles/115015439627-How-to-Keep-Track-of-Items-and-Shops-You-Love",
+    "https://ceramicartsnetwork.org/docs/default-source/uploadedfiles/wp-content/uploads/2015/03/fg17-5-glazingtechniques.pdf#page=20"
   ],
   "density": "Medium",
-  "desktopNotes": "Asymmetric maker fair with collection tray · Save handmade pieces and isolate favorites",
-  "mobileNotes": "Check the makers view and the market controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Collection resets on reload.",
-  "task": "Save handmade pieces and isolate favorites → Makers → Studio visits → Collection",
+  "desktopNotes": "Kiln log with illustrated shelf and firing labels",
+  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
+  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
+  "task": "Browse batches and collect vessels with their maker history → Provenance comparison and pickup note",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "description": "Provenance comparison and pickup note"
 }

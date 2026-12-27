@@ -1,53 +1,313 @@
 {
   "id": "38",
-  "features": [
-    "Choose performance and toggle priced seats",
-    "Seats",
-    "Program",
-    "Ticket plan"
-  ],
-  "flow": "Choose performance and toggle priced seats → Seats → Program → Ticket plan",
+  "browser": "156.0.8078.79",
+  "source": "b3539d799b33a6d44d603ef278fb9467054c4310b8a75d895cb81ce7e57dd5c1",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          ".shows_button~Stage",
+          "explore"
+        ],
+        [
+          "#seat1~A2 \u00b7 $32",
+          "explore"
+        ],
+        [
+          "#show1~Choose at least",
+          "explore"
+        ],
+        [
+          "#list5~B1 \u00b7 $22",
+          "explore"
+        ],
+        [
+          "#seat0~$54",
+          "explore"
+        ],
+        [
+          "review~$54",
+          "review"
+        ],
+        [
+          "#layout1~Central view",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          ".shows_button~Stage",
+          "explore"
+        ],
+        [
+          "#seat1~A2 \u00b7 $32",
+          "explore"
+        ],
+        [
+          "#show1~Choose at least",
+          "explore"
+        ],
+        [
+          "#list5~B1 \u00b7 $22",
+          "explore"
+        ],
+        [
+          "#seat0~$54",
+          "explore"
+        ],
+        [
+          "review~$54",
+          "review"
+        ],
+        [
+          "#layout1~Central view",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          ".shows_button~Stage",
+          "explore"
+        ],
+        [
+          "#seat1~A2 \u00b7 $32",
+          "explore"
+        ],
+        [
+          "#show1~Choose at least",
+          "explore"
+        ],
+        [
+          "#list5~B1 \u00b7 $22",
+          "explore"
+        ],
+        [
+          "#seat0~$54",
+          "explore"
+        ],
+        [
+          "review~$54",
+          "review"
+        ],
+        [
+          "#layout1~Central view",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          ".shows_button~Stage",
+          "explore"
+        ],
+        [
+          "#seat1~A2 \u00b7 $32",
+          "explore"
+        ],
+        [
+          "#show1~Choose at least",
+          "explore"
+        ],
+        [
+          "#list5~B1 \u00b7 $22",
+          "explore"
+        ],
+        [
+          "#seat0~$54",
+          "explore"
+        ],
+        [
+          "review~$54",
+          "review"
+        ],
+        [
+          "#layout1~Central view",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Performances",
+    "House map",
+    "Program",
+    "Ticket plan",
+    "Switch shows and select seats on a map or named list",
+    "Per-seat line prices with sightlines"
+  ],
+  "flow": "Switch shows and select seats on a map or named list \u2192 Per-seat line prices with sightlines",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +316,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],

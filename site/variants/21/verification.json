@@ -1,53 +1,345 @@
 {
   "id": "21",
-  "features": [
-    "Flavor preview and pack builder",
-    "Tasting notes",
-    "Serve book",
-    "My pack"
-  ],
-  "flow": "Flavor preview and pack builder → Tasting notes → Serve book → My pack",
+  "browser": "156.0.8078.79",
+  "source": "5770518ad403fd488debe558cf8b985f222daa90e4bd44ce920c3684923c0db8",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 390,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 390,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 1440,
+      "reload": true,
+      "history": false,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#explore",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#guide",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#explore",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#guide",
-      "width": 390,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#review",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "reload": true,
+      "history": false,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#explore",
+      "reload": true,
+      "history": true,
+      "pass": true
+    },
+    {
+      "width": 768,
       "path": "index.html#guide",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     },
     {
+      "width": 768,
       "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
+      "reload": true,
+      "history": true,
       "pass": true
     }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": [
+        [
+          "#home_.action~Mix your",
+          "explore"
+        ],
+        [
+          "#can0~Empty",
+          "explore"
+        ],
+        [
+          "#seal~Fill every",
+          "explore"
+        ],
+        [
+          "#f1~Pear",
+          "explore"
+        ],
+        [
+          "#can0~Green pear \u00d7 1",
+          "explore"
+        ],
+        [
+          "guide~Green pear cooler",
+          "guide"
+        ],
+        [
+          "#glass End~18 mint",
+          "guide"
+        ],
+        [
+          "#use~Mix your",
+          "explore"
+        ],
+        [
+          "#seal~Case manifest",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": [
+        [
+          "#home_.action~Mix your",
+          "explore"
+        ],
+        [
+          "#can0~Empty",
+          "explore"
+        ],
+        [
+          "#seal~Fill every",
+          "explore"
+        ],
+        [
+          "#f1~Pear",
+          "explore"
+        ],
+        [
+          "#can0~Green pear \u00d7 1",
+          "explore"
+        ],
+        [
+          "guide~Green pear cooler",
+          "guide"
+        ],
+        [
+          "#glass End~18 mint",
+          "guide"
+        ],
+        [
+          "#use~Mix your",
+          "explore"
+        ],
+        [
+          "#seal~Case manifest",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "keyboard": [
+        [
+          "#home_.action~Mix your",
+          "explore"
+        ],
+        [
+          "#can0~Empty",
+          "explore"
+        ],
+        [
+          "#seal~Fill every",
+          "explore"
+        ],
+        [
+          "#f1~Pear",
+          "explore"
+        ],
+        [
+          "#can0~Green pear \u00d7 1",
+          "explore"
+        ],
+        [
+          "guide~Green pear cooler",
+          "guide"
+        ],
+        [
+          "#glass End~18 mint",
+          "guide"
+        ],
+        [
+          "#use~Mix your",
+          "explore"
+        ],
+        [
+          "#seal~Case manifest",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "keyboard": [
+        [
+          "#home_.action~Mix your",
+          "explore"
+        ],
+        [
+          "#can0~Empty",
+          "explore"
+        ],
+        [
+          "#seal~Fill every",
+          "explore"
+        ],
+        [
+          "#f1~Pear",
+          "explore"
+        ],
+        [
+          "#can0~Green pear \u00d7 1",
+          "explore"
+        ],
+        [
+          "guide~Green pear cooler",
+          "guide"
+        ],
+        [
+          "#glass End~18 mint",
+          "guide"
+        ],
+        [
+          "#use~Mix your",
+          "explore"
+        ],
+        [
+          "#seal~Case manifest",
+          "review"
+        ]
+      ],
+      "reset": true,
+      "reducedMotion": true,
+      "focusVisible": true,
+      "overflow": false,
+      "consoleErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "features": [
+    "Choose a case",
+    "Mix tray",
+    "Serving lab",
+    "Packed case",
+    "Fill, swap and recount cans before packing",
+    "Labeled case map and serving quantities"
+  ],
+  "flow": "Fill, swap and recount cans before packing \u2192 Labeled case map and serving quantities",
+  "axe": [
+    [
+      "home",
+      []
+    ],
+    [
+      "explore",
+      []
+    ],
+    [
+      "guide",
+      []
+    ],
+    [
+      "review",
+      []
+    ],
+    [
+      "result",
+      []
+    ]
   ],
   "tasks": [
     {
@@ -56,6 +348,14 @@
     },
     {
       "width": 1440,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     }
   ],
