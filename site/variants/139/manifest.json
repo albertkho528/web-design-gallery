@@ -1,0 +1,100 @@
+{
+  "id": "139",
+  "title": "Span Works",
+  "subsector": "Venue booking",
+  "sector": "Hospitality, food and drink",
+  "audience": "Independent event producers",
+  "style": "Warehouse type",
+  "goal": "Block out time",
+  "intent": "Block out time",
+  "strengths": "Net guest hours",
+  "tradeoffs": "Fixed setup allowance",
+  "rationale": "Counting setup and strike inside the hire period prevents an optimistic run sheet.",
+  "visual": "Warehouse type • ffe04c 211f1e 702625 fff5cd",
+  "layout": "Broadside",
+  "interaction": "Equipment / Access starts / hours → Hire sheet",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.peerspace.com",
+      "takeaway": "Show event use and venue capacity before quoting."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "A room for the run."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Spaces"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Production notes"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Block out time"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Hire sheet",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Type room"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Paper hall"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Press bay"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Venue booking",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.peerspace.com"
+  ],
+  "visualLanguage": "Warehouse type",
+  "density": "Medium",
+  "desktopNotes": "Broadside · Equipment / Access starts / hours → Hire sheet",
+  "mobileNotes": "Check the spaces view and the a room for the run. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Equipment / Access starts / hours → Hire sheet",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

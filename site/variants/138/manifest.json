@@ -1,0 +1,100 @@
+{
+  "id": "138",
+  "title": "Gridstay",
+  "subsector": "Serviced apartments",
+  "sector": "Hospitality, food and drink",
+  "audience": "Relocating professionals",
+  "style": "Modular property guide",
+  "goal": "Price my stay",
+  "intent": "Price my stay",
+  "strengths": "Daily cost and service cycles",
+  "tradeoffs": "Whole weeks only",
+  "rationale": "Weekly math gives relocating guests a comparable daily figure for each floor plan.",
+  "visual": "Modular property guide • eef1f2 172933 175192 bed3ea",
+  "layout": "Service desk",
+  "interaction": "Desk / Move in / weeks → Move-in budget",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.staycity.com",
+      "takeaway": "Explain apartment features alongside hotel services."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Make the week yours."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Floor plans"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Included services"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Price my stay"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Move-in budget",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Studio"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "One bed"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Corner"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Serviced apartments",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.staycity.com"
+  ],
+  "visualLanguage": "Modular property guide",
+  "density": "Medium",
+  "desktopNotes": "Service desk · Desk / Move in / weeks → Move-in budget",
+  "mobileNotes": "Check the floor plans view and the make the week yours. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Desk / Move in / weeks → Move-in budget",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

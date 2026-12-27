@@ -1,0 +1,100 @@
+{
+  "id": "140",
+  "title": "Fold School",
+  "subsector": "Culinary class",
+  "sector": "Hospitality, food and drink",
+  "audience": "Beginner cooks",
+  "style": "Kitchen workbook",
+  "goal": "Choose a class",
+  "intent": "Choose a class",
+  "strengths": "Bench count and finish time",
+  "tradeoffs": "Single lesson selection",
+  "rationale": "Duration and equipment details help a group choose its first hands-on lesson.",
+  "visual": "Kitchen workbook • f6e8ce 243925 993824 e9aa63",
+  "layout": "Split poster",
+  "interaction": "Materials / Class starts / cooks → Lesson card",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.surlatable.com/cooking-classes/",
+      "takeaway": "Make class selection depend on skill and session time."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Flour on your sleeves."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Workshops"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "First lesson"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Choose a class"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Lesson card",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Little ears"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Green ribbons"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Soft parcels"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Culinary class",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.surlatable.com/cooking-classes/"
+  ],
+  "visualLanguage": "Kitchen workbook",
+  "density": "Medium",
+  "desktopNotes": "Split poster · Materials / Class starts / cooks → Lesson card",
+  "mobileNotes": "Check the workshops view and the flour on your sleeves. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Materials / Class starts / cooks → Lesson card",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

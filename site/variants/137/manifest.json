@@ -1,0 +1,100 @@
+{
+  "id": "137",
+  "title": "Thimble Rooms",
+  "subsector": "Guesthouse",
+  "sector": "Hospitality, food and drink",
+  "audience": "Walking partners",
+  "style": "Cottage notebook",
+  "goal": "Plan a walking break",
+  "intent": "Plan a walking break",
+  "strengths": "Bath sharing and walk durations",
+  "tradeoffs": "All rooms upstairs",
+  "rationale": "A route-led stay card connects room choice to the next morning outside.",
+  "visual": "Cottage notebook • faf0e6 48382d 813e35 eccbb7",
+  "layout": "Journal",
+  "interaction": "Breakfast / First walk / nights → Walking card",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.bedandbreakfast.eu",
+      "takeaway": "Use small lodging details to help guests choose a base."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Boots off by the fire."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Bedrooms"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Trail notes"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan a walking break"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Walking card",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Plum"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Pear"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Apple"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Guesthouse",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.bedandbreakfast.eu"
+  ],
+  "visualLanguage": "Cottage notebook",
+  "density": "Medium",
+  "desktopNotes": "Journal · Breakfast / First walk / nights → Walking card",
+  "mobileNotes": "Check the bedrooms view and the boots off by the fire. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Breakfast / First walk / nights → Walking card",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
