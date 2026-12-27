@@ -1,0 +1,100 @@
+{
+  "id": "134",
+  "title": "Lintel House",
+  "subsector": "Boutique hotel",
+  "sector": "Hospitality, food and drink",
+  "audience": "City break couples",
+  "style": "Architectural journal",
+  "goal": "Plan a stay",
+  "intent": "Plan a stay",
+  "strengths": "Checkout day and breakfast total",
+  "tradeoffs": "One room only",
+  "rationale": "Room descriptions foreground the view and street character that shape a short city stay.",
+  "visual": "Architectural journal • e9e2d5 203342 883d27 c99472",
+  "layout": "Journal",
+  "interaction": "Breakfast / Arrival / nights → Stay outline",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.thehoxton.com",
+      "takeaway": "Connect room search with neighbourhood discovery."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Sleep above the arcade."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Rooms"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Neighbourhood"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan a stay"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Stay outline",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Court"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Arcade"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Lantern"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Boutique hotel",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.thehoxton.com"
+  ],
+  "visualLanguage": "Architectural journal",
+  "density": "Medium",
+  "desktopNotes": "Journal · Breakfast / Arrival / nights → Stay outline",
+  "mobileNotes": "Check the rooms view and the sleep above the arcade. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Breakfast / Arrival / nights → Stay outline",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

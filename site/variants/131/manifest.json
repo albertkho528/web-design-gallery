@@ -1,0 +1,100 @@
+{
+  "id": "131",
+  "title": "Axle Noodle",
+  "subsector": "Food truck",
+  "sector": "Hospitality, food and drink",
+  "audience": "Lunch break walkers",
+  "style": "Transit signage",
+  "goal": "Choose a stop",
+  "intent": "Choose a stop",
+  "strengths": "Walking and wok time",
+  "tradeoffs": "Assumes no queue delay",
+  "rationale": "Stop directions come first because a nearby truck matters more than a long menu at lunch.",
+  "visual": "Transit signage • f2f0dc 0f3437 096156 fdbb52",
+  "layout": "Broadside",
+  "interaction": "Lunch run / Queue time / bowls → Lunch route",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://kogibbq.com",
+      "takeaway": "Tie a mobile food brand to its service locations."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Follow the wok."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Wok list"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Route book"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Choose a stop"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Lunch route",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Pepper loop"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Depot sesame"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Terminal tofu"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Food truck",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://kogibbq.com"
+  ],
+  "visualLanguage": "Transit signage",
+  "density": "Medium",
+  "desktopNotes": "Broadside · Lunch run / Queue time / bowls → Lunch route",
+  "mobileNotes": "Check the wok list view and the follow the wok. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Lunch run / Queue time / bowls → Lunch route",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

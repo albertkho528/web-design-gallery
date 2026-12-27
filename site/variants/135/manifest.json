@@ -1,0 +1,100 @@
+{
+  "id": "135",
+  "title": "Drift Bunks",
+  "subsector": "Hostel",
+  "sector": "Hospitality, food and drink",
+  "audience": "Solo rail travellers",
+  "style": "Rail zine",
+  "goal": "Pick my bunk",
+  "intent": "Pick my bunk",
+  "strengths": "Cost per night after extras",
+  "tradeoffs": "Single bed only",
+  "rationale": "A concise arrival board supports travellers coming in at different hours.",
+  "visual": "Rail zine • ddedff 201550 422aac b7fc6e",
+  "layout": "Sidebar and house board",
+  "interaction": "Extras / Arrival / nights → Rail stop card",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.generatorhostels.com",
+      "takeaway": "Put budget accommodation choices near arrival details."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Drop your pack."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Bunks"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "House board"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Pick my bunk"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Rail stop card",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Night train"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Quiet coach"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Twin track"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Hostel",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.generatorhostels.com"
+  ],
+  "visualLanguage": "Rail zine",
+  "density": "Medium",
+  "desktopNotes": "Sidebar and house board · Extras / Arrival / nights → Rail stop card",
+  "mobileNotes": "Check the bunks view and the drop your pack. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Extras / Arrival / nights → Rail stop card",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

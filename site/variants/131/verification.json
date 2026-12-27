@@ -1,0 +1,122 @@
+{
+  "id": "131",
+  "features": [
+    "Lunch run / Queue time / bowls → Lunch route",
+    "Wok list",
+    "Route book",
+    "Choose a stop",
+    "Editable summary",
+    "Lunch route",
+    "Pepper loop",
+    "Depot sesame",
+    "Terminal tofu"
+  ],
+  "flow": "Lunch run / Queue time / bowls → Lunch route",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#menu",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#menu",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#done",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#done",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#item0",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#item0",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#item1",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#item1",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#item2",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#item2",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}
