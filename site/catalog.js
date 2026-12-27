@@ -35,7 +35,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "02",
@@ -73,7 +79,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "03",
@@ -111,7 +123,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Professional services",
+    "keywords": ""
   },
   {
     "id": "04",
@@ -149,7 +167,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Technology",
+    "keywords": ""
   },
   {
     "id": "05",
@@ -187,7 +211,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "06",
@@ -225,7 +255,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Technology",
+    "keywords": ""
   },
   {
     "id": "07",
@@ -263,7 +299,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "08",
@@ -301,7 +343,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "09",
@@ -339,7 +387,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Technology",
+    "keywords": ""
   },
   {
     "id": "10",
@@ -377,7 +431,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Engineering",
+    "keywords": ""
   },
   {
     "id": "11",
@@ -415,7 +475,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Professional services",
+    "keywords": ""
   },
   {
     "id": "12",
@@ -453,7 +519,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Professional services",
+    "keywords": ""
   },
   {
     "id": "13",
@@ -491,7 +563,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "14",
@@ -529,7 +607,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Design",
+    "keywords": ""
   },
   {
     "id": "15",
@@ -567,7 +651,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Professional services",
+    "keywords": ""
   },
   {
     "id": "16",
@@ -605,7 +695,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Design",
+    "keywords": ""
   },
   {
     "id": "17",
@@ -643,7 +739,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Finance",
+    "keywords": ""
   },
   {
     "id": "18",
@@ -681,7 +783,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Technology",
+    "keywords": ""
   },
   {
     "id": "19",
@@ -719,7 +827,13 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Design",
+    "keywords": ""
   },
   {
     "id": "20",
@@ -757,6 +871,12 @@ const catalog = [
         "label": "Home",
         "path": "index.html"
       }
-    ]
+    ],
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "sector": "Design",
+    "keywords": ""
   }
 ];

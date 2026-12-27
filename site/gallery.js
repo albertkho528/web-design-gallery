@@ -18,13 +18,20 @@ function element(tag,parent,content){
 let interior=false;
 let saved=new Set(),pairs=new Set(),only=false,collection='',page=1,phone=false,current,fromCompare=false;
 try{saved=new Set(JSON.parse(localStorage.getItem(storeKey)||'[]').filter(id=>lookup.has(id)))}catch{}
-const searchText=x=>[x.id,x.title,x.collection,x.rationale,x.description,...Object.keys(notes).map(key=>x[key])].join(' ').toLowerCase();
+const searchText=x=>[x.id,x.title,x.sector,x.keywords,x.collection,x.rationale,x.description,...Object.keys(notes).map(key=>x[key])].join(' ').toLowerCase();
 const index=new Map(catalog.map(x=>[x.id,searchText(x)]));
 const select=key=>byId(key+'Filter');
 text('edition',catalog.length+' distinct concepts · '+new Set(catalog.map(x=>x.layout)).size+' layouts');
 const upgraded=catalog.filter(x=>x.scope==='Full website'&&Number(x.id)<=20).length;
 const added=catalog.filter(x=>x.scope==='Full website'&&Number(x.id)>20).length;
 text('counts',upgraded+' upgraded sites · '+added+' new sites · '+(catalog.length-upgraded-added)+' original concepts');
+const sectorPicker=byId('sector');
+sectorPicker.add(new Option('All sectors ('+catalog.length+')',''));
+for(const sector of [...new Set(catalog.map(x=>x.sector))].sort()){
+  const count=catalog.filter(x=>x.sector===sector).length;
+  sectorPicker.add(new Option(sector+' ('+count+')',sector));
+}
+sectorPicker.onchange=refresh;
 for(const group of ['',...new Set(catalog.map(x=>x.collection))]){
   const btn=element('button',byId('collections'),group||'All designs');
   btn.dataset.group=group;
@@ -40,7 +47,7 @@ function filterCount(){return Object.keys(fields).filter(k=>select(k).value).len
 function refresh(){page=1;render()}
 function render(){
   const tokens=query.value.trim().toLowerCase().split(/\s+/);
-  const matches=catalog.filter(x=>(!interior||x.interior)&&(!only||saved.has(x.id))&&(!collection||x.collection===collection)
+  const matches=catalog.filter(x=>(!sectorPicker.value||sectorPicker.value===x.sector)&&(!interior||x.interior)&&(!only||saved.has(x.id))&&(!collection||x.collection===collection)
     &&tokens.every(t=>index.get(x.id).includes(t))
     &&Object.keys(fields).every(k=>!select(k).value||select(k).value===x[k]));
   const pages=Math.max(1,Math.ceil(matches.length/limit));
@@ -55,7 +62,7 @@ function render(){
     const card=byId('card').content.firstElementChild.cloneNode(true);
     const q=sel=>card.querySelector(sel);
     card.dataset.id=x.id;
-    q('small').textContent=[x.id,x.style,x.scope==='Full website'?x.routes.length+' views':x.scope].join(' / ');
+    q('small').textContent=[x.id,x.industry,x.style,x.scope==='Full website'?x.routes.length+' views':x.scope].join(' / ');
     q('h2').textContent=x.title;q('p').textContent=x.rationale;
     for(const selector of ['.cover','.try']){
       q(selector).ariaLabel='Preview '+x.title;
@@ -85,7 +92,7 @@ function thumbnails(){
   press(byId('wide'),!mobile&&!interior);press(byId('narrow'),mobile);
   for(const card of grid.children){
     const x=lookup.get(card.dataset.id);
-    card.querySelector('img').src=path(x)+(interior?x.interior:mobile?x.mobile:x.desktop);
+    card.querySelector('img').src=path(x)+x.thumbs[interior?'interior':mobile?'mobile':'desktop'];
   }
 }
 function mark(btn,x){
@@ -117,7 +124,7 @@ function compare(){
   text('hint',pairs.size<2?'Use Compare on two or three design cards to see their differences.':'Select a preview to try it. Remove a design to free a slot.');
   for(const id of pairs){
     const x=lookup.get(id),col=element('section',cols);
-    const image=element('img',col);image.alt='';image.src=path(x)+x.desktop;
+    const image=element('img',col);image.alt='';image.src=path(x)+x.thumbs.desktop;
     element('h3',col,id+' · '+x.title);
     const options=element('div',col);options.className='options';
     element('button',options,'Preview').onclick=()=>{fromCompare=true;preview(x)};
@@ -218,7 +225,7 @@ on('narrow',()=>{grid.classList.add('phone');interior=false;refresh()});
 on('interiors',()=>{grid.classList.remove('phone');interior=true;refresh()});
 on('reset',()=>{
   for(const key of Object.keys(fields))select(key).value='';
-  only=false;collection='';interior=false;grid.classList.remove('phone');query.value='';refresh();
+  sectorPicker.value='';only=false;collection='';interior=false;grid.classList.remove('phone');query.value='';refresh();
 });
 on('filters',()=>{
   const panel=byId('panel');panel.hidden=!panel.hidden;

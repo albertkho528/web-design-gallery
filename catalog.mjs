@@ -1,6 +1,11 @@
 import {readFileSync,writeFileSync,readdirSync,existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
+const sectors=JSON.parse(readFileSync('sectors.json','utf8'));
+for(const [i,s] of sectors.entries()){
+  assert(s.start>=101&&s.start<=s.end&&s.name&&s.terms);
+  if(i>0)assert(sectors[i-1].end<s.start,'Overlapping sector ranges');
+}
 const dir='site/variants/';
 const ids=readdirSync(dir).sort((a,b)=>Number(a)-Number(b));
 const titles=new Set(), hashes=new Set();
@@ -20,6 +25,14 @@ const items=ids.map(id=>{
   for(const name of [x.desktop,x.mobile]){
     assert(/^[\w.-]+\.(png|webp|jpe?g)$/i.test(name));
     assert(read(name).length>1000,id+' screenshot');
+  }
+  const sector=sectors.find(s=>+id>=s.start&&+id<=s.end);
+  if(+id>=101)assert(sector,id+' sector missing');
+  x.sector=sector?.name||x.industry;
+  x.keywords=[x.keywords||'',sector?.terms||''].join(' ').trim();
+  for(const k of ['desktop','mobile',...(x.interior?['interior']:[])]){
+    const thumb=x.thumbs[k];
+    assert(thumb==='thumb-'+k+'.webp'&&read(thumb).toString('ascii',8,12)==='WEBP',id+' thumb '+k);
   }
   const full=x.scope==='Full website';
   assert(full||(+id<=20&&x.scope==='Original concept'),id+' invalid scope');

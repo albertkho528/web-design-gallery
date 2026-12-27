@@ -34,5 +34,9 @@
       "label": "Home",
       "path": "index.html"
     }
-  ]
+  ],
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp"
+  }
 }

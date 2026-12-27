@@ -21,3 +21,13 @@ These are design references. No remote assets load from these sites. Study-speci
 - `desktopNotes` and `mobileNotes` explain responsive behavior. The gallery uses the desktop, mobile and interior image paths for lazy-loaded cards. A working preview loads on demand.
 - `routes` is an ordered list of page labels and relative paths. The initial page is first. `interiorRoute` is a zero-based index identifying the interior screenshot. The gallery link for the second view of design 01 is `#design-01/2` when that view is available.
 - Each full site has a local `verification.json` with routes checked at both widths, features, main task and test outcomes. Full websites are interactive demonstrations with local data. They do not provide production accounts, delivery, payments or backend services.
+
+## Sector collections
+
+These are practical browsing groups. The [U.S. Census NAICS overview](https://www.census.gov/naics/) shows how industries can be organized around economic activity, while [Made in Webflow](https://webflow.com/made-in-webflow/popular) mixes industry, purpose and format. Our groups are editorial and sometimes combine related industries. They have no official codes and do not claim exhaustive coverage.
+
+The sector picker counts actual entries in each group, including clearly labeled original concepts. The scope filter distinguishes full sites. For IDs 01–100 the picker uses each entry's industry. For dedicated collections, the broad sector comes from `sectors.json` and the manifest industry provides a narrower filter. Reserved ranges do not contribute to counts.
+
+To add a sector, append an object with a new nonoverlapping numeric ID range, a plain-language name and space-separated search terms. Keep ranges in ascending order. Never reassign an ID. Add a folder only for a reviewed design. Use two digits for 01–99 and ordinary decimal notation thereafter. Keep existing local URLs and screenshot names stable.
+
+Before updating the catalog run `python thumbnails.py 101 102` with the actual changed IDs and ImageMagick installed. This creates small WebP derivatives for the grid and keeps screenshots intact. Run `node catalog.mjs --write`, `node check.mjs` and the browser checks in DESIGN.md. The viewer loads a single iframe on demand and the grid renders at most twelve cards at a time.

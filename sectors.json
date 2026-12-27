@@ -1,0 +1,14 @@
+[
+  {"start":101,"end":120,"name":"Construction & property","terms":"construction architecture real estate property engineering renovation contractors"},
+  {"start":121,"end":140,"name":"Hospitality & food","terms":"restaurants food catering cafes hotels hospitality lodging"},
+  {"start":141,"end":160,"name":"Retail & ecommerce","terms":"retail shopping e-commerce ecommerce shops stores"},
+  {"start":161,"end":180,"name":"Professional services","terms":"consultancy services advisers accounting legal agencies"},
+  {"start":181,"end":200,"name":"Healthcare & wellness","terms":"healthcare wellness clinics fitness wellbeing"},
+  {"start":201,"end":220,"name":"Education & training","terms":"courses education training learning schools"},
+  {"start":221,"end":240,"name":"Technology & SaaS","terms":"technology software apps SaaS platforms"},
+  {"start":241,"end":260,"name":"Manufacturing & wholesale","terms":"manufacturing wholesale industrial suppliers factory"},
+  {"start":261,"end":280,"name":"Finance & insurance","terms":"finance banking investment insurance"},
+  {"start":281,"end":300,"name":"Media, creative & entertainment","terms":"media entertainment creative design music production"},
+  {"start":301,"end":320,"name":"Transport, logistics & travel","terms":"transport travel logistics freight tourism delivery"},
+  {"start":321,"end":340,"name":"Agriculture, energy & environment","terms":"agriculture farming energy environment sustainability"}
+]

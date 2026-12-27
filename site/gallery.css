@@ -33,3 +33,5 @@ dt{font-weight:bold;font-size:14px;color:#43544b;margin-top:10px}dd{margin:0;ove
 #counts{font-size:14px;color:#46594b}#linkStatus{font-size:14px}
 #viewer{overflow:auto}#viewer .row button,#viewer .row a{min-height:40px}
 @media(max-width:520px){#viewer .row{gap:4px}#routeBar select{max-width:53%}#viewer .row button,#viewer .row a{font-size:12px;padding:6px}}
+.sector{flex:0 1 300px}.sector select{margin:0}
+@media(max-width:760px){.sector{flex:1 0 100%}.search{flex:auto;min-width:100%}}
