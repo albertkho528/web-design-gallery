@@ -1,0 +1,66 @@
+{
+  "id": "69",
+  "title": "Evening Flight",
+  "industry": "Performing arts",
+  "audience": "Dance audiences",
+  "style": "Elegant print poster",
+  "visualLanguage": "Elegant print poster",
+  "layout": "Single sheet with marginal dates",
+  "interaction": "Select a performance",
+  "goal": "Explore a dance program",
+  "intent": "Explore a dance program",
+  "strengths": "Quiet central image",
+  "tradeoffs": "Long titles fit less easily",
+  "rationale": "Cooper Hewitt’s poster research inspired a single visual metaphor for a duet with dates set like a printer’s margin.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.cooperhewitt.org/publications/how-posters-work/"
+  ],
+  "researchRefs": [
+    "https://www.cooperhewitt.org/publications/how-posters-work/"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Dates"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Programme"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Visit"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Invitation"
+    }
+  ],
+  "task": "Dates · What would you like before the performance? · Invitation · Create keepsake",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://www.cooperhewitt.org/publications/how-posters-work/"
+  ],
+  "density": "Low",
+  "desktopNotes": "Single sheet with marginal dates · Select a performance",
+  "mobileNotes": "Check the programme view and the dates controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Long titles fit less easily.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "66",
+  "title": "Keepsake",
+  "industry": "Travel",
+  "audience": "Journal readers",
+  "style": "Paper scrapbook",
+  "visualLanguage": "Paper scrapbook",
+  "layout": "Scattered ephemera with a lined memo",
+  "interaction": "Turn over keepsakes",
+  "goal": "Explore a diary",
+  "intent": "Explore a diary",
+  "strengths": "Objects give context to memories",
+  "tradeoffs": "Loose arrangement limits density",
+  "rationale": "The Library of Congress describes how different objects share one album. Each piece of paper here carries a different part of the same trip.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://guides.loc.gov/preserving-scrapbooks/introduction"
+  ],
+  "researchRefs": [
+    "https://guides.loc.gov/preserving-scrapbooks/introduction"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Album"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Places"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Binding"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Page"
+    }
+  ],
+  "task": "Album · How should the note sit on the page? · Page · Prepare journal page",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://guides.loc.gov/preserving-scrapbooks/introduction"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Scattered ephemera with a lined memo · Turn over keepsakes",
+  "mobileNotes": "Check the places view and the album controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Loose arrangement limits density.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

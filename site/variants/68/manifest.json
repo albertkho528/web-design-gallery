@@ -1,0 +1,69 @@
+{
+  "id": "68",
+  "title": "Loud Label",
+  "industry": "Merchandise",
+  "audience": "Club organizers",
+  "style": "Playful neo-brutalism",
+  "visualLanguage": "Playful neo-brutalism",
+  "layout": "Sticker press with vertical word banks",
+  "interaction": "Combine slogans and expressions",
+  "goal": "Design a sticker",
+  "intent": "Design a sticker",
+  "strengths": "Tangible personalization",
+  "tradeoffs": "Preset words only",
+  "rationale": "Poster design’s economy of word and image meets the Webflow interaction category in a two-part sticker press.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.cooperhewitt.org/publications/how-posters-work/",
+    "https://webflow.com/made-in-webflow/popular"
+  ],
+  "researchRefs": [
+    "https://www.cooperhewitt.org/publications/how-posters-work/",
+    "https://webflow.com/made-in-webflow/popular"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Press"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Print tips"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Size"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Proof"
+    }
+  ],
+  "task": "Press · Select the sticker size · Proof · Prepare print brief",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://www.cooperhewitt.org/publications/how-posters-work/",
+    "https://webflow.com/made-in-webflow/popular"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Sticker press with vertical word banks · Combine slogans and expressions",
+  "mobileNotes": "Check the print tips view and the press controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Preset words only.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

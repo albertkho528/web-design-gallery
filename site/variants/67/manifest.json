@@ -1,0 +1,69 @@
+{
+  "id": "67",
+  "title": "Exposure Desk",
+  "industry": "Photography",
+  "audience": "Photography learners",
+  "style": "Tactile instrument",
+  "visualLanguage": "Tactile instrument",
+  "layout": "Recessed gauge and paired control banks",
+  "interaction": "Adjust aperture and shutter in stops",
+  "goal": "Balance an exposure",
+  "intent": "Balance an exposure",
+  "strengths": "Immediate stop comparison",
+  "tradeoffs": "Simplified fixed light model",
+  "rationale": "Compact hardware controls inspired one button pair per parameter. Carbon’s dashboard hierarchy keeps the combined reading above its inputs.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://teenage.engineering/store/po-28",
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+  ],
+  "researchRefs": [
+    "https://teenage.engineering/store/po-28",
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Meter"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Lessons"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Scene"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Shot log"
+    }
+  ],
+  "task": "Meter · What is in the frame? · Shot log · Prepare shot log",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://teenage.engineering/store/po-28",
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Recessed gauge and paired control banks · Adjust aperture and shutter in stops",
+  "mobileNotes": "Check the lessons view and the meter controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Simplified fixed light model.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

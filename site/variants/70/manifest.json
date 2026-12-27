@@ -1,0 +1,69 @@
+{
+  "id": "70",
+  "title": "Weight Shift",
+  "industry": "Typography",
+  "audience": "Lettering artists",
+  "style": "Monochrome kinetic type",
+  "visualLanguage": "Monochrome kinetic type",
+  "layout": "Full width optical test strip",
+  "interaction": "Tune width and shear",
+  "goal": "Test a wordmark",
+  "intent": "Test a wordmark",
+  "strengths": "Direct comparison at scale",
+  "tradeoffs": "Only one base face",
+  "rationale": "Variable type axis demonstrations inspired static controls for two independent transformations. Motion is optional and the outlines are simulated with CSS.",
+  "motion": "Subtle",
+  "complexity": "Moderate",
+  "research": [
+    "https://codelabs.developers.google.com/migrating-variable-fonts?hl=en",
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40font-face/font-stretch"
+  ],
+  "researchRefs": [
+    "https://codelabs.developers.google.com/migrating-variable-fonts?hl=en",
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40font-face/font-stretch"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Specimen"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Axes"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Usage"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Settings"
+    }
+  ],
+  "task": "Specimen · Where will this mark appear? · Settings · Prepare CSS notes",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://codelabs.developers.google.com/migrating-variable-fonts?hl=en",
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40font-face/font-stretch"
+  ],
+  "density": "Low",
+  "desktopNotes": "Full width optical test strip · Tune width and shear",
+  "mobileNotes": "Check the axes view and the specimen controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Only one base face.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
