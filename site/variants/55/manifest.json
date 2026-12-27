@@ -1,0 +1,78 @@
+{
+  "title": "Cafe phrases",
+  "audience": "Language learners",
+  "style": "Illustrated",
+  "goal": "Practise Spanish",
+  "strengths": "Context before recall",
+  "tradeoffs": "Text practice only",
+  "rationale": "Topic vocabulary becomes a café dialogue with recall and feedback.",
+  "industry": "Language education",
+  "layout": "Conversation cards",
+  "visualLanguage": "Bubble type and cartoon still life",
+  "interaction": "Reveal translation",
+  "intent": "Practice",
+  "complexity": "Multi-view · 5 routes",
+  "id": "55",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://learnenglish.britishcouncil.org/vocabulary",
+      "interpretation": "Topic vocabulary becomes a café dialogue with recall and feedback."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Café"
+    },
+    {
+      "path": "index.html#words",
+      "label": "Word cards"
+    },
+    {
+      "path": "index.html#order",
+      "label": "Practice"
+    },
+    {
+      "path": "index.html#receipt",
+      "label": "Review"
+    },
+    {
+      "path": "index.html#dialogue",
+      "label": "Conversation"
+    }
+  ],
+  "flow": [
+    "#hint",
+    "#home a",
+    "#words a",
+    "#orders button",
+    "#orders button:nth-child(2)",
+    "=Muy bien"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://learnenglish.britishcouncil.org/vocabulary"
+  ],
+  "density": "Low",
+  "desktopNotes": "Conversation cards · Reveal translation",
+  "mobileNotes": "Check the word cards view and the café controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Text practice only.",
+  "task": "Reveal translation → Word cards → Practice → Review → Conversation",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

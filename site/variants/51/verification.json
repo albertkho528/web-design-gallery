@@ -1,0 +1,73 @@
+{
+  "id": "51",
+  "features": [
+    "Filter groups",
+    "Group guide",
+    "My week",
+    "Meeting places"
+  ],
+  "flow": "Filter groups → Group guide → My week → Meeting places",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#group",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#group",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#week",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#week",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#places",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#places",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "[data-choice]:nth-child(2)",
+    "article button",
+    "#join",
+    "=Soup circle"
+  ]
+}

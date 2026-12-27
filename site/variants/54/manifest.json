@@ -1,0 +1,78 @@
+{
+  "title": "Shape school",
+  "audience": "Independent learners",
+  "style": "Modern",
+  "goal": "Discover lessons",
+  "strengths": "Visual practice follows each topic",
+  "tradeoffs": "Short sampler",
+  "rationale": "Topic discovery leads directly to a lesson and practice exercise.",
+  "industry": "Online education",
+  "layout": "Lesson board and syllabus",
+  "visualLanguage": "Prismatic shapes on navy",
+  "interaction": "Select module",
+  "intent": "Learn",
+  "complexity": "Multi-view · 5 routes",
+  "id": "54",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://ocw.mit.edu/",
+      "interpretation": "Topic discovery leads directly to a lesson and practice exercise."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Lessons"
+    },
+    {
+      "path": "index.html#lesson",
+      "label": "Classroom"
+    },
+    {
+      "path": "index.html#quiz",
+      "label": "Practice"
+    },
+    {
+      "path": "index.html#progress",
+      "label": "Progress"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Study guide"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "#lesson a",
+    "#options button:nth-child(2)",
+    "#options button",
+    "=Solved"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://ocw.mit.edu/"
+  ],
+  "density": "Low",
+  "desktopNotes": "Lesson board and syllabus · Select module",
+  "mobileNotes": "Check the classroom view and the lessons controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Short sampler.",
+  "task": "Select module → Classroom → Practice → Progress → Study guide",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

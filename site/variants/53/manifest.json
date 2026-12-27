@@ -1,0 +1,72 @@
+{
+  "title": "Studio register",
+  "audience": "Students",
+  "style": "Academic",
+  "goal": "Compare courses",
+  "strengths": "Prerequisites sit with course codes",
+  "tradeoffs": "Only one term",
+  "rationale": "Subject codes and school groupings guide a compact elective register with expandable requirements.",
+  "industry": "School",
+  "layout": "Department index and syllabus rows",
+  "visualLanguage": "Ruled register and red tabs",
+  "interaction": "Filter and expand courses",
+  "intent": "Compare",
+  "complexity": "Multi-view · 4 routes",
+  "id": "53",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://explorecourses.stanford.edu/",
+      "interpretation": "Subject codes and school groupings guide a compact elective register with expandable requirements."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Catalog"
+    },
+    {
+      "path": "index.html#course",
+      "label": "Course detail"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Course plan"
+    },
+    {
+      "path": "index.html#policy",
+      "label": "Study rules"
+    }
+  ],
+  "flow": [
+    "details summary",
+    "details button",
+    "#save",
+    "=Drawing on site"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://explorecourses.stanford.edu/"
+  ],
+  "density": "High",
+  "desktopNotes": "Department index and syllabus rows · Filter and expand courses",
+  "mobileNotes": "Check the course detail view and the catalog controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Only one term.",
+  "task": "Filter and expand courses → Course detail → Course plan → Study rules",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

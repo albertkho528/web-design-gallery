@@ -1,0 +1,72 @@
+{
+  "title": "Around the block",
+  "audience": "Neighbours",
+  "style": "Utility",
+  "goal": "Find local groups",
+  "strengths": "Direct filtering and visible times",
+  "tradeoffs": "No directions",
+  "rationale": "Need categories narrow a directory before visitors scan meeting places and times.",
+  "industry": "Community",
+  "layout": "Filter bar and contact tiles",
+  "visualLanguage": "Colour-coded noticeboard",
+  "interaction": "Filter groups",
+  "intent": "Locate",
+  "complexity": "Multi-view · 4 routes",
+  "id": "51",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.211.org/",
+      "interpretation": "Need categories narrow a directory before visitors scan meeting places and times."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Directory"
+    },
+    {
+      "path": "index.html#group",
+      "label": "Group guide"
+    },
+    {
+      "path": "index.html#week",
+      "label": "My week"
+    },
+    {
+      "path": "index.html#places",
+      "label": "Meeting places"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "article button",
+    "#join",
+    "=Soup circle"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.211.org/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Filter bar and contact tiles · Filter groups",
+  "mobileNotes": "Check the group guide view and the directory controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No directions.",
+  "task": "Filter groups → Group guide → My week → Meeting places",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

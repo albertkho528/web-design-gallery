@@ -1,0 +1,86 @@
+{
+  "id": "55",
+  "features": [
+    "Reveal translation",
+    "Word cards",
+    "Practice",
+    "Review",
+    "Conversation"
+  ],
+  "flow": "Reveal translation → Word cards → Practice → Review → Conversation",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#words",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#words",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#order",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#order",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#dialogue",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#dialogue",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "#hint",
+    "#home a",
+    "#words a",
+    "#orders button",
+    "#orders button:nth-child(2)",
+    "=Muy bien"
+  ]
+}

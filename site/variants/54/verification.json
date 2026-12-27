@@ -1,0 +1,86 @@
+{
+  "id": "54",
+  "features": [
+    "Select module",
+    "Classroom",
+    "Practice",
+    "Progress",
+    "Study guide"
+  ],
+  "flow": "Select module → Classroom → Practice → Progress → Study guide",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lesson",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lesson",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#quiz",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#quiz",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#progress",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#progress",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "#lesson a",
+    "#options button:nth-child(2)",
+    "#options button",
+    "=Solved"
+  ]
+}

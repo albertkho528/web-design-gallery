@@ -1,0 +1,84 @@
+{
+  "id": "52",
+  "features": [
+    "Add or remove talks",
+    "Session notes",
+    "My agenda",
+    "Rooms",
+    "Access"
+  ],
+  "flow": "Add or remove talks → Session notes → My agenda → Rooms → Access",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#session",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#session",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rooms",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rooms",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "article h2 a",
+    "#toggle",
+    "#session a",
+    "=Interfaces in public"
+  ]
+}

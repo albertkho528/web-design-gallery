@@ -1,0 +1,76 @@
+{
+  "title": "Room to think",
+  "audience": "Attendees",
+  "style": "Brutalist",
+  "goal": "Build an agenda",
+  "strengths": "Selections remain visible by time",
+  "tradeoffs": "Single conference day",
+  "rationale": "The schedule grid puts the room beside the time and lets readers build a personal track.",
+  "industry": "Events",
+  "layout": "Time rail and agenda strip",
+  "visualLanguage": "Acid type on charcoal",
+  "interaction": "Add or remove talks",
+  "intent": "Plan",
+  "complexity": "Multi-view · 5 routes",
+  "id": "52",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://fosdem.org/2025/schedule/",
+      "interpretation": "The schedule grid puts the room beside the time and lets readers build a personal track."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Schedule"
+    },
+    {
+      "path": "index.html#session",
+      "label": "Session notes"
+    },
+    {
+      "path": "index.html#agenda",
+      "label": "My agenda"
+    },
+    {
+      "path": "index.html#rooms",
+      "label": "Rooms"
+    },
+    {
+      "path": "index.html#access",
+      "label": "Access"
+    }
+  ],
+  "flow": [
+    "article h2 a",
+    "#toggle",
+    "#session a",
+    "=Interfaces in public"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://fosdem.org/2025/schedule/"
+  ],
+  "density": "High",
+  "desktopNotes": "Time rail and agenda strip · Add or remove talks",
+  "mobileNotes": "Check the session notes view and the schedule controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Single conference day.",
+  "task": "Add or remove talks → Session notes → My agenda → Rooms → Access",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
