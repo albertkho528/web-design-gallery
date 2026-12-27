@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design library · Albert Kho</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f4f4ef;color:#202421;font:16px/1.5 Arial,sans-serif;padding:0 5vw 70px;max-width:1700px}
+header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row{justify-content:space-between}header{border-bottom:1px solid #a8afa7;padding:20px 0}strong{font-size:22px;letter-spacing:-.045em}h1{font:normal clamp(46px,7.5vw,120px)/1 Georgia;letter-spacing:-.065em;margin:46px 0 18px}p{max-width:65ch}button,select,a{background:white;color:inherit;text-decoration:none;border:1px solid #a0a69c;border-radius:24px;padding:10px 17px;font:inherit;min-height:44px;cursor:pointer;max-width:100%}select{padding-right:8px}button:hover,a:hover{border-color:#202421;text-decoration:underline}button[aria-pressed=true],.dark{background:#233f36;color:white}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #b34115;outline-offset:3px}
+nav{margin-top:32px;align-items:end}label,small{font:bold 12px/1.5 monospace;text-transform:uppercase;letter-spacing:.05em}label{max-width:100%}select,textarea{display:block;font:16px Arial;text-transform:none;margin-top:6px}
+#grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px}article{background:white;border:1px solid #d6d9d1;border-radius:16px;overflow:hidden}article .cover{padding:0;border:none;border-radius:0;width:100%;display:block;overflow:hidden;aspect-ratio:1.55;background:#e1e4db}img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}article .cover:focus-visible{outline-offset:-5px}.info{padding:22px}h2{font-size:clamp(22px,2vw,34px);letter-spacing:-.045em;line-height:1.1;margin:10px 0}summary{cursor:pointer;padding:12px 0}dialog{width:min(620px,94vw);border:0;border-radius:16px;padding:24px;color:inherit}dialog::backdrop{background:#121c18aa}textarea{width:100%;padding:14px;min-height:110px}#viewer{width:96vw;height:95dvh;max-height:96dvh;background:#e6e8e2;padding:12px}#viewer[open]{display:flex;flex-direction:column;gap:12px}#stage{flex:1;position:relative;overflow:hidden}iframe{border:0;position:absolute;left:50%;transform-origin:top center;background:white}#status{margin:20px 0}#shortlist{padding-left:20px}a{display:inline-block}#viewer button,#viewer a{font-size:14px;padding:10px}#viewer .row{justify-content:center;gap:6px}
+@media(max-width:760px){#grid{grid-template-columns:1fr}header button,nav button,select{font-size:14px;padding:10px}nav label{width:100%}select{width:100%}.info{padding:16px}#viewer{padding:7px;width:98vw}#viewer strong{width:100%;text-align:center;font-size:16px}#viewer button,#viewer a{padding:8px;font-size:13px}header{gap:6px}header strong{font-size:19px}}
+</style>
+<header><strong>Albert Kho / Design library</strong><button class="dark" onclick="briefOpen()">Design brief</button></header>
+<main><h1>Find your direction.</h1><p>Try the working designs on desktop and mobile. Save the ones you like, then download a brief with your choices. Everything stays on this device.</p>
+<nav aria-label="Filter designs"><label>Style<select id="styleFilter"></select></label><label>Audience<select id="audienceFilter"></select></label><label>Goal<select id="goalFilter"></select></label><button id="favorites" aria-pressed="false" onclick="only=!only;render()">Shortlist</button><button onclick="resetFilters()">Reset filters</button></nav>
+<p id="status" role="status"></p><div id="grid"></div></main>
+<dialog id="viewer" aria-labelledby="heading"><div class="row"><strong id="heading"></strong><button id="desktop" onclick="size(false)">Desktop</button><button id="mobile" onclick="size(true)">Mobile</button><button id="saveCurrent" onclick="save(current.id)">Save</button><a id="full" target="_blank" rel="noopener">Open tab</a><button onclick="viewer.close()">Close</button></div><div id="stage"><iframe title="Interactive design preview"></iframe></div></dialog>
+<dialog id="brief" aria-labelledby="briefTitle"><div class="row"><h2 id="briefTitle">Design brief</h2><button onclick="brief.close()">Close</button></div><ol id="shortlist"></ol><label>What should visitors be able to do?<textarea id="intent" placeholder="For example, compare services and choose one."></textarea></label><br><label>What should we keep or change?<textarea id="notes" placeholder="Mention layout, colours, type, navigation or mobile details."></textarea></label><p>Notes last until you reload. Download to keep a copy.</p><button class="dark" onclick="downloadBrief()">Download brief (.txt)</button></dialog>
+<script src="catalog.js"></script><script>
+const filters=['style','audience','goal'], frame=document.querySelector('iframe'), statusLine=document.querySelector('#status');
+let current,phone,only=false,saved=new Set();
+try{saved=new Set(JSON.parse(localStorage.getItem('ak-favorites-v1')||'[]').filter(id=>catalog.some(item=>item.id===id)))}catch{}
+const field=k=>document.getElementById(k+'Filter'),values=(x,k)=>[x[k]].flat(),path=x=>'variants/'+x.id+'/';
+for(const k of filters){
+ let el=field(k);el.add(new Option('All '+(k==='style'?'styles':k+'s'),''));
+ for(const v of [...new Set(catalog.flatMap(x=>values(x,k)))].sort())el.add(new Option(v,v));
+ el.onchange=render;
+}
+function resetFilters(){filters.forEach(k=>field(k).value='');only=false;render()}
+function render(){
+ const matches=catalog.filter(x=>(!only||saved.has(x.id))&&filters.every(k=>!field(k).value||values(x,k).includes(field(k).value)));
+ favorites.textContent='Shortlist ('+saved.size+')';favorites.setAttribute('aria-pressed',only);
+ statusLine.textContent=matches.length?matches.length+' of '+catalog.length+' designs':'No matches. Reset filters to see all designs.';
+ grid.replaceChildren();
+ for(const x of matches){
+ const card=document.createElement('article');
+ card.innerHTML='<button class="cover"><img loading="lazy" alt=""></button><div class="info"><small></small><div class="row"><h2></h2><button class="save"></button></div><p></p><details><summary>Strengths and tradeoffs</summary><p></p><p></p></details><button class="dark">Try design</button></div>';
+ const q=s=>card.querySelector(s);q('img').src=path(x)+x.desktop;
+ q('.cover').ariaLabel='Preview '+x.title;q('.cover').onclick=q('.dark').onclick=()=>preview(x);
+ q('small').textContent=[x.id,x.style,x.audience].join(' / ');q('h2').textContent=x.title;
+ q('p').textContent=x.rationale;q('details p').textContent='Strengths — '+x.strengths;q('details p+p').textContent='Tradeoffs — '+x.tradeoffs;
+ const btn=q('.save');btn.id='save'+x.id;btn.onclick=()=>save(x.id);paint(btn,x);grid.append(card);
+ }}
+function paint(btn,x){btn.textContent=saved.has(x.id)?'Saved':'Save';btn.setAttribute('aria-pressed',saved.has(x.id));btn.ariaLabel=btn.textContent+' · '+x.title}
+function save(id){
+ saved.has(id)?saved.delete(id):saved.add(id);
+ try{localStorage.setItem('ak-favorites-v1',JSON.stringify([...saved]))}catch{}
+ if(viewer.open){paint(saveCurrent,current);return}
+ if(only){render();favorites.focus()}else{paint(document.getElementById('save'+id),catalog.find(x=>x.id===id));favorites.textContent='Shortlist ('+saved.size+')'}
+}
+function preview(x){current=x;heading.textContent=x.title;full.href=frame.src=path(x)+'index.html';paint(saveCurrent,x);viewer.showModal();size(innerWidth<760)}
+viewer.onclose=()=>{frame.removeAttribute('src');if(only){render();favorites.focus()}else{paint(document.getElementById('save'+current.id),current);favorites.textContent='Shortlist ('+saved.size+')'}}
+function size(m){phone=m;desktop.setAttribute('aria-pressed',!m);mobile.setAttribute('aria-pressed',m);fit()}
+function fit(){if(!viewer.open)return;let w=phone?390:1440,s=Math.min(1,stage.clientWidth/w);frame.width=w;frame.height=Math.floor(stage.clientHeight/s);frame.style.transform='translateX(-50%) scale('+s+')'}
+new ResizeObserver(fit).observe(stage);
+function chosen(){return catalog.filter(x=>saved.has(x.id)).map(x=>x.id+' · '+x.title+' — '+x.style+' / '+x.goal)}
+function briefOpen(){shortlist.replaceChildren();for(const title of chosen()){let li=document.createElement('li');li.textContent=title;shortlist.append(li)}if(!saved.size)shortlist.textContent='Your shortlist is empty. Use Save on any design to include it.';brief.showModal()}
+function downloadBrief(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['DESIGN BRIEF','Shortlist',...chosen(),'Visitor goals',intent.value,'Design preferences',notes.value].join('\n\n')],{type:'text/plain;charset=utf-8'}));a.download='design-brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+render()
+</script></html>

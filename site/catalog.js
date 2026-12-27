@@ -1,0 +1,222 @@
+const catalog = [
+  {
+    "id": "01",
+    "title": "Working papers",
+    "audience": "Researchers",
+    "style": "Editorial",
+    "goal": "Explain research",
+    "strengths": "Clear evidence and context",
+    "tradeoffs": "Longer reading time",
+    "rationale": "A numbered file keeps each finding beside the question that motivated it.",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "02",
+    "title": "The Finance Journal",
+    "audience": "Students",
+    "style": "Illustrated",
+    "goal": "Teach a concept",
+    "strengths": "Hands-on lending example",
+    "tradeoffs": "Other work sits below the lead",
+    "rationale": "A simulated loan turns a finance question into a decision readers can check.",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "03",
+    "title": "Quiet identity",
+    "audience": "Recruiters",
+    "style": "Minimal",
+    "goal": "Introduce yourself",
+    "strengths": "Fast introduction and optional detail",
+    "tradeoffs": "Project evidence starts collapsed",
+    "rationale": "A personal wordmark and short introduction make the first impression. Expand only the relevant projects.",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "04",
+    "title": "Project atlas",
+    "audience": "Explorers",
+    "style": "Playful",
+    "goal": "Explore projects",
+    "strengths": "Spatial browsing with a list alternative",
+    "tradeoffs": "Less direct for linear reading",
+    "rationale": "Three chapter markers turn the portfolio into a small navigable map.",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "05",
+    "title": "Benchmark desk",
+    "audience": "Analysts",
+    "style": "Dashboard",
+    "goal": "Compare evidence",
+    "strengths": "Compares tested specifications and results",
+    "tradeoffs": "More technical language",
+    "rationale": "Switching the research question changes both the graphic and its interpretation.",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "06",
+    "title": "Iris Studio",
+    "audience": "Founders",
+    "style": "Glass",
+    "strengths": "Project dock · Adjustable sculpture",
+    "tradeoffs": "Project details require a click",
+    "rationale": "A floating work selector lets the introduction stay in view while visitors pick a project.",
+    "goal": "Introduce yourself",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "07",
+    "title": "Signal Shell",
+    "audience": "Recruiters",
+    "style": "Terminal",
+    "strengths": "Fast project switching · Inline case notes",
+    "tradeoffs": "Command-line styling may feel specialized",
+    "rationale": "A persistent directory lets readers compare project files without losing their place.",
+    "goal": "Explain research",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "08",
+    "title": "Harbor Demo",
+    "audience": "Students",
+    "style": "Product",
+    "strengths": "Immediate hands-on example · Clear cash flow comparison",
+    "tradeoffs": "Gives the simulation more space than other projects",
+    "rationale": "Visitors can explore one concrete finance decision before reading the broader portfolio.",
+    "goal": "Teach a concept",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "09",
+    "title": "Pocket Index",
+    "audience": "Small businesses",
+    "style": "Bento",
+    "strengths": "Topic filters · All project types visible together",
+    "tradeoffs": "Less space for long summaries",
+    "rationale": "Distinctive tiles make each discipline easy to find again.",
+    "goal": "Explore projects",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "10",
+    "title": "Working Drawing",
+    "audience": "Engineers",
+    "style": "Blueprint",
+    "strengths": "Interactive diagram · Readable project specification",
+    "tradeoffs": "Diagram needs vertical room on small screens",
+    "rationale": "The active drawing layer and the project note change together, linking spatial exploration to real work.",
+    "goal": "Explore projects",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "11",
+    "title": "Blueprint",
+    "audience": "Small businesses",
+    "style": "Industrial",
+    "strengths": "Direct entry by need · Related evidence",
+    "tradeoffs": "Less room for personal history",
+    "rationale": "A short diagnostic connects a business goal with relevant work.",
+    "goal": "Plan a website",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "12",
+    "title": "Harbor Corner",
+    "audience": "Small businesses",
+    "style": "Illustrated",
+    "strengths": "Memorable welcome · Category browsing",
+    "tradeoffs": "Playful styling may feel informal",
+    "rationale": "An imaginary waterfront shop turns a project list into a browsable shop window.",
+    "goal": "Explore projects",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "13",
+    "title": "Meridian",
+    "audience": "Recruiters",
+    "style": "Editorial",
+    "strengths": "Clear attribution · Detailed project notes",
+    "tradeoffs": "Subdued calls to action",
+    "rationale": "A numbered contents rail lets readers inspect methods and responsibilities at their own pace.",
+    "goal": "Introduce yourself",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "14",
+    "title": "Cutout",
+    "audience": "Founders",
+    "style": "Collage",
+    "strengths": "High visual recognition · Fast case switching",
+    "tradeoffs": "One project visible at a time",
+    "rationale": "Each case pairs an original poster with a practical design or research question.",
+    "goal": "Explore projects",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "15",
+    "title": "Scope Studio",
+    "audience": "Founders",
+    "style": "Product",
+    "strengths": "Transparent scope · Editable enquiry",
+    "tradeoffs": "Requires a selection before a useful brief",
+    "rationale": "A live summary makes proposed deliverables comparable without suggesting unverified rates.",
+    "goal": "Plan a website",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "16",
+    "title": "Afterglow",
+    "audience": "Explorers",
+    "style": "Cinematic",
+    "strengths": "Immersive cover · Direct chapter jumps",
+    "tradeoffs": "Longer scroll",
+    "rationale": "A changing horizon and three questions introduce the work in sequence.",
+    "goal": "Introduce yourself",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "17",
+    "title": "The Kho Review",
+    "audience": "Researchers",
+    "style": "Editorial",
+    "strengths": "Scannable contents · Expandable briefs",
+    "tradeoffs": "Denser first view",
+    "rationale": "A lead story puts the research question first while side columns surface other disciplines.",
+    "goal": "Explain research",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "18",
+    "title": "Pocket Studio",
+    "audience": "Students",
+    "style": "Playful",
+    "strengths": "Memorable mascot · Fast project switching",
+    "tradeoffs": "Less formal tone",
+    "rationale": "A friendly computer guides visitors from a short introduction to one project at a time.",
+    "goal": "Explore projects",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "19",
+    "title": "Hard Index",
+    "audience": "Recruiters",
+    "style": "Brutalist",
+    "strengths": "Compact navigation · High contrast",
+    "tradeoffs": "Visually assertive",
+    "rationale": "A filterable project table keeps decisions fast and opens details in place.",
+    "goal": "Explore projects",
+    "desktop": "desktop.png"
+  },
+  {
+    "id": "20",
+    "title": "Still Ridge",
+    "audience": "Explorers",
+    "style": "Minimal",
+    "strengths": "Low visual noise · One project in focus",
+    "tradeoffs": "Additional work requires selection",
+    "rationale": "A quiet landscape balances a small numbered reading list with a single project note.",
+    "goal": "Introduce yourself",
+    "desktop": "desktop.png"
+  }
+];
