@@ -1,0 +1,91 @@
+{
+  "id": "81",
+  "features": [
+    "Step review",
+    "Trail guide",
+    "Pack list",
+    "Itinerary"
+  ],
+  "flow": "Choose walking preferences, select a matching route, check supplies and confirm the itinerary.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#trail-guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#trail-guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pack-list",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pack-list",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#itinerary",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#itinerary",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      ".pick"
+    ],
+    [
+      ".gear"
+    ],
+    [
+      ".gear:nth-child(2)"
+    ],
+    [
+      ".gear:nth-child(3)"
+    ],
+    [
+      3
+    ],
+    [
+      "#save",
+      "Walk confirmed"
+    ]
+  ]
+}

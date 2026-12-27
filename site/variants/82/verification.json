@@ -1,0 +1,88 @@
+{
+  "id": "82",
+  "features": [
+    "Select a bar",
+    "Episodes",
+    "Report editor",
+    "Brief"
+  ],
+  "flow": "Compare days, select an episode and create a titled report with the selected day and week.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#episodes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#episodes",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#report-editor",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#report-editor",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      ".pick"
+    ],
+    [
+      "#save",
+      "at least"
+    ],
+    [
+      "#entry",
+      "",
+      "Daily recap"
+    ],
+    [
+      "#save",
+      "Daily recap"
+    ]
+  ]
+}

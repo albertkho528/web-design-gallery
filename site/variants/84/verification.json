@@ -1,0 +1,92 @@
+{
+  "id": "84",
+  "features": [
+    "Adjust quantities",
+    "Stocktake",
+    "Reconcile",
+    "Journal"
+  ],
+  "flow": "Count a selected bin, review the difference and apply a correction to the inventory and ledger.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stocktake",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stocktake",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reconcile",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reconcile",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#journal",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#journal",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      "#save",
+      "whole number"
+    ],
+    [
+      "#entry",
+      "",
+      "12"
+    ],
+    [
+      "#save",
+      "Difference"
+    ],
+    [
+      "#save",
+      "Count posted"
+    ],
+    [
+      0
+    ]
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "85",
+  "features": [
+    "Change deal stage",
+    "Opportunities",
+    "Follow-up",
+    "Agenda"
+  ],
+  "flow": "Select a deal, assign a next action and mark it complete in the local sales agenda.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#opportunities",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#opportunities",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#follow-up",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#follow-up",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      ".pick"
+    ],
+    [
+      "#entry",
+      "",
+      "Check scope"
+    ],
+    [
+      "#save",
+      "Check scope"
+    ],
+    [
+      ".finish",
+      "0 remaining"
+    ]
+  ]
+}

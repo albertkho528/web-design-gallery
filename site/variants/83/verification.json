@@ -1,0 +1,96 @@
+{
+  "id": "83",
+  "features": [
+    "Acknowledge alert",
+    "Incident",
+    "Runbook",
+    "Postmortem"
+  ],
+  "flow": "Acknowledge the alert, inspect the incident, run simulated checks and close the review.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#incident",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#incident",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#runbook",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#runbook",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#postmortem",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#postmortem",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      "#home .go"
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      ".run"
+    ],
+    [
+      ".unit:nth-child(2) .run"
+    ],
+    [
+      3
+    ],
+    [
+      "#entry",
+      "",
+      "Review capacity"
+    ],
+    [
+      "#save",
+      "Review closed"
+    ]
+  ]
+}

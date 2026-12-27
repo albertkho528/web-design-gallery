@@ -1,0 +1,67 @@
+{
+  "id": "83",
+  "title": "Beacon Ops",
+  "audience": "Service operators",
+  "industry": "Infrastructure",
+  "layout": "Telemetry wall and log",
+  "style": "Night instrumentation",
+  "visual_language": "Night instrumentation",
+  "interaction": "Acknowledge alert",
+  "goal": "Triage a spike",
+  "intent": "Triage a spike",
+  "strengths": "Context beside incident history",
+  "tradeoffs": "Static telemetry",
+  "rationale": "A single highlighted incident connects the trace and activity log.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://grafana.com/docs/grafana/latest/alerting/monitor-status/",
+      "influence": "Surface the alert state separately from service performance."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "incident-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Monitor"
+    },
+    {
+      "path": "index.html#incident",
+      "label": "Incident"
+    },
+    {
+      "path": "index.html#runbook",
+      "label": "Runbook"
+    },
+    {
+      "path": "index.html#postmortem",
+      "label": "Postmortem"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://grafana.com/docs/grafana/latest/alerting/monitor-status/"
+  ],
+  "visualLanguage": "Night instrumentation",
+  "density": "High",
+  "desktopNotes": "Telemetry wall and log · Acknowledge alert",
+  "mobileNotes": "Check the incident view and the monitor controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Static telemetry.",
+  "task": "Acknowledge the alert, inspect the incident, run simulated checks and close the review.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

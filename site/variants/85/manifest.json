@@ -1,0 +1,67 @@
+{
+  "id": "85",
+  "title": "Folio Deals",
+  "audience": "Studio leads",
+  "industry": "Sales",
+  "layout": "Funnel and deal register",
+  "style": "Plum geometry",
+  "visual_language": "Plum geometry",
+  "interaction": "Change deal stage",
+  "goal": "Manage opportunities",
+  "intent": "Manage opportunities",
+  "strengths": "Stage totals follow edits",
+  "tradeoffs": "Small pipeline only",
+  "rationale": "Funnel widths count opportunities while a register keeps deal values comparable.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://knowledge.hubspot.com/records/manage-records-in-board-view",
+      "influence": "Make stage changes reflect immediately in grouped records."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "opportunities-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Pipeline"
+    },
+    {
+      "path": "index.html#opportunities",
+      "label": "Opportunities"
+    },
+    {
+      "path": "index.html#follow-up",
+      "label": "Follow-up"
+    },
+    {
+      "path": "index.html#agenda",
+      "label": "Agenda"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://knowledge.hubspot.com/records/manage-records-in-board-view"
+  ],
+  "visualLanguage": "Plum geometry",
+  "density": "High",
+  "desktopNotes": "Funnel and deal register · Change deal stage",
+  "mobileNotes": "Check the opportunities view and the pipeline controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small pipeline only.",
+  "task": "Select a deal, assign a next action and mark it complete in the local sales agenda.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

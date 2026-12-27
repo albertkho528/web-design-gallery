@@ -1,0 +1,67 @@
+{
+  "id": "84",
+  "title": "Kiln Supply",
+  "audience": "Shop managers",
+  "industry": "Retail",
+  "layout": "Inventory ledger and stock slip",
+  "style": "Clay and paper",
+  "visual_language": "Clay and paper",
+  "interaction": "Adjust quantities",
+  "goal": "Reconcile inventory",
+  "intent": "Reconcile inventory",
+  "strengths": "Visible audit trail",
+  "tradeoffs": "One unit per action",
+  "rationale": "A stock slip pairs each adjustment with its running count.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://help.shopify.com/en/manual/products/inventory/adjusting-inventory/adjusting-inventory-quantities",
+      "influence": "Keep adjustment history next to the quantity control."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "stocktake-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Inventory"
+    },
+    {
+      "path": "index.html#stocktake",
+      "label": "Stocktake"
+    },
+    {
+      "path": "index.html#reconcile",
+      "label": "Reconcile"
+    },
+    {
+      "path": "index.html#journal",
+      "label": "Journal"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://help.shopify.com/en/manual/products/inventory/adjusting-inventory/adjusting-inventory-quantities"
+  ],
+  "visualLanguage": "Clay and paper",
+  "density": "High",
+  "desktopNotes": "Inventory ledger and stock slip · Adjust quantities",
+  "mobileNotes": "Check the stocktake view and the inventory controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One unit per action.",
+  "task": "Count a selected bin, review the difference and apply a correction to the inventory and ledger.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

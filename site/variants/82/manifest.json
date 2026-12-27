@@ -1,0 +1,67 @@
+{
+  "id": "82",
+  "title": "Meter / Audience",
+  "audience": "Podcast editors",
+  "industry": "Media analytics",
+  "layout": "Chart with marginal detail",
+  "style": "Ink and ultramarine",
+  "visual_language": "Ink and ultramarine",
+  "interaction": "Select a bar",
+  "goal": "Explore activity",
+  "intent": "Explore activity",
+  "strengths": "Inspect each day",
+  "tradeoffs": "Limited time window",
+  "rationale": "A large plot makes spikes easy to inspect without tooltips.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards/",
+      "influence": "Separate an exploratory dashboard from a summary by making the plot selectable."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "episodes-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Audience"
+    },
+    {
+      "path": "index.html#episodes",
+      "label": "Episodes"
+    },
+    {
+      "path": "index.html#report-editor",
+      "label": "Report editor"
+    },
+    {
+      "path": "index.html#brief",
+      "label": "Brief"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards/"
+  ],
+  "visualLanguage": "Ink and ultramarine",
+  "density": "High",
+  "desktopNotes": "Chart with marginal detail · Select a bar",
+  "mobileNotes": "Check the episodes view and the audience controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Limited time window.",
+  "task": "Compare days, select an episode and create a titled report with the selected day and week.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

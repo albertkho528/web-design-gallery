@@ -1,0 +1,67 @@
+{
+  "id": "81",
+  "title": "Trailwise",
+  "audience": "New members",
+  "industry": "Outdoor recreation",
+  "layout": "Illustrated split wizard",
+  "style": "Botanical storybook",
+  "visual_language": "Botanical storybook",
+  "interaction": "Step review",
+  "goal": "Plan a walk",
+  "intent": "Plan a walk",
+  "strengths": "Editable answers",
+  "tradeoffs": "One decision per view",
+  "rationale": "A landscape keeps the destination visible during setup.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+      "influence": "Review individual answers before confirming a plan."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "trail-guide-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Setup"
+    },
+    {
+      "path": "index.html#trail-guide",
+      "label": "Trail guide"
+    },
+    {
+      "path": "index.html#pack-list",
+      "label": "Pack list"
+    },
+    {
+      "path": "index.html#itinerary",
+      "label": "Itinerary"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://design-system.service.gov.uk/patterns/check-answers/"
+  ],
+  "visualLanguage": "Botanical storybook",
+  "density": "Low",
+  "desktopNotes": "Illustrated split wizard · Step review",
+  "mobileNotes": "Check the trail guide view and the setup controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One decision per view.",
+  "task": "Choose walking preferences, select a matching route, check supplies and confirm the itinerary.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
