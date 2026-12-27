@@ -1,0 +1,100 @@
+{
+  "id": "103",
+  "title": "Bayform",
+  "audience": "Development teams",
+  "style": "Industrial poster",
+  "goal": "Scope a tender",
+  "strengths": "Clear procurement milestones",
+  "tradeoffs": "Less useful for small domestic work",
+  "rationale": "A project register connects building type to the procurement questions that change a bid.",
+  "sector": "Construction and property",
+  "subsector": "Commercial builder",
+  "intent": "Scope a tender",
+  "visual": "Industrial poster / 181b1b f6f4e9 ff663d 161717 303534",
+  "layout": "Oversized masthead over a three-column project register",
+  "interaction": "Split gross area into bid packages by project type",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.turnerconstruction.com/",
+      "takeaway": "Use market sectors to route owners to relevant construction experience."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Commercial builder",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Built in phases."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Projects"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Delivery stages"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Pier Exchange"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Kiln Works"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Meridian House"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Frame a tender"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Tender agenda",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.turnerconstruction.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Industrial poster",
+  "density": "Medium",
+  "desktopNotes": "Oversized masthead over a three-column project register · Split gross area into bid packages by project type",
+  "mobileNotes": "Check the pier exchange view and the built in phases. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Split gross area into bid packages by project type",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

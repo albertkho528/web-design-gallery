@@ -1,0 +1,100 @@
+{
+  "id": "105",
+  "title": "Loopdrop",
+  "audience": "Renters and homeowners",
+  "style": "Pop utility",
+  "goal": "Rehearse a service call",
+  "strengths": "Low effort symptom routing",
+  "tradeoffs": "Routine jobs only",
+  "rationale": "A fixture-first menu lets residents describe a problem without naming a repair.",
+  "sector": "Construction and property",
+  "subsector": "Plumbing",
+  "intent": "Rehearse a service call",
+  "visual": "Pop utility / e5f5ff 112871 153ec9 ffffff c1e7ff",
+  "layout": "Curved pipe mural with large issue shortcuts",
+  "interaction": "Select fixture, count and preferred visit window",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.mrrooter.com/",
+      "takeaway": "Keep the booking shortcut visible beside the service menu."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Plumbing",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "What’s dripping?"
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Fixtures"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Visit prep"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Tap drip"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Slow basin"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Running cistern"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Try a visit"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Practice visit card",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.mrrooter.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Pop utility",
+  "density": "Medium",
+  "desktopNotes": "Curved pipe mural with large issue shortcuts · Select fixture, count and preferred visit window",
+  "mobileNotes": "Check the tap drip view and the what’s dripping? controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Select fixture, count and preferred visit window",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

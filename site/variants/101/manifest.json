@@ -1,0 +1,100 @@
+{
+  "id": "101",
+  "title": "Strata Dept.",
+  "audience": "Trade buyers",
+  "style": "Technical cutaway",
+  "goal": "Estimate pack counts",
+  "strengths": "Fast pack comparison",
+  "tradeoffs": "Excludes actual substrate and waste allowances",
+  "rationale": "The section diagram links a material family to its ordering unit.",
+  "sector": "Construction and property",
+  "subsector": "Waterproofing supply",
+  "intent": "Estimate pack counts",
+  "visual": "Technical cutaway / f2f2eb 17282e e5ff54 17282e d6dfdc",
+  "layout": "Engineering plate with indexed stock table",
+  "interaction": "Area to whole packs and surplus by system",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.tremcosealants.com/",
+      "takeaway": "Pair a product taxonomy with a practical buyer tool."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Waterproofing supply",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Water out. Work on."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Stock index"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Ordering notes"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Bond 18"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Flow 06"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Veil 12"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Count packs"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Sample pick list",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.tremcosealants.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Technical cutaway",
+  "density": "Medium",
+  "desktopNotes": "Engineering plate with indexed stock table · Area to whole packs and surplus by system",
+  "mobileNotes": "Check the bond 18 view and the water out. work on. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Area to whole packs and surplus by system",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

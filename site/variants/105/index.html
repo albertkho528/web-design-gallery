@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'"><link rel="icon" href="data:,"><title>Loopdrop</title><style>:root{--paper:#e5f5ff;--ink:#112871;--accent:#153ec9;--on:#ffffff;--muted:#c1e7ff;--font:Arial,sans-serif;}*{box-sizing:border-box}body{margin:auto;max-width:1900px;background:var(--paper);color:var(--ink);font:17px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,nav,footer div,.brand,.btn,.tabs,.switch{display:flex;align-items:center;gap:1.5em;flex-wrap:wrap}header,footer{padding:18px 5%;border-bottom:1px solid}header nav,footer div{margin-left:auto}.brand,h1,h2,h3{font-family:var(--font);line-height:1.02;letter-spacing:-.045em}.brand{font-size:clamp(21px,2vw,34px);gap:.3em;font-weight:bold}.brand i{font:1.4em/1 Arial}small,figcaption,legend{font:bold 12px/1.45 monospace;text-transform:uppercase;letter-spacing:.07em}header small{border:1px solid;padding:4px 7px}a{color:inherit;text-decoration:none}a:hover,a[aria-current=page],p a,aside a{text-decoration:underline;text-underline-offset:4px}.btn,button{display:inline-flex;justify-content:center;align-items:center;color:var(--on);background:var(--accent);font:bold 16px/1.3 Arial;padding:15px 22px;cursor:pointer;border:0;margin-top:14px;transition:transform .2s}header .btn{margin:0}.btn:hover,button:hover{transform:translateY(-3px)}.skip{position:absolute;left:-500px}.skip:focus{left:8px;background:white;color:black;padding:10px;z-index:10}:focus-visible{outline:3px solid currentColor;outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}main:focus{outline:none;box-shadow:none}
+.hero,.split{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}.hero,.inside,.more,aside{padding:5vw}.split{margin-top:2em;align-items:start}.hero,.inside{animation:rise .35s ease-out}@keyframes rise{from{transform:translateY(7px);opacity:.65}}h1{font-size:clamp(52px,6.6vw,120px);margin:.22em 0}h2{font-size:clamp(36px,4vw,72px);margin:.4em 0}h3{font-size:clamp(25px,2.4vw,45px);margin:.5em 0}p{max-width:56ch}.copy p,.inside>p{font-size:clamp(18px,1.45vw,26px);max-width:42ch}figure{margin:0}img{display:block;width:100%;height:auto}figcaption{padding:10px 0;border-top:1px solid}.deck{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin-top:36px}.tile,article,.pair,.key a{display:block;border-top:1px solid;padding:22px 0}.tile:hover,.key a:hover{background:var(--muted)}.tile figcaption{display:none}.tile figure{margin-bottom:20px}aside,.tabs{background:var(--muted)}.tabs,.switch{padding:2vw 5%;justify-content:space-between;font-size:1.4em;font-weight:bold}.key{padding:0 5%}.key strong{font-size:1.4em;margin:0 1em}.inside h1{font-size:clamp(42px,5vw,88px)}.pair{display:flex;justify-content:space-between;gap:1em}.pair span{text-align:right}form label,select,input{display:block;font:inherit}form label{margin:14px 0}input,select{background:var(--paper);color:inherit;border:1px solid;padding:12px;width:100%}input[type=radio]{display:inline;width:1em;margin:0 10px 0 0;accent-color:var(--ink)}fieldset{border:1px solid;min-width:0}footer{border-top:1px solid;padding-block:45px}footer p{font-size:14px;max-width:100%;width:100%}button[aria-pressed=false]{background:var(--muted);color:var(--ink)}
+@media(max-width:950px){header{gap:12px}header nav{order:4;width:100%;justify-content:center}header .btn{margin-left:auto}.deck{grid-template-columns:1fr}.tile figure{max-width:470px}}
+@media(max-width:720px){.hero,.split{grid-template-columns:1fr}.hero,.inside,.more,aside{padding-block:36px}header small{margin-left:auto;font-size:10px}header .btn{display:none}nav{font-size:15px}.key strong{display:block;margin:5px 0}.tabs,.switch{font-size:18px;gap:12px;padding-block:20px}footer div{margin:0}footer{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{header,footer,button,main a,figure{display:none!important}body{color:black;background:white}.split{display:block}}
+.v101 .hero{background:repeating-linear-gradient(90deg,transparent 0 39px,#1933330b 39px 40px),repeating-linear-gradient(transparent 0 39px,#1933330b 39px 40px);padding-block:3vw}.v101 h1,.v103 h1{text-transform:uppercase;font-weight:1000}.v101 .btn{border:1px solid;box-shadow:4px 4px}.v101 .key a{display:flex;align-items:center;justify-content:space-between}
+.v102 h1,.v102 h2,.v104 h1{font-weight:400}.v102 .hero{display:block;text-align:center;padding:4vw 0 0}.v102 .copy p{margin:auto;max-width:56ch}.v102 .hero img{height:36vw;min-height:275px;object-fit:cover;object-position:50% 55%}.v102 .hero figure{margin-top:3vw}.v102 .btn,.v104 .btn,.v105 .btn{border-radius:80px}.v102 figcaption{font-style:italic}
+.v103 .hero{padding-block:2.6vw;grid-template-columns:55% 1fr}.v103 .hero:first-child,.v103 .copy{display:contents}.v103 main:has(.hero){display:grid;grid-template-columns:2fr 1fr;align-items:center;padding-top:3vw}.v103 .copy small,.v103 .copy h1{grid-column:1/-1;margin-inline:5vw}.v103 .copy h1{font-size:10vw;margin-block:0}.v103 .copy p{margin-left:5vw}.v103 .copy .btn{justify-self:end;margin-right:5vw}.v103 .hero:nth-child(2),.v103 aside{grid-column:1/-1}.v103 .key strong{display:block;font-size:2em;margin:0}.v103 small{color:#ff875d}.v103 .hero img{height:31vw;object-fit:cover}
+.v104 .hero{grid-template-columns:45% 1fr}.v104 .hero img{border-radius:50% 50% 0 0;border:8px double}.v104 figcaption{text-align:center}.v104 h1{font-style:italic;font-size:8vw}.v104 .inside h1{font-size:5vw}.v104 .tabs{border-block:3px double}
+.v105 .hero{padding-block:2vw}.v105 h1{font-weight:1000;letter-spacing:-.075em}.v105 .tabs{border-radius:45px;margin:0 5%;background:var(--ink);color:white}.v105 .tile,.v105 article{border:2px solid;border-radius:25px;padding:22px}.v105 .brand{font-style:italic}
+@media(max-width:720px){.v103 main:has(.hero),.v103 .hero,.v104 .hero{display:block;padding-block:20px}.v103 .copy{display:block;padding-inline:5%}.v103 .copy :is(h1,p,small){margin-inline:0}.v103 .hero img{height:auto}.v104 .hero{display:flex;flex-direction:column-reverse}.v104 h1,.v104 .inside h1{font-size:48px}.v105 .tabs{margin:0;border-radius:0}.v105 .hero{padding-block:32px}.v101 .key a{display:block}}
+</style><body class="v105"><a class="skip" href="#main">Skip to content</a><header></header><main tabindex="-1" id="main"></main><footer></footer><script>const D={"n": 105, "title": "Loopdrop", "sub": "Plumbing", "h": "What’s dripping?", "lead": "Routine plumbing visits for busy homes. Pick the fixture that needs attention and sketch out a service call.", "caption": "The fixture desk / Routine visits only", "group": "Fixtures", "guide": "Visit prep", "cta": "Try a visit", "out": "Practice visit card", "units": "Fixtures affected", "limit": 12, "prompt": "Preferred window", "opts": ["Monday morning", "Tuesday afternoon", "Friday morning"], "items": [["Tap drip", "Kitchen or bath", "A tap keeps dripping after normal use.", "Note whether the sound is constant or intermittent and whether it comes from the spout or base. Parts are outside the sample visit time.", "25"], ["Slow basin", "Washroom", "Water takes longer than usual to clear.", "List other basins in the same area and any earlier service dates. This visit covers observation and an initial assessment.", "35"], ["Running cistern", "Toilet", "The refill sound returns between uses.", "Describe how often the sound returns. An accessible model label in existing paperwork can help identify the fixture.", "30"]], "notes": [["Is this routine?", "The practice calendar is for non-urgent issues. It cannot dispatch anyone. For an emergency, contact appropriate local emergency help directly."], ["Set aside time", "The sample card adds a single 15-minute arrival allowance to a per-fixture inspection slot. Actual repair time is separate."], ["Arrange access", "Confirm building entry and any landlord approval outside this demo. Keep personal information and addresses out of the planner."]]};
+const {n,title,sub,h,lead,caption,group,guide,cta,out,units,limit,prompt,opts,items,notes}=D
+const $=s=>document.querySelector(s),main=$('main'),num=i=>'0'+(i+1)
+const link=(r,t,c='')=>`<a href="#${r}" class="${c}">${t}</a>`,action=(r,t)=>link(r,t+' <span aria-hidden="true">↗</span>','btn')
+const art=i=>`<figure><img width="800" height="620" src="./${i}.svg" alt="${items[i][0]} illustration"><figcaption>${i?items[i][1]:caption}</figcaption></figure>`
+const logo=link('home','<i aria-hidden="true">'+['◩','⌂','▰','△','◉','ϟ','✳','▥','◐','◫','◍','▣','➚','✺','⬢','◩','≈','◎','✣','§'][n-101]+'</i> '+title,'brand')
+$('header').innerHTML=logo+'<small>Fictional demo</small><nav>'+link('browse',group)+link('guide',guide)+'</nav>'+action('plan',cta)
+$('footer').innerHTML=logo+'<div>'+[link('home','Home'),link('browse',group),link('guide',guide),link('plan',cta)].join('')+'</div><p>Fictional design study · No live transactions, submissions or appointments. Drafts clear on reload.</p>'
+let chosen=0,qty='',opt='',ready=false
+const label=s=>'<small>'+s+'</small>',heading=(a,b,c='')=>label(a)+'<h1>'+b+'</h1>'+(c?'<p>'+c+'</p>':'')
+const deck=(full=false)=>'<div class="deck">'+items.map(([a,b,c],i)=>link('view-'+(i+1),(full?art(i):'')+label(num(i)+' / '+b)+'<h3>'+a+' ↗</h3><p>'+c+'</p>','tile')).join('')+'</div>'
+const details=()=>notes.map(([a,b],i)=>`<article>${label(num(i))}<h3>${a}</h3><p>${b}</p></article>`).join('')
+function home(){
+ const copy='<div class="copy">'+heading(sub,h,lead)+action('plan',cta)+'</div>',more='<section class="more"><h2>'+link('browse',group+' ↗')+'</h2>'+deck()+'</section>',strip='<aside>'+label(guide)+'<h2>'+notes[0][0]+'</h2><p>'+notes[0][1]+'</p>'+link('guide','Read more →')+'</aside>'
+ const hero=(s)=>'<section class="hero">'+s+'</section>'
+ const tabs='<div class="tabs">'+items.map(([a],i)=>link('view-'+(i+1),a+' ↗')).join('')+'</div>'
+ const key='<div class="key">'+items.map(([a,b],i)=>link('view-'+(i+1),label(num(i))+' <strong>'+a+'</strong> '+b+' ↗')).join('')+'</div>'
+ const slides=art(0)+'<div class="switch">'+items.map(([a],i)=>'<button data-slide="'+i+'" aria-pressed="'+(!i)+'">'+a+'</button>').join('')+'</div>'
+ return ({
+ 101:hero(copy+art(0))+key+strip,
+ 102:hero(copy+art(0))+more+strip,
+ 103:hero(copy)+hero(art(0)+key)+strip,
+ 104:hero(art(0)+copy)+tabs+strip+more,
+ 105:hero(copy+art(0))+tabs+more+strip,
+ // HOME
+ })[n]
+}
+const row=(a,b)=>'<div class="pair"><strong>'+a+'</strong><span>'+b+'</span></div>'
+function output(){
+ let v=items[chosen][4],q=Number(qty),k=Math.ceil(q/v),o=opts.indexOf(opt)
+ return ({
+ 101:()=>row('Whole packs',k)+row('Nominal excess',k*v-q+' m²')+'<p>Allow separately for laps and waste. This is an illustrative count only.</p>',
+ 102:()=>row('Base enclosure',v+' m²')+row('With studio',q+Number(v)+' m²')+row('Meeting topic',['Porch orientation','Entry levels','Boundary confirmation'][o]),
+ 103:()=>row('Bid packages',v)+row('Average planning area',(q/v).toFixed(1)+' m² per package')+row('Request',['Access constraints','Interface drawing','Schedule of exclusions'][o]),
+ 104:()=>row('Bring',v)+row('Access discussion',q>2?'Specialist access review':'Confirm viewing positions')+row('Include',['Last survey','Indoor observations','Prior repair history'][o]),
+ 105:()=>row('Illustrative visit',q*v+15+' minutes')+row('Breakdown',q+' × '+v+' min + 15 min arrival'),
+ // OUTPUT
+ })[n]()
+}
+const notice='<p class="notice">Practice only. Use sample choices. Nothing is sent, priced or booked.</p>'
+function render(event){
+ let r=location.hash.slice(1)||'home'
+ if(r==='main'){main.focus();return}
+ if(['review','result'].includes(r)&&!ready){location.replace('#plan');return}
+ let html='',idx=Number(r.slice(-1))-1
+ if(r==='browse')html=heading(title,group,lead)+deck(true)
+ else if(r==='guide')html=heading(title,guide)+'<div class="split"><div>'+details()+action('plan',cta)+'</div>'+art(1)+'</div>'
+ else if(/^view-[123]$/.test(r)){
+ let [a,b,c,d,v]=items[idx]
+ html=link('browse','← '+group)+'<div class="split">'+art(idx)+'<div>'+heading(b,a,c)+'<p>'+d+'</p>'+row(['Nominal yield','Base area','Handover zones','Survey file','Per fixture'][n-101]||D.fact,v+([' m²',' m²','','',' min'][n-101]??D.suffix))+'<a href="#plan" class="btn" data-pick="'+idx+'">'+cta+' ↗</a><p>'+link('view-'+((idx+1)%3+1),'Next · '+items[(idx+1)%3][0]+' →')+'</p></div></div>'
+ }else if(r==='plan'){
+ html='<div class="split"><div>'+heading('01 / 03',cta)+notice+'<form><label>'+group+'<select name="item">'+items.map(([a],i)=>'<option value="'+i+'" '+(chosen===i?'selected':'')+'>'+a+'</option>').join('')+'</select></label><label>'+units+' · 1–'+limit+'<input name="qty" required type="number" min="1" max="'+limit+'" step="1" value="'+qty+'"></label><fieldset><legend>'+prompt+'</legend>'+opts.map(a=>'<label><input required type="radio" name="opt" value="'+a+'" '+(opt===a?'checked':'')+'>'+a+'</label>').join('')+'</fieldset><button>Review choices →</button></form></div><div id="context">'+art(chosen)+'<p>'+items[chosen][3]+'</p></div></div>'
+ }else if(r==='review'||r==='result'){
+ const end=r==='result'
+ html='<div class="split"><div>'+heading(end?'03 / 03':'02 / 03',end?out:'Check your choices')+notice+row(group,items[chosen][0])+row(units,qty)+row(prompt,opt)+(end?output()+'<button id="print">Print summary</button> <button id="reset">Clear draft</button>':action('result','Show '+out.toLowerCase()))+'<p>'+link('plan','← Edit choices')+'</p></div>'+art(chosen)+'</div>'
+ }else r='home'
+ main.innerHTML=r==='home'?home():'<section class="inside">'+html+'</section>'
+ document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+r?'page':'false'))
+ main.dataset.route=r;document.title=title+' · '+$('h1').textContent
+ if(event)main.focus({preventScroll:true});scrollTo(0,0)
+}
+main.onclick=e=>{
+ let el=e.target.closest('a,button');if(!el)return
+ if(el.dataset.pick!=null){chosen=+el.dataset.pick;ready=false}
+ if(el.id==='print')window.print()
+ if(el.id==='reset'){qty=opt='';ready=false;chosen=0;location.hash='home'}
+ if(el.dataset.slide!=null){let i=+el.dataset.slide;$('.hero figure').outerHTML=art(i);document.querySelectorAll('[data-slide]').forEach(b=>b.setAttribute('aria-pressed',b===el))}
+}
+main.oninput=e=>{
+ let f=e.target.form;if(!f)return
+ chosen=+f.elements.namedItem("item").value;qty=f.qty.value;opt=f.opt.value;ready=false
+ if(e.target.name==='item')$('#context').innerHTML=art(chosen)+'<p>'+items[chosen][3]+'</p>'
+}
+main.onsubmit=e=>{e.preventDefault();ready=true;location.hash='review'}
+$('.skip').onclick=e=>{e.preventDefault();main.focus();main.scrollIntoView()}
+window.onhashchange=render;render()
+</script></body></html>

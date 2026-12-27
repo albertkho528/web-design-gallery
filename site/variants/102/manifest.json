@@ -1,0 +1,100 @@
+{
+  "id": "102",
+  "title": "Alder & Eave",
+  "audience": "Families building on their own land",
+  "style": "Woodcut landscape",
+  "goal": "Prepare a home brief",
+  "strengths": "Readable room and land tradeoffs",
+  "tradeoffs": "Limited to three starter footprints",
+  "rationale": "The landscape sets a rural context before the family chooses rooms and a site condition.",
+  "sector": "Construction and property",
+  "subsector": "Residential contractor",
+  "intent": "Prepare a home brief",
+  "visual": "Woodcut landscape / f7f1e5 233e32 294b38 fff9ec e6decb",
+  "layout": "Full landscape panorama and home folio",
+  "interaction": "Choose a base home and size a studio extension",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.lennar.com/",
+      "takeaway": "Guide a home search with a short preference sequence."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Residential contractor",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Room to put down roots."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "House plans"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "How we build"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Orchard"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Switchback"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Twin Pines"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Shape a home"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Design meeting brief",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.lennar.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Woodcut landscape",
+  "density": "Medium",
+  "desktopNotes": "Full landscape panorama and home folio · Choose a base home and size a studio extension",
+  "mobileNotes": "Check the orchard view and the room to put down roots. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Choose a base home and size a studio extension",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

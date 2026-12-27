@@ -1,0 +1,100 @@
+{
+  "id": "104",
+  "title": "Peakpost",
+  "audience": "Household decision makers",
+  "style": "Alpine field guide",
+  "goal": "Plan a roof survey",
+  "strengths": "Clear preparation list",
+  "tradeoffs": "No material price comparison",
+  "rationale": "A roof silhouette helps owners describe their property without technical measurements.",
+  "sector": "Construction and property",
+  "subsector": "Roofing",
+  "intent": "Plan a roof survey",
+  "visual": "Alpine field guide / fff9ec 32252b a63422 fff9ec f1dec6",
+  "layout": "Stamp-shaped roof study and service tabs",
+  "interaction": "Match roof profile and building height to survey notes",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.gaf.com/",
+      "takeaway": "Start from the homeowner role and let material type narrow the next action."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Roofing",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Read your roof."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Roof types"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Visit guide"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Clay tile"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Standing seam"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Low slope"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan a survey"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Survey checklist",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.gaf.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Alpine field guide",
+  "density": "Medium",
+  "desktopNotes": "Stamp-shaped roof study and service tabs · Match roof profile and building height to survey notes",
+  "mobileNotes": "Check the clay tile view and the read your roof. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Match roof profile and building height to survey notes",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
