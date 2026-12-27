@@ -1,0 +1,97 @@
+{
+  "id": "148",
+  "features": [
+    "Play square",
+    "Match game",
+    "Discovery board",
+    "Party project"
+  ],
+  "flow": "Match two construction clues to unlock a comparison board",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#board",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#party",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#board",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#party",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#board",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#party",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

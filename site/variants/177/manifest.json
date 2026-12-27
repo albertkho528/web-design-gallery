@@ -1,0 +1,79 @@
+{
+  "id": "177",
+  "title": "Assumption Desk",
+  "sector": "Professional services",
+  "subsector": "Financial modeling",
+  "audience": "Internal planning teams",
+  "style": "Formula workbook",
+  "goal": "Compare studio capacity",
+  "strengths": "Explicit dependencies",
+  "tradeoffs": "No forecasting",
+  "rationale": "Each assumption feeds a reversible room-hour scenario and sensitivity plot.",
+  "intent": "Compare studio capacity",
+  "visual": "Formula workbook",
+  "layout": "Editable worksheet tabs",
+  "interaction": "Edit worksheet drivers, inspect closure sensitivity and compare the saved case with a baseline",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://support.microsoft.com/en-us/office/introduction-to-what-if-analysis-22bffa5f-e891-4acc-bf7a-e4645c446fb4",
+      "takeaway": "Change one input while holding the others fixed to inspect a range of results."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Inputs"
+    },
+    {
+      "path": "index.html#sensitivity",
+      "label": "Sensitivity"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Scenarios"
+    },
+    {
+      "path": "index.html#assumptions",
+      "label": "Assumptions"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Financial modeling",
+  "aliases": {
+    "services": "sensitivity",
+    "example": "sensitivity",
+    "scope": "sensitivity",
+    "setup": "compare",
+    "review": "assumptions",
+    "ready": "assumptions",
+    "model0": "sensitivity",
+    "model1": "sensitivity",
+    "model2": "sensitivity"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Plan a project",
+  "visualLanguage": "Formula workbook",
+  "density": "High",
+  "desktopNotes": "Editable worksheet tabs · Explicit dependencies",
+  "mobileNotes": "Try Sensitivity and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://support.microsoft.com/en-us/office/introduction-to-what-if-analysis-22bffa5f-e891-4acc-bf7a-e4645c446fb4"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Edit worksheet drivers, inspect closure sensitivity and compare the saved case with a baseline",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

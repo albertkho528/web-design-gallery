@@ -11308,5 +11308,3115 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
+  },
+  {
+    "id": "141",
+    "title": "Rue Pollen",
+    "audience": "Slow fashion shoppers",
+    "style": "Soft tailoring scrapbook",
+    "goal": "Build a summer outfit",
+    "strengths": "Compare garment widths",
+    "tradeoffs": "Four garments",
+    "rationale": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Independent boutique",
+    "intent": "Build a summer outfit",
+    "visual": "Soft tailoring scrapbook",
+    "layout": "Wardrobe collage and sticky hem rail",
+    "interaction": "Pair separates and assign sizes independently",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.whering.co/",
+        "takeaway": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Soft tailoring scrapbook",
+    "scope": "Full website",
+    "task": "Pair separates and assign sizes independently",
+    "industry": "Independent boutique",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Look rail"
+      },
+      {
+        "path": "index.html#patterns",
+        "label": "Pattern notes"
+      },
+      {
+        "path": "index.html#fit",
+        "label": "Flat measurements"
+      },
+      {
+        "path": "index.html#parcel",
+        "label": "Outfit card"
+      }
+    ],
+    "features": [
+      "Look rail",
+      "Pattern notes",
+      "Flat measurements",
+      "Outfit card"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.whering.co/"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Wardrobe collage and sticky hem rail",
+    "mobileNotes": "Use the flat measurements view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "142",
+    "title": "Plinth Assembly",
+    "audience": "Small-space households",
+    "style": "Architectural vellum with vermilion annotations",
+    "goal": "Check a seat against a floor plan",
+    "strengths": "Dimension gates catch overhang",
+    "tradeoffs": "One module at a time",
+    "rationale": "A furniture planner turns size and finish options into a scaled footprint that changes with the room.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Furniture",
+    "intent": "Check a seat against a floor plan",
+    "visual": "Architectural vellum with vermilion annotations",
+    "layout": "Dimensioned floor canvas with module dock",
+    "interaction": "Fit rotated footprints against wall and room limits",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.ikea.com/qa/en/planners/",
+        "takeaway": "A furniture planner turns size and finish options into a scaled footprint that changes with the room."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Architectural vellum with vermilion annotations",
+    "scope": "Full website",
+    "task": "Fit rotated footprints against wall and room limits",
+    "industry": "Furniture",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Studio floor"
+      },
+      {
+        "path": "index.html#modules",
+        "label": "Cut sheets"
+      },
+      {
+        "path": "index.html#position",
+        "label": "Place furniture"
+      },
+      {
+        "path": "index.html#dispatch",
+        "label": "Installation drawing"
+      }
+    ],
+    "features": [
+      "Studio floor",
+      "Cut sheets",
+      "Place furniture",
+      "Installation drawing"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.ikea.com/qa/en/planners/"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Dimensioned floor canvas with module dock",
+    "mobileNotes": "Use the place furniture view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "143",
+    "title": "Lowpass 44",
+    "audience": "Headphone buyers",
+    "style": "Midnight audio console",
+    "goal": "Compare portable audio gear",
+    "strengths": "Rejects incompatible options",
+    "tradeoffs": "Sample specs only",
+    "rationale": "Align attributes across pinned models like a device comparison, then show exactly which requirement eliminates each one.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Electronics catalog",
+    "intent": "Compare portable audio gear",
+    "visual": "Midnight audio console",
+    "layout": "Single rack of selectable headphone channels",
+    "interaction": "Pin two or more models and enforce simultaneous weight and runtime gates",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.apple.com/iphone/compare/",
+        "takeaway": "Align attributes across pinned models like a device comparison, then show exactly which requirement eliminates each one."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Midnight audio console",
+    "scope": "Full website",
+    "task": "Pin two or more models and enforce simultaneous weight and runtime gates",
+    "industry": "Electronics catalog",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Signal rack"
+      },
+      {
+        "path": "index.html#matrix",
+        "label": "Pinboard"
+      },
+      {
+        "path": "index.html#spec",
+        "label": "Driver notes"
+      },
+      {
+        "path": "index.html#kit",
+        "label": "Case fit"
+      },
+      {
+        "path": "index.html#match",
+        "label": "Listening ticket"
+      }
+    ],
+    "features": [
+      "Signal rack",
+      "Pinboard",
+      "Driver notes",
+      "Case fit",
+      "Listening ticket"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.apple.com/iphone/compare/"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Single rack of selectable headphone channels",
+    "mobileNotes": "Use the pinboard view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "144",
+    "title": "Marmelo Market",
+    "audience": "Pantry shoppers",
+    "style": "Warm typeset recipe pages",
+    "goal": "Pack a market basket",
+    "strengths": "Only missing jars count",
+    "tradeoffs": "Two recipe examples",
+    "rationale": "Starting from recipe ingredients gives the shopping list a purpose. Serving changes alter gram requirements before the market list is made.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Specialty grocery",
+    "intent": "Pack a market basket",
+    "visual": "Warm typeset recipe pages",
+    "layout": "Cookbook contents with offset jar still life",
+    "interaction": "Scale a recipe then deduct pantry portions from shopping quantities",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://samsungfood.com/blog/high-protein-meal-prep-made-easy/",
+        "takeaway": "Starting from recipe ingredients gives the shopping list a purpose. Serving changes alter gram requirements before the market list is made."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Warm typeset recipe pages",
+    "scope": "Full website",
+    "task": "Scale a recipe then deduct pantry portions from shopping quantities",
+    "industry": "Specialty grocery",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Weekend recipes"
+      },
+      {
+        "path": "index.html#toast",
+        "label": "Recipe page"
+      },
+      {
+        "path": "index.html#pantry",
+        "label": "Kitchen inventory"
+      },
+      {
+        "path": "index.html#stall",
+        "label": "Market basket"
+      }
+    ],
+    "features": [
+      "Weekend recipes",
+      "Recipe page",
+      "Kitchen inventory",
+      "Market basket"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://samsungfood.com/blog/high-protein-meal-prep-made-easy/"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Cookbook contents with offset jar still life",
+    "mobileNotes": "Use the recipe page view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "145",
+    "title": "Still Vessel",
+    "audience": "Refill shoppers",
+    "style": "Mint and cobalt utility signage",
+    "goal": "Plan reusable containers",
+    "strengths": "Visible bottle balance",
+    "tradeoffs": "One sample month",
+    "rationale": "A bottle collection service links returned containers to a delivery round. The calendar leads to separate quantities for starters and refills.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Sustainable home goods",
+    "intent": "Plan reusable containers",
+    "visual": "Mint and cobalt utility signage",
+    "layout": "Circular service calendar above a bottle register",
+    "interaction": "Reserve a refill day and reconcile empties with quantities",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://api.milkandmore.co.uk/faq",
+        "takeaway": "A bottle collection service links returned containers to a delivery round. The calendar leads to separate quantities for starters and refills."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Mint and cobalt utility signage",
+    "scope": "Full website",
+    "task": "Reserve a refill day and reconcile empties with quantities",
+    "industry": "Sustainable home goods",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Return calendar"
+      },
+      {
+        "path": "index.html#library",
+        "label": "Bottle register"
+      },
+      {
+        "path": "index.html#load",
+        "label": "Refill counts"
+      },
+      {
+        "path": "index.html#round",
+        "label": "Counter docket"
+      }
+    ],
+    "features": [
+      "Return calendar",
+      "Bottle register",
+      "Refill counts",
+      "Counter docket"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://api.milkandmore.co.uk/faq"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Circular service calendar above a bottle register",
+    "mobileNotes": "Use the refill counts view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "146",
+    "title": "Snout Parade",
+    "audience": "Dog walkers",
+    "style": "Playful scout-badge primaries",
+    "goal": "Pick a walking vest",
+    "strengths": "Profiles retain separate choices",
+    "tradeoffs": "Two fictional dogs",
+    "rationale": "Replenishment frequency belongs to the individual routine. A walk checklist keeps recurring supplies separate from one-off gear.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Pet supply",
+    "intent": "Pick a walking vest",
+    "visual": "Playful scout-badge primaries",
+    "layout": "Pet passport selector with individual lockers",
+    "interaction": "Set each pet’s vest and repeat supplies by walk routine",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.chewy.com/customer-care/autoship/creating-or-updating-autoship/start-a-new-autoship",
+        "takeaway": "Replenishment frequency belongs to the individual routine. A walk checklist keeps recurring supplies separate from one-off gear."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Playful scout-badge primaries",
+    "scope": "Full website",
+    "task": "Set each pet’s vest and repeat supplies by walk routine",
+    "industry": "Pet supply",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Walk club"
+      },
+      {
+        "path": "index.html#locker",
+        "label": "Pet lockers"
+      },
+      {
+        "path": "index.html#rounds",
+        "label": "Routine checklist"
+      },
+      {
+        "path": "index.html#roster",
+        "label": "Club register"
+      }
+    ],
+    "features": [
+      "Walk club",
+      "Pet lockers",
+      "Routine checklist",
+      "Club register"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.chewy.com/customer-care/autoship/creating-or-updating-autoship/start-a-new-autoship"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Pet passport selector with individual lockers",
+    "mobileNotes": "Use the pet lockers view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "147",
+    "title": "Switchtrail",
+    "audience": "Weekend hikers",
+    "style": "Contour map field manual",
+    "goal": "Choose a daypack capacity",
+    "strengths": "Volume and weight tracked separately",
+    "tradeoffs": "No actual packing simulation",
+    "rationale": "A packing checklist becomes editable gear counts. Load volume eliminates smaller bags independently of carry weight.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Sporting goods",
+    "intent": "Choose a daypack capacity",
+    "visual": "Contour map field manual",
+    "layout": "Topographic trail signs and horizontal capacity gauges",
+    "interaction": "Change gear quantities and save separate trail loads",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.rei.com/learn/expert-advice/backpacking-checklist.html",
+        "takeaway": "A packing checklist becomes editable gear counts. Load volume eliminates smaller bags independently of carry weight."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Contour map field manual",
+    "scope": "Full website",
+    "task": "Change gear quantities and save separate trail loads",
+    "industry": "Sporting goods",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Trailhead"
+      },
+      {
+        "path": "index.html#load",
+        "label": "Load ledger"
+      },
+      {
+        "path": "index.html#rack",
+        "label": "Bag gauge"
+      },
+      {
+        "path": "index.html#kits",
+        "label": "Saved kits"
+      }
+    ],
+    "features": [
+      "Trailhead",
+      "Load ledger",
+      "Bag gauge",
+      "Saved kits"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.rei.com/learn/expert-advice/backpacking-checklist.html"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Topographic trail signs and horizontal capacity gauges",
+    "mobileNotes": "Use the bag gauge view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "148",
+    "title": "Block Party Lab",
+    "audience": "Adults shopping for children",
+    "style": "Primary shapes and chalk outlines",
+    "goal": "Pick a play set by interest",
+    "strengths": "Play reveals product differences",
+    "tradeoffs": "Small fixed puzzle set",
+    "rationale": "Building challenges make the construction idea the first decision. Correct matches unlock a paired kit comparison.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Kids toys",
+    "intent": "Pick a play set by interest",
+    "visual": "Primary shapes and chalk outlines",
+    "layout": "Toy town with illustrated scene prompts",
+    "interaction": "Match two construction clues to unlock a comparison board",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.lego.com/en-us/product/build-together-11020",
+        "takeaway": "Building challenges make the construction idea the first decision. Correct matches unlock a paired kit comparison."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Primary shapes and chalk outlines",
+    "scope": "Full website",
+    "task": "Match two construction clues to unlock a comparison board",
+    "industry": "Kids toys",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Play square"
+      },
+      {
+        "path": "index.html#match",
+        "label": "Match game"
+      },
+      {
+        "path": "index.html#board",
+        "label": "Discovery board"
+      },
+      {
+        "path": "index.html#party",
+        "label": "Party project"
+      }
+    ],
+    "features": [
+      "Play square",
+      "Match game",
+      "Discovery board",
+      "Party project"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.lego.com/en-us/product/build-together-11020"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Toy town with illustrated scene prompts",
+    "mobileNotes": "Use the discovery board view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "149",
+    "title": "Tint Index",
+    "audience": "Color enthusiasts",
+    "style": "Color laboratory minimalism",
+    "goal": "Compare cheek color swatches",
+    "strengths": "Proof colors at varied strengths",
+    "tradeoffs": "No skin or device calibration",
+    "rationale": "Swatch libraries let designers work with color separately from an object. Editable A and B samples isolate color, paper and coverage.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Cosmetics",
+    "intent": "Compare cheek color swatches",
+    "visual": "Color laboratory minimalism",
+    "layout": "Oversized paint strips with split paper simulation",
+    "interaction": "Edit linked shade slots and paper opacity then assemble samples",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/manage-color-swatches-and-swatch-libraries.html",
+        "takeaway": "Swatch libraries let designers work with color separately from an object. Editable A and B samples isolate color, paper and coverage."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Color laboratory minimalism",
+    "scope": "Full website",
+    "task": "Edit linked shade slots and paper opacity then assemble samples",
+    "industry": "Cosmetics",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Shade index"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Paper proof"
+      },
+      {
+        "path": "index.html#tones",
+        "label": "Finish directory"
+      },
+      {
+        "path": "index.html#palette",
+        "label": "Palette strip"
+      }
+    ],
+    "features": [
+      "Shade index",
+      "Paper proof",
+      "Finish directory",
+      "Palette strip"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/manage-color-swatches-and-swatch-libraries.html"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Oversized paint strips with split paper simulation",
+    "mobileNotes": "Use the paper proof view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "150",
+    "title": "Arc & Lune",
+    "audience": "Small-batch jewelry buyers",
+    "style": "Midnight velvet and brass",
+    "goal": "Build a pair of earrings",
+    "strengths": "Size difference visible",
+    "tradeoffs": "Screen scale illustrative",
+    "rationale": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Jewelry",
+    "intent": "Build a pair of earrings",
+    "visual": "Midnight velvet and brass",
+    "layout": "Radial jeweler case and suspended scale drawing",
+    "interaction": "Build asymmetric left and right hoops with separate diameters and metals",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
+        "takeaway": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Midnight velvet and brass",
+    "scope": "Full website",
+    "task": "Build asymmetric left and right hoops with separate diameters and metals",
+    "industry": "Jewelry",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Display case"
+      },
+      {
+        "path": "index.html#right",
+        "label": "Second hoop"
+      },
+      {
+        "path": "index.html#bench",
+        "label": "Pairing tray"
+      },
+      {
+        "path": "index.html#box",
+        "label": "Presentation"
+      }
+    ],
+    "features": [
+      "Display case",
+      "Second hoop",
+      "Pairing tray",
+      "Presentation"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Radial jeweler case and suspended scale drawing",
+    "mobileNotes": "Use the pairing tray view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "151",
+    "title": "Minute Register",
+    "audience": "Mechanical watch collectors",
+    "style": "Museum archive in oxblood ink",
+    "goal": "Compare numbered editions",
+    "strengths": "Provenance separate from condition",
+    "tradeoffs": "No valuation",
+    "rationale": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Watch collectibles",
+    "intent": "Compare numbered editions",
+    "visual": "Museum archive in oxblood ink",
+    "layout": "Stepped chronology and illustrated accession sheets",
+    "interaction": "Record condition observations tied to a specific fictional watch",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
+        "takeaway": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Museum archive in oxblood ink",
+    "scope": "Full website",
+    "task": "Record condition observations tied to a specific fictional watch",
+    "industry": "Watch collectibles",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Edition chronology"
+      },
+      {
+        "path": "index.html#folio",
+        "label": "Provenance file"
+      },
+      {
+        "path": "index.html#lens",
+        "label": "Condition lens"
+      },
+      {
+        "path": "index.html#record",
+        "label": "Annotated extract"
+      }
+    ],
+    "features": [
+      "Edition chronology",
+      "Provenance file",
+      "Condition lens",
+      "Annotated extract"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Stepped chronology and illustrated accession sheets",
+    "mobileNotes": "Use the condition lens view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "152",
+    "title": "Turnmile",
+    "audience": "City riders",
+    "style": "Racing green and safety yellow",
+    "goal": "Plan a bike pickup",
+    "strengths": "Incompatible parts explained",
+    "tradeoffs": "Illustrative geometry only",
+    "rationale": "A geometry chart separates reach and stack by frame label. The selected frame also constrains a carrier in this fictional build.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Bicycle shop",
+    "intent": "Plan a bike pickup",
+    "visual": "Racing green and safety yellow",
+    "layout": "Technical bike elevation and numbered service bays",
+    "interaction": "Frame geometry controls carrier and tire compatibility",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://media.trekbikes.com/image/upload/v1758726684/MY26_geoChart_checkOUT.pdf#page=1",
+        "takeaway": "A geometry chart separates reach and stack by frame label. The selected frame also constrains a carrier in this fictional build."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Racing green and safety yellow",
+    "scope": "Full website",
+    "task": "Frame geometry controls carrier and tire compatibility",
+    "industry": "Bicycle shop",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Frame garage"
+      },
+      {
+        "path": "index.html#geo",
+        "label": "Geometry table"
+      },
+      {
+        "path": "index.html#parts",
+        "label": "Compatibility bench"
+      },
+      {
+        "path": "index.html#build",
+        "label": "Workshop build"
+      }
+    ],
+    "features": [
+      "Frame garage",
+      "Geometry table",
+      "Compatibility bench",
+      "Workshop build"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://media.trekbikes.com/image/upload/v1758726684/MY26_geoChart_checkOUT.pdf#page=1"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Technical bike elevation and numbered service bays",
+    "mobileNotes": "Use the geometry table view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "153",
+    "title": "Chapter Weather",
+    "audience": "Readers browsing by mood",
+    "style": "Newsprint with station clock accents",
+    "goal": "Plan a reading stack",
+    "strengths": "Original excerpts before selection",
+    "tradeoffs": "Estimated reading speeds",
+    "rationale": "A publisher excerpt gives readers a way to enter the book before choosing a binding. Here each opening also leads to another writer.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Books",
+    "intent": "Plan a reading stack",
+    "visual": "Newsprint with station clock accents",
+    "layout": "Rail departure board with linked reading room",
+    "interaction": "Follow fictional author connections and order a timed reading shelf",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.penguinrandomhouse.com/articles/vanishing-half-excerpt/",
+        "takeaway": "A publisher excerpt gives readers a way to enter the book before choosing a binding. Here each opening also leads to another writer."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Newsprint with station clock accents",
+    "scope": "Full website",
+    "task": "Follow fictional author connections and order a timed reading shelf",
+    "industry": "Books",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Departure board"
+      },
+      {
+        "path": "index.html#read",
+        "label": "Opening pages"
+      },
+      {
+        "path": "index.html#writers",
+        "label": "Writer trail"
+      },
+      {
+        "path": "index.html#shelf",
+        "label": "Reading stack"
+      },
+      {
+        "path": "index.html#ticket",
+        "label": "Reading pass"
+      }
+    ],
+    "features": [
+      "Departure board",
+      "Opening pages",
+      "Writer trail",
+      "Reading stack",
+      "Reading pass"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.penguinrandomhouse.com/articles/vanishing-half-excerpt/"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Rail departure board with linked reading room",
+    "mobileNotes": "Use the opening pages view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "154",
+    "title": "Offset Field",
+    "audience": "First-time print buyers",
+    "style": "White cube and vermilion placards",
+    "goal": "Preview a print on a wall",
+    "strengths": "Measured pair spacing",
+    "tradeoffs": "Frame previews only",
+    "rationale": "Gallery layouts depend on the gap between works as well as paper size. A live wall makes their combined span visible.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Art prints",
+    "intent": "Preview a print on a wall",
+    "visual": "White cube and vermilion placards",
+    "layout": "Full-width gallery wall with paired sightlines",
+    "interaction": "Compose a diptych and balance paper width, frame and gap",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.framebridge.com/blogs/how-tos/how-to-build-a-column-gallery-wall",
+        "takeaway": "Gallery layouts depend on the gap between works as well as paper size. A live wall makes their combined span visible."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "White cube and vermilion placards",
+    "scope": "Full website",
+    "task": "Compose a diptych and balance paper width, frame and gap",
+    "industry": "Art prints",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Open exhibition"
+      },
+      {
+        "path": "index.html#wall",
+        "label": "Hang prints"
+      },
+      {
+        "path": "index.html#labels",
+        "label": "Wall texts"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Installation proof"
+      }
+    ],
+    "features": [
+      "Open exhibition",
+      "Hang prints",
+      "Wall texts",
+      "Installation proof"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.framebridge.com/blogs/how-tos/how-to-build-a-column-gallery-wall"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Full-width gallery wall with paired sightlines",
+    "mobileNotes": "Use the hang prints view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "155",
+    "title": "Seam Ledger",
+    "audience": "Shirt buyers",
+    "style": "Tailor chalk on indigo",
+    "goal": "Configure a shirt run",
+    "strengths": "Cut changes propagate across shirts",
+    "tradeoffs": "Sample garment measurements only",
+    "rationale": "Illustrated reference dimensions are clearer than size codes. This studio compares sample flat garment widths without collecting body data.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Made-to-order apparel",
+    "intent": "Configure a shirt run",
+    "visual": "Tailor chalk on indigo",
+    "layout": "Fabric selvages and annotated pattern drawing",
+    "interaction": "Draft independent collars then apply one ease allowance across the run",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://propercloth.com/reference/how-to-measure-a-shirt-collar/",
+        "takeaway": "Illustrated reference dimensions are clearer than size codes. This studio compares sample flat garment widths without collecting body data."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Tailor chalk on indigo",
+    "scope": "Full website",
+    "task": "Draft independent collars then apply one ease allowance across the run",
+    "industry": "Made-to-order apparel",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Textile library"
+      },
+      {
+        "path": "index.html#draft",
+        "label": "Pattern table"
+      },
+      {
+        "path": "index.html#cut",
+        "label": "Cut run"
+      },
+      {
+        "path": "index.html#ticket",
+        "label": "Cutting ticket"
+      }
+    ],
+    "features": [
+      "Textile library",
+      "Pattern table",
+      "Cut run",
+      "Cutting ticket"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://propercloth.com/reference/how-to-measure-a-shirt-collar/"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Fabric selvages and annotated pattern drawing",
+    "mobileNotes": "Use the pattern table view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "156",
+    "title": "Mill Counter",
+    "audience": "Home cooks and shop buyers",
+    "style": "Warehouse carbon-copy forms",
+    "goal": "Compare singles with case pricing",
+    "strengths": "Exact and rounded fulfillment",
+    "tradeoffs": "Demo excludes tax",
+    "rationale": "Case units and minimum quantities are different decisions. Comparing exact splits against full cartons exposes both surplus and spend.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Wholesale and direct retail",
+    "intent": "Compare singles with case pricing",
+    "visual": "Warehouse carbon-copy forms",
+    "layout": "Tea buyer spreadsheet with parallel loose and carton inputs",
+    "interaction": "Price multiple lines and convert loose quantities into case breaks",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists",
+        "takeaway": "Case units and minimum quantities are different decisions. Comparing exact splits against full cartons exposes both surplus and spend."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Warehouse carbon-copy forms",
+    "scope": "Full website",
+    "task": "Price multiple lines and convert loose quantities into case breaks",
+    "industry": "Wholesale and direct retail",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Trade grid"
+      },
+      {
+        "path": "index.html#breaks",
+        "label": "Case comparison"
+      },
+      {
+        "path": "index.html#range",
+        "label": "Range notes"
+      },
+      {
+        "path": "index.html#invoice",
+        "label": "Pro forma"
+      }
+    ],
+    "features": [
+      "Trade grid",
+      "Case comparison",
+      "Range notes",
+      "Pro forma"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Tea buyer spreadsheet with parallel loose and carton inputs",
+    "mobileNotes": "Use the case comparison view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "157",
+    "title": "Worn Once More",
+    "audience": "Vintage bag shoppers",
+    "style": "Collaged neighborhood noticeboard",
+    "goal": "Inspect unique resale listings",
+    "strengths": "Inventory status follows the visitor",
+    "tradeoffs": "No cross-user availability",
+    "rationale": "Preowned shopping makes wear consequential. Compare the specific repair and remaining finish before marking one piece locally held.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Secondhand marketplace",
+    "intent": "Inspect unique resale listings",
+    "visual": "Collaged neighborhood noticeboard",
+    "layout": "Stall floor map and torn condition tags",
+    "interaction": "Compare one-off pieces then lock or release a single local hold",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.rei.com/used/faq",
+        "takeaway": "Preowned shopping makes wear consequential. Compare the specific repair and remaining finish before marking one piece locally held."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Collaged neighborhood noticeboard",
+    "scope": "Full website",
+    "task": "Compare one-off pieces then lock or release a single local hold",
+    "industry": "Secondhand marketplace",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Market map"
+      },
+      {
+        "path": "index.html#stall",
+        "label": "Stall notebook"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Wear comparison"
+      },
+      {
+        "path": "index.html#hold",
+        "label": "Collection claim"
+      }
+    ],
+    "features": [
+      "Market map",
+      "Stall notebook",
+      "Wear comparison",
+      "Collection claim"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.rei.com/used/faq"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Stall floor map and torn condition tags",
+    "mobileNotes": "Use the wear comparison view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "158",
+    "title": "Parcel Orbit",
+    "audience": "Creative hobbyists",
+    "style": "Violet postal stamps",
+    "goal": "Plan prepaid craft boxes",
+    "strengths": "Term count preserved",
+    "tradeoffs": "One same-price swap per month",
+    "rationale": "Moving a skipped box instead of losing it keeps the total number of prepaid boxes visible when the schedule changes.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Subscription boxes",
+    "intent": "Plan prepaid craft boxes",
+    "visual": "Violet postal stamps",
+    "layout": "Circular craft stamp index and month lanes",
+    "interaction": "Move a skipped dispatch to the next open month and swap project tracks",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.hellofresh.com/about/faq?search=Cancel",
+        "takeaway": "Moving a skipped box instead of losing it keeps the total number of prepaid boxes visible when the schedule changes."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Violet postal stamps",
+    "scope": "Full website",
+    "task": "Move a skipped dispatch to the next open month and swap project tracks",
+    "industry": "Subscription boxes",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Club wheel"
+      },
+      {
+        "path": "index.html#series",
+        "label": "Project chapters"
+      },
+      {
+        "path": "index.html#calendar",
+        "label": "Dispatch calendar"
+      },
+      {
+        "path": "index.html#manifest",
+        "label": "Mailing manifest"
+      }
+    ],
+    "features": [
+      "Club wheel",
+      "Project chapters",
+      "Dispatch calendar",
+      "Mailing manifest"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.hellofresh.com/about/faq?search=Cancel"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Circular craft stamp index and month lanes",
+    "mobileNotes": "Use the dispatch calendar view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "159",
+    "title": "Barrio Papel",
+    "audience": "English and Spanish shoppers",
+    "style": "Papel picado street stationery",
+    "goal": "Create a bilingual pickup route",
+    "strengths": "Both languages preserve route choices",
+    "tradeoffs": "Illustrative walking times",
+    "rationale": "Multiple destinations become a timed collection route. District order changes arrival windows and a language switch keeps the itinerary intact.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Multilingual local directory",
+    "intent": "Create a bilingual pickup route",
+    "visual": "Papel picado street stationery",
+    "layout": "Bilingual street signs and district timetable",
+    "interaction": "Switch language and schedule notebook stops around opening hours",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://support.google.com/maps/answer/144339",
+        "takeaway": "Multiple destinations become a timed collection route. District order changes arrival windows and a language switch keeps the itinerary intact."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Papel picado street stationery",
+    "scope": "Full website",
+    "task": "Switch language and schedule notebook stops around opening hours",
+    "industry": "Multilingual local directory",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "collection": "Business collections",
+    "purpose": "Plan a visit",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Idioma / Language"
+      },
+      {
+        "path": "index.html#barrio",
+        "label": "Barrios / Districts"
+      },
+      {
+        "path": "index.html#ruta",
+        "label": "Ruta / Route"
+      },
+      {
+        "path": "index.html#pase",
+        "label": "Pase / Pass"
+      }
+    ],
+    "features": [
+      "Idioma / Language",
+      "Barrios / Districts",
+      "Ruta / Route",
+      "Pase / Pass"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://support.google.com/maps/answer/144339"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Bilingual street signs and district timetable",
+    "mobileNotes": "Use the ruta / route view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "160",
+    "title": "Ribbon Relay",
+    "audience": "Personal gift shoppers",
+    "style": "Lilac wrapping and coral tape",
+    "goal": "Assemble a desk gift box",
+    "strengths": "Box and cost tested independently",
+    "tradeoffs": "Preset messages only",
+    "rationale": "Custom gift selection needs boundaries. Space and budget are checked before the included card can be composed.",
+    "sector": "Retail & ecommerce",
+    "subsector": "Gift builder",
+    "intent": "Assemble a desk gift box",
+    "visual": "Lilac wrapping and coral tape",
+    "layout": "Six-cell box with detachable product stamps",
+    "interaction": "Allocate slots and change editions against budget then typeset a dedication",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://packedwithpurpose.gifts/help/can-i-build-my-own-custom-gift-box",
+        "takeaway": "Custom gift selection needs boundaries. Space and budget are checked before the included card can be composed."
+      }
+    ],
+    "desktop": "desktop.png",
+    "visualLanguage": "Lilac wrapping and coral tape",
+    "scope": "Full website",
+    "task": "Allocate slots and change editions against budget then typeset a dedication",
+    "industry": "Gift builder",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "collection": "Business collections",
+    "purpose": "Shop",
+    "schemaVersion": 2,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Packing bench"
+      },
+      {
+        "path": "index.html#edition",
+        "label": "Editions"
+      },
+      {
+        "path": "index.html#card",
+        "label": "Card press"
+      },
+      {
+        "path": "index.html#gift",
+        "label": "Open parcel"
+      }
+    ],
+    "features": [
+      "Packing bench",
+      "Editions",
+      "Card press",
+      "Open parcel"
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://packedwithpurpose.gifts/help/can-i-build-my-own-custom-gift-box"
+    ],
+    "density": "Medium",
+    "desktopNotes": "Six-cell box with detachable product stamps",
+    "mobileNotes": "Use the editions view at phone width. Choices clear on reload.",
+    "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "keywords": "retail shopping e-commerce ecommerce shops stores"
+  },
+  {
+    "id": "161",
+    "title": "Tallyfern",
+    "sector": "Professional services",
+    "subsector": "Accounting",
+    "audience": "Shop owners",
+    "style": "Ruled book and rubber stamps",
+    "goal": "Match bank deposits",
+    "strengths": "Auditable arithmetic",
+    "tradeoffs": "One close period",
+    "rationale": "The exception amount drives the work, with source records kept beside the totals.",
+    "intent": "Match bank deposits",
+    "visual": "Ruled book and rubber stamps",
+    "layout": "Transaction ledger",
+    "interaction": "Reconcile two source adjustments, clear the exception and export a checklist",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.odoo.com/documentation/master/applications/finance/accounting/bank/transactions.html",
+        "takeaway": "Separate bank transactions from items that still need matching."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "June ledger"
+      },
+      {
+        "path": "index.html#payout",
+        "label": "Saturday payouts"
+      },
+      {
+        "path": "index.html#exceptions",
+        "label": "Exception register"
+      },
+      {
+        "path": "index.html#close",
+        "label": "Close checklist"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Accounting",
+    "aliases": {
+      "services": "payout",
+      "example": "payout",
+      "scope": "payout",
+      "setup": "exceptions",
+      "review": "close",
+      "ready": "close",
+      "close0": "payout",
+      "close1": "payout",
+      "close2": "payout"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Ruled book and rubber stamps",
+    "density": "High",
+    "desktopNotes": "Transaction ledger · Auditable arithmetic",
+    "mobileNotes": "Try Saturday payouts and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.odoo.com/documentation/master/applications/finance/accounting/bank/transactions.html"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Reconcile two source adjustments, clear the exception and export a checklist",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "162",
+    "title": "Index Season",
+    "sector": "Professional services",
+    "subsector": "Tax advisory",
+    "audience": "Small business administrators",
+    "style": "Tabbed archive folders",
+    "goal": "Prepare a handoff",
+    "strengths": "Branch-specific missing records",
+    "tradeoffs": "No uploads",
+    "rationale": "A change of administrator determines which record groups belong in a fictional meeting folder.",
+    "intent": "Prepare a handoff",
+    "visual": "Tabbed archive folders",
+    "layout": "Nested file cabinet",
+    "interaction": "Branch on administrator change, file required exports and prepare a meeting",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.gov.uk/check-uk-visa",
+        "takeaway": "A qualifying question controls which evidence questions appear next."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Cabinet"
+      },
+      {
+        "path": "index.html#inventory",
+        "label": "Inventory"
+      },
+      {
+        "path": "index.html#check",
+        "label": "Completeness"
+      },
+      {
+        "path": "index.html#meeting",
+        "label": "Meeting notes"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Tax advisory",
+    "aliases": {
+      "services": "inventory",
+      "example": "inventory",
+      "scope": "inventory",
+      "setup": "check",
+      "review": "meeting",
+      "ready": "meeting",
+      "meeting0": "inventory",
+      "meeting1": "inventory",
+      "meeting2": "inventory"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Tabbed archive folders",
+    "density": "Medium",
+    "desktopNotes": "Nested file cabinet · Branch-specific missing records",
+    "mobileNotes": "Try Inventory and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.gov.uk/check-uk-visa"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Branch on administrator change, file required exports and prepare a meeting",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "163",
+    "title": "Quiet Clause",
+    "sector": "Professional services",
+    "subsector": "Legal consultation",
+    "audience": "Creative partnerships",
+    "style": "Letterpress correspondence",
+    "goal": "Organize questions",
+    "strengths": "Sources stay attached",
+    "tradeoffs": "No document upload",
+    "rationale": "Editorial uncertainty is preserved by attaching open questions to events rather than supplying answers.",
+    "intent": "Organize questions",
+    "visual": "Letterpress correspondence",
+    "layout": "Chronological publication folio",
+    "interaction": "Read dated letters and attach questions that sort chronologically",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/finding/",
+        "takeaway": "Use dated primary materials as entries into a collection."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Chronology"
+      },
+      {
+        "path": "index.html#letter",
+        "label": "Source letter"
+      },
+      {
+        "path": "index.html#questions",
+        "label": "Question slips"
+      },
+      {
+        "path": "index.html#docket",
+        "label": "Reading order"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Legal consultation",
+    "aliases": {
+      "services": "letter",
+      "example": "letter",
+      "scope": "letter",
+      "setup": "questions",
+      "review": "docket",
+      "ready": "docket",
+      "conversation0": "letter",
+      "conversation1": "letter",
+      "conversation2": "letter"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Plan a project",
+    "visualLanguage": "Letterpress correspondence",
+    "density": "Medium",
+    "desktopNotes": "Chronological publication folio · Sources stay attached",
+    "mobileNotes": "Try Source letter and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/finding/"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Read dated letters and attach questions that sort chronologically",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "164",
+    "title": "Relay Method",
+    "sector": "Professional services",
+    "subsector": "Management consulting",
+    "audience": "Operations directors",
+    "style": "Industrial queue diagram",
+    "goal": "Prioritize a bottleneck",
+    "strengths": "Wait versus effort",
+    "tradeoffs": "One queue snapshot",
+    "rationale": "The longest delay is visible before a pilot is assigned.",
+    "intent": "Prioritize a bottleneck",
+    "visual": "Industrial queue diagram",
+    "layout": "Proportional wait ribbon",
+    "interaction": "Inspect elapsed stages, choose a change and assign a pilot ordered by delay",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.lean.org/the-lean-post/articles/it-seems-lean-these-days-is-all-about-learning-and-coaching-what-about-just-in-time/",
+        "takeaway": "Make waiting visible separately from work when studying process flow."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Queue map"
+      },
+      {
+        "path": "index.html#stage",
+        "label": "Stage analysis"
+      },
+      {
+        "path": "index.html#pilot",
+        "label": "Pilot choices"
+      },
+      {
+        "path": "index.html#actions",
+        "label": "Action register"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Management consulting",
+    "aliases": {
+      "services": "stage",
+      "example": "stage",
+      "scope": "stage",
+      "setup": "pilot",
+      "review": "actions",
+      "ready": "actions",
+      "sprint0": "stage",
+      "sprint1": "stage",
+      "sprint2": "stage"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Industrial queue diagram",
+    "density": "Medium",
+    "desktopNotes": "Proportional wait ribbon · Wait versus effort",
+    "mobileNotes": "Try Stage analysis and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.lean.org/the-lean-post/articles/it-seems-lean-these-days-is-all-about-learning-and-coaching-what-about-just-in-time/"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Inspect elapsed stages, choose a change and assign a pilot ordered by delay",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "165",
+    "title": "Nestwork Desk",
+    "sector": "Professional services",
+    "subsector": "HR and recruitment",
+    "audience": "Small hiring teams",
+    "style": "Lilac work sample cards",
+    "goal": "Calibrate a rubric",
+    "strengths": "Consistent task prompt",
+    "tradeoffs": "Only simulated answers",
+    "rationale": "A shared exercise and blind scores reveal disagreements before any discussion of applicants.",
+    "intent": "Calibrate a rubric",
+    "visual": "Lilac work sample cards",
+    "layout": "Anonymous review carousel",
+    "interaction": "Select an anonymous sample, mark observable actions and compare independent scores",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/",
+        "takeaway": "Give each work sample the same questions and scoring scale."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Review pool"
+      },
+      {
+        "path": "index.html#sample",
+        "label": "Work sample"
+      },
+      {
+        "path": "index.html#score",
+        "label": "Rubric"
+      },
+      {
+        "path": "index.html#calibrate",
+        "label": "Calibration"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "HR and recruitment",
+    "aliases": {
+      "services": "sample",
+      "example": "sample",
+      "scope": "sample",
+      "setup": "score",
+      "review": "calibrate",
+      "ready": "calibrate",
+      "role0": "sample",
+      "role1": "sample",
+      "role2": "sample"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Lilac work sample cards",
+    "density": "Medium",
+    "desktopNotes": "Anonymous review carousel · Consistent task prompt",
+    "mobileNotes": "Try Work sample and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Select an anonymous sample, mark observable actions and compare independent scores",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "166",
+    "title": "Postermill",
+    "sector": "Professional services",
+    "subsector": "Marketing studio",
+    "audience": "Independent product launches",
+    "style": "Screenprint night market",
+    "goal": "Schedule a campaign",
+    "strengths": "Sequence visibility",
+    "tradeoffs": "Three sample channels",
+    "rationale": "Cyclists see the same wheel at street, doorway and phone scale, with every placement given a different date.",
+    "intent": "Schedule a campaign",
+    "visual": "Screenprint night market",
+    "layout": "Three-panel campaign strip",
+    "interaction": "Reframe a poster sequence and assign unique release days to generate a creative brief",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.canva.com/create/storyboards/",
+        "takeaway": "Tell a short story through a sequence of panels."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Storyboard"
+      },
+      {
+        "path": "index.html#crop",
+        "label": "Format studio"
+      },
+      {
+        "path": "index.html#calendar",
+        "label": "Channel calendar"
+      },
+      {
+        "path": "index.html#brief",
+        "label": "Creative brief"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Marketing studio",
+    "aliases": {
+      "services": "crop",
+      "example": "crop",
+      "scope": "crop",
+      "setup": "calendar",
+      "review": "brief",
+      "ready": "brief",
+      "kit0": "crop",
+      "kit1": "crop",
+      "kit2": "crop"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Create",
+    "visualLanguage": "Screenprint night market",
+    "density": "Medium",
+    "desktopNotes": "Three-panel campaign strip · Sequence visibility",
+    "mobileNotes": "Try Format studio and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.canva.com/create/storyboards/"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Reframe a poster sequence and assign unique release days to generate a creative brief",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "167",
+    "title": "Patchbay Studio",
+    "sector": "Professional services",
+    "subsector": "Software consultancy",
+    "audience": "Product engineering leads",
+    "style": "Circuit board",
+    "goal": "Scope a release",
+    "strengths": "Explicit prerequisites",
+    "tradeoffs": "Fixed engineering estimates",
+    "rationale": "The app cannot schedule an offline test without storage and visibility modules.",
+    "intent": "Scope a release",
+    "visual": "Circuit board",
+    "layout": "Linked module graph",
+    "interaction": "Toggle modules, resolve prerequisites and test capacity before creating a release rehearsal",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies",
+        "takeaway": "Expose blocking dependencies between units of work."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Dependency map"
+      },
+      {
+        "path": "index.html#scopeLab",
+        "label": "Release scope"
+      },
+      {
+        "path": "index.html#milestones",
+        "label": "Milestones"
+      },
+      {
+        "path": "index.html#release",
+        "label": "Test plan"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Software consultancy",
+    "aliases": {
+      "services": "scopeLab",
+      "example": "scopeLab",
+      "scope": "scopeLab",
+      "setup": "milestones",
+      "review": "release",
+      "ready": "release",
+      "track0": "scopeLab",
+      "track1": "scopeLab",
+      "track2": "scopeLab"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Circuit board",
+    "density": "High",
+    "desktopNotes": "Linked module graph · Explicit prerequisites",
+    "mobileNotes": "Try Release scope and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Toggle modules, resolve prerequisites and test capacity before creating a release rehearsal",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "168",
+    "title": "Juniper Table",
+    "sector": "Professional services",
+    "subsector": "Cybersecurity consultancy",
+    "audience": "Business continuity teams",
+    "style": "Facilitator cue cards",
+    "goal": "Rehearse coordination",
+    "strengths": "Role-specific checklists",
+    "tradeoffs": "One outage scenario",
+    "rationale": "A missing shift rota creates a communications exercise with different duties for each participant.",
+    "intent": "Rehearse coordination",
+    "visual": "Facilitator cue cards",
+    "layout": "Tabletop exercise with three roles",
+    "interaction": "Choose a role, respond to two simulated updates and review the handoff checklist",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5",
+        "takeaway": "Separate facilitator material from role actions during a tabletop exercise."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Role table"
+      },
+      {
+        "path": "index.html#outage",
+        "label": "09.00 outage"
+      },
+      {
+        "path": "index.html#update",
+        "label": "09.20 update"
+      },
+      {
+        "path": "index.html#debrief",
+        "label": "09.45 debrief"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Cybersecurity consultancy",
+    "aliases": {
+      "services": "outage",
+      "example": "outage",
+      "scope": "outage",
+      "setup": "update",
+      "review": "debrief",
+      "ready": "debrief",
+      "exercise0": "outage",
+      "exercise1": "outage",
+      "exercise2": "outage"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Facilitator cue cards",
+    "density": "Medium",
+    "desktopNotes": "Role table and timed injects · Role-specific checklists",
+    "mobileNotes": "Try 09.00 outage and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Choose a role and rehearse a handoff during a simulated scheduling outage.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "169",
+    "title": "Margin / Marge",
+    "sector": "Professional services",
+    "subsector": "Translation",
+    "audience": "Editorial teams",
+    "style": "Bilingual proof marks",
+    "goal": "Review a translation",
+    "strengths": "Linked source segments",
+    "tradeoffs": "Short label only",
+    "rationale": "Line-level edit history keeps the French terminology attached to the English label.",
+    "intent": "Review a translation",
+    "visual": "Bilingual proof marks",
+    "layout": "Parallel reading columns",
+    "interaction": "Edit aligned French segments and validate two terms before showing a bilingual proof",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://docs.weblate.org/en/latest/user/translating.html",
+        "takeaway": "Keep source, editable translation and terminology together during review."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Parallel text"
+      },
+      {
+        "path": "index.html#edit",
+        "label": "Segment editor"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Terminology"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Gallery proof"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Translation",
+    "aliases": {
+      "services": "edit",
+      "example": "edit",
+      "scope": "edit",
+      "setup": "terms",
+      "review": "proof",
+      "ready": "proof",
+      "format0": "edit",
+      "format1": "edit",
+      "format2": "edit"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Create",
+    "visualLanguage": "Bilingual proof marks",
+    "density": "Medium",
+    "desktopNotes": "Parallel reading columns · Linked source segments",
+    "mobileNotes": "Try Segment editor and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://docs.weblate.org/en/latest/user/translating.html"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Edit aligned French segments and validate two terms before showing a bilingual proof",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "170",
+    "title": "Stillroom 09",
+    "sector": "Professional services",
+    "subsector": "Photography",
+    "audience": "Independent retail labels",
+    "style": "Analog contact print",
+    "goal": "Curate a shot sequence",
+    "strengths": "Exportable ordered list",
+    "tradeoffs": "Illustrated studies",
+    "rationale": "Each frame has a role in a product story and can move earlier in the selection.",
+    "intent": "Curate a shot sequence",
+    "visual": "Analog contact print",
+    "layout": "Six-frame light table",
+    "interaction": "Inspect illustrations, reorder a multi-frame sequence and export a selection list",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html",
+        "takeaway": "Flag images for a select group before final ordering."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Contact sheet"
+      },
+      {
+        "path": "index.html#lightbox",
+        "label": "Light table"
+      },
+      {
+        "path": "index.html#sequence",
+        "label": "Sequence"
+      },
+      {
+        "path": "index.html#delivery",
+        "label": "Selection file"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Photography",
+    "aliases": {
+      "services": "lightbox",
+      "example": "lightbox",
+      "scope": "lightbox",
+      "setup": "sequence",
+      "review": "delivery",
+      "ready": "delivery",
+      "set0": "lightbox",
+      "set1": "lightbox",
+      "set2": "lightbox"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Create",
+    "visualLanguage": "Analog contact print",
+    "density": "Medium",
+    "desktopNotes": "Six-frame light table · Exportable ordered list",
+    "mobileNotes": "Try Light table and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Inspect illustrations, reorder a multi-frame sequence and export a selection list",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "171",
+    "title": "Field Margin",
+    "sector": "Professional services",
+    "subsector": "Research consultancy",
+    "audience": "Service designers",
+    "style": "Footnoted field journal",
+    "goal": "Compare observations",
+    "strengths": "Traceable source labels",
+    "tradeoffs": "One fictional session",
+    "rationale": "A reader builds an interpretation by selecting separate observations from the return counter archive.",
+    "intent": "Compare observations",
+    "visual": "Footnoted field journal",
+    "layout": "Research archive and paired citations",
+    "interaction": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+        "takeaway": "Separate observed behavior from interpretation during synthesis."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Archive"
+      },
+      {
+        "path": "index.html#record",
+        "label": "Evidence card"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Comparison notebook"
+      },
+      {
+        "path": "index.html#memo",
+        "label": "Study memo"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Research consultancy",
+    "aliases": {
+      "services": "record",
+      "example": "record",
+      "scope": "record",
+      "setup": "compare",
+      "review": "memo",
+      "ready": "memo",
+      "study0": "record",
+      "study1": "record",
+      "study2": "record"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Create",
+    "visualLanguage": "Footnoted field journal",
+    "density": "Medium",
+    "desktopNotes": "Research archive and paired citations · Traceable source labels",
+    "mobileNotes": "Try Comparison notebook and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.gov.uk/service-manual/user-research/analyse-a-research-session"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 2,
+    "task": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "172",
+    "title": "Datum Wheel",
+    "sector": "Professional services",
+    "subsector": "Engineering consultancy",
+    "audience": "Product development teams",
+    "style": "Dimensioned technical drawing",
+    "goal": "Resolve a naming conflict",
+    "strengths": "Drawing-to-record links",
+    "tradeoffs": "Concept review only",
+    "rationale": "A selected clock layer identifies which two records disagree before a handoff is written.",
+    "intent": "Resolve a naming conflict",
+    "visual": "Dimensioned technical drawing",
+    "layout": "Interactive exploded parts view",
+    "interaction": "Pick an equipment layer, reconcile a term and route a revision note to its owner",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
+        "takeaway": "Record context and decision before documenting its consequences."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Clock drawing"
+      },
+      {
+        "path": "index.html#decision",
+        "label": "Decision record"
+      },
+      {
+        "path": "index.html#revisions",
+        "label": "Revision list"
+      },
+      {
+        "path": "index.html#handoff",
+        "label": "Handoff sheet"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Engineering consultancy",
+    "aliases": {
+      "services": "decision",
+      "example": "decision",
+      "scope": "decision",
+      "setup": "revisions",
+      "review": "handoff",
+      "ready": "handoff",
+      "review0": "decision",
+      "review1": "decision",
+      "review2": "decision"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Dimensioned technical drawing",
+    "density": "Medium",
+    "desktopNotes": "Interactive exploded parts view · Drawing-to-record links",
+    "mobileNotes": "Try Decision record and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Pick an equipment layer, reconcile a term and route a revision note to its owner",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "173",
+    "title": "Turn Here",
+    "sector": "Professional services",
+    "subsector": "Wayfinding design consultancy",
+    "audience": "Cultural venue operators",
+    "style": "Civic signage",
+    "goal": "Annotate a sign schedule",
+    "strengths": "Visitor-level orientation",
+    "tradeoffs": "One library route",
+    "rationale": "A contradictory room name becomes visible at each turn in a first-person library walkthrough.",
+    "intent": "Annotate a sign schedule",
+    "visual": "Civic signage",
+    "layout": "Walkable room sequence",
+    "interaction": "Walk three signs, normalize room names and run a consistency check",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around",
+        "takeaway": "Repeat destination names at decision points so visitors can keep their bearings."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Entrance"
+      },
+      {
+        "path": "index.html#stair",
+        "label": "Stair hall"
+      },
+      {
+        "path": "index.html#landing",
+        "label": "Landing"
+      },
+      {
+        "path": "index.html#schedule",
+        "label": "Sign schedule"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Wayfinding design consultancy",
+    "aliases": {
+      "services": "stair",
+      "example": "stair",
+      "scope": "stair",
+      "setup": "landing",
+      "review": "schedule",
+      "ready": "schedule",
+      "route0": "stair",
+      "route1": "stair",
+      "route2": "stair"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Create",
+    "visualLanguage": "Civic signage",
+    "density": "Medium",
+    "desktopNotes": "Walkable room sequence · Visitor-level orientation",
+    "mobileNotes": "Try Stair hall and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Walk three signs, normalize room names and run a consistency check",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "174",
+    "title": "Scene Thread",
+    "sector": "Professional services",
+    "subsector": "Event planning",
+    "audience": "Conference producers",
+    "style": "Theater house lights",
+    "goal": "Build a running order",
+    "strengths": "Detects changeover overlap",
+    "tradeoffs": "One hall",
+    "rationale": "Seat selection assigns a group while timing validation protects the stage change.",
+    "intent": "Build a running order",
+    "visual": "Theater house lights",
+    "layout": "Seat canvas and cue timeline",
+    "interaction": "Reserve two guest seats and resolve the conflict between stage change and discussion",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://help.planningcenter.com/en/139468-exclude-items-from-a-service-time.html",
+        "takeaway": "Service-specific items can affect sequence and time. Surface the impact of including a changeover."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "House plan"
+      },
+      {
+        "path": "index.html#cues",
+        "label": "Stage cues"
+      },
+      {
+        "path": "index.html#timing",
+        "label": "Clock check"
+      },
+      {
+        "path": "index.html#show",
+        "label": "Running order"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Event planning",
+    "aliases": {
+      "services": "cues",
+      "example": "cues",
+      "scope": "cues",
+      "setup": "timing",
+      "review": "show",
+      "ready": "show",
+      "block0": "cues",
+      "block1": "cues",
+      "block2": "cues"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Theater house lights",
+    "density": "Medium",
+    "desktopNotes": "Seat canvas and cue timeline · Detects changeover overlap",
+    "mobileNotes": "Try Clock check and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://help.planningcenter.com/en/139468-exclude-items-from-a-service-time.html"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 2,
+    "task": "Reserve two guest seats and resolve the conflict between stage change and discussion",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "175",
+    "title": "Forkline",
+    "sector": "Professional services",
+    "subsector": "Logistics consultant",
+    "audience": "Small distributors",
+    "style": "Freight route atlas",
+    "goal": "Assemble a manifest",
+    "strengths": "Visible lane capacity",
+    "tradeoffs": "Two fictional routes",
+    "rationale": "Depot choice changes the available load and the chain of custody.",
+    "intent": "Assemble a manifest",
+    "visual": "Freight route atlas",
+    "layout": "Network map and load bay",
+    "interaction": "Select a route, load weighted cargo and switch lanes to resolve a capacity conflict",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://developers.google.com/optimization/routing/cvrp",
+        "takeaway": "Capacity constraints must compare aggregated load to vehicle limits."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Route map"
+      },
+      {
+        "path": "index.html#lane",
+        "label": "Lane notes"
+      },
+      {
+        "path": "index.html#load",
+        "label": "Load bay"
+      },
+      {
+        "path": "index.html#manifest",
+        "label": "Manifest"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Logistics consultant",
+    "aliases": {
+      "services": "lane",
+      "example": "lane",
+      "scope": "lane",
+      "setup": "load",
+      "review": "manifest",
+      "ready": "manifest",
+      "lane0": "lane",
+      "lane1": "lane",
+      "lane2": "lane"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Freight route atlas",
+    "density": "Medium",
+    "desktopNotes": "Network map and load bay · Visible lane capacity",
+    "mobileNotes": "Try Lane notes and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://developers.google.com/optimization/routing/cvrp"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 2,
+    "task": "Select a route, load weighted cargo and switch lanes to resolve a capacity conflict",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "176",
+    "title": "Daybreak Practice",
+    "sector": "Professional services",
+    "subsector": "Business coaching",
+    "audience": "New team leads",
+    "style": "Sunrise workshop journal",
+    "goal": "Plan a team rehearsal",
+    "strengths": "Dynamic discussion prompts",
+    "tradeoffs": "One 30-minute session",
+    "rationale": "The facilitator allocates quiet time before group discussion and records a change to try next time.",
+    "intent": "Plan a team rehearsal",
+    "visual": "Sunrise workshop journal",
+    "layout": "Circular timebox dial",
+    "interaction": "Allocate thirty minutes, facilitate three discussion prompts and save a reflection",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.liberatingstructures.com/1-1-2-4-all/",
+        "takeaway": "Move from personal reflection to paired rehearsal before wider sharing."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Agenda dial"
+      },
+      {
+        "path": "index.html#facilitate",
+        "label": "Prompt deck"
+      },
+      {
+        "path": "index.html#reflection",
+        "label": "Reflection"
+      },
+      {
+        "path": "index.html#journal",
+        "label": "Session journal"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Business coaching",
+    "aliases": {
+      "services": "facilitate",
+      "example": "facilitate",
+      "scope": "facilitate",
+      "setup": "reflection",
+      "review": "journal",
+      "ready": "journal",
+      "practice0": "facilitate",
+      "practice1": "facilitate",
+      "practice2": "facilitate"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Plan a project",
+    "visualLanguage": "Sunrise workshop journal",
+    "density": "Medium",
+    "desktopNotes": "Circular timebox dial · Dynamic discussion prompts",
+    "mobileNotes": "Try Prompt deck and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.liberatingstructures.com/1-1-2-4-all/"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Allocate thirty minutes, facilitate three discussion prompts and save a reflection",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "177",
+    "title": "Assumption Desk",
+    "sector": "Professional services",
+    "subsector": "Financial modeling",
+    "audience": "Internal planning teams",
+    "style": "Formula workbook",
+    "goal": "Compare studio capacity",
+    "strengths": "Explicit dependencies",
+    "tradeoffs": "No forecasting",
+    "rationale": "Each assumption feeds a reversible room-hour scenario and sensitivity plot.",
+    "intent": "Compare studio capacity",
+    "visual": "Formula workbook",
+    "layout": "Editable worksheet tabs",
+    "interaction": "Edit worksheet drivers, inspect closure sensitivity and compare the saved case with a baseline",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://support.microsoft.com/en-us/office/introduction-to-what-if-analysis-22bffa5f-e891-4acc-bf7a-e4645c446fb4",
+        "takeaway": "Change one input while holding the others fixed to inspect a range of results."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Inputs"
+      },
+      {
+        "path": "index.html#sensitivity",
+        "label": "Sensitivity"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Scenarios"
+      },
+      {
+        "path": "index.html#assumptions",
+        "label": "Assumptions"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Financial modeling",
+    "aliases": {
+      "services": "sensitivity",
+      "example": "sensitivity",
+      "scope": "sensitivity",
+      "setup": "compare",
+      "review": "assumptions",
+      "ready": "assumptions",
+      "model0": "sensitivity",
+      "model1": "sensitivity",
+      "model2": "sensitivity"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Plan a project",
+    "visualLanguage": "Formula workbook",
+    "density": "High",
+    "desktopNotes": "Editable worksheet tabs · Explicit dependencies",
+    "mobileNotes": "Try Sensitivity and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://support.microsoft.com/en-us/office/introduction-to-what-if-analysis-22bffa5f-e891-4acc-bf7a-e4645c446fb4"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Edit worksheet drivers, inspect closure sensitivity and compare the saved case with a baseline",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "178",
+    "title": "Countershape",
+    "sector": "Professional services",
+    "subsector": "Branding",
+    "audience": "Independent cultural producers",
+    "style": "Cultural identity specimen",
+    "goal": "Vote on a visual direction",
+    "strengths": "Two independent review rounds",
+    "tradeoffs": "Two original options",
+    "rationale": "A mark must hold together at ticket, poster and street-banner sizes before two viewpoints are compared.",
+    "intent": "Vote on a visual direction",
+    "visual": "Cultural identity specimen",
+    "layout": "Variable-scale proof wall",
+    "interaction": "Inspect two visual identities at three scales and compare two local feedback rounds",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.pentagram.com/work",
+        "takeaway": "Offer multiple ways to inspect an identity project by its applications."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Specimens"
+      },
+      {
+        "path": "index.html#applications",
+        "label": "Scale test"
+      },
+      {
+        "path": "index.html#feedback",
+        "label": "Feedback round"
+      },
+      {
+        "path": "index.html#votes",
+        "label": "Ballot record"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Branding",
+    "aliases": {
+      "services": "applications",
+      "example": "applications",
+      "scope": "applications",
+      "setup": "feedback",
+      "review": "votes",
+      "ready": "votes",
+      "identity0": "applications",
+      "identity1": "applications",
+      "identity2": "applications"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Create",
+    "visualLanguage": "Cultural identity specimen",
+    "density": "Medium",
+    "desktopNotes": "Variable-scale proof wall · Two independent review rounds",
+    "mobileNotes": "Try Scale test and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.pentagram.com/work"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Inspect two visual identities at three scales and compare two local feedback rounds",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "179",
+    "title": "Moss Index",
+    "sector": "Professional services",
+    "subsector": "Sustainability compliance consultancy",
+    "audience": "Reporting coordinators",
+    "style": "Environmental record stamps",
+    "goal": "Track source gaps",
+    "strengths": "Ownership of open items",
+    "tradeoffs": "No compliance score",
+    "rationale": "A period gap and a competing version require different follow-up records.",
+    "intent": "Track source gaps",
+    "visual": "Environmental record stamps",
+    "layout": "Coverage register and responsibility ledger",
+    "interaction": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+        "takeaway": "Distinguish missing information from other dimensions of data quality."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Evidence register"
+      },
+      {
+        "path": "index.html#gap",
+        "label": "Source inspection"
+      },
+      {
+        "path": "index.html#assign",
+        "label": "Ownership"
+      },
+      {
+        "path": "index.html#queue",
+        "label": "Open actions"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Sustainability compliance consultancy",
+    "aliases": {
+      "services": "gap",
+      "example": "gap",
+      "scope": "gap",
+      "setup": "assign",
+      "review": "queue",
+      "ready": "queue",
+      "evidence0": "gap",
+      "evidence1": "gap",
+      "evidence2": "gap"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Environmental record stamps",
+    "density": "Medium",
+    "desktopNotes": "Coverage register and responsibility ledger · Ownership of open items",
+    "mobileNotes": "Try Source inspection and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "180",
+    "title": "Loose Assembly",
+    "sector": "Professional services",
+    "subsector": "Freelance collective",
+    "audience": "Small production teams",
+    "style": "Studio shift roster",
+    "goal": "Assemble a launch crew",
+    "strengths": "Skill and time conflicts",
+    "tradeoffs": "Four simulated contributors",
+    "rationale": "A crew only works when selected contributors cover every skill and share an available handoff hour.",
+    "intent": "Assemble a launch crew",
+    "visual": "Studio shift roster",
+    "layout": "Skill chips and time grid",
+    "interaction": "Cover skills with overlapping roles, resolve schedule conflicts and confirm an ownership chain",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://help.asana.com/s/article/portfolio-workload-and-universal-workload",
+        "takeaway": "Evaluate team availability against workload before allocating work."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Skills roster"
+      },
+      {
+        "path": "index.html#availability",
+        "label": "Time grid"
+      },
+      {
+        "path": "index.html#handoffs",
+        "label": "Ownership chain"
+      },
+      {
+        "path": "index.html#crew",
+        "label": "Call sheet"
+      }
+    ],
+    "desktop": "desktop.png",
+    "industry": "Freelance collective",
+    "aliases": {
+      "services": "availability",
+      "example": "availability",
+      "scope": "availability",
+      "setup": "handoffs",
+      "review": "crew",
+      "ready": "crew",
+      "crew0": "availability",
+      "crew1": "availability",
+      "crew2": "availability"
+    },
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "purpose": "Manage work",
+    "visualLanguage": "Studio shift roster",
+    "density": "Medium",
+    "desktopNotes": "Skill chips and time grid · Skill and time conflicts",
+    "mobileNotes": "Try Time grid and check the result at phone width.",
+    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "references": [
+      "https://help.asana.com/s/article/portfolio-workload-and-universal-workload"
+    ],
+    "mobile": "mobile.png",
+    "interior": "inside-desktop.png",
+    "interiorRoute": 1,
+    "task": "Cover skills with overlapping roles, resolve schedule conflicts and confirm an ownership chain",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "consultancy services advisers accounting legal agencies"
   }
 ];

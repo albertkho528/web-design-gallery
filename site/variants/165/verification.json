@@ -1,0 +1,97 @@
+{
+  "id": "165",
+  "features": [
+    "Review pool",
+    "Work sample",
+    "Rubric",
+    "Calibration"
+  ],
+  "flow": "Select an anonymous sample, mark observable actions and compare independent scores",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sample",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#calibrate",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sample",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#calibrate",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sample",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#calibrate",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

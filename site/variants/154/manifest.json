@@ -1,0 +1,74 @@
+{
+  "id": "154",
+  "title": "Offset Field",
+  "audience": "First-time print buyers",
+  "style": "White cube and vermilion placards",
+  "goal": "Preview a print on a wall",
+  "strengths": "Measured pair spacing",
+  "tradeoffs": "Frame previews only",
+  "rationale": "Gallery layouts depend on the gap between works as well as paper size. A live wall makes their combined span visible.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Art prints",
+  "intent": "Preview a print on a wall",
+  "visual": "White cube and vermilion placards",
+  "layout": "Full-width gallery wall with paired sightlines",
+  "interaction": "Compose a diptych and balance paper width, frame and gap",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.framebridge.com/blogs/how-tos/how-to-build-a-column-gallery-wall",
+      "takeaway": "Gallery layouts depend on the gap between works as well as paper size. A live wall makes their combined span visible."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "White cube and vermilion placards",
+  "scope": "Full website",
+  "task": "Compose a diptych and balance paper width, frame and gap",
+  "industry": "Art prints",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Open exhibition"
+    },
+    {
+      "path": "index.html#wall",
+      "label": "Hang prints"
+    },
+    {
+      "path": "index.html#labels",
+      "label": "Wall texts"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Installation proof"
+    }
+  ],
+  "features": [
+    "Open exhibition",
+    "Hang prints",
+    "Wall texts",
+    "Installation proof"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.framebridge.com/blogs/how-tos/how-to-build-a-column-gallery-wall"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Full-width gallery wall with paired sightlines",
+  "mobileNotes": "Use the hang prints view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

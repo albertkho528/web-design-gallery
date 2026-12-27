@@ -1,0 +1,79 @@
+{
+  "id": "171",
+  "title": "Field Margin",
+  "sector": "Professional services",
+  "subsector": "Research consultancy",
+  "audience": "Service designers",
+  "style": "Footnoted field journal",
+  "goal": "Compare observations",
+  "strengths": "Traceable source labels",
+  "tradeoffs": "One fictional session",
+  "rationale": "A reader builds an interpretation by selecting separate observations from the return counter archive.",
+  "intent": "Compare observations",
+  "visual": "Footnoted field journal",
+  "layout": "Research archive and paired citations",
+  "interaction": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+      "takeaway": "Separate observed behavior from interpretation during synthesis."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Archive"
+    },
+    {
+      "path": "index.html#record",
+      "label": "Evidence card"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Comparison notebook"
+    },
+    {
+      "path": "index.html#memo",
+      "label": "Study memo"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Research consultancy",
+  "aliases": {
+    "services": "record",
+    "example": "record",
+    "scope": "record",
+    "setup": "compare",
+    "review": "memo",
+    "ready": "memo",
+    "study0": "record",
+    "study1": "record",
+    "study2": "record"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Create",
+  "visualLanguage": "Footnoted field journal",
+  "density": "Medium",
+  "desktopNotes": "Research archive and paired citations · Traceable source labels",
+  "mobileNotes": "Try Comparison notebook and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.gov.uk/service-manual/user-research/analyse-a-research-session"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 2,
+  "task": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

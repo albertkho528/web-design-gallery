@@ -1,0 +1,79 @@
+{
+  "id": "179",
+  "title": "Moss Index",
+  "sector": "Professional services",
+  "subsector": "Sustainability compliance consultancy",
+  "audience": "Reporting coordinators",
+  "style": "Environmental record stamps",
+  "goal": "Track source gaps",
+  "strengths": "Ownership of open items",
+  "tradeoffs": "No compliance score",
+  "rationale": "A period gap and a competing version require different follow-up records.",
+  "intent": "Track source gaps",
+  "visual": "Environmental record stamps",
+  "layout": "Coverage register and responsibility ledger",
+  "interaction": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+      "takeaway": "Distinguish missing information from other dimensions of data quality."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Evidence register"
+    },
+    {
+      "path": "index.html#gap",
+      "label": "Source inspection"
+    },
+    {
+      "path": "index.html#assign",
+      "label": "Ownership"
+    },
+    {
+      "path": "index.html#queue",
+      "label": "Open actions"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Sustainability compliance consultancy",
+  "aliases": {
+    "services": "gap",
+    "example": "gap",
+    "scope": "gap",
+    "setup": "assign",
+    "review": "queue",
+    "ready": "queue",
+    "evidence0": "gap",
+    "evidence1": "gap",
+    "evidence2": "gap"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Environmental record stamps",
+  "density": "Medium",
+  "desktopNotes": "Coverage register and responsibility ledger · Ownership of open items",
+  "mobileNotes": "Try Source inspection and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

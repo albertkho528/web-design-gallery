@@ -1,0 +1,79 @@
+{
+  "id": "175",
+  "title": "Forkline",
+  "sector": "Professional services",
+  "subsector": "Logistics consultant",
+  "audience": "Small distributors",
+  "style": "Freight route atlas",
+  "goal": "Assemble a manifest",
+  "strengths": "Visible lane capacity",
+  "tradeoffs": "Two fictional routes",
+  "rationale": "Depot choice changes the available load and the chain of custody.",
+  "intent": "Assemble a manifest",
+  "visual": "Freight route atlas",
+  "layout": "Network map and load bay",
+  "interaction": "Select a route, load weighted cargo and switch lanes to resolve a capacity conflict",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://developers.google.com/optimization/routing/cvrp",
+      "takeaway": "Capacity constraints must compare aggregated load to vehicle limits."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Route map"
+    },
+    {
+      "path": "index.html#lane",
+      "label": "Lane notes"
+    },
+    {
+      "path": "index.html#load",
+      "label": "Load bay"
+    },
+    {
+      "path": "index.html#manifest",
+      "label": "Manifest"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Logistics consultant",
+  "aliases": {
+    "services": "lane",
+    "example": "lane",
+    "scope": "lane",
+    "setup": "load",
+    "review": "manifest",
+    "ready": "manifest",
+    "lane0": "lane",
+    "lane1": "lane",
+    "lane2": "lane"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Freight route atlas",
+  "density": "Medium",
+  "desktopNotes": "Network map and load bay · Visible lane capacity",
+  "mobileNotes": "Try Lane notes and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://developers.google.com/optimization/routing/cvrp"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 2,
+  "task": "Select a route, load weighted cargo and switch lanes to resolve a capacity conflict",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

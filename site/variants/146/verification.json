@@ -1,0 +1,97 @@
+{
+  "id": "146",
+  "features": [
+    "Walk club",
+    "Pet lockers",
+    "Routine checklist",
+    "Club register"
+  ],
+  "flow": "Set each pet’s vest and repeat supplies by walk routine",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#locker",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rounds",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#roster",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#locker",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rounds",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#roster",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#locker",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rounds",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#roster",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

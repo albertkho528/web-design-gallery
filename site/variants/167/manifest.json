@@ -1,0 +1,79 @@
+{
+  "id": "167",
+  "title": "Patchbay Studio",
+  "sector": "Professional services",
+  "subsector": "Software consultancy",
+  "audience": "Product engineering leads",
+  "style": "Circuit board",
+  "goal": "Scope a release",
+  "strengths": "Explicit prerequisites",
+  "tradeoffs": "Fixed engineering estimates",
+  "rationale": "The app cannot schedule an offline test without storage and visibility modules.",
+  "intent": "Scope a release",
+  "visual": "Circuit board",
+  "layout": "Linked module graph",
+  "interaction": "Toggle modules, resolve prerequisites and test capacity before creating a release rehearsal",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies",
+      "takeaway": "Expose blocking dependencies between units of work."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Dependency map"
+    },
+    {
+      "path": "index.html#scopeLab",
+      "label": "Release scope"
+    },
+    {
+      "path": "index.html#milestones",
+      "label": "Milestones"
+    },
+    {
+      "path": "index.html#release",
+      "label": "Test plan"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Software consultancy",
+  "aliases": {
+    "services": "scopeLab",
+    "example": "scopeLab",
+    "scope": "scopeLab",
+    "setup": "milestones",
+    "review": "release",
+    "ready": "release",
+    "track0": "scopeLab",
+    "track1": "scopeLab",
+    "track2": "scopeLab"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Circuit board",
+  "density": "High",
+  "desktopNotes": "Linked module graph · Explicit prerequisites",
+  "mobileNotes": "Try Release scope and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Toggle modules, resolve prerequisites and test capacity before creating a release rehearsal",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

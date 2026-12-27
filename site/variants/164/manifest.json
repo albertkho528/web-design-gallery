@@ -1,0 +1,79 @@
+{
+  "id": "164",
+  "title": "Relay Method",
+  "sector": "Professional services",
+  "subsector": "Management consulting",
+  "audience": "Operations directors",
+  "style": "Industrial queue diagram",
+  "goal": "Prioritize a bottleneck",
+  "strengths": "Wait versus effort",
+  "tradeoffs": "One queue snapshot",
+  "rationale": "The longest delay is visible before a pilot is assigned.",
+  "intent": "Prioritize a bottleneck",
+  "visual": "Industrial queue diagram",
+  "layout": "Proportional wait ribbon",
+  "interaction": "Inspect elapsed stages, choose a change and assign a pilot ordered by delay",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.lean.org/the-lean-post/articles/it-seems-lean-these-days-is-all-about-learning-and-coaching-what-about-just-in-time/",
+      "takeaway": "Make waiting visible separately from work when studying process flow."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Queue map"
+    },
+    {
+      "path": "index.html#stage",
+      "label": "Stage analysis"
+    },
+    {
+      "path": "index.html#pilot",
+      "label": "Pilot choices"
+    },
+    {
+      "path": "index.html#actions",
+      "label": "Action register"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Management consulting",
+  "aliases": {
+    "services": "stage",
+    "example": "stage",
+    "scope": "stage",
+    "setup": "pilot",
+    "review": "actions",
+    "ready": "actions",
+    "sprint0": "stage",
+    "sprint1": "stage",
+    "sprint2": "stage"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Industrial queue diagram",
+  "density": "Medium",
+  "desktopNotes": "Proportional wait ribbon · Wait versus effort",
+  "mobileNotes": "Try Stage analysis and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.lean.org/the-lean-post/articles/it-seems-lean-these-days-is-all-about-learning-and-coaching-what-about-just-in-time/"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Inspect elapsed stages, choose a change and assign a pilot ordered by delay",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

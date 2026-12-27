@@ -1,0 +1,97 @@
+{
+  "id": "150",
+  "features": [
+    "Display case",
+    "Second hoop",
+    "Pairing tray",
+    "Presentation"
+  ],
+  "flow": "Build asymmetric left and right hoops with separate diameters and metals",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#right",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#box",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#right",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#box",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#right",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#box",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

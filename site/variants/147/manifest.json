@@ -1,0 +1,74 @@
+{
+  "id": "147",
+  "title": "Switchtrail",
+  "audience": "Weekend hikers",
+  "style": "Contour map field manual",
+  "goal": "Choose a daypack capacity",
+  "strengths": "Volume and weight tracked separately",
+  "tradeoffs": "No actual packing simulation",
+  "rationale": "A packing checklist becomes editable gear counts. Load volume eliminates smaller bags independently of carry weight.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Sporting goods",
+  "intent": "Choose a daypack capacity",
+  "visual": "Contour map field manual",
+  "layout": "Topographic trail signs and horizontal capacity gauges",
+  "interaction": "Change gear quantities and save separate trail loads",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.rei.com/learn/expert-advice/backpacking-checklist.html",
+      "takeaway": "A packing checklist becomes editable gear counts. Load volume eliminates smaller bags independently of carry weight."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Contour map field manual",
+  "scope": "Full website",
+  "task": "Change gear quantities and save separate trail loads",
+  "industry": "Sporting goods",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Trailhead"
+    },
+    {
+      "path": "index.html#load",
+      "label": "Load ledger"
+    },
+    {
+      "path": "index.html#rack",
+      "label": "Bag gauge"
+    },
+    {
+      "path": "index.html#kits",
+      "label": "Saved kits"
+    }
+  ],
+  "features": [
+    "Trailhead",
+    "Load ledger",
+    "Bag gauge",
+    "Saved kits"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.rei.com/learn/expert-advice/backpacking-checklist.html"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Topographic trail signs and horizontal capacity gauges",
+  "mobileNotes": "Use the bag gauge view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

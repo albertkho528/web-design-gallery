@@ -1,0 +1,74 @@
+{
+  "id": "160",
+  "title": "Ribbon Relay",
+  "audience": "Personal gift shoppers",
+  "style": "Lilac wrapping and coral tape",
+  "goal": "Assemble a desk gift box",
+  "strengths": "Box and cost tested independently",
+  "tradeoffs": "Preset messages only",
+  "rationale": "Custom gift selection needs boundaries. Space and budget are checked before the included card can be composed.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Gift builder",
+  "intent": "Assemble a desk gift box",
+  "visual": "Lilac wrapping and coral tape",
+  "layout": "Six-cell box with detachable product stamps",
+  "interaction": "Allocate slots and change editions against budget then typeset a dedication",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://packedwithpurpose.gifts/help/can-i-build-my-own-custom-gift-box",
+      "takeaway": "Custom gift selection needs boundaries. Space and budget are checked before the included card can be composed."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Lilac wrapping and coral tape",
+  "scope": "Full website",
+  "task": "Allocate slots and change editions against budget then typeset a dedication",
+  "industry": "Gift builder",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Packing bench"
+    },
+    {
+      "path": "index.html#edition",
+      "label": "Editions"
+    },
+    {
+      "path": "index.html#card",
+      "label": "Card press"
+    },
+    {
+      "path": "index.html#gift",
+      "label": "Open parcel"
+    }
+  ],
+  "features": [
+    "Packing bench",
+    "Editions",
+    "Card press",
+    "Open parcel"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://packedwithpurpose.gifts/help/can-i-build-my-own-custom-gift-box"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Six-cell box with detachable product stamps",
+  "mobileNotes": "Use the editions view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

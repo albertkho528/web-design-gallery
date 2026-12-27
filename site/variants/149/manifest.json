@@ -1,0 +1,74 @@
+{
+  "id": "149",
+  "title": "Tint Index",
+  "audience": "Color enthusiasts",
+  "style": "Color laboratory minimalism",
+  "goal": "Compare cheek color swatches",
+  "strengths": "Proof colors at varied strengths",
+  "tradeoffs": "No skin or device calibration",
+  "rationale": "Swatch libraries let designers work with color separately from an object. Editable A and B samples isolate color, paper and coverage.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Cosmetics",
+  "intent": "Compare cheek color swatches",
+  "visual": "Color laboratory minimalism",
+  "layout": "Oversized paint strips with split paper simulation",
+  "interaction": "Edit linked shade slots and paper opacity then assemble samples",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/manage-color-swatches-and-swatch-libraries.html",
+      "takeaway": "Swatch libraries let designers work with color separately from an object. Editable A and B samples isolate color, paper and coverage."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Color laboratory minimalism",
+  "scope": "Full website",
+  "task": "Edit linked shade slots and paper opacity then assemble samples",
+  "industry": "Cosmetics",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Shade index"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Paper proof"
+    },
+    {
+      "path": "index.html#tones",
+      "label": "Finish directory"
+    },
+    {
+      "path": "index.html#palette",
+      "label": "Palette strip"
+    }
+  ],
+  "features": [
+    "Shade index",
+    "Paper proof",
+    "Finish directory",
+    "Palette strip"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/manage-color-swatches-and-swatch-libraries.html"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Oversized paint strips with split paper simulation",
+  "mobileNotes": "Use the paper proof view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

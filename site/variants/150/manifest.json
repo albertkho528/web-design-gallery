@@ -1,0 +1,74 @@
+{
+  "id": "150",
+  "title": "Arc & Lune",
+  "audience": "Small-batch jewelry buyers",
+  "style": "Midnight velvet and brass",
+  "goal": "Build a pair of earrings",
+  "strengths": "Size difference visible",
+  "tradeoffs": "Screen scale illustrative",
+  "rationale": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Jewelry",
+  "intent": "Build a pair of earrings",
+  "visual": "Midnight velvet and brass",
+  "layout": "Radial jeweler case and suspended scale drawing",
+  "interaction": "Build asymmetric left and right hoops with separate diameters and metals",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
+      "takeaway": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Midnight velvet and brass",
+  "scope": "Full website",
+  "task": "Build asymmetric left and right hoops with separate diameters and metals",
+  "industry": "Jewelry",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Display case"
+    },
+    {
+      "path": "index.html#right",
+      "label": "Second hoop"
+    },
+    {
+      "path": "index.html#bench",
+      "label": "Pairing tray"
+    },
+    {
+      "path": "index.html#box",
+      "label": "Presentation"
+    }
+  ],
+  "features": [
+    "Display case",
+    "Second hoop",
+    "Pairing tray",
+    "Presentation"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Radial jeweler case and suspended scale drawing",
+  "mobileNotes": "Use the pairing tray view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

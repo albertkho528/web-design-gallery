@@ -1,0 +1,79 @@
+{
+  "id": "162",
+  "title": "Index Season",
+  "sector": "Professional services",
+  "subsector": "Tax advisory",
+  "audience": "Small business administrators",
+  "style": "Tabbed archive folders",
+  "goal": "Prepare a handoff",
+  "strengths": "Branch-specific missing records",
+  "tradeoffs": "No uploads",
+  "rationale": "A change of administrator determines which record groups belong in a fictional meeting folder.",
+  "intent": "Prepare a handoff",
+  "visual": "Tabbed archive folders",
+  "layout": "Nested file cabinet",
+  "interaction": "Branch on administrator change, file required exports and prepare a meeting",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.gov.uk/check-uk-visa",
+      "takeaway": "A qualifying question controls which evidence questions appear next."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Cabinet"
+    },
+    {
+      "path": "index.html#inventory",
+      "label": "Inventory"
+    },
+    {
+      "path": "index.html#check",
+      "label": "Completeness"
+    },
+    {
+      "path": "index.html#meeting",
+      "label": "Meeting notes"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Tax advisory",
+  "aliases": {
+    "services": "inventory",
+    "example": "inventory",
+    "scope": "inventory",
+    "setup": "check",
+    "review": "meeting",
+    "ready": "meeting",
+    "meeting0": "inventory",
+    "meeting1": "inventory",
+    "meeting2": "inventory"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Tabbed archive folders",
+  "density": "Medium",
+  "desktopNotes": "Nested file cabinet · Branch-specific missing records",
+  "mobileNotes": "Try Inventory and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.gov.uk/check-uk-visa"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Branch on administrator change, file required exports and prepare a meeting",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

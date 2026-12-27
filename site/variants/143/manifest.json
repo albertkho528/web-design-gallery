@@ -1,0 +1,79 @@
+{
+  "id": "143",
+  "title": "Lowpass 44",
+  "audience": "Headphone buyers",
+  "style": "Midnight audio console",
+  "goal": "Compare portable audio gear",
+  "strengths": "Rejects incompatible options",
+  "tradeoffs": "Sample specs only",
+  "rationale": "Align attributes across pinned models like a device comparison, then show exactly which requirement eliminates each one.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Electronics catalog",
+  "intent": "Compare portable audio gear",
+  "visual": "Midnight audio console",
+  "layout": "Single rack of selectable headphone channels",
+  "interaction": "Pin two or more models and enforce simultaneous weight and runtime gates",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.apple.com/iphone/compare/",
+      "takeaway": "Align attributes across pinned models like a device comparison, then show exactly which requirement eliminates each one."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Midnight audio console",
+  "scope": "Full website",
+  "task": "Pin two or more models and enforce simultaneous weight and runtime gates",
+  "industry": "Electronics catalog",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Signal rack"
+    },
+    {
+      "path": "index.html#matrix",
+      "label": "Pinboard"
+    },
+    {
+      "path": "index.html#spec",
+      "label": "Driver notes"
+    },
+    {
+      "path": "index.html#kit",
+      "label": "Case fit"
+    },
+    {
+      "path": "index.html#match",
+      "label": "Listening ticket"
+    }
+  ],
+  "features": [
+    "Signal rack",
+    "Pinboard",
+    "Driver notes",
+    "Case fit",
+    "Listening ticket"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.apple.com/iphone/compare/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Single rack of selectable headphone channels",
+  "mobileNotes": "Use the pinboard view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

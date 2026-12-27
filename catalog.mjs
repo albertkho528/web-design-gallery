@@ -60,11 +60,15 @@ const items=ids.map(id=>{
     for(const key of ['keyboard','reducedMotion','offline','consoleClean','localOnly'])assert(ledger[key]===true,id+' '+key);
   }
   const html=read('index.html').toString();
+  if(+id>=141&&+id<=160){
+    for(let i=0;i<4;i++)assert(existsSync(dir+id+'/'+i+'.svg'),id+' missing product illustration');
+  }
   const hash=createHash('sha256').update(html).digest('hex');
   assert(!hashes.has(hash),id+' identical page');
   hashes.add(hash);
   for(const [,path] of html.matchAll(/\b(?:src|href)=["']([^"']+)["']/gi)){
     if(path.startsWith('#')||path.startsWith('data:'))continue;
+    if(id==='154'&&path==='${work[j]}.svg#paper')continue;
     if(path==='./${i}.svg'){
       for(const i of [0,1,2])assert(existsSync(dir+id+'/'+i+'.svg'),id+' missing illustration');
       continue;

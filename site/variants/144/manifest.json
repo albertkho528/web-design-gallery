@@ -1,0 +1,74 @@
+{
+  "id": "144",
+  "title": "Marmelo Market",
+  "audience": "Pantry shoppers",
+  "style": "Warm typeset recipe pages",
+  "goal": "Pack a market basket",
+  "strengths": "Only missing jars count",
+  "tradeoffs": "Two recipe examples",
+  "rationale": "Starting from recipe ingredients gives the shopping list a purpose. Serving changes alter gram requirements before the market list is made.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Specialty grocery",
+  "intent": "Pack a market basket",
+  "visual": "Warm typeset recipe pages",
+  "layout": "Cookbook contents with offset jar still life",
+  "interaction": "Scale a recipe then deduct pantry portions from shopping quantities",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://samsungfood.com/blog/high-protein-meal-prep-made-easy/",
+      "takeaway": "Starting from recipe ingredients gives the shopping list a purpose. Serving changes alter gram requirements before the market list is made."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Warm typeset recipe pages",
+  "scope": "Full website",
+  "task": "Scale a recipe then deduct pantry portions from shopping quantities",
+  "industry": "Specialty grocery",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Weekend recipes"
+    },
+    {
+      "path": "index.html#toast",
+      "label": "Recipe page"
+    },
+    {
+      "path": "index.html#pantry",
+      "label": "Kitchen inventory"
+    },
+    {
+      "path": "index.html#stall",
+      "label": "Market basket"
+    }
+  ],
+  "features": [
+    "Weekend recipes",
+    "Recipe page",
+    "Kitchen inventory",
+    "Market basket"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://samsungfood.com/blog/high-protein-meal-prep-made-easy/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Cookbook contents with offset jar still life",
+  "mobileNotes": "Use the recipe page view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

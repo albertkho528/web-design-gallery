@@ -1,0 +1,79 @@
+{
+  "id": "169",
+  "title": "Margin / Marge",
+  "sector": "Professional services",
+  "subsector": "Translation",
+  "audience": "Editorial teams",
+  "style": "Bilingual proof marks",
+  "goal": "Review a translation",
+  "strengths": "Linked source segments",
+  "tradeoffs": "Short label only",
+  "rationale": "Line-level edit history keeps the French terminology attached to the English label.",
+  "intent": "Review a translation",
+  "visual": "Bilingual proof marks",
+  "layout": "Parallel reading columns",
+  "interaction": "Edit aligned French segments and validate two terms before showing a bilingual proof",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://docs.weblate.org/en/latest/user/translating.html",
+      "takeaway": "Keep source, editable translation and terminology together during review."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Parallel text"
+    },
+    {
+      "path": "index.html#edit",
+      "label": "Segment editor"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Terminology"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Gallery proof"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Translation",
+  "aliases": {
+    "services": "edit",
+    "example": "edit",
+    "scope": "edit",
+    "setup": "terms",
+    "review": "proof",
+    "ready": "proof",
+    "format0": "edit",
+    "format1": "edit",
+    "format2": "edit"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Create",
+  "visualLanguage": "Bilingual proof marks",
+  "density": "Medium",
+  "desktopNotes": "Parallel reading columns · Linked source segments",
+  "mobileNotes": "Try Segment editor and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://docs.weblate.org/en/latest/user/translating.html"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Edit aligned French segments and validate two terms before showing a bilingual proof",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "156",
+  "features": [
+    "Trade grid",
+    "Case comparison",
+    "Range notes",
+    "Pro forma"
+  ],
+  "flow": "Price multiple lines and convert loose quantities into case breaks",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#breaks",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#range",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#invoice",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#breaks",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#range",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#invoice",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#breaks",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#range",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#invoice",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

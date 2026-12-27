@@ -1,0 +1,74 @@
+{
+  "id": "151",
+  "title": "Minute Register",
+  "audience": "Mechanical watch collectors",
+  "style": "Museum archive in oxblood ink",
+  "goal": "Compare numbered editions",
+  "strengths": "Provenance separate from condition",
+  "tradeoffs": "No valuation",
+  "rationale": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Watch collectibles",
+  "intent": "Compare numbered editions",
+  "visual": "Museum archive in oxblood ink",
+  "layout": "Stepped chronology and illustrated accession sheets",
+  "interaction": "Record condition observations tied to a specific fictional watch",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
+      "takeaway": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Museum archive in oxblood ink",
+  "scope": "Full website",
+  "task": "Record condition observations tied to a specific fictional watch",
+  "industry": "Watch collectibles",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Edition chronology"
+    },
+    {
+      "path": "index.html#folio",
+      "label": "Provenance file"
+    },
+    {
+      "path": "index.html#lens",
+      "label": "Condition lens"
+    },
+    {
+      "path": "index.html#record",
+      "label": "Annotated extract"
+    }
+  ],
+  "features": [
+    "Edition chronology",
+    "Provenance file",
+    "Condition lens",
+    "Annotated extract"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Stepped chronology and illustrated accession sheets",
+  "mobileNotes": "Use the condition lens view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "161",
+  "title": "Tallyfern",
+  "sector": "Professional services",
+  "subsector": "Accounting",
+  "audience": "Shop owners",
+  "style": "Ruled book and rubber stamps",
+  "goal": "Match bank deposits",
+  "strengths": "Auditable arithmetic",
+  "tradeoffs": "One close period",
+  "rationale": "The exception amount drives the work, with source records kept beside the totals.",
+  "intent": "Match bank deposits",
+  "visual": "Ruled book and rubber stamps",
+  "layout": "Transaction ledger",
+  "interaction": "Reconcile two source adjustments, clear the exception and export a checklist",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.odoo.com/documentation/master/applications/finance/accounting/bank/transactions.html",
+      "takeaway": "Separate bank transactions from items that still need matching."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "June ledger"
+    },
+    {
+      "path": "index.html#payout",
+      "label": "Saturday payouts"
+    },
+    {
+      "path": "index.html#exceptions",
+      "label": "Exception register"
+    },
+    {
+      "path": "index.html#close",
+      "label": "Close checklist"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Accounting",
+  "aliases": {
+    "services": "payout",
+    "example": "payout",
+    "scope": "payout",
+    "setup": "exceptions",
+    "review": "close",
+    "ready": "close",
+    "close0": "payout",
+    "close1": "payout",
+    "close2": "payout"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Ruled book and rubber stamps",
+  "density": "High",
+  "desktopNotes": "Transaction ledger · Auditable arithmetic",
+  "mobileNotes": "Try Saturday payouts and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.odoo.com/documentation/master/applications/finance/accounting/bank/transactions.html"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Reconcile two source adjustments, clear the exception and export a checklist",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

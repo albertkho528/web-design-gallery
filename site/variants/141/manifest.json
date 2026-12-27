@@ -1,0 +1,74 @@
+{
+  "id": "141",
+  "title": "Rue Pollen",
+  "audience": "Slow fashion shoppers",
+  "style": "Soft tailoring scrapbook",
+  "goal": "Build a summer outfit",
+  "strengths": "Compare garment widths",
+  "tradeoffs": "Four garments",
+  "rationale": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Independent boutique",
+  "intent": "Build a summer outfit",
+  "visual": "Soft tailoring scrapbook",
+  "layout": "Wardrobe collage and sticky hem rail",
+  "interaction": "Pair separates and assign sizes independently",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.whering.co/",
+      "takeaway": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Soft tailoring scrapbook",
+  "scope": "Full website",
+  "task": "Pair separates and assign sizes independently",
+  "industry": "Independent boutique",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Look rail"
+    },
+    {
+      "path": "index.html#patterns",
+      "label": "Pattern notes"
+    },
+    {
+      "path": "index.html#fit",
+      "label": "Flat measurements"
+    },
+    {
+      "path": "index.html#parcel",
+      "label": "Outfit card"
+    }
+  ],
+  "features": [
+    "Look rail",
+    "Pattern notes",
+    "Flat measurements",
+    "Outfit card"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.whering.co/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Wardrobe collage and sticky hem rail",
+  "mobileNotes": "Use the flat measurements view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

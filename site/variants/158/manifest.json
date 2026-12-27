@@ -1,0 +1,74 @@
+{
+  "id": "158",
+  "title": "Parcel Orbit",
+  "audience": "Creative hobbyists",
+  "style": "Violet postal stamps",
+  "goal": "Plan prepaid craft boxes",
+  "strengths": "Term count preserved",
+  "tradeoffs": "One same-price swap per month",
+  "rationale": "Moving a skipped box instead of losing it keeps the total number of prepaid boxes visible when the schedule changes.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Subscription boxes",
+  "intent": "Plan prepaid craft boxes",
+  "visual": "Violet postal stamps",
+  "layout": "Circular craft stamp index and month lanes",
+  "interaction": "Move a skipped dispatch to the next open month and swap project tracks",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.hellofresh.com/about/faq?search=Cancel",
+      "takeaway": "Moving a skipped box instead of losing it keeps the total number of prepaid boxes visible when the schedule changes."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Violet postal stamps",
+  "scope": "Full website",
+  "task": "Move a skipped dispatch to the next open month and swap project tracks",
+  "industry": "Subscription boxes",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Club wheel"
+    },
+    {
+      "path": "index.html#series",
+      "label": "Project chapters"
+    },
+    {
+      "path": "index.html#calendar",
+      "label": "Dispatch calendar"
+    },
+    {
+      "path": "index.html#manifest",
+      "label": "Mailing manifest"
+    }
+  ],
+  "features": [
+    "Club wheel",
+    "Project chapters",
+    "Dispatch calendar",
+    "Mailing manifest"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.hellofresh.com/about/faq?search=Cancel"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Circular craft stamp index and month lanes",
+  "mobileNotes": "Use the dispatch calendar view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

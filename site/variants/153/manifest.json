@@ -1,0 +1,79 @@
+{
+  "id": "153",
+  "title": "Chapter Weather",
+  "audience": "Readers browsing by mood",
+  "style": "Newsprint with station clock accents",
+  "goal": "Plan a reading stack",
+  "strengths": "Original excerpts before selection",
+  "tradeoffs": "Estimated reading speeds",
+  "rationale": "A publisher excerpt gives readers a way to enter the book before choosing a binding. Here each opening also leads to another writer.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Books",
+  "intent": "Plan a reading stack",
+  "visual": "Newsprint with station clock accents",
+  "layout": "Rail departure board with linked reading room",
+  "interaction": "Follow fictional author connections and order a timed reading shelf",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.penguinrandomhouse.com/articles/vanishing-half-excerpt/",
+      "takeaway": "A publisher excerpt gives readers a way to enter the book before choosing a binding. Here each opening also leads to another writer."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Newsprint with station clock accents",
+  "scope": "Full website",
+  "task": "Follow fictional author connections and order a timed reading shelf",
+  "industry": "Books",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Departure board"
+    },
+    {
+      "path": "index.html#read",
+      "label": "Opening pages"
+    },
+    {
+      "path": "index.html#writers",
+      "label": "Writer trail"
+    },
+    {
+      "path": "index.html#shelf",
+      "label": "Reading stack"
+    },
+    {
+      "path": "index.html#ticket",
+      "label": "Reading pass"
+    }
+  ],
+  "features": [
+    "Departure board",
+    "Opening pages",
+    "Writer trail",
+    "Reading stack",
+    "Reading pass"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.penguinrandomhouse.com/articles/vanishing-half-excerpt/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Rail departure board with linked reading room",
+  "mobileNotes": "Use the opening pages view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

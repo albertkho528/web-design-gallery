@@ -1,0 +1,74 @@
+{
+  "id": "148",
+  "title": "Block Party Lab",
+  "audience": "Adults shopping for children",
+  "style": "Primary shapes and chalk outlines",
+  "goal": "Pick a play set by interest",
+  "strengths": "Play reveals product differences",
+  "tradeoffs": "Small fixed puzzle set",
+  "rationale": "Building challenges make the construction idea the first decision. Correct matches unlock a paired kit comparison.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Kids toys",
+  "intent": "Pick a play set by interest",
+  "visual": "Primary shapes and chalk outlines",
+  "layout": "Toy town with illustrated scene prompts",
+  "interaction": "Match two construction clues to unlock a comparison board",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.lego.com/en-us/product/build-together-11020",
+      "takeaway": "Building challenges make the construction idea the first decision. Correct matches unlock a paired kit comparison."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Primary shapes and chalk outlines",
+  "scope": "Full website",
+  "task": "Match two construction clues to unlock a comparison board",
+  "industry": "Kids toys",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Play square"
+    },
+    {
+      "path": "index.html#match",
+      "label": "Match game"
+    },
+    {
+      "path": "index.html#board",
+      "label": "Discovery board"
+    },
+    {
+      "path": "index.html#party",
+      "label": "Party project"
+    }
+  ],
+  "features": [
+    "Play square",
+    "Match game",
+    "Discovery board",
+    "Party project"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.lego.com/en-us/product/build-together-11020"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Toy town with illustrated scene prompts",
+  "mobileNotes": "Use the discovery board view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

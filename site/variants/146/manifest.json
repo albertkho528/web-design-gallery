@@ -1,0 +1,74 @@
+{
+  "id": "146",
+  "title": "Snout Parade",
+  "audience": "Dog walkers",
+  "style": "Playful scout-badge primaries",
+  "goal": "Pick a walking vest",
+  "strengths": "Profiles retain separate choices",
+  "tradeoffs": "Two fictional dogs",
+  "rationale": "Replenishment frequency belongs to the individual routine. A walk checklist keeps recurring supplies separate from one-off gear.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Pet supply",
+  "intent": "Pick a walking vest",
+  "visual": "Playful scout-badge primaries",
+  "layout": "Pet passport selector with individual lockers",
+  "interaction": "Set each pet’s vest and repeat supplies by walk routine",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.chewy.com/customer-care/autoship/creating-or-updating-autoship/start-a-new-autoship",
+      "takeaway": "Replenishment frequency belongs to the individual routine. A walk checklist keeps recurring supplies separate from one-off gear."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Playful scout-badge primaries",
+  "scope": "Full website",
+  "task": "Set each pet’s vest and repeat supplies by walk routine",
+  "industry": "Pet supply",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Walk club"
+    },
+    {
+      "path": "index.html#locker",
+      "label": "Pet lockers"
+    },
+    {
+      "path": "index.html#rounds",
+      "label": "Routine checklist"
+    },
+    {
+      "path": "index.html#roster",
+      "label": "Club register"
+    }
+  ],
+  "features": [
+    "Walk club",
+    "Pet lockers",
+    "Routine checklist",
+    "Club register"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.chewy.com/customer-care/autoship/creating-or-updating-autoship/start-a-new-autoship"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Pet passport selector with individual lockers",
+  "mobileNotes": "Use the pet lockers view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

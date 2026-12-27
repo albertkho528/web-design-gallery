@@ -1,0 +1,79 @@
+{
+  "id": "178",
+  "title": "Countershape",
+  "sector": "Professional services",
+  "subsector": "Branding",
+  "audience": "Independent cultural producers",
+  "style": "Cultural identity specimen",
+  "goal": "Vote on a visual direction",
+  "strengths": "Two independent review rounds",
+  "tradeoffs": "Two original options",
+  "rationale": "A mark must hold together at ticket, poster and street-banner sizes before two viewpoints are compared.",
+  "intent": "Vote on a visual direction",
+  "visual": "Cultural identity specimen",
+  "layout": "Variable-scale proof wall",
+  "interaction": "Inspect two visual identities at three scales and compare two local feedback rounds",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.pentagram.com/work",
+      "takeaway": "Offer multiple ways to inspect an identity project by its applications."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Specimens"
+    },
+    {
+      "path": "index.html#applications",
+      "label": "Scale test"
+    },
+    {
+      "path": "index.html#feedback",
+      "label": "Feedback round"
+    },
+    {
+      "path": "index.html#votes",
+      "label": "Ballot record"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Branding",
+  "aliases": {
+    "services": "applications",
+    "example": "applications",
+    "scope": "applications",
+    "setup": "feedback",
+    "review": "votes",
+    "ready": "votes",
+    "identity0": "applications",
+    "identity1": "applications",
+    "identity2": "applications"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Create",
+  "visualLanguage": "Cultural identity specimen",
+  "density": "Medium",
+  "desktopNotes": "Variable-scale proof wall · Two independent review rounds",
+  "mobileNotes": "Try Scale test and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.pentagram.com/work"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Inspect two visual identities at three scales and compare two local feedback rounds",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

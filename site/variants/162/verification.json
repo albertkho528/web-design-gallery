@@ -1,0 +1,97 @@
+{
+  "id": "162",
+  "features": [
+    "Cabinet",
+    "Inventory",
+    "Completeness",
+    "Meeting notes"
+  ],
+  "flow": "Branch on administrator change, file required exports and prepare a meeting",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#inventory",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#check",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#meeting",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#inventory",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#check",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#meeting",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#inventory",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#check",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#meeting",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

@@ -1,0 +1,113 @@
+{
+  "id": "143",
+  "features": [
+    "Signal rack",
+    "Pinboard",
+    "Driver notes",
+    "Case fit",
+    "Listening ticket"
+  ],
+  "flow": "Pin two or more models and enforce simultaneous weight and runtime gates",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#matrix",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#kit",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#matrix",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#kit",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#matrix",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#kit",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 5
+}

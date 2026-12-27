@@ -1,0 +1,79 @@
+{
+  "id": "165",
+  "title": "Nestwork Desk",
+  "sector": "Professional services",
+  "subsector": "HR and recruitment",
+  "audience": "Small hiring teams",
+  "style": "Lilac work sample cards",
+  "goal": "Calibrate a rubric",
+  "strengths": "Consistent task prompt",
+  "tradeoffs": "Only simulated answers",
+  "rationale": "A shared exercise and blind scores reveal disagreements before any discussion of applicants.",
+  "intent": "Calibrate a rubric",
+  "visual": "Lilac work sample cards",
+  "layout": "Anonymous review carousel",
+  "interaction": "Select an anonymous sample, mark observable actions and compare independent scores",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/",
+      "takeaway": "Give each work sample the same questions and scoring scale."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Review pool"
+    },
+    {
+      "path": "index.html#sample",
+      "label": "Work sample"
+    },
+    {
+      "path": "index.html#score",
+      "label": "Rubric"
+    },
+    {
+      "path": "index.html#calibrate",
+      "label": "Calibration"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "HR and recruitment",
+  "aliases": {
+    "services": "sample",
+    "example": "sample",
+    "scope": "sample",
+    "setup": "score",
+    "review": "calibrate",
+    "ready": "calibrate",
+    "role0": "sample",
+    "role1": "sample",
+    "role2": "sample"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Lilac work sample cards",
+  "density": "Medium",
+  "desktopNotes": "Anonymous review carousel · Consistent task prompt",
+  "mobileNotes": "Try Work sample and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Select an anonymous sample, mark observable actions and compare independent scores",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

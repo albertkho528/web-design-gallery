@@ -1,0 +1,74 @@
+{
+  "id": "159",
+  "title": "Barrio Papel",
+  "audience": "English and Spanish shoppers",
+  "style": "Papel picado street stationery",
+  "goal": "Create a bilingual pickup route",
+  "strengths": "Both languages preserve route choices",
+  "tradeoffs": "Illustrative walking times",
+  "rationale": "Multiple destinations become a timed collection route. District order changes arrival windows and a language switch keeps the itinerary intact.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Multilingual local directory",
+  "intent": "Create a bilingual pickup route",
+  "visual": "Papel picado street stationery",
+  "layout": "Bilingual street signs and district timetable",
+  "interaction": "Switch language and schedule notebook stops around opening hours",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://support.google.com/maps/answer/144339",
+      "takeaway": "Multiple destinations become a timed collection route. District order changes arrival windows and a language switch keeps the itinerary intact."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Papel picado street stationery",
+  "scope": "Full website",
+  "task": "Switch language and schedule notebook stops around opening hours",
+  "industry": "Multilingual local directory",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Plan a visit",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Idioma / Language"
+    },
+    {
+      "path": "index.html#barrio",
+      "label": "Barrios / Districts"
+    },
+    {
+      "path": "index.html#ruta",
+      "label": "Ruta / Route"
+    },
+    {
+      "path": "index.html#pase",
+      "label": "Pase / Pass"
+    }
+  ],
+  "features": [
+    "Idioma / Language",
+    "Barrios / Districts",
+    "Ruta / Route",
+    "Pase / Pass"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://support.google.com/maps/answer/144339"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Bilingual street signs and district timetable",
+  "mobileNotes": "Use the ruta / route view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

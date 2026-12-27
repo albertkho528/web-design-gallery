@@ -1,0 +1,74 @@
+{
+  "id": "157",
+  "title": "Worn Once More",
+  "audience": "Vintage bag shoppers",
+  "style": "Collaged neighborhood noticeboard",
+  "goal": "Inspect unique resale listings",
+  "strengths": "Inventory status follows the visitor",
+  "tradeoffs": "No cross-user availability",
+  "rationale": "Preowned shopping makes wear consequential. Compare the specific repair and remaining finish before marking one piece locally held.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Secondhand marketplace",
+  "intent": "Inspect unique resale listings",
+  "visual": "Collaged neighborhood noticeboard",
+  "layout": "Stall floor map and torn condition tags",
+  "interaction": "Compare one-off pieces then lock or release a single local hold",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.rei.com/used/faq",
+      "takeaway": "Preowned shopping makes wear consequential. Compare the specific repair and remaining finish before marking one piece locally held."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Collaged neighborhood noticeboard",
+  "scope": "Full website",
+  "task": "Compare one-off pieces then lock or release a single local hold",
+  "industry": "Secondhand marketplace",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Market map"
+    },
+    {
+      "path": "index.html#stall",
+      "label": "Stall notebook"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Wear comparison"
+    },
+    {
+      "path": "index.html#hold",
+      "label": "Collection claim"
+    }
+  ],
+  "features": [
+    "Market map",
+    "Stall notebook",
+    "Wear comparison",
+    "Collection claim"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.rei.com/used/faq"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Stall floor map and torn condition tags",
+  "mobileNotes": "Use the wear comparison view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

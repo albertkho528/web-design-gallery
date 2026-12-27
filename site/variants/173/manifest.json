@@ -1,0 +1,79 @@
+{
+  "id": "173",
+  "title": "Turn Here",
+  "sector": "Professional services",
+  "subsector": "Wayfinding design consultancy",
+  "audience": "Cultural venue operators",
+  "style": "Civic signage",
+  "goal": "Annotate a sign schedule",
+  "strengths": "Visitor-level orientation",
+  "tradeoffs": "One library route",
+  "rationale": "A contradictory room name becomes visible at each turn in a first-person library walkthrough.",
+  "intent": "Annotate a sign schedule",
+  "visual": "Civic signage",
+  "layout": "Walkable room sequence",
+  "interaction": "Walk three signs, normalize room names and run a consistency check",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around",
+      "takeaway": "Repeat destination names at decision points so visitors can keep their bearings."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Entrance"
+    },
+    {
+      "path": "index.html#stair",
+      "label": "Stair hall"
+    },
+    {
+      "path": "index.html#landing",
+      "label": "Landing"
+    },
+    {
+      "path": "index.html#schedule",
+      "label": "Sign schedule"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Wayfinding design consultancy",
+  "aliases": {
+    "services": "stair",
+    "example": "stair",
+    "scope": "stair",
+    "setup": "landing",
+    "review": "schedule",
+    "ready": "schedule",
+    "route0": "stair",
+    "route1": "stair",
+    "route2": "stair"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Create",
+  "visualLanguage": "Civic signage",
+  "density": "Medium",
+  "desktopNotes": "Walkable room sequence · Visitor-level orientation",
+  "mobileNotes": "Try Stair hall and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Walk three signs, normalize room names and run a consistency check",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

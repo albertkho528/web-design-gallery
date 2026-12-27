@@ -1,0 +1,97 @@
+{
+  "id": "175",
+  "features": [
+    "Route map",
+    "Lane notes",
+    "Load bay",
+    "Manifest"
+  ],
+  "flow": "Select a route, load weighted cargo and switch lanes to resolve a capacity conflict",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lane",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#load",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#manifest",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lane",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#load",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#manifest",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lane",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#load",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#manifest",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

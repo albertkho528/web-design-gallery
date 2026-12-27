@@ -1,0 +1,97 @@
+{
+  "id": "154",
+  "features": [
+    "Open exhibition",
+    "Hang prints",
+    "Wall texts",
+    "Installation proof"
+  ],
+  "flow": "Compose a diptych and balance paper width, frame and gap",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#labels",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#labels",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#labels",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

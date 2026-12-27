@@ -1,0 +1,74 @@
+{
+  "id": "156",
+  "title": "Mill Counter",
+  "audience": "Home cooks and shop buyers",
+  "style": "Warehouse carbon-copy forms",
+  "goal": "Compare singles with case pricing",
+  "strengths": "Exact and rounded fulfillment",
+  "tradeoffs": "Demo excludes tax",
+  "rationale": "Case units and minimum quantities are different decisions. Comparing exact splits against full cartons exposes both surplus and spend.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Wholesale and direct retail",
+  "intent": "Compare singles with case pricing",
+  "visual": "Warehouse carbon-copy forms",
+  "layout": "Tea buyer spreadsheet with parallel loose and carton inputs",
+  "interaction": "Price multiple lines and convert loose quantities into case breaks",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists",
+      "takeaway": "Case units and minimum quantities are different decisions. Comparing exact splits against full cartons exposes both surplus and spend."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Warehouse carbon-copy forms",
+  "scope": "Full website",
+  "task": "Price multiple lines and convert loose quantities into case breaks",
+  "industry": "Wholesale and direct retail",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Trade grid"
+    },
+    {
+      "path": "index.html#breaks",
+      "label": "Case comparison"
+    },
+    {
+      "path": "index.html#range",
+      "label": "Range notes"
+    },
+    {
+      "path": "index.html#invoice",
+      "label": "Pro forma"
+    }
+  ],
+  "features": [
+    "Trade grid",
+    "Case comparison",
+    "Range notes",
+    "Pro forma"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.faire.com/blog/for-brands/wholesale-basics-for-brands-makers-and-artists"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Tea buyer spreadsheet with parallel loose and carton inputs",
+  "mobileNotes": "Use the case comparison view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

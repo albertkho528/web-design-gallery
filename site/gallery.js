@@ -263,7 +263,12 @@ function syncRoute(){
 }
 frame.onload=()=>{
   syncRoute();
-  try{frame.contentWindow.addEventListener('hashchange',syncRoute);frame.contentWindow.addEventListener('popstate',syncRoute)}catch{}
+  try{frame.contentWindow.addEventListener('hashchange',syncRoute);frame.contentWindow.addEventListener('popstate',syncRoute);
+    frame.contentDocument.addEventListener('keydown',event=>{
+      if(event.key==='Escape'&&!event.defaultPrevented&&!frame.contentDocument.querySelector('dialog[open]')&&viewer.open){
+        event.preventDefault();viewer.close();
+      }
+    })}catch{}
 };
 function preview(x,link=true,i=0,state=""){
   current=x;

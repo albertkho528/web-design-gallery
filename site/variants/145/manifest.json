@@ -1,0 +1,74 @@
+{
+  "id": "145",
+  "title": "Still Vessel",
+  "audience": "Refill shoppers",
+  "style": "Mint and cobalt utility signage",
+  "goal": "Plan reusable containers",
+  "strengths": "Visible bottle balance",
+  "tradeoffs": "One sample month",
+  "rationale": "A bottle collection service links returned containers to a delivery round. The calendar leads to separate quantities for starters and refills.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Sustainable home goods",
+  "intent": "Plan reusable containers",
+  "visual": "Mint and cobalt utility signage",
+  "layout": "Circular service calendar above a bottle register",
+  "interaction": "Reserve a refill day and reconcile empties with quantities",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://api.milkandmore.co.uk/faq",
+      "takeaway": "A bottle collection service links returned containers to a delivery round. The calendar leads to separate quantities for starters and refills."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Mint and cobalt utility signage",
+  "scope": "Full website",
+  "task": "Reserve a refill day and reconcile empties with quantities",
+  "industry": "Sustainable home goods",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Return calendar"
+    },
+    {
+      "path": "index.html#library",
+      "label": "Bottle register"
+    },
+    {
+      "path": "index.html#load",
+      "label": "Refill counts"
+    },
+    {
+      "path": "index.html#round",
+      "label": "Counter docket"
+    }
+  ],
+  "features": [
+    "Return calendar",
+    "Bottle register",
+    "Refill counts",
+    "Counter docket"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://api.milkandmore.co.uk/faq"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Circular service calendar above a bottle register",
+  "mobileNotes": "Use the refill counts view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

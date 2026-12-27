@@ -1,0 +1,79 @@
+{
+  "id": "163",
+  "title": "Quiet Clause",
+  "sector": "Professional services",
+  "subsector": "Legal consultation",
+  "audience": "Creative partnerships",
+  "style": "Letterpress correspondence",
+  "goal": "Organize questions",
+  "strengths": "Sources stay attached",
+  "tradeoffs": "No document upload",
+  "rationale": "Editorial uncertainty is preserved by attaching open questions to events rather than supplying answers.",
+  "intent": "Organize questions",
+  "visual": "Letterpress correspondence",
+  "layout": "Chronological publication folio",
+  "interaction": "Read dated letters and attach questions that sort chronologically",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/finding/",
+      "takeaway": "Use dated primary materials as entries into a collection."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Chronology"
+    },
+    {
+      "path": "index.html#letter",
+      "label": "Source letter"
+    },
+    {
+      "path": "index.html#questions",
+      "label": "Question slips"
+    },
+    {
+      "path": "index.html#docket",
+      "label": "Reading order"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Legal consultation",
+  "aliases": {
+    "services": "letter",
+    "example": "letter",
+    "scope": "letter",
+    "setup": "questions",
+    "review": "docket",
+    "ready": "docket",
+    "conversation0": "letter",
+    "conversation1": "letter",
+    "conversation2": "letter"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Plan a project",
+  "visualLanguage": "Letterpress correspondence",
+  "density": "Medium",
+  "desktopNotes": "Chronological publication folio · Sources stay attached",
+  "mobileNotes": "Try Source letter and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/finding/"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Read dated letters and attach questions that sort chronologically",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

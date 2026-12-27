@@ -1,0 +1,74 @@
+{
+  "id": "155",
+  "title": "Seam Ledger",
+  "audience": "Shirt buyers",
+  "style": "Tailor chalk on indigo",
+  "goal": "Configure a shirt run",
+  "strengths": "Cut changes propagate across shirts",
+  "tradeoffs": "Sample garment measurements only",
+  "rationale": "Illustrated reference dimensions are clearer than size codes. This studio compares sample flat garment widths without collecting body data.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Made-to-order apparel",
+  "intent": "Configure a shirt run",
+  "visual": "Tailor chalk on indigo",
+  "layout": "Fabric selvages and annotated pattern drawing",
+  "interaction": "Draft independent collars then apply one ease allowance across the run",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://propercloth.com/reference/how-to-measure-a-shirt-collar/",
+      "takeaway": "Illustrated reference dimensions are clearer than size codes. This studio compares sample flat garment widths without collecting body data."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Tailor chalk on indigo",
+  "scope": "Full website",
+  "task": "Draft independent collars then apply one ease allowance across the run",
+  "industry": "Made-to-order apparel",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Textile library"
+    },
+    {
+      "path": "index.html#draft",
+      "label": "Pattern table"
+    },
+    {
+      "path": "index.html#cut",
+      "label": "Cut run"
+    },
+    {
+      "path": "index.html#ticket",
+      "label": "Cutting ticket"
+    }
+  ],
+  "features": [
+    "Textile library",
+    "Pattern table",
+    "Cut run",
+    "Cutting ticket"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://propercloth.com/reference/how-to-measure-a-shirt-collar/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Fabric selvages and annotated pattern drawing",
+  "mobileNotes": "Use the pattern table view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "174",
+  "features": [
+    "House plan",
+    "Stage cues",
+    "Clock check",
+    "Running order"
+  ],
+  "flow": "Reserve two guest seats and resolve the conflict between stage change and discussion",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#cues",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#timing",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#show",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#cues",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#timing",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#show",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#cues",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#timing",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#show",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

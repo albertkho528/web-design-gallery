@@ -1,0 +1,97 @@
+{
+  "id": "164",
+  "features": [
+    "Queue map",
+    "Stage analysis",
+    "Pilot choices",
+    "Action register"
+  ],
+  "flow": "Inspect elapsed stages, choose a change and assign a pilot ordered by delay",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#stage",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pilot",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#actions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stage",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pilot",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#actions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stage",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pilot",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#actions",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

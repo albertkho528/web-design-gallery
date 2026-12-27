@@ -1,0 +1,97 @@
+{
+  "id": "168",
+  "features": [
+    "Role table",
+    "09.00 outage",
+    "09.20 update",
+    "09.45 debrief"
+  ],
+  "flow": "Choose a role and rehearse a handoff during a simulated scheduling outage.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#outage",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#update",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#debrief",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#outage",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#update",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#debrief",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#outage",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#update",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#debrief",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

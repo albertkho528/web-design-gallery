@@ -1,0 +1,74 @@
+{
+  "id": "142",
+  "title": "Plinth Assembly",
+  "audience": "Small-space households",
+  "style": "Architectural vellum with vermilion annotations",
+  "goal": "Check a seat against a floor plan",
+  "strengths": "Dimension gates catch overhang",
+  "tradeoffs": "One module at a time",
+  "rationale": "A furniture planner turns size and finish options into a scaled footprint that changes with the room.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Furniture",
+  "intent": "Check a seat against a floor plan",
+  "visual": "Architectural vellum with vermilion annotations",
+  "layout": "Dimensioned floor canvas with module dock",
+  "interaction": "Fit rotated footprints against wall and room limits",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.ikea.com/qa/en/planners/",
+      "takeaway": "A furniture planner turns size and finish options into a scaled footprint that changes with the room."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Architectural vellum with vermilion annotations",
+  "scope": "Full website",
+  "task": "Fit rotated footprints against wall and room limits",
+  "industry": "Furniture",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Studio floor"
+    },
+    {
+      "path": "index.html#modules",
+      "label": "Cut sheets"
+    },
+    {
+      "path": "index.html#position",
+      "label": "Place furniture"
+    },
+    {
+      "path": "index.html#dispatch",
+      "label": "Installation drawing"
+    }
+  ],
+  "features": [
+    "Studio floor",
+    "Cut sheets",
+    "Place furniture",
+    "Installation drawing"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.ikea.com/qa/en/planners/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Dimensioned floor canvas with module dock",
+  "mobileNotes": "Use the place furniture view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

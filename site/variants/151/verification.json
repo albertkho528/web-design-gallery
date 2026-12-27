@@ -1,0 +1,97 @@
+{
+  "id": "151",
+  "features": [
+    "Edition chronology",
+    "Provenance file",
+    "Condition lens",
+    "Annotated extract"
+  ],
+  "flow": "Record condition observations tied to a specific fictional watch",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#folio",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lens",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#folio",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lens",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#folio",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lens",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

@@ -1,0 +1,74 @@
+{
+  "id": "152",
+  "title": "Turnmile",
+  "audience": "City riders",
+  "style": "Racing green and safety yellow",
+  "goal": "Plan a bike pickup",
+  "strengths": "Incompatible parts explained",
+  "tradeoffs": "Illustrative geometry only",
+  "rationale": "A geometry chart separates reach and stack by frame label. The selected frame also constrains a carrier in this fictional build.",
+  "sector": "Retail and e-commerce",
+  "subsector": "Bicycle shop",
+  "intent": "Plan a bike pickup",
+  "visual": "Racing green and safety yellow",
+  "layout": "Technical bike elevation and numbered service bays",
+  "interaction": "Frame geometry controls carrier and tire compatibility",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://media.trekbikes.com/image/upload/v1758726684/MY26_geoChart_checkOUT.pdf#page=1",
+      "takeaway": "A geometry chart separates reach and stack by frame label. The selected frame also constrains a carrier in this fictional build."
+    }
+  ],
+  "desktop": "desktop.png",
+  "visualLanguage": "Racing green and safety yellow",
+  "scope": "Full website",
+  "task": "Frame geometry controls carrier and tire compatibility",
+  "industry": "Bicycle shop",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "collection": "Business collections",
+  "purpose": "Shop",
+  "schemaVersion": 2,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Frame garage"
+    },
+    {
+      "path": "index.html#geo",
+      "label": "Geometry table"
+    },
+    {
+      "path": "index.html#parts",
+      "label": "Compatibility bench"
+    },
+    {
+      "path": "index.html#build",
+      "label": "Workshop build"
+    }
+  ],
+  "features": [
+    "Frame garage",
+    "Geometry table",
+    "Compatibility bench",
+    "Workshop build"
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://media.trekbikes.com/image/upload/v1758726684/MY26_geoChart_checkOUT.pdf#page=1"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Technical bike elevation and numbered service bays",
+  "mobileNotes": "Use the geometry table view at phone width. Choices clear on reload.",
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "160",
+  "features": [
+    "Packing bench",
+    "Editions",
+    "Card press",
+    "Open parcel"
+  ],
+  "flow": "Allocate slots and change editions against budget then typeset a dedication",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#edition",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#card",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#gift",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#edition",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#card",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#gift",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#edition",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#card",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#gift",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

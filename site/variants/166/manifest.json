@@ -1,0 +1,79 @@
+{
+  "id": "166",
+  "title": "Postermill",
+  "sector": "Professional services",
+  "subsector": "Marketing studio",
+  "audience": "Independent product launches",
+  "style": "Screenprint night market",
+  "goal": "Schedule a campaign",
+  "strengths": "Sequence visibility",
+  "tradeoffs": "Three sample channels",
+  "rationale": "Cyclists see the same wheel at street, doorway and phone scale, with every placement given a different date.",
+  "intent": "Schedule a campaign",
+  "visual": "Screenprint night market",
+  "layout": "Three-panel campaign strip",
+  "interaction": "Reframe a poster sequence and assign unique release days to generate a creative brief",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.canva.com/create/storyboards/",
+      "takeaway": "Tell a short story through a sequence of panels."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Storyboard"
+    },
+    {
+      "path": "index.html#crop",
+      "label": "Format studio"
+    },
+    {
+      "path": "index.html#calendar",
+      "label": "Channel calendar"
+    },
+    {
+      "path": "index.html#brief",
+      "label": "Creative brief"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Marketing studio",
+  "aliases": {
+    "services": "crop",
+    "example": "crop",
+    "scope": "crop",
+    "setup": "calendar",
+    "review": "brief",
+    "ready": "brief",
+    "kit0": "crop",
+    "kit1": "crop",
+    "kit2": "crop"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Create",
+  "visualLanguage": "Screenprint night market",
+  "density": "Medium",
+  "desktopNotes": "Three-panel campaign strip · Sequence visibility",
+  "mobileNotes": "Try Format studio and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.canva.com/create/storyboards/"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Reframe a poster sequence and assign unique release days to generate a creative brief",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

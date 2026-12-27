@@ -1,0 +1,97 @@
+{
+  "id": "177",
+  "features": [
+    "Inputs",
+    "Sensitivity",
+    "Scenarios",
+    "Assumptions"
+  ],
+  "flow": "Edit worksheet drivers, inspect closure sensitivity and compare the saved case with a baseline",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sensitivity",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#assumptions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sensitivity",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#assumptions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sensitivity",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#assumptions",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

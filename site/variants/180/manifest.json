@@ -1,0 +1,79 @@
+{
+  "id": "180",
+  "title": "Loose Assembly",
+  "sector": "Professional services",
+  "subsector": "Freelance collective",
+  "audience": "Small production teams",
+  "style": "Studio shift roster",
+  "goal": "Assemble a launch crew",
+  "strengths": "Skill and time conflicts",
+  "tradeoffs": "Four simulated contributors",
+  "rationale": "A crew only works when selected contributors cover every skill and share an available handoff hour.",
+  "intent": "Assemble a launch crew",
+  "visual": "Studio shift roster",
+  "layout": "Skill chips and time grid",
+  "interaction": "Cover skills with overlapping roles, resolve schedule conflicts and confirm an ownership chain",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://help.asana.com/s/article/portfolio-workload-and-universal-workload",
+      "takeaway": "Evaluate team availability against workload before allocating work."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Skills roster"
+    },
+    {
+      "path": "index.html#availability",
+      "label": "Time grid"
+    },
+    {
+      "path": "index.html#handoffs",
+      "label": "Ownership chain"
+    },
+    {
+      "path": "index.html#crew",
+      "label": "Call sheet"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Freelance collective",
+  "aliases": {
+    "services": "availability",
+    "example": "availability",
+    "scope": "availability",
+    "setup": "handoffs",
+    "review": "crew",
+    "ready": "crew",
+    "crew0": "availability",
+    "crew1": "availability",
+    "crew2": "availability"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Studio shift roster",
+  "density": "Medium",
+  "desktopNotes": "Skill chips and time grid · Skill and time conflicts",
+  "mobileNotes": "Try Time grid and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://help.asana.com/s/article/portfolio-workload-and-universal-workload"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Cover skills with overlapping roles, resolve schedule conflicts and confirm an ownership chain",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

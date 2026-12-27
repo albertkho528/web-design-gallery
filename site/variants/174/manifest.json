@@ -1,0 +1,79 @@
+{
+  "id": "174",
+  "title": "Scene Thread",
+  "sector": "Professional services",
+  "subsector": "Event planning",
+  "audience": "Conference producers",
+  "style": "Theater house lights",
+  "goal": "Build a running order",
+  "strengths": "Detects changeover overlap",
+  "tradeoffs": "One hall",
+  "rationale": "Seat selection assigns a group while timing validation protects the stage change.",
+  "intent": "Build a running order",
+  "visual": "Theater house lights",
+  "layout": "Seat canvas and cue timeline",
+  "interaction": "Reserve two guest seats and resolve the conflict between stage change and discussion",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://help.planningcenter.com/en/139468-exclude-items-from-a-service-time.html",
+      "takeaway": "Service-specific items can affect sequence and time. Surface the impact of including a changeover."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "House plan"
+    },
+    {
+      "path": "index.html#cues",
+      "label": "Stage cues"
+    },
+    {
+      "path": "index.html#timing",
+      "label": "Clock check"
+    },
+    {
+      "path": "index.html#show",
+      "label": "Running order"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Event planning",
+  "aliases": {
+    "services": "cues",
+    "example": "cues",
+    "scope": "cues",
+    "setup": "timing",
+    "review": "show",
+    "ready": "show",
+    "block0": "cues",
+    "block1": "cues",
+    "block2": "cues"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Theater house lights",
+  "density": "Medium",
+  "desktopNotes": "Seat canvas and cue timeline · Detects changeover overlap",
+  "mobileNotes": "Try Clock check and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://help.planningcenter.com/en/139468-exclude-items-from-a-service-time.html"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 2,
+  "task": "Reserve two guest seats and resolve the conflict between stage change and discussion",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "163",
+  "features": [
+    "Chronology",
+    "Source letter",
+    "Question slips",
+    "Reading order"
+  ],
+  "flow": "Read dated letters and attach questions that sort chronologically",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#letter",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#questions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#docket",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#letter",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#questions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#docket",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#letter",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#questions",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#docket",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "galleryRoutes": [
+    390,
+    1440
+  ],
+  "galleryWorkflow": 1440,
+  "axeScreensAt320": 4
+}

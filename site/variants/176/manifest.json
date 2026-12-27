@@ -1,0 +1,79 @@
+{
+  "id": "176",
+  "title": "Daybreak Practice",
+  "sector": "Professional services",
+  "subsector": "Business coaching",
+  "audience": "New team leads",
+  "style": "Sunrise workshop journal",
+  "goal": "Plan a team rehearsal",
+  "strengths": "Dynamic discussion prompts",
+  "tradeoffs": "One 30-minute session",
+  "rationale": "The facilitator allocates quiet time before group discussion and records a change to try next time.",
+  "intent": "Plan a team rehearsal",
+  "visual": "Sunrise workshop journal",
+  "layout": "Circular timebox dial",
+  "interaction": "Allocate thirty minutes, facilitate three discussion prompts and save a reflection",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.liberatingstructures.com/1-1-2-4-all/",
+      "takeaway": "Move from personal reflection to paired rehearsal before wider sharing."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Agenda dial"
+    },
+    {
+      "path": "index.html#facilitate",
+      "label": "Prompt deck"
+    },
+    {
+      "path": "index.html#reflection",
+      "label": "Reflection"
+    },
+    {
+      "path": "index.html#journal",
+      "label": "Session journal"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Business coaching",
+  "aliases": {
+    "services": "facilitate",
+    "example": "facilitate",
+    "scope": "facilitate",
+    "setup": "reflection",
+    "review": "journal",
+    "ready": "journal",
+    "practice0": "facilitate",
+    "practice1": "facilitate",
+    "practice2": "facilitate"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Plan a project",
+  "visualLanguage": "Sunrise workshop journal",
+  "density": "Medium",
+  "desktopNotes": "Circular timebox dial · Dynamic discussion prompts",
+  "mobileNotes": "Try Prompt deck and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://www.liberatingstructures.com/1-1-2-4-all/"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Allocate thirty minutes, facilitate three discussion prompts and save a reflection",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

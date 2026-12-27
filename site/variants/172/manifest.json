@@ -1,0 +1,79 @@
+{
+  "id": "172",
+  "title": "Datum Wheel",
+  "sector": "Professional services",
+  "subsector": "Engineering consultancy",
+  "audience": "Product development teams",
+  "style": "Dimensioned technical drawing",
+  "goal": "Resolve a naming conflict",
+  "strengths": "Drawing-to-record links",
+  "tradeoffs": "Concept review only",
+  "rationale": "A selected clock layer identifies which two records disagree before a handoff is written.",
+  "intent": "Resolve a naming conflict",
+  "visual": "Dimensioned technical drawing",
+  "layout": "Interactive exploded parts view",
+  "interaction": "Pick an equipment layer, reconcile a term and route a revision note to its owner",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
+      "takeaway": "Record context and decision before documenting its consequences."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Clock drawing"
+    },
+    {
+      "path": "index.html#decision",
+      "label": "Decision record"
+    },
+    {
+      "path": "index.html#revisions",
+      "label": "Revision list"
+    },
+    {
+      "path": "index.html#handoff",
+      "label": "Handoff sheet"
+    }
+  ],
+  "desktop": "desktop.png",
+  "industry": "Engineering consultancy",
+  "aliases": {
+    "services": "decision",
+    "example": "decision",
+    "scope": "decision",
+    "setup": "revisions",
+    "review": "handoff",
+    "ready": "handoff",
+    "review0": "decision",
+    "review1": "decision",
+    "review2": "decision"
+  },
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "purpose": "Manage work",
+  "visualLanguage": "Dimensioned technical drawing",
+  "density": "Medium",
+  "desktopNotes": "Interactive exploded parts view · Drawing-to-record links",
+  "mobileNotes": "Try Decision record and check the result at phone width.",
+  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "references": [
+    "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+  ],
+  "mobile": "mobile.png",
+  "interior": "inside-desktop.png",
+  "interiorRoute": 1,
+  "task": "Pick an equipment layer, reconcile a term and route a revision note to its owner",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
