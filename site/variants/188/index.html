@@ -30,7 +30,7 @@ const to=i=>B('to-'+i,'Approach '+R[i][0])
 display=()=>{
  let i=branches.indexOf(r)
  if(r==='home')return split(map(),titlepage()+filters()+list())+grid(each((x,j)=>visible(j)?A(branches[j],img(j)+sub(x[0]),'pic'):''))+faq()
- if(r==='entrances')return head(L[r])+grid(each((x,j)=>wrap(img(j)+sub(A(branches[j]))+P(x[4])+P(x[5])+to(j))))+filters()+list()
+ if(r==='entrances')return head(L[r])+filters()+grid(each((x,j)=>visible(j)?wrap(img(j)+sub(A(branches[j]))+P(x[4])+P(x[5])+to(j)):''))+list()
  if(r==='reception')return head(L[r])+notes()+list()
  if(i>=0)return split(img(i),head(R[i][0],R[i][2],R[i][1])+P(R[i][3])+pair('Entry',R[i][4])+row(to(i)+A('entrances')))
  return head('Approach '+R[dest][0],'Fictional walking route')+split(map(),select('origin','Start',['Choose a stop','Tram loop','Quay bus'],origin)+B('build','Trace route')+(built?H(origin===1?'Tram loop':'Quay bus')+P((origin===1?'Cross the tram plaza. ':'Leave by the quay sign. ')+['Follow Market Walk.','Turn west along Lake Lane.','Take Linen Street.'][dest])+pair('Destination',R[dest][4])+P(R[dest][3])+reset:''))

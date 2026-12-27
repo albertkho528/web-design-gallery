@@ -39,7 +39,11 @@ function act(c,i,j,k){if(c==='area')s.focus=i
 if(c==='add'){let x=[s.focus,val('comment')];if(textNotes().includes(areas[x[0]]+' — '+notes[x[1]]))return tell('That note is already attached.');s.notes.push(x)}
 if(c==='alt')s.rev=i
 if(c==='file'){if(!s.notes.length||!s.rev)return tell('Attach a note and select a revision.');return jump('export')}
-if(c==='del')s.notes.splice(i,1)
+if(c==='del'){
+ s.notes.splice(i,1);draw()
+ const next=s.notes.length?'[data-action="del-'+Math.min(i,s.notes.length-1)+'"]':'main a[href="#pin"]'
+ document.querySelector(next).focus();return
+}
 if(c==='download'){exportText('offset-review','Offset Room • Open Studio\nRevision: '+alts[s.rev]+'\n'+textNotes().join('\n'));return tell('Review file prepared.')}
 const repeat=c==='area'&&document.activeElement.closest('.panel');draw(k);if(repeat)document.querySelector('.panel [data-action='+k+']')?.focus()}
 $('header').innerHTML=nav('brief','pin','compare','export')+demo+logo

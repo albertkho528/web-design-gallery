@@ -35,7 +35,7 @@ display=()=>{
  return split(img(i),head(R[i][0],R[i][3],R[i][1])+H(state(i))+P(R[i][4])+B('use-'+i,'Include in comparison',chosen.includes(i))+row(go('home','Return to clock')))
 }
 act=(k,i)=>{if(k==='compare'){if(chosen.length<2)return fail('Select at least two desks.');return route('intervals')}chosen=toggle(chosen,i)}
-live=(k,v,t)=>{if(k==='clock'){time=v;$('#now').textContent=when(time*60);$('[data-field=time]').value=time;$('.statuses').innerHTML=each(([a],i)=>pair(A(desks[i]),state(i)))}}
+live=(k,v,t)=>{if(k==='clock'){time=v;$('#now').textContent=when(time*60);$('[data-field=time]').value=time;document.querySelectorAll('.statuses .pair > span').forEach((node,i)=>node.textContent=state(i))}}
 field=(k,v,t)=>{if(k==='clock')return false;if(!t.value||!t.validity.valid){t.value=time;return fail('Choose a half-hour or hour from 16 to 23.')}time=v}
 clear=()=>{chosen=[];time=18}
 function draw(change=false){
