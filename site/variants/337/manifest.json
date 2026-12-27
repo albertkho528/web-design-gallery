@@ -1,0 +1,67 @@
+{
+  "id": "337",
+  "title": "Two Leaves",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Citizen science",
+  "industry": "Citizen science",
+  "audience": "Observers",
+  "style": "Macro leaf studies on black film",
+  "visualLanguage": "Macro leaf studies on black film",
+  "layout": "Observation roll / contact print / records / ledger",
+  "goal": "Separate two subjects recorded as one and attach the correct views to each",
+  "intent": "Contact print",
+  "interaction": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+  "task": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+  "strengths": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Associate multiple images with one observed subject. Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.inaturalist.org/",
+      "takeaway": "Associate multiple images with one observed subject."
+    }
+  ],
+  "references": [
+    "https://www.inaturalist.org/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Observation roll"
+    },
+    {
+      "path": "index.html#contact-print",
+      "label": "Contact print"
+    },
+    {
+      "path": "index.html#records",
+      "label": "Records"
+    },
+    {
+      "path": "index.html#ledger",
+      "label": "Ledger"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Macro leaf studies on black film / Observation roll / contact print / records / ledger",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Study nature",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

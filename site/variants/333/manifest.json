@@ -1,0 +1,67 @@
+{
+  "id": "333",
+  "title": "Hush Atlas",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Soundscape ecology",
+  "industry": "Soundscape ecology",
+  "audience": "Park visitors",
+  "style": "Moss-green graphic score with patterned tracks",
+  "visualLanguage": "Moss-green graphic score with patterned tracks",
+  "layout": "Sound score / listening booth / interval / postcards",
+  "goal": "Isolate visual sound layers and find two consecutive intervals without traffic or speech",
+  "intent": "Listening booth",
+  "interaction": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+  "task": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+  "strengths": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Distinguish human-made and natural sound sources. Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.nps.gov/subjects/sound/index.htm",
+      "takeaway": "Distinguish human-made and natural sound sources."
+    }
+  ],
+  "references": [
+    "https://www.nps.gov/subjects/sound/index.htm"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Sound score"
+    },
+    {
+      "path": "index.html#listening-booth",
+      "label": "Listening booth"
+    },
+    {
+      "path": "index.html#interval",
+      "label": "Interval"
+    },
+    {
+      "path": "index.html#postcards",
+      "label": "Postcards"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Moss-green graphic score with patterned tracks / Sound score / listening booth / interval / postcards",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Understand impact",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

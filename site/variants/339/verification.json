@@ -1,0 +1,151 @@
+{
+  "id": "339",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#tide-clock",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#labels",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#exhibit-book",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#tide-clock",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#labels",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#exhibit-book",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#tide-clock",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#labels",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#exhibit-book",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#tide-clock",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#labels",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#exhibit-book",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+    "Pier",
+    "Tide clock",
+    "Labels",
+    "Exhibit book"
+  ],
+  "flow": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+  "steps": [
+    ">tide-clock",
+    "pick0",
+    "pick1",
+    ">labels",
+    "low1",
+    "high0",
+    "!",
+    "@1",
+    "pick0",
+    "pick3",
+    "@2",
+    "commit",
+    "=Low water"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

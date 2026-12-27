@@ -1,0 +1,148 @@
+{
+  "id": "324",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#inspection",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#lot-decision",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#tags",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#inspection",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#lot-decision",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#tags",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#inspection",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#lot-decision",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#tags",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#inspection",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#lot-decision",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#tags",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "Sample tray",
+    "Inspection",
+    "Lot decision",
+    "Tags"
+  ],
+  "flow": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "steps": [
+    ">inspection",
+    "fruit1",
+    ">lot-decision",
+    "!",
+    "@1",
+    "fruit4",
+    "@2",
+    "tag1",
+    "commit",
+    "=2 exceptions"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

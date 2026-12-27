@@ -1,0 +1,67 @@
+{
+  "id": "329",
+  "title": "Source Notes",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Energy journalism",
+  "industry": "Energy journalism",
+  "audience": "Editors",
+  "style": "Oversized condensed headlines and tabular notes",
+  "visualLanguage": "Oversized condensed headlines and tabular notes",
+  "layout": "Front page / source desk / correction / editions",
+  "goal": "Identify an inconsistent claim and correct its denominator using a sample energy mix",
+  "intent": "Source desk",
+  "interaction": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+  "task": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+  "strengths": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Group renewable sources while preserving the total for context. Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.eia.gov/energyexplained/renewable-sources/",
+      "takeaway": "Group renewable sources while preserving the total for context."
+    }
+  ],
+  "references": [
+    "https://www.eia.gov/energyexplained/renewable-sources/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Front page"
+    },
+    {
+      "path": "index.html#source-desk",
+      "label": "Source desk"
+    },
+    {
+      "path": "index.html#correction",
+      "label": "Correction"
+    },
+    {
+      "path": "index.html#editions",
+      "label": "Editions"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Oversized condensed headlines and tabular notes / Front page / source desk / correction / editions",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Explore energy",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

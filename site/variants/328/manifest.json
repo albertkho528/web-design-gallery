@@ -1,0 +1,67 @@
+{
+  "id": "328",
+  "title": "Night Courtyard",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Outdoor lighting",
+  "industry": "Outdoor lighting",
+  "audience": "Design students",
+  "style": "Midnight architectural silhouette with amber cones",
+  "visualLanguage": "Midnight architectural silhouette with amber cones",
+  "layout": "Night scene / lamp optics / curfew / proofs",
+  "goal": "Shield two illustrated lamps and restrict one after-hours light",
+  "intent": "Lamp optics",
+  "interaction": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "task": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "strengths": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Consider targeting and timing as separate constraints. Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://darksky.org/resources/guides-and-how-tos/lighting-principles/",
+      "takeaway": "Consider targeting and timing as separate constraints."
+    }
+  ],
+  "references": [
+    "https://darksky.org/resources/guides-and-how-tos/lighting-principles/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Night scene"
+    },
+    {
+      "path": "index.html#lamp-optics",
+      "label": "Lamp optics"
+    },
+    {
+      "path": "index.html#curfew",
+      "label": "Curfew"
+    },
+    {
+      "path": "index.html#proofs",
+      "label": "Proofs"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Midnight architectural silhouette with amber cones / Night scene / lamp optics / curfew / proofs",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Explore energy",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

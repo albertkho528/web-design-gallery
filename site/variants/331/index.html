@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Borrow Barn</title><link rel="icon" href="data:,"><style>:root{--bg:#fff8f3;--ink:#1c2929;--accent:#16463b;--paper:#ffffff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
+
+header{border-bottom:0;background:#ffd3bd}.brand{font-size:32px;transform:rotate(-3deg)}button,.go{border-radius:44px}.shelf{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:14px solid #713327;gap:10px}.shelf article{padding:15px;background:#ffe3cf;border-radius:80px 80px 0 0;text-align:center}.shelf article:nth-child(2){background:#ffe991}.shelf article:nth-child(3){background:#cddfda}.shelf svg{max-height:210px}.desk{margin:20px auto;max-width:750px;border:3px dashed;padding:3vw}.history article{border:3px solid;border-radius:42px;padding:24px;background:#ffe991}h1{letter-spacing:-.075em}@media(max-width:610px){.shelf{grid-template-columns:1fr}.shelf article{display:flex;gap:15px;align-items:center;border-radius:20px;text-align:left}.shelf svg{width:30%}.shelf h2{font-size:20px;margin:0}}</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Borrow Barn</div><nav aria-label="Site"><a href="#home">Shelves</a><a href="#return-chute">Return chute</a><a href="#repair-table">Repair table</a><a href="#circulation">Circulation</a></nav><small>Fictional demo · 331</small></header><main id="content"></main>
+<footer><a href="#home">↑ Shelves</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
+<dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Borrow Barn in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
+<script>'use strict';
+const meta={"brand": "Borrow Barn", "id": 331, "paths": ["home", "return-chute", "repair-table", "circulation"], "labels": ["Shelves", "Return chute", "Repair table", "Circulation"], "end": "A circulation stamp records which object was repaired and how the available count changed. No lending account exists."};
+const start={token:-1,scan:false,repair:-1,checked:false,closed:false},goods=['Banner','Tote','Bunting'];
+function art(k){return svg(['<path d="M95 95H505L480 293H120Z" fill="#bb492f"/><circle cx="302" cy="185" r="70" fill="#ffe991"/>','<path d="M201 168Q190 -75 400 152" stroke="#39615b" stroke-width="30" fill="none"/><path d="M130 132H468L434 340H156Z" fill="#39615b"/><path d="M220 245h165" stroke="#ffe991" stroke-width="13" stroke-dasharray="15 8"/>','<path d="M52 85Q351 155 545 85" stroke="#16463b" stroke-width="9" fill="none"/>'+list(3,j=>`<path d="M${65+160*j} 110h145l-70 166Z" fill="#bd4939"/>`)][k])}
+function render(r){let state=s.closed?'Available':s.scan?'In repair':'On loan';return !r?`<div class="row"><h1>Borrowed for a day.</h1><b>${s.closed?3:2} / 3 available</b></div><div class="shelf">${goods.map((v,i)=>`<article>${art(i)}<div><h2>${v}</h2>${i===1?state:'Available'}</div></article>`).join('')}</div><div class="row space"><p>The return pouch contains token L-02. Match it to the correct object and inspect the seam before putting it back.</p>${link(1,'Open return pouch')}</div>`:r===1?`<section class="desk"><small>Lending counter / pouch L-02</small><h1>Whose token?</h1><p>Compare the return token with the loan labels. Only the borrowed object can enter the repair queue.</p>${picks('token',goods.map((v,i)=>'L-0'+(i+1)+' '+v),s.token)}${b('scan','Read label')}<p role="status" class="space">${s.message||'Waiting for label'}</p>${link(2,'Inspect return')}</section>`:`<div class="pair">${art(1)}<section><h1>Repair check</h1><p>${s.scan?'The returned tote has a split side seam. Its handles are intact.':'No matching return in the tray yet.'}</p>${picks('repair',['Replace handle','Mend seam'],s.repair)}${b('check','Check sample repair')}<p class="space" role="status">${s.checked?'Seam holds. Ready for lending.':'Inspection pending.'}</p>${link(1,'Return labels') }${commit('Restock tote')}</section></div>`}
+function act(a,k){s.closed=false;if(a==='token'){s.token=k;s.scan=false;s.message='Read the selected label.'}if(a==='scan'){s.scan=s.token===1;s.message=s.scan?'Match · Tote received. Inspect the seam.':'No match. Choose the L-02 label.'}if(a==='repair')s.repair=k;s.checked=a==='check'&&s.scan&&s.repair===1;if(a==='check'&&!s.checked){fail('Confirm L-02 at the chute, then mend the split seam.');return false}}
+function finish(){if(s.closed)return fail('This return is already on the shelf. Start another from Circulation.');if(!s.checked)return fail('Read the correct token and check a seam repair before lending again.');s.closed=true;done('3 of 3 available','L-02 · Tote returned → seam mended → inspected → back on shelf. The other two objects stayed available.')}
+function receipt(){return '<b>RETURNED / L-02</b><hr>'}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
+let s=structuredClone(start),records=[],page=0;
+// Only restore this exercise's typed fields and plain-text history.
+const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
+const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
+function validDraft(value){
+ if(!value || typeof value!=='object' || Array.isArray(value))return false;
+ if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ return Object.entries(value).every(([k,v])=>{
+  if(k==='message'||k==='note')return plainText(v);
+  if(k==='chapter')return choice(v);
+  if(!Object.hasOwn(start,k))return false;
+  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
+  if(typeof start[k]==='boolean')return typeof v==='boolean';
+  return choice(v);
+ });
+}
+try{
+ const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
+  s=previous.s;
+  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
+ }
+}catch{}
+function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
+const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
+const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
+const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
+const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
+function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
+function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+function archive(){
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+function draw(focus){
+ q('main').innerHTML=page===3?archive():render(page);
+ if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+}
+function route(){
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
+ all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
+ document.title=meta.labels[page]+' · '+meta.brand;
+ draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+}
+history.scrollRestoration='manual';addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+ let t=e.target.closest('[data-do]');if(!t)return;
+ let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
+ if(a==='reset')return q('dialog').showModal();
+ if(a==='cancel')return q('dialog').close();
+ if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
+ if(a==='fresh'){s=structuredClone(start);go(0);return}
+ if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
+ if(a==='commit'){finish();return}
+ if(act(a,k)!==false)draw(id);save()
+});
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+route()
+</script></body></html>

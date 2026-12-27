@@ -1,0 +1,67 @@
+{
+  "id": "335",
+  "title": "Pocket Basin",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Rain gardens",
+  "industry": "Rain gardens",
+  "audience": "Urban planners",
+  "style": "Architectural cutaway with cobalt water lines",
+  "visualLanguage": "Architectural cutaway with cobalt water lines",
+  "layout": "Street section / catchments / rain test / sections",
+  "goal": "Place two model rain beds on separate upstream branches",
+  "intent": "Catchments",
+  "interaction": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "task": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "strengths": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Relate local landscape interventions to runoff. Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.epa.gov/green-infrastructure",
+      "takeaway": "Relate local landscape interventions to runoff."
+    }
+  ],
+  "references": [
+    "https://www.epa.gov/green-infrastructure"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Street section"
+    },
+    {
+      "path": "index.html#catchments",
+      "label": "Catchments"
+    },
+    {
+      "path": "index.html#rain-test",
+      "label": "Rain test"
+    },
+    {
+      "path": "index.html#sections",
+      "label": "Sections"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Architectural cutaway with cobalt water lines / Street section / catchments / rain test / sections",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Understand impact",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

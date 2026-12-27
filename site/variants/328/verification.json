@@ -1,0 +1,148 @@
+{
+  "id": "328",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#lamp-optics",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#curfew",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#proofs",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#lamp-optics",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#curfew",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#proofs",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#lamp-optics",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#curfew",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#proofs",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#lamp-optics",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#curfew",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#proofs",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "Night scene",
+    "Lamp optics",
+    "Curfew",
+    "Proofs"
+  ],
+  "flow": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "steps": [
+    ">lamp-optics",
+    "hood0",
+    ">curfew",
+    "!",
+    "@1",
+    "hood1",
+    "@2",
+    "timer1",
+    "commit",
+    "=Path only"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cover the Coast</title><link rel="icon" href="data:,"><style>:root{--bg:#fff7e9;--ink:#132f4a;--accent:#9c3022;--paper:#ffffff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
+
+header{border-top:14px solid #163653}.brand{font:800 26px Georgia}.board{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#decdb0;padding:25px}.shift{background:white;padding:25px;box-shadow:4px 4px #8c765a;transform:rotate(-1deg)}.shift:nth-child(2){transform:rotate(1deg)}.flag{width:92px;height:54px;background:linear-gradient(45deg,#d64134 50%,#ffe6ad 50%);margin-bottom:24px}.shift:nth-child(2) .flag{background:linear-gradient(90deg,#214d85 33%,#fff 33% 66%,#214d85 66%)}.shift strong{display:block;border-top:1px dotted;padding:16px 0}.history article{background:#fff;border:2px solid;padding:24px}h1{font-family:Georgia,serif}@media(max-width:740px){.board{grid-template-columns:1fr;padding:14px}.shift{transform:none!important}}</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Cover the Coast</div><nav aria-label="Site"><a href="#home">Duty board</a><a href="#exchanges">Exchanges</a><a href="#briefing">Briefing</a><a href="#shifts">Shifts</a></nav><small>Fictional demo · 336</small></header><main id="content"></main>
+<footer><a href="#home">↑ Duty board</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
+<dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Cover the Coast in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
+<script>'use strict';
+const meta={"brand": "Cover the Coast", "id": 336, "paths": ["home", "exchanges", "briefing", "shifts"], "labels": ["Duty board", "Exchanges", "Briefing", "Shifts"], "end": "Handover notes compare the original and exchanged shifts. These volunteers are fictional and no one is contacted."};
+const start={am:-1,pm:-1},names=['Pip','Jo','Em','Sol'],role=['Observer','Recorder','Observer','Recorder'];
+function crews(t){let a=[[0,1],[2,3]];if(t.am>=0&&t.pm>=0){a[0][t.am]=2+t.pm;a[1][t.pm]=t.am}return a}
+function board(t){return '<div class="board">'+crews(t).map((v,j)=>`<article class="shift"><div class="flag"></div><h2>${j?'Afternoon / 14:00':'Morning / 09:00'}</h2>${v.map(i=>'<strong>'+names[i]+' · '+role[i]+'</strong>').join('')}</article>`).join('')+'</div>'}
+function render(r){return !r?`<div class="row"><h1>Shore watch</h1><small>Saturday / original rota</small></div>${board(start)}<div class="row space"><p>Pip has asked to move to the afternoon. Choose one person from each team and keep an observer in both shifts.</p>${link(1,'Arrange exchange')}</div>`:r===1?`<h1>Exchange desk</h1><div class="pair"><section><h2>From the morning</h2><p>Pip requested the change. Jo can only work mornings.</p>${picks('am',['Pip · Observer','Jo · Recorder'],s.am)}</section><section><h2>From the afternoon</h2><p>Both afternoon volunteers can work either shift. Check the roles before confirming.</p>${picks('pm',['Em · Observer','Sol · Recorder'],s.pm)}</section></div><div class="row space"><h2>Provisional crews</h2>${link(2,'Preview handover')}</div>${board(s)}`:`<h1>Proposed rota</h1>${board(s)}<p class="space">${s.am<0||s.pm<0?'No complete exchange selected.':crews(s).map((x,i)=>(i?'Afternoon':'Morning')+' · '+x.filter(k=>role[k]==='Observer').length+' observer(s)').join(' / ')}</p>${link(1,'Revise swap') }${commit('File handover')}`}
+function act(a,k){s[a]=k}
+function finish(){if(s.am!==0||s.pm<0)return fail('Select Pip and one afternoon volunteer. Jo is unavailable in the afternoon.');if(s.pm!==0)return fail('The morning crew needs an observer. Match Pip with Em.');done('Both crews covered','Pip and Em swap places. Jo and Sol stay on their original shifts. Each crew keeps one observer and one recorder.')}
+function receipt(t){return board(t)}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
+let s=structuredClone(start),records=[],page=0;
+// Only restore this exercise's typed fields and plain-text history.
+const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
+const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
+function validDraft(value){
+ if(!value || typeof value!=='object' || Array.isArray(value))return false;
+ if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ return Object.entries(value).every(([k,v])=>{
+  if(k==='message'||k==='note')return plainText(v);
+  if(k==='chapter')return choice(v);
+  if(!Object.hasOwn(start,k))return false;
+  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
+  if(typeof start[k]==='boolean')return typeof v==='boolean';
+  return choice(v);
+ });
+}
+try{
+ const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
+  s=previous.s;
+  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
+ }
+}catch{}
+function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
+const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
+const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
+const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
+const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
+function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
+function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+function archive(){
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+function draw(focus){
+ q('main').innerHTML=page===3?archive():render(page);
+ if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+}
+function route(){
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
+ all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
+ document.title=meta.labels[page]+' · '+meta.brand;
+ draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+}
+history.scrollRestoration='manual';addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+ let t=e.target.closest('[data-do]');if(!t)return;
+ let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
+ if(a==='reset')return q('dialog').showModal();
+ if(a==='cancel')return q('dialog').close();
+ if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
+ if(a==='fresh'){s=structuredClone(start);go(0);return}
+ if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
+ if(a==='commit'){finish();return}
+ if(act(a,k)!==false)draw(id);save()
+});
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+route()
+</script></body></html>

@@ -1,0 +1,67 @@
+{
+  "id": "326",
+  "title": "Offpeak Theatre",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Energy literacy",
+  "industry": "Energy literacy",
+  "audience": "Community groups",
+  "style": "Indigo stage lights and vertical bars",
+  "visualLanguage": "Indigo stage lights and vertical bars",
+  "layout": "Load skyline / rehearsal / performance / playbills",
+  "goal": "Move two stage loads across three acts without exceeding the fictional stage cap",
+  "intent": "Rehearsal",
+  "interaction": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+  "task": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+  "strengths": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Present electricity demand by period. Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.eia.gov/energyexplained/electricity/",
+      "takeaway": "Present electricity demand by period."
+    }
+  ],
+  "references": [
+    "https://www.eia.gov/energyexplained/electricity/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Load skyline"
+    },
+    {
+      "path": "index.html#rehearsal",
+      "label": "Rehearsal"
+    },
+    {
+      "path": "index.html#performance",
+      "label": "Performance"
+    },
+    {
+      "path": "index.html#playbills",
+      "label": "Playbills"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Indigo stage lights and vertical bars / Load skyline / rehearsal / performance / playbills",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Explore energy",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

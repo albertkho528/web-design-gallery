@@ -1,0 +1,149 @@
+{
+  "id": "321",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#day-board",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#crew-sheet",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#season-book",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#day-board",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#crew-sheet",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#season-book",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#day-board",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#crew-sheet",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#season-book",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#day-board",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#crew-sheet",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#season-book",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+    "Block map",
+    "Day board",
+    "Crew sheet",
+    "Season book"
+  ],
+  "flow": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+  "steps": [
+    ">day-board",
+    "@2",
+    "!",
+    "@1",
+    "row2",
+    "day2",
+    "row1",
+    "day1",
+    ">crew-sheet",
+    "commit",
+    "=West / Wed"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

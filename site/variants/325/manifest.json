@@ -1,0 +1,67 @@
+{
+  "id": "325",
+  "title": "Right of Way",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Farm access",
+  "industry": "Farm access",
+  "audience": "Land stewards",
+  "style": "Survey linen with dashed boundary lines",
+  "visualLanguage": "Survey linen with dashed boundary lines",
+  "layout": "Parcel plan / trace / permissions / crossings",
+  "goal": "Trace connected farm access from gate to barn",
+  "intent": "Trace",
+  "interaction": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+  "task": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+  "strengths": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Surface land records alongside a planning decision. Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.fsa.usda.gov/",
+      "takeaway": "Surface land records alongside a planning decision."
+    }
+  ],
+  "references": [
+    "https://www.fsa.usda.gov/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Parcel plan"
+    },
+    {
+      "path": "index.html#trace",
+      "label": "Trace"
+    },
+    {
+      "path": "index.html#permissions",
+      "label": "Permissions"
+    },
+    {
+      "path": "index.html#crossings",
+      "label": "Crossings"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Survey linen with dashed boundary lines / Parcel plan / trace / permissions / crossings",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Plan resources",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "339",
+  "title": "Tide Lines",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Coastal interpretation",
+  "industry": "Coastal interpretation",
+  "audience": "Exhibit makers",
+  "style": "Screenprinted seashore with a circular tide dial",
+  "visualLanguage": "Screenprinted seashore with a circular tide dial",
+  "layout": "Pier / tide clock / labels / exhibit book",
+  "goal": "Pair low and high water views from a fictional tide series",
+  "intent": "Tide clock",
+  "interaction": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+  "task": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+  "strengths": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Connect shoreline change with changing water levels. Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+      "takeaway": "Connect shoreline change with changing water levels."
+    }
+  ],
+  "references": [
+    "https://www.noaa.gov/education/resource-collections/ocean-coasts"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Pier"
+    },
+    {
+      "path": "index.html#tide-clock",
+      "label": "Tide clock"
+    },
+    {
+      "path": "index.html#labels",
+      "label": "Labels"
+    },
+    {
+      "path": "index.html#exhibit-book",
+      "label": "Exhibit book"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Screenprinted seashore with a circular tide dial / Pier / tide clock / labels / exhibit book",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Study nature",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

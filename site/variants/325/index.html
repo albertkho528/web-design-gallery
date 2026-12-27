@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Right of Way</title><link rel="icon" href="data:,"><style>:root{--bg:#e5ede3;--ink:#153b32;--accent:#173e35;--paper:#ffffff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
+
+body{background-image:radial-gradient(#a2baad 1px,transparent 1px);background-size:15px 15px}.brand{font-family:monospace}main{background:#edf3ea}header{background:#153b32;color:white}h1{font-family:Georgia,serif;font-weight:400}.plan{display:grid;grid-template-columns:2fr 1fr;gap:25px;align-items:center}.plan svg{border:2px solid}.route{background:#ffedab;padding:16px}.history{border-left:7px solid;padding-left:22px}@media(max-width:800px){.plan{grid-template-columns:1fr}}@media(min-width:1060px){body{display:grid;grid-template-columns:215px 1fr}header{grid-row:span 2;min-height:100vh;flex-direction:column;justify-content:flex-start;gap:46px;padding:45px 24px}header nav{align-items:stretch;flex-direction:column}main{padding:40px 3vw;margin:0}footer{grid-column:2}}.history article svg{max-width:420px;margin:0 0 16px}</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Right of Way</div><nav aria-label="Site"><a href="#home">Parcel plan</a><a href="#trace">Trace</a><a href="#permissions">Permissions</a><a href="#crossings">Crossings</a></nav><small>Fictional demo · 325</small></header><main id="content"></main>
+<footer><a href="#home">↑ Parcel plan</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
+<dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Right of Way in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
+<script>'use strict';
+const meta={"brand": "Right of Way", "id": 325, "paths": ["home", "trace", "permissions", "crossings"], "labels": ["Parcel plan", "Trace", "Permissions", "Crossings"], "end": "Crossing records preserve the exact route and its sample permission status. These invented boundaries have no legal effect."};
+const start={path:[0]},nodes=['Gate','Pond','Meadow','Barn'],xy=['80,190','280,75','300,282','520,180'];
+function plan(path=s.path){return svg(`<path d="M0 204L610 124M209 0L263 375M419 0L445 370" stroke="#345749" stroke-width="3" stroke-dasharray="7 8"/><ellipse cx="284" cy="82" rx="83" ry="49" fill="#81c1cf"/><path d="M460 205V122L515 72L580 122V205" fill="#b16d4a"/><polyline points="80,190 280,75 520,180 300,282 80,190" stroke="#fffdf1" stroke-width="14" fill="none"/><polyline points="${path.map(i=>xy[i]).join(' ')}" fill="none" stroke="#aa3316" stroke-width="8"/>${nodes.map((v,i)=>`<g transform="translate(${xy[i]})"><circle r="11" fill="#153b32"/><text y="38" text-anchor="middle" font-size="24" font-weight="bold">${v}</text></g>`).join('')}`,'#bed292')}
+function render(r){let trace=`<p class="route">${s.path.map(i=>nodes[i]).join(' → ')}</p>`;
+ return !r?`<h1>From gate to barn</h1><div class="plan">${plan()}<section><small>Parcel study 17</small><h2>Two possible crossings</h2><p>Follow the white lanes through the pond or meadow parcel. Check the access register before recording a route.</p>${link(1,'Trace a lane')}</section></div><p class="space">Dashed lines · parcel edges / White lines · possible connections / Red line · current path</p>`:r===1?`<h1>Walk the plan</h1><div class="plan">${plan()}<article>${trace}<p>Choose the next stop. There is no direct lane from Gate to Barn.</p><div class="actions">${nodes.map((v,i)=>i?b('step'+i,v):'').join('')}${b('undo','Undo last')}</div>${link(2,'Check permission')}</article></div>`:`<h1>Access register</h1>${trace}<div class="pair"><article class="box"><h2>Pond / closed</h2><p>The pond-side crossing is excluded from this sample agreement during nesting season.</p></article><article class="box"><h2>Meadow / open</h2><p>The southern lane joins the gate to the barn through the meadow with no additional stop.</p></article></div>${link(1,'Retrace') }${commit('Record crossing')}`}
+function act(a,k){if(a==='undo'){if(s.path.length>1)s.path.pop()}else s.path.push(k)}
+function finish(){if(s.path.includes(1))return fail('The pond lane is closed. Undo that leg and take the open lane.');if(s.path.join()!=='0,2,3')return fail('Use the two connected legs in order. Remove any extra stops.');done('Southern lane',s.path.map(i=>nodes[i]).join(' → ')+' · Two connected legs, both open in the sample register.')}
+function receipt(){return plan([0,2,3])}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
+let s=structuredClone(start),records=[],page=0;
+// Only restore this exercise's typed fields and plain-text history.
+const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
+const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
+function validDraft(value){
+ if(!value || typeof value!=='object' || Array.isArray(value))return false;
+ if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ return Object.entries(value).every(([k,v])=>{
+  if(k==='message'||k==='note')return plainText(v);
+  if(k==='chapter')return choice(v);
+  if(!Object.hasOwn(start,k))return false;
+  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
+  if(typeof start[k]==='boolean')return typeof v==='boolean';
+  return choice(v);
+ });
+}
+try{
+ const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
+  s=previous.s;
+  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
+ }
+}catch{}
+function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
+const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
+const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
+const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
+const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
+function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
+function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+function archive(){
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+function draw(focus){
+ q('main').innerHTML=page===3?archive():render(page);
+ if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+}
+function route(){
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
+ all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
+ document.title=meta.labels[page]+' · '+meta.brand;
+ draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+}
+history.scrollRestoration='manual';addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+ let t=e.target.closest('[data-do]');if(!t)return;
+ let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
+ if(a==='reset')return q('dialog').showModal();
+ if(a==='cancel')return q('dialog').close();
+ if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
+ if(a==='fresh'){s=structuredClone(start);go(0);return}
+ if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
+ if(a==='commit'){finish();return}
+ if(act(a,k)!==false)draw(id);save()
+});
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+route()
+</script></body></html>

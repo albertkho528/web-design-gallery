@@ -1,0 +1,67 @@
+{
+  "id": "340",
+  "title": "Patch Signal",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Earth observation",
+  "industry": "Earth observation",
+  "audience": "Map readers",
+  "style": "Pixel mosaic and cartographic key",
+  "visualLanguage": "Pixel mosaic and cartographic key",
+  "layout": "Survey / change mask / cloud review / atlas",
+  "goal": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells",
+  "intent": "Change mask",
+  "interaction": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+  "task": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+  "strengths": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Compare acquisitions while keeping observation gaps visible. Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.usgs.gov/landsat-missions",
+      "takeaway": "Compare acquisitions while keeping observation gaps visible."
+    }
+  ],
+  "references": [
+    "https://www.usgs.gov/landsat-missions"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Survey"
+    },
+    {
+      "path": "index.html#change-mask",
+      "label": "Change mask"
+    },
+    {
+      "path": "index.html#cloud-review",
+      "label": "Cloud review"
+    },
+    {
+      "path": "index.html#atlas",
+      "label": "Atlas"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Pixel mosaic and cartographic key / Survey / change mask / cloud review / atlas",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Study nature",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

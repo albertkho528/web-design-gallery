@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tide Lines</title><link rel="icon" href="data:,"><style>:root{--bg:#fdf3df;--ink:#193d44;--accent:#1c505a;--paper:#fff6e3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
+
+body{font:19px/1.45 Georgia,serif}header{background:#133a41;color:#fff8ec;border:0}.brand{font:italic 32px Georgia}.pier{display:grid;grid-template-columns:2fr 1fr;gap:34px;align-items:center}.clock{border:6px double;border-radius:50%;max-width:400px;aspect-ratio:1;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:12%;margin:auto;background:#e9d6b3}.clock button{border-radius:60px;font-size:16px;padding:6px}h1{font-weight:400}.history .pair{margin-bottom:26px}.history article{border-top:3px double}.history{margin:auto}@media(max-width:740px){.pier{grid-template-columns:1fr}.clock{max-width:285px;padding:36px}}</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Tide Lines</div><nav aria-label="Site"><a href="#home">Pier</a><a href="#tide-clock">Tide clock</a><a href="#labels">Labels</a><a href="#exhibit-book">Exhibit book</a></nav><small>Fictional demo · 339</small></header><main id="content"></main>
+<footer><a href="#home">↑ Pier</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
+<dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Tide Lines in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
+<script>'use strict';
+const meta={"brand": "Tide Lines", "id": 339, "paths": ["home", "tide-clock", "labels", "exhibit-book"], "labels": ["Pier", "Tide clock", "Labels", "Exhibit book"], "end": "Each exhibit preserves a pair of sample shoreline views. These imagined tide times are not predictions or navigation information."};
+const start={pair:[],low:-1,high:-1},levels=[2,0,1,3],times=['03:00','06:00','09:00','12:00'];
+function bay(i){return svg(`<circle cx="450" cy="92" r="58" fill="#ffe2a7"/><path d="M0 198L210 97L370 207L600 170V370H0" fill="#a5714d"/><path d="M0 155H310M267 155V355M76 155V355" stroke="#493a2c" stroke-width="16"/><path d="M0 240L255 292L600 177V370H0" fill="#d3ad74"/><circle cx="363" cy="254" r="40" fill="#404f4d"/><rect x="0" y="${315-45*levels[i]}" width="600" height="225" fill="#22717b"/>${list(6,j=>`<path d="M${j*100} ${326-45*levels[i]+j*6}h70" stroke="#b6e9d4" stroke-width="4"/>`)}`,'#e69e73')}
+function duo(t){return '<div class="pair">'+t.pair.map(i=>'<section>'+bay(i)+'<b>'+times[i]+' · '+levels[i]+' marks</b><p>'+(levels[i]===3?'Rock beneath the surface.':levels[i]===0?'Rock fully visible.':'Rock partly visible.')+'</p></section>').join('')+'</div>'}
+function render(r){return !r?`<div class="pier">${bay(0)}<article><small>Gallery B / shifting edges</small><h1>One pier, two shores</h1><p>Four sketches record a fictional morning. Find the lowest and highest marks to show how water changes the visible shore.</p>${link(1,'Turn the tide clock')}</article></div><p class="rule space">Exhibition key · zero marks is the lowest sample. Three marks is the highest. This is a scale drawing exercise.</p>`:r===1?`<h1>Choose two sketches</h1><div class="pair"><section><div class="clock">${times.map((v,k)=>b('pick'+k,v+' / '+levels[k],s.pair.includes(k))).join('')}</div><p class="space">Clock labels show time / water mark. Tap a selected time to release it.</p></section><section><h2>Hanging order · low to high</h2>${s.pair.length?duo(s):bay(0)}<p class="note">${s.pair.length?s.pair.length+" selected · choose exactly two.":"Preview · 03:00, two marks. Nothing selected."}</p>${link(2,'Write labels')}</section></div>`:`<h1>Read the shoreline</h1>${duo(s)}<p>Use two views. Which caption belongs below each extreme?</p><div class="pair">${['low','high'].map(k=>'<section><h2>'+k+' water</h2>'+picks(k,['Rock submerged','Rock exposed'],s[k])+'</section>').join('')}</div>${link(1,'Change views') }${commit('Hang diptych')}`}
+function act(a,k){if(a==='pick'){toggle(s.pair,k);s.pair.sort((x,y)=>levels[x]-levels[y])}else s[a]=k}
+function finish(){if(s.pair.join()!=='1,3')return fail('Choose exactly two times, the zero and three marks.');if(s.low!==1||s.high!==0)return fail('At zero the rock is visible. At three it is beneath the water.');done('Low water / High water','06:00 · exposed rock opposite the pier. 12:00 · the rising water covers the rock and more of the posts.')}
+function receipt(t){return duo(t)}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
+let s=structuredClone(start),records=[],page=0;
+// Only restore this exercise's typed fields and plain-text history.
+const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
+const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
+function validDraft(value){
+ if(!value || typeof value!=='object' || Array.isArray(value))return false;
+ if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ return Object.entries(value).every(([k,v])=>{
+  if(k==='message'||k==='note')return plainText(v);
+  if(k==='chapter')return choice(v);
+  if(!Object.hasOwn(start,k))return false;
+  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
+  if(typeof start[k]==='boolean')return typeof v==='boolean';
+  return choice(v);
+ });
+}
+try{
+ const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
+  s=previous.s;
+  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
+ }
+}catch{}
+function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
+const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
+const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
+const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
+const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
+function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
+function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+function archive(){
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+function draw(focus){
+ q('main').innerHTML=page===3?archive():render(page);
+ if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+}
+function route(){
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
+ all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
+ document.title=meta.labels[page]+' · '+meta.brand;
+ draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+}
+history.scrollRestoration='manual';addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+ let t=e.target.closest('[data-do]');if(!t)return;
+ let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
+ if(a==='reset')return q('dialog').showModal();
+ if(a==='cancel')return q('dialog').close();
+ if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
+ if(a==='fresh'){s=structuredClone(start);go(0);return}
+ if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
+ if(a==='commit'){finish();return}
+ if(act(a,k)!==false)draw(id);save()
+});
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+route()
+</script></body></html>

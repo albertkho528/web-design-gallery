@@ -1,0 +1,67 @@
+{
+  "id": "336",
+  "title": "Cover the Coast",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Conservation groups",
+  "industry": "Conservation groups",
+  "audience": "Volunteer leads",
+  "style": "Noticeboard with nautical flags",
+  "visualLanguage": "Noticeboard with nautical flags",
+  "layout": "Duty board / exchanges / briefing / shifts",
+  "goal": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews",
+  "intent": "Exchanges",
+  "interaction": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+  "task": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+  "strengths": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Identify role requirements before offering a volunteer opportunity. Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.nps.gov/subjects/volunteer/index.htm",
+      "takeaway": "Identify role requirements before offering a volunteer opportunity."
+    }
+  ],
+  "references": [
+    "https://www.nps.gov/subjects/volunteer/index.htm"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Duty board"
+    },
+    {
+      "path": "index.html#exchanges",
+      "label": "Exchanges"
+    },
+    {
+      "path": "index.html#briefing",
+      "label": "Briefing"
+    },
+    {
+      "path": "index.html#shifts",
+      "label": "Shifts"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Noticeboard with nautical flags / Duty board / exchanges / briefing / shifts",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Study nature",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

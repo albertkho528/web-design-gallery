@@ -1,0 +1,149 @@
+{
+  "id": "335",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#catchments",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#rain-test",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#sections",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#catchments",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#rain-test",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#sections",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#catchments",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#rain-test",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#sections",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#catchments",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rain-test",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#sections",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "Street section",
+    "Catchments",
+    "Rain test",
+    "Sections"
+  ],
+  "flow": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "steps": [
+    ">catchments",
+    "bed0",
+    "bed1",
+    ">rain-test",
+    "!",
+    "@1",
+    "bed1",
+    "bed2",
+    "@2",
+    "commit",
+    "=0 overflow"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

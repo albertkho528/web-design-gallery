@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grade Lane</title><link rel="icon" href="data:,"><style>:root{--bg:#09224a;--ink:#eaf5ff;--accent:#85f6ce;--paper:#062542}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
+
+body{font-family:monospace;background-image:linear-gradient(#153360 1px,transparent 1px),linear-gradient(90deg,#153360 1px,transparent 1px);background-size:36px 36px}.tray{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tray button{background:#113a71;color:white;padding:10px}.tray button[aria-pressed=true]{border:4px solid #85f6ce;background:#19445b}.tray svg{max-height:180px}.pair{align-items:center}.brand{border:2px solid;padding:6px}.history article{border:1px dashed;padding:20px}h1{font-family:Arial,sans-serif}@media(max-width:540px){.tray{grid-template-columns:1fr 1fr}}header{background:#113875}.history article{border-top:12px solid #85f6ce}.history .actions b{padding:18px;background:#214979}.history .actions b.flag{background:#ff958d;color:#172341}</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Grade Lane</div><nav aria-label="Site"><a href="#home">Sample tray</a><a href="#inspection">Inspection</a><a href="#lot-decision">Lot decision</a><a href="#tags">Tags</a></nav><small>Fictional demo · 324</small></header><main id="content"></main>
+<footer><a href="#home">↑ Sample tray</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
+<dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Grade Lane in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
+<script>'use strict';
+const meta={"brand": "Grade Lane", "id": 324, "paths": ["home", "inspection", "lot-decision", "tags"], "labels": ["Sample tray", "Inspection", "Lot decision", "Tags"], "end": "These training tags apply only to the invented circle standard. They say nothing about food safety or commercial grades."};
+const start={flags:[],tag:-1},rings=[1,2,1,1,2,1];
+function tray(){return '<div class="tray">'+rings.map((x,i)=>b('fruit'+i,svg(`<path d="M100 60Q90 35 130 8" stroke="#a7d4a9" fill="none" stroke-width="8"/><circle cx="100" cy="103" r="62" fill="#ff8072"/>${list(x,k=>`<circle cx="${82+38*k}" cy="94" r="12" fill="none" stroke="#4d1322" stroke-width="6"/>`)}`,'none','0 0 200 180')+'#0'+(i+1)+' / '+x+(x===1?' ring':' rings'),s.flags.includes(i))).join('')+'</div>'}
+function render(r){return !r?`<div class="line"></div><div class="pair"><section><small>Appearance exercise / 06 specimens</small><h1>Spot the second ring.</h1><p>The studio scores illustrated fruit by ring count. A second circle changes the visual class. Select exceptions on the tray or open the inspection guide.</p>${link(1,'Inspection guide')}</section>${tray()}</div><div class="rule space">Lot 08 · Fictional marks only. No produce assessment.</div>`:r===1?`<h1>Mark each exception</h1><div class="pair">${tray()}<aside class="box"><small>${s.flags.length} marked / 6</small><h2>One ring is standard</h2><p>Toggle a sample to flag two rings. Review the entire tray before classifying this lot.</p>${link(2,'Read lot rule')}</aside></div>`:`<h1>Lot 08</h1><p>Flagged samples · ${s.flags.map(i=>'#0'+(i+1)).join(' · ')||'None'}</p><div class="box"><h2>Training rule</h2><p>Zero or one exception qualifies as Uniform. Two or more require the Mixed appearance label.</p>${picks('tag',['Uniform','Mixed'],s.tag)}</div>${link(1,'Review marks') }${commit('Stamp lot')}`}
+function act(a,k){if(a==='fruit')toggle(s.flags,k);else s.tag=k}
+function finish(){if(rings.some((v,i)=>(v===2)!==s.flags.includes(i)))return fail('Flag every two-ring sample and leave single rings unmarked.');if(s.tag!==1)return fail('Two exceptions meet the Mixed threshold.');done('Mixed / 2 exceptions','Lot 08 · #02 and #05 have two rings. Four standard illustrations remain.')}
+function receipt(t){return '<div class="actions">'+rings.map((v,i)=>'<b class="'+(t.flags.includes(i)?'flag':'')+'">#0'+(i+1)+' '+(v===2?'×':'✓')+'</b>').join('')+'</div>'}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
+let s=structuredClone(start),records=[],page=0;
+// Only restore this exercise's typed fields and plain-text history.
+const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
+const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
+function validDraft(value){
+ if(!value || typeof value!=='object' || Array.isArray(value))return false;
+ if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ return Object.entries(value).every(([k,v])=>{
+  if(k==='message'||k==='note')return plainText(v);
+  if(k==='chapter')return choice(v);
+  if(!Object.hasOwn(start,k))return false;
+  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
+  if(typeof start[k]==='boolean')return typeof v==='boolean';
+  return choice(v);
+ });
+}
+try{
+ const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
+  s=previous.s;
+  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
+ }
+}catch{}
+function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
+const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
+const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
+const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
+const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
+function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
+function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+function archive(){
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+function draw(focus){
+ q('main').innerHTML=page===3?archive():render(page);
+ if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+}
+function route(){
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
+ all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
+ document.title=meta.labels[page]+' · '+meta.brand;
+ draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+}
+history.scrollRestoration='manual';addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+ let t=e.target.closest('[data-do]');if(!t)return;
+ let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
+ if(a==='reset')return q('dialog').showModal();
+ if(a==='cancel')return q('dialog').close();
+ if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
+ if(a==='fresh'){s=structuredClone(start);go(0);return}
+ if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
+ if(a==='commit'){finish();return}
+ if(act(a,k)!==false)draw(id);save()
+});
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+route()
+</script></body></html>

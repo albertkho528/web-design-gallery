@@ -1,0 +1,67 @@
+{
+  "id": "338",
+  "title": "Flypast",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Bird observation",
+  "industry": "Bird observation",
+  "audience": "Counters",
+  "style": "Pale sky bands and ink silhouettes",
+  "visualLanguage": "Pale sky bands and ink silhouettes",
+  "layout": "Bird blind / passage / tally / counts",
+  "goal": "Count a moving flock across successive stills, excluding repeated birds",
+  "intent": "Passage",
+  "interaction": "Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+  "task": "Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+  "strengths": "Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Use a field-observation context for a repeatable counting exercise. Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.birds.cornell.edu/home/",
+      "takeaway": "Use a field-observation context for a repeatable counting exercise."
+    }
+  ],
+  "references": [
+    "https://www.birds.cornell.edu/home/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Bird blind"
+    },
+    {
+      "path": "index.html#passage",
+      "label": "Passage"
+    },
+    {
+      "path": "index.html#tally",
+      "label": "Tally"
+    },
+    {
+      "path": "index.html#counts",
+      "label": "Counts"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Pale sky bands and ink silhouettes / Bird blind / passage / tally / counts",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Study nature",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

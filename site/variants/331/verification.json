@@ -1,0 +1,150 @@
+{
+  "id": "331",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#return-chute",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#repair-table",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#circulation",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#return-chute",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#repair-table",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#circulation",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#return-chute",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#repair-table",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#circulation",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#return-chute",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#repair-table",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#circulation",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "Shelves",
+    "Return chute",
+    "Repair table",
+    "Circulation"
+  ],
+  "flow": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+  "steps": [
+    ">return-chute",
+    "token0",
+    ">repair-table",
+    "!",
+    "@1",
+    "token1",
+    "scan",
+    "@2",
+    "repair1",
+    "check",
+    "commit",
+    "=3 of 3"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

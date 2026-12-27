@@ -1,0 +1,147 @@
+{
+  "id": "334",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#sky",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#hillside",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#travel-diary",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#sky",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#hillside",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#travel-diary",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#sky",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#hillside",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#travel-diary",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#sky",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#hillside",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#travel-diary",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "Sea",
+    "Sky",
+    "Hillside",
+    "Travel diary"
+  ],
+  "flow": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "steps": [
+    "evap",
+    ">sky",
+    "cool",
+    ">hillside",
+    "fall1",
+    "!",
+    "fall0",
+    "commit",
+    "=Rainfall"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

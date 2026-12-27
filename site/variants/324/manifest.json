@@ -1,0 +1,67 @@
+{
+  "id": "324",
+  "title": "Grade Lane",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Produce inspection",
+  "industry": "Produce inspection",
+  "audience": "Trainees",
+  "style": "High contrast blue optical bench",
+  "visualLanguage": "High contrast blue optical bench",
+  "layout": "Sample tray / inspection / lot decision / tags",
+  "goal": "Inspect each sample, mark exceptions and justify an invented appearance grade",
+  "intent": "Inspection",
+  "interaction": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "task": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "strengths": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Separate grade descriptions from the act of classifying a lot. Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.ams.usda.gov/grades-standards",
+      "takeaway": "Separate grade descriptions from the act of classifying a lot."
+    }
+  ],
+  "references": [
+    "https://www.ams.usda.gov/grades-standards"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Sample tray"
+    },
+    {
+      "path": "index.html#inspection",
+      "label": "Inspection"
+    },
+    {
+      "path": "index.html#lot-decision",
+      "label": "Lot decision"
+    },
+    {
+      "path": "index.html#tags",
+      "label": "Tags"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "High contrast blue optical bench / Sample tray / inspection / lot decision / tags",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Plan resources",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "329",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#source-desk",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#correction",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#editions",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#source-desk",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#correction",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#editions",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#source-desk",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#correction",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#editions",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#source-desk",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#correction",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#editions",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+    "Front page",
+    "Source desk",
+    "Correction",
+    "Editions"
+  ],
+  "flow": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+  "steps": [
+    ">source-desk",
+    "claim0",
+    ">correction",
+    "!",
+    "@1",
+    "claim1",
+    "@2",
+    "base0",
+    "commit",
+    "=40%"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

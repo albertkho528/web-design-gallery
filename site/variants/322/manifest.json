@@ -1,0 +1,67 @@
+{
+  "id": "322",
+  "title": "Common Crate",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Food cooperatives",
+  "industry": "Food cooperatives",
+  "audience": "Market stewards",
+  "style": "Bold tomato-red inventory tickets",
+  "visualLanguage": "Bold tomato-red inventory tickets",
+  "layout": "Offer wall / packing bench / handover / statement",
+  "goal": "Divide a finite surplus among stalls",
+  "intent": "Packing bench",
+  "interaction": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+  "task": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+  "strengths": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Keep stall identity and location visible throughout allocation. Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
+      "takeaway": "Keep stall identity and location visible throughout allocation."
+    }
+  ],
+  "references": [
+    "https://www.ams.usda.gov/local-food-directories/farmersmarkets"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Offer wall"
+    },
+    {
+      "path": "index.html#packing-bench",
+      "label": "Packing bench"
+    },
+    {
+      "path": "index.html#handover",
+      "label": "Handover"
+    },
+    {
+      "path": "index.html#statement",
+      "label": "Statement"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Bold tomato-red inventory tickets / Offer wall / packing bench / handover / statement",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Plan resources",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

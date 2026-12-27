@@ -1,0 +1,148 @@
+{
+  "id": "330",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#readings",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#adjustment",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#receipts",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#readings",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#adjustment",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#receipts",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#readings",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#adjustment",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#receipts",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#readings",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#adjustment",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#receipts",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "Statement",
+    "Readings",
+    "Adjustment",
+    "Receipts"
+  ],
+  "flow": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "steps": [
+    ">readings",
+    "delta0",
+    ">adjustment",
+    "!",
+    "@1",
+    "delta1",
+    "@2",
+    "line2",
+    "commit",
+    "=17 credits"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

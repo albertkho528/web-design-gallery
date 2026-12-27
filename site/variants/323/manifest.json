@@ -1,0 +1,67 @@
+{
+  "id": "323",
+  "title": "Pear Index",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Agricultural archives",
+  "industry": "Agricultural archives",
+  "audience": "Archivists",
+  "style": "Engraved botanical specimen with marginalia",
+  "visualLanguage": "Engraved botanical specimen with marginalia",
+  "layout": "Plate drawer / fragments / attribution / accession",
+  "goal": "Connect a separated fruit plate to a matching notebook using two independent marks",
+  "intent": "Fragments",
+  "interaction": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+  "task": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+  "strengths": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Link a visual item to a catalogue record. Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.nal.usda.gov/",
+      "takeaway": "Link a visual item to a catalogue record."
+    }
+  ],
+  "references": [
+    "https://www.nal.usda.gov/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Plate drawer"
+    },
+    {
+      "path": "index.html#fragments",
+      "label": "Fragments"
+    },
+    {
+      "path": "index.html#attribution",
+      "label": "Attribution"
+    },
+    {
+      "path": "index.html#accession",
+      "label": "Accession"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Engraved botanical specimen with marginalia / Plate drawer / fragments / attribution / accession",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Plan resources",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

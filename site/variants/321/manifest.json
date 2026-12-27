@@ -1,0 +1,67 @@
+{
+  "id": "321",
+  "title": "Windfall Week",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Orchard planning",
+  "industry": "Orchard planning",
+  "audience": "Coordinators",
+  "style": "Lino-cut trees on wheat paper",
+  "visualLanguage": "Lino-cut trees on wheat paper",
+  "layout": "Block map / day board / crew sheet / season book",
+  "goal": "Assign three harvests across limited crew days",
+  "intent": "Day board",
+  "interaction": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+  "task": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+  "strengths": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Use a farm overview before the planning task. Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.farmers.gov/",
+      "takeaway": "Use a farm overview before the planning task."
+    }
+  ],
+  "references": [
+    "https://www.farmers.gov/"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Block map"
+    },
+    {
+      "path": "index.html#day-board",
+      "label": "Day board"
+    },
+    {
+      "path": "index.html#crew-sheet",
+      "label": "Crew sheet"
+    },
+    {
+      "path": "index.html#season-book",
+      "label": "Season book"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Lino-cut trees on wheat paper / Block map / day board / crew sheet / season book",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Plan resources",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

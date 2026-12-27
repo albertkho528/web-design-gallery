@@ -1,0 +1,67 @@
+{
+  "id": "327",
+  "title": "Pairwise Power",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Appliance comparison",
+  "industry": "Appliance comparison",
+  "audience": "Households",
+  "style": "Enamel labels with split watt readouts",
+  "visualLanguage": "Enamel labels with split watt readouts",
+  "layout": "Product strip / comparison / duty test / trials",
+  "goal": "Pair functionally equivalent appliances and model a usage scenario",
+  "intent": "Comparison",
+  "interaction": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "task": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "strengths": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Use product class and capacity before comparing energy labels. Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.energystar.gov/products",
+      "takeaway": "Use product class and capacity before comparing energy labels."
+    }
+  ],
+  "references": [
+    "https://www.energystar.gov/products"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Product strip"
+    },
+    {
+      "path": "index.html#comparison",
+      "label": "Comparison"
+    },
+    {
+      "path": "index.html#duty-test",
+      "label": "Duty test"
+    },
+    {
+      "path": "index.html#trials",
+      "label": "Trials"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Enamel labels with split watt readouts / Product strip / comparison / duty test / trials",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Explore energy",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

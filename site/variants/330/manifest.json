@@ -1,0 +1,67 @@
+{
+  "id": "330",
+  "title": "Meter Fold",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Utility education",
+  "industry": "Utility education",
+  "audience": "Residents",
+  "style": "Folded thermal bill with black ruled columns",
+  "visualLanguage": "Folded thermal bill with black ruled columns",
+  "layout": "Statement / readings / adjustment / receipts",
+  "goal": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge",
+  "intent": "Readings",
+  "interaction": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "task": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "strengths": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Distinguish fixed and consumption-based charges. Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
+      "takeaway": "Distinguish fixed and consumption-based charges."
+    }
+  ],
+  "references": [
+    "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Statement"
+    },
+    {
+      "path": "index.html#readings",
+      "label": "Readings"
+    },
+    {
+      "path": "index.html#adjustment",
+      "label": "Adjustment"
+    },
+    {
+      "path": "index.html#receipts",
+      "label": "Receipts"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Folded thermal bill with black ruled columns / Statement / readings / adjustment / receipts",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Explore energy",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "334",
+  "title": "Cloud Passenger",
+  "sector": "Agriculture, energy and environment",
+  "subsector": "Water education",
+  "industry": "Water education",
+  "audience": "Students",
+  "style": "Circular water vignettes and story chapters",
+  "visualLanguage": "Circular water vignettes and story chapters",
+  "layout": "Sea / sky / hillside / travel diary",
+  "goal": "Follow a drop through evaporation, condensation and precipitation",
+  "intent": "Sky",
+  "interaction": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "task": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "strengths": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+  "rationale": "Connect water stores through named transfers. Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.usgs.gov/water-science-school/water-cycle",
+      "takeaway": "Connect water stores through named transfers."
+    }
+  ],
+  "references": [
+    "https://www.usgs.gov/water-science-school/water-cycle"
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Sea"
+    },
+    {
+      "path": "index.html#sky",
+      "label": "Sky"
+    },
+    {
+      "path": "index.html#hillside",
+      "label": "Hillside"
+    },
+    {
+      "path": "index.html#travel-diary",
+      "label": "Travel diary"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Circular water vignettes and story chapters / Sea / sky / hillside / travel diary",
+  "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+  "accessibility": "Skip link, heading focus, text feedback, no motion.",
+  "density": "Medium",
+  "purpose": "Understand impact",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

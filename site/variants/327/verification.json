@@ -1,0 +1,149 @@
+{
+  "id": "327",
+  "views": [
+    {
+      "width": 320,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#comparison",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#duty-test",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#trials",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#comparison",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#duty-test",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#trials",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#comparison",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#duty-test",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#trials",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#comparison",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#duty-test",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#trials",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true,
+      "input": "touch",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 1440,
+      "pass": true,
+      "input": "keyboard",
+      "axe": true,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "input": "keyboard",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "input": "touch",
+      "axe": false,
+      "back": true,
+      "history": true,
+      "reset": true
+    }
+  ],
+  "features": [
+    "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "Product strip",
+    "Comparison",
+    "Duty test",
+    "Trials"
+  ],
+  "flow": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "steps": [
+    "left0",
+    "right2",
+    ">comparison",
+    ">duty-test",
+    "!",
+    "@1",
+    "right1",
+    "@2",
+    "runs1",
+    "commit",
+    "=12 kWh"
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "offline": true
+}

@@ -24969,5 +24969,1297 @@ const catalog = [
     "mobileNotes": "Follow Landmarks and Direction using the compact navigation. Wrong-side marks must be realigned.",
     "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
     "keywords": "transport travel logistics freight tourism delivery"
+  },
+  {
+    "id": "321",
+    "title": "Windfall Week",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Orchard planning",
+    "industry": "Orchard planning",
+    "audience": "Coordinators",
+    "style": "Lino-cut trees on wheat paper",
+    "visualLanguage": "Lino-cut trees on wheat paper",
+    "layout": "Block map / day board / crew sheet / season book",
+    "goal": "Assign three harvests across limited crew days",
+    "intent": "Day board",
+    "interaction": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+    "task": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+    "strengths": "Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Use a farm overview before the planning task. Assign three harvests across limited crew days. Flag overlap and missed windows before issuing a roster.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.farmers.gov/",
+        "takeaway": "Use a farm overview before the planning task."
+      }
+    ],
+    "references": [
+      "https://www.farmers.gov/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Block map"
+      },
+      {
+        "path": "index.html#day-board",
+        "label": "Day board"
+      },
+      {
+        "path": "index.html#crew-sheet",
+        "label": "Crew sheet"
+      },
+      {
+        "path": "index.html#season-book",
+        "label": "Season book"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Lino-cut trees on wheat paper / Block map / day board / crew sheet / season book",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Plan resources",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "322",
+    "title": "Common Crate",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Food cooperatives",
+    "industry": "Food cooperatives",
+    "audience": "Market stewards",
+    "style": "Bold tomato-red inventory tickets",
+    "visualLanguage": "Bold tomato-red inventory tickets",
+    "layout": "Offer wall / packing bench / handover / statement",
+    "goal": "Divide a finite surplus among stalls",
+    "intent": "Packing bench",
+    "interaction": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+    "task": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+    "strengths": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Keep stall identity and location visible throughout allocation. Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
+        "takeaway": "Keep stall identity and location visible throughout allocation."
+      }
+    ],
+    "references": [
+      "https://www.ams.usda.gov/local-food-directories/farmersmarkets"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Offer wall"
+      },
+      {
+        "path": "index.html#packing-bench",
+        "label": "Packing bench"
+      },
+      {
+        "path": "index.html#handover",
+        "label": "Handover"
+      },
+      {
+        "path": "index.html#statement",
+        "label": "Statement"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Bold tomato-red inventory tickets / Offer wall / packing bench / handover / statement",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Plan resources",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "323",
+    "title": "Pear Index",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Agricultural archives",
+    "industry": "Agricultural archives",
+    "audience": "Archivists",
+    "style": "Engraved botanical specimen with marginalia",
+    "visualLanguage": "Engraved botanical specimen with marginalia",
+    "layout": "Plate drawer / fragments / attribution / accession",
+    "goal": "Connect a separated fruit plate to a matching notebook using two independent marks",
+    "intent": "Fragments",
+    "interaction": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+    "task": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+    "strengths": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Link a visual item to a catalogue record. Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.nal.usda.gov/",
+        "takeaway": "Link a visual item to a catalogue record."
+      }
+    ],
+    "references": [
+      "https://www.nal.usda.gov/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Plate drawer"
+      },
+      {
+        "path": "index.html#fragments",
+        "label": "Fragments"
+      },
+      {
+        "path": "index.html#attribution",
+        "label": "Attribution"
+      },
+      {
+        "path": "index.html#accession",
+        "label": "Accession"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Engraved botanical specimen with marginalia / Plate drawer / fragments / attribution / accession",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Plan resources",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "324",
+    "title": "Grade Lane",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Produce inspection",
+    "industry": "Produce inspection",
+    "audience": "Trainees",
+    "style": "High contrast blue optical bench",
+    "visualLanguage": "High contrast blue optical bench",
+    "layout": "Sample tray / inspection / lot decision / tags",
+    "goal": "Inspect each sample, mark exceptions and justify an invented appearance grade",
+    "intent": "Inspection",
+    "interaction": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "task": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "strengths": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Separate grade descriptions from the act of classifying a lot. Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.ams.usda.gov/grades-standards",
+        "takeaway": "Separate grade descriptions from the act of classifying a lot."
+      }
+    ],
+    "references": [
+      "https://www.ams.usda.gov/grades-standards"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Sample tray"
+      },
+      {
+        "path": "index.html#inspection",
+        "label": "Inspection"
+      },
+      {
+        "path": "index.html#lot-decision",
+        "label": "Lot decision"
+      },
+      {
+        "path": "index.html#tags",
+        "label": "Tags"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "High contrast blue optical bench / Sample tray / inspection / lot decision / tags",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Plan resources",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "325",
+    "title": "Right of Way",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Farm access",
+    "industry": "Farm access",
+    "audience": "Land stewards",
+    "style": "Survey linen with dashed boundary lines",
+    "visualLanguage": "Survey linen with dashed boundary lines",
+    "layout": "Parcel plan / trace / permissions / crossings",
+    "goal": "Trace connected farm access from gate to barn",
+    "intent": "Trace",
+    "interaction": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+    "task": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+    "strengths": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Surface land records alongside a planning decision. Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.fsa.usda.gov/",
+        "takeaway": "Surface land records alongside a planning decision."
+      }
+    ],
+    "references": [
+      "https://www.fsa.usda.gov/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Parcel plan"
+      },
+      {
+        "path": "index.html#trace",
+        "label": "Trace"
+      },
+      {
+        "path": "index.html#permissions",
+        "label": "Permissions"
+      },
+      {
+        "path": "index.html#crossings",
+        "label": "Crossings"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Survey linen with dashed boundary lines / Parcel plan / trace / permissions / crossings",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Plan resources",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "326",
+    "title": "Offpeak Theatre",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Energy literacy",
+    "industry": "Energy literacy",
+    "audience": "Community groups",
+    "style": "Indigo stage lights and vertical bars",
+    "visualLanguage": "Indigo stage lights and vertical bars",
+    "layout": "Load skyline / rehearsal / performance / playbills",
+    "goal": "Move two stage loads across three acts without exceeding the fictional stage cap",
+    "intent": "Rehearsal",
+    "interaction": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+    "task": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+    "strengths": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Present electricity demand by period. Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.eia.gov/energyexplained/electricity/",
+        "takeaway": "Present electricity demand by period."
+      }
+    ],
+    "references": [
+      "https://www.eia.gov/energyexplained/electricity/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Load skyline"
+      },
+      {
+        "path": "index.html#rehearsal",
+        "label": "Rehearsal"
+      },
+      {
+        "path": "index.html#performance",
+        "label": "Performance"
+      },
+      {
+        "path": "index.html#playbills",
+        "label": "Playbills"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Indigo stage lights and vertical bars / Load skyline / rehearsal / performance / playbills",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Explore energy",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "327",
+    "title": "Pairwise Power",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Appliance comparison",
+    "industry": "Appliance comparison",
+    "audience": "Households",
+    "style": "Enamel labels with split watt readouts",
+    "visualLanguage": "Enamel labels with split watt readouts",
+    "layout": "Product strip / comparison / duty test / trials",
+    "goal": "Pair functionally equivalent appliances and model a usage scenario",
+    "intent": "Comparison",
+    "interaction": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "task": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "strengths": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Use product class and capacity before comparing energy labels. Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.energystar.gov/products",
+        "takeaway": "Use product class and capacity before comparing energy labels."
+      }
+    ],
+    "references": [
+      "https://www.energystar.gov/products"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Product strip"
+      },
+      {
+        "path": "index.html#comparison",
+        "label": "Comparison"
+      },
+      {
+        "path": "index.html#duty-test",
+        "label": "Duty test"
+      },
+      {
+        "path": "index.html#trials",
+        "label": "Trials"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Enamel labels with split watt readouts / Product strip / comparison / duty test / trials",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Explore energy",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "328",
+    "title": "Night Courtyard",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Outdoor lighting",
+    "industry": "Outdoor lighting",
+    "audience": "Design students",
+    "style": "Midnight architectural silhouette with amber cones",
+    "visualLanguage": "Midnight architectural silhouette with amber cones",
+    "layout": "Night scene / lamp optics / curfew / proofs",
+    "goal": "Shield two illustrated lamps and restrict one after-hours light",
+    "intent": "Lamp optics",
+    "interaction": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "task": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "strengths": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Consider targeting and timing as separate constraints. Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://darksky.org/resources/guides-and-how-tos/lighting-principles/",
+        "takeaway": "Consider targeting and timing as separate constraints."
+      }
+    ],
+    "references": [
+      "https://darksky.org/resources/guides-and-how-tos/lighting-principles/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Night scene"
+      },
+      {
+        "path": "index.html#lamp-optics",
+        "label": "Lamp optics"
+      },
+      {
+        "path": "index.html#curfew",
+        "label": "Curfew"
+      },
+      {
+        "path": "index.html#proofs",
+        "label": "Proofs"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Midnight architectural silhouette with amber cones / Night scene / lamp optics / curfew / proofs",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Explore energy",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "329",
+    "title": "Source Notes",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Energy journalism",
+    "industry": "Energy journalism",
+    "audience": "Editors",
+    "style": "Oversized condensed headlines and tabular notes",
+    "visualLanguage": "Oversized condensed headlines and tabular notes",
+    "layout": "Front page / source desk / correction / editions",
+    "goal": "Identify an inconsistent claim and correct its denominator using a sample energy mix",
+    "intent": "Source desk",
+    "interaction": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+    "task": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+    "strengths": "Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Group renewable sources while preserving the total for context. Identify an inconsistent claim and correct its denominator using a sample energy mix. Publish a corrected headline locally.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.eia.gov/energyexplained/renewable-sources/",
+        "takeaway": "Group renewable sources while preserving the total for context."
+      }
+    ],
+    "references": [
+      "https://www.eia.gov/energyexplained/renewable-sources/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Front page"
+      },
+      {
+        "path": "index.html#source-desk",
+        "label": "Source desk"
+      },
+      {
+        "path": "index.html#correction",
+        "label": "Correction"
+      },
+      {
+        "path": "index.html#editions",
+        "label": "Editions"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Oversized condensed headlines and tabular notes / Front page / source desk / correction / editions",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Explore energy",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "330",
+    "title": "Meter Fold",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Utility education",
+    "industry": "Utility education",
+    "audience": "Residents",
+    "style": "Folded thermal bill with black ruled columns",
+    "visualLanguage": "Folded thermal bill with black ruled columns",
+    "layout": "Statement / readings / adjustment / receipts",
+    "goal": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge",
+    "intent": "Readings",
+    "interaction": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "task": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "strengths": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Distinguish fixed and consumption-based charges. Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
+        "takeaway": "Distinguish fixed and consumption-based charges."
+      }
+    ],
+    "references": [
+      "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Statement"
+      },
+      {
+        "path": "index.html#readings",
+        "label": "Readings"
+      },
+      {
+        "path": "index.html#adjustment",
+        "label": "Adjustment"
+      },
+      {
+        "path": "index.html#receipts",
+        "label": "Receipts"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Folded thermal bill with black ruled columns / Statement / readings / adjustment / receipts",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Explore energy",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "331",
+    "title": "Borrow Barn",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Reuse systems",
+    "industry": "Reuse systems",
+    "audience": "Borrowers",
+    "style": "Playful coral rental stamps",
+    "visualLanguage": "Playful coral rental stamps",
+    "layout": "Shelves / return chute / repair table / circulation",
+    "goal": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf",
+    "intent": "Return chute",
+    "interaction": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "task": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "strengths": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Let reuse precede disposal. Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.epa.gov/recycle",
+        "takeaway": "Let reuse precede disposal."
+      }
+    ],
+    "references": [
+      "https://www.epa.gov/recycle"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Shelves"
+      },
+      {
+        "path": "index.html#return-chute",
+        "label": "Return chute"
+      },
+      {
+        "path": "index.html#repair-table",
+        "label": "Repair table"
+      },
+      {
+        "path": "index.html#circulation",
+        "label": "Circulation"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Playful coral rental stamps / Shelves / return chute / repair table / circulation",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Understand impact",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "333",
+    "title": "Hush Atlas",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Soundscape ecology",
+    "industry": "Soundscape ecology",
+    "audience": "Park visitors",
+    "style": "Moss-green graphic score with patterned tracks",
+    "visualLanguage": "Moss-green graphic score with patterned tracks",
+    "layout": "Sound score / listening booth / interval / postcards",
+    "goal": "Isolate visual sound layers and find two consecutive intervals without traffic or speech",
+    "intent": "Listening booth",
+    "interaction": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+    "task": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+    "strengths": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Distinguish human-made and natural sound sources. Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.nps.gov/subjects/sound/index.htm",
+        "takeaway": "Distinguish human-made and natural sound sources."
+      }
+    ],
+    "references": [
+      "https://www.nps.gov/subjects/sound/index.htm"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Sound score"
+      },
+      {
+        "path": "index.html#listening-booth",
+        "label": "Listening booth"
+      },
+      {
+        "path": "index.html#interval",
+        "label": "Interval"
+      },
+      {
+        "path": "index.html#postcards",
+        "label": "Postcards"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Moss-green graphic score with patterned tracks / Sound score / listening booth / interval / postcards",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Understand impact",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "334",
+    "title": "Cloud Passenger",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Water education",
+    "industry": "Water education",
+    "audience": "Students",
+    "style": "Circular water vignettes and story chapters",
+    "visualLanguage": "Circular water vignettes and story chapters",
+    "layout": "Sea / sky / hillside / travel diary",
+    "goal": "Follow a drop through evaporation, condensation and precipitation",
+    "intent": "Sky",
+    "interaction": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "task": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "strengths": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Connect water stores through named transfers. Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.usgs.gov/water-science-school/water-cycle",
+        "takeaway": "Connect water stores through named transfers."
+      }
+    ],
+    "references": [
+      "https://www.usgs.gov/water-science-school/water-cycle"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Sea"
+      },
+      {
+        "path": "index.html#sky",
+        "label": "Sky"
+      },
+      {
+        "path": "index.html#hillside",
+        "label": "Hillside"
+      },
+      {
+        "path": "index.html#travel-diary",
+        "label": "Travel diary"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Circular water vignettes and story chapters / Sea / sky / hillside / travel diary",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Understand impact",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "335",
+    "title": "Pocket Basin",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Rain gardens",
+    "industry": "Rain gardens",
+    "audience": "Urban planners",
+    "style": "Architectural cutaway with cobalt water lines",
+    "visualLanguage": "Architectural cutaway with cobalt water lines",
+    "layout": "Street section / catchments / rain test / sections",
+    "goal": "Place two model rain beds on separate upstream branches",
+    "intent": "Catchments",
+    "interaction": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "task": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "strengths": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Relate local landscape interventions to runoff. Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.epa.gov/green-infrastructure",
+        "takeaway": "Relate local landscape interventions to runoff."
+      }
+    ],
+    "references": [
+      "https://www.epa.gov/green-infrastructure"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Street section"
+      },
+      {
+        "path": "index.html#catchments",
+        "label": "Catchments"
+      },
+      {
+        "path": "index.html#rain-test",
+        "label": "Rain test"
+      },
+      {
+        "path": "index.html#sections",
+        "label": "Sections"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Architectural cutaway with cobalt water lines / Street section / catchments / rain test / sections",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Understand impact",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "336",
+    "title": "Cover the Coast",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Conservation groups",
+    "industry": "Conservation groups",
+    "audience": "Volunteer leads",
+    "style": "Noticeboard with nautical flags",
+    "visualLanguage": "Noticeboard with nautical flags",
+    "layout": "Duty board / exchanges / briefing / shifts",
+    "goal": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews",
+    "intent": "Exchanges",
+    "interaction": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+    "task": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+    "strengths": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Identify role requirements before offering a volunteer opportunity. Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.nps.gov/subjects/volunteer/index.htm",
+        "takeaway": "Identify role requirements before offering a volunteer opportunity."
+      }
+    ],
+    "references": [
+      "https://www.nps.gov/subjects/volunteer/index.htm"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Duty board"
+      },
+      {
+        "path": "index.html#exchanges",
+        "label": "Exchanges"
+      },
+      {
+        "path": "index.html#briefing",
+        "label": "Briefing"
+      },
+      {
+        "path": "index.html#shifts",
+        "label": "Shifts"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Noticeboard with nautical flags / Duty board / exchanges / briefing / shifts",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Study nature",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "337",
+    "title": "Two Leaves",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Citizen science",
+    "industry": "Citizen science",
+    "audience": "Observers",
+    "style": "Macro leaf studies on black film",
+    "visualLanguage": "Macro leaf studies on black film",
+    "layout": "Observation roll / contact print / records / ledger",
+    "goal": "Separate two subjects recorded as one and attach the correct views to each",
+    "intent": "Contact print",
+    "interaction": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+    "task": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+    "strengths": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Associate multiple images with one observed subject. Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.inaturalist.org/",
+        "takeaway": "Associate multiple images with one observed subject."
+      }
+    ],
+    "references": [
+      "https://www.inaturalist.org/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Observation roll"
+      },
+      {
+        "path": "index.html#contact-print",
+        "label": "Contact print"
+      },
+      {
+        "path": "index.html#records",
+        "label": "Records"
+      },
+      {
+        "path": "index.html#ledger",
+        "label": "Ledger"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Macro leaf studies on black film / Observation roll / contact print / records / ledger",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Study nature",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "338",
+    "title": "Flypast",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Bird observation",
+    "industry": "Bird observation",
+    "audience": "Counters",
+    "style": "Pale sky bands and ink silhouettes",
+    "visualLanguage": "Pale sky bands and ink silhouettes",
+    "layout": "Bird blind / passage / tally / counts",
+    "goal": "Count a moving flock across successive stills, excluding repeated birds",
+    "intent": "Passage",
+    "interaction": "Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+    "task": "Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+    "strengths": "Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Use a field-observation context for a repeatable counting exercise. Count a moving flock across successive stills, excluding repeated birds. Compare the peak visible count to unique passages.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.birds.cornell.edu/home/",
+        "takeaway": "Use a field-observation context for a repeatable counting exercise."
+      }
+    ],
+    "references": [
+      "https://www.birds.cornell.edu/home/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Bird blind"
+      },
+      {
+        "path": "index.html#passage",
+        "label": "Passage"
+      },
+      {
+        "path": "index.html#tally",
+        "label": "Tally"
+      },
+      {
+        "path": "index.html#counts",
+        "label": "Counts"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Pale sky bands and ink silhouettes / Bird blind / passage / tally / counts",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Study nature",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "339",
+    "title": "Tide Lines",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Coastal interpretation",
+    "industry": "Coastal interpretation",
+    "audience": "Exhibit makers",
+    "style": "Screenprinted seashore with a circular tide dial",
+    "visualLanguage": "Screenprinted seashore with a circular tide dial",
+    "layout": "Pier / tide clock / labels / exhibit book",
+    "goal": "Pair low and high water views from a fictional tide series",
+    "intent": "Tide clock",
+    "interaction": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+    "task": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+    "strengths": "Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Connect shoreline change with changing water levels. Pair low and high water views from a fictional tide series. Associate the right caption with each and build a diptych.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+        "takeaway": "Connect shoreline change with changing water levels."
+      }
+    ],
+    "references": [
+      "https://www.noaa.gov/education/resource-collections/ocean-coasts"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Pier"
+      },
+      {
+        "path": "index.html#tide-clock",
+        "label": "Tide clock"
+      },
+      {
+        "path": "index.html#labels",
+        "label": "Labels"
+      },
+      {
+        "path": "index.html#exhibit-book",
+        "label": "Exhibit book"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Screenprinted seashore with a circular tide dial / Pier / tide clock / labels / exhibit book",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Study nature",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
+    "id": "340",
+    "title": "Patch Signal",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Earth observation",
+    "industry": "Earth observation",
+    "audience": "Map readers",
+    "style": "Pixel mosaic and cartographic key",
+    "visualLanguage": "Pixel mosaic and cartographic key",
+    "layout": "Survey / change mask / cloud review / atlas",
+    "goal": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells",
+    "intent": "Change mask",
+    "interaction": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+    "task": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+    "strengths": "Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+    "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
+    "rationale": "Compare acquisitions while keeping observation gaps visible. Compare two gridded scenes, mark changed cells and exclude cloud-obscured cells. Summarize area and uncertainty.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.usgs.gov/landsat-missions",
+        "takeaway": "Compare acquisitions while keeping observation gaps visible."
+      }
+    ],
+    "references": [
+      "https://www.usgs.gov/landsat-missions"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Survey"
+      },
+      {
+        "path": "index.html#change-mask",
+        "label": "Change mask"
+      },
+      {
+        "path": "index.html#cloud-review",
+        "label": "Cloud review"
+      },
+      {
+        "path": "index.html#atlas",
+        "label": "Atlas"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Pixel mosaic and cartographic key / Survey / change mask / cloud review / atlas",
+    "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
+    "accessibility": "Skip link, heading focus, text feedback, no motion.",
+    "density": "Medium",
+    "purpose": "Study nature",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
   }
 ];
