@@ -1,0 +1,86 @@
+{
+  "id": "57",
+  "features": [
+    "Select process",
+    "Follow water",
+    "Pathway",
+    "Challenge",
+    "Field terms"
+  ],
+  "flow": "Select process → Follow water → Pathway → Challenge → Field terms",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#route",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#route",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#quiz",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#quiz",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#glossary",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#glossary",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "#home a",
+    "[data-drop]:nth-of-type(2)",
+    "#path a",
+    "[data-answer]",
+    "[data-answer]:nth-of-type(2)",
+    "=Correct."
+  ]
+}

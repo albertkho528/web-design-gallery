@@ -1,0 +1,82 @@
+{
+  "title": "Practice desk",
+  "audience": "Job seekers",
+  "style": "Workshop",
+  "goal": "Prepare for interviews",
+  "strengths": "Concrete writing prompts",
+  "tradeoffs": "No external review",
+  "rationale": "A skills-first careers index connects each competency to an interview exercise.",
+  "industry": "Careers",
+  "layout": "Question ladder with worksheet",
+  "visualLanguage": "Ink stamps and dotted rules",
+  "interaction": "Choose competency",
+  "intent": "Prepare",
+  "complexity": "Multi-view · 5 routes",
+  "id": "56",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://nationalcareers.service.gov.uk/",
+      "interpretation": "A skills-first careers index connects each competency to an interview exercise."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Skills"
+    },
+    {
+      "path": "index.html#write",
+      "label": "Worksheet"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Review"
+    },
+    {
+      "path": "index.html#sample",
+      "label": "Worked example"
+    },
+    {
+      "path": "index.html#rehearse",
+      "label": "Rehearsal"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    ":I corrected a sample order before packing.",
+    "form button",
+    "=I corrected",
+    "#review a:nth-of-type(2)",
+    "input",
+    "!1",
+    "!2",
+    "=Rehearsal complete"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://nationalcareers.service.gov.uk/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Question ladder with worksheet · Choose competency",
+  "mobileNotes": "Check the worksheet view and the skills controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No external review.",
+  "task": "Choose competency → Worksheet → Review → Worked example → Rehearsal",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

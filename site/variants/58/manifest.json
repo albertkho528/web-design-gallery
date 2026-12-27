@@ -1,0 +1,72 @@
+{
+  "title": "Lantern weekend",
+  "audience": "Festival visitors",
+  "style": "Poster",
+  "goal": "Plan a programme",
+  "strengths": "Day by day schedule",
+  "tradeoffs": "Small programme",
+  "rationale": "Festival planning becomes a date switch with venue-specific programme notes.",
+  "industry": "Culture",
+  "layout": "Poster beside ticket stubs",
+  "visualLanguage": "Screenprint loops and cobalt",
+  "interaction": "Choose a day",
+  "intent": "Attend",
+  "complexity": "Multi-view · 4 routes",
+  "id": "58",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.edfringe.com/",
+      "interpretation": "Festival planning becomes a date switch with venue-specific programme notes."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Programme"
+    },
+    {
+      "path": "index.html#event",
+      "label": "Show notes"
+    },
+    {
+      "path": "index.html#saved",
+      "label": "My weekend"
+    },
+    {
+      "path": "index.html#map",
+      "label": "Venues"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#shows button",
+    "#save",
+    "=Shadow kitchen"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://www.edfringe.com/"
+  ],
+  "density": "Low",
+  "desktopNotes": "Poster beside ticket stubs · Choose a day",
+  "mobileNotes": "Check the show notes view and the programme controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small programme.",
+  "task": "Choose a day → Show notes → My weekend → Venues",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

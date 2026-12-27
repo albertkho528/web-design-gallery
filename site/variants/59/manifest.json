@@ -1,0 +1,74 @@
+{
+  "title": "Odd angle",
+  "audience": "Creative readers",
+  "style": "Avant-garde",
+  "goal": "Explore essays",
+  "strengths": "Cross-disciplinary pairings",
+  "tradeoffs": "Nonlinear reading",
+  "rationale": "Editorial disciplines frame an issue that connects visual art with sound and architecture.",
+  "industry": "Magazine",
+  "layout": "Oversized type and staggered index",
+  "visualLanguage": "Optical stripes and serif",
+  "interaction": "Follow related essays",
+  "intent": "Read",
+  "complexity": "Multi-view · 4 routes",
+  "id": "59",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.itsnicethat.com/",
+      "interpretation": "Editorial disciplines frame an issue that connects visual art with sound and architecture."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Issue"
+    },
+    {
+      "path": "index.html#essay",
+      "label": "Essay"
+    },
+    {
+      "path": "index.html#pair",
+      "label": "Pairings"
+    },
+    {
+      "path": "index.html#shelf",
+      "label": "Reading queue"
+    }
+  ],
+  "flow": [
+    "#essays a:nth-child(2)",
+    "#essay a",
+    "#queue",
+    "=The crooked room",
+    "#queueList button",
+    "=drummer"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.itsnicethat.com/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Oversized type and staggered index · Follow related essays",
+  "mobileNotes": "Check the pairings view and the issue controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Nonlinear reading.",
+  "task": "Follow related essays → Essay → Pairings → Reading queue",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

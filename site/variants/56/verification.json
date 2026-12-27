@@ -1,0 +1,90 @@
+{
+  "id": "56",
+  "features": [
+    "Choose competency",
+    "Worksheet",
+    "Review",
+    "Worked example",
+    "Rehearsal"
+  ],
+  "flow": "Choose competency → Worksheet → Review → Worked example → Rehearsal",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#write",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#write",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sample",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sample",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rehearse",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rehearse",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    ":I corrected a sample order before packing.",
+    "form button",
+    "=I corrected",
+    "#review a:nth-of-type(2)",
+    "input",
+    "!1",
+    "!2",
+    "=Rehearsal complete"
+  ]
+}

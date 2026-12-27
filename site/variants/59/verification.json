@@ -1,0 +1,75 @@
+{
+  "id": "59",
+  "features": [
+    "Follow related essays",
+    "Essay",
+    "Pairings",
+    "Reading queue"
+  ],
+  "flow": "Follow related essays → Essay → Pairings → Reading queue",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#essay",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#essay",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pair",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pair",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#shelf",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#shelf",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "#essays a:nth-child(2)",
+    "#essay a",
+    "#queue",
+    "=The crooked room",
+    "#queueList button",
+    "=drummer"
+  ]
+}

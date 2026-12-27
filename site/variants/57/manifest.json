@@ -1,0 +1,78 @@
+{
+  "title": "One drop",
+  "audience": "Curious readers",
+  "style": "Educational",
+  "goal": "Explain water movement",
+  "strengths": "Diagram beside text",
+  "tradeoffs": "Qualitative illustration only",
+  "rationale": "Water stores and transfers become a landscape with selectable processes.",
+  "industry": "Environment",
+  "layout": "Landscape and process key",
+  "visualLanguage": "Layered cutaway",
+  "interaction": "Select process",
+  "intent": "Understand",
+  "complexity": "Multi-view · 5 routes",
+  "id": "57",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.usgs.gov/water-science-school/water-cycle",
+      "interpretation": "Water stores and transfers become a landscape with selectable processes."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Landscape"
+    },
+    {
+      "path": "index.html#route",
+      "label": "Follow water"
+    },
+    {
+      "path": "index.html#path",
+      "label": "Pathway"
+    },
+    {
+      "path": "index.html#quiz",
+      "label": "Challenge"
+    },
+    {
+      "path": "index.html#glossary",
+      "label": "Field terms"
+    }
+  ],
+  "flow": [
+    "#home a",
+    "[data-drop]:nth-of-type(2)",
+    "#path a",
+    "[data-answer]",
+    "[data-answer]:nth-of-type(2)",
+    "=Correct."
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://www.usgs.gov/water-science-school/water-cycle"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Landscape and process key · Select process",
+  "mobileNotes": "Check the follow water view and the landscape controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Qualitative illustration only.",
+  "task": "Select process → Follow water → Pathway → Challenge → Field terms",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

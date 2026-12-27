@@ -1,0 +1,77 @@
+{
+  "title": "Press room",
+  "audience": "Editors",
+  "style": "Corporate",
+  "goal": "Prepare a media kit",
+  "strengths": "Local vector export",
+  "tradeoffs": "Sample release only",
+  "rationale": "A dated press index connects the announcement to approved visual resources and usage notes.",
+  "industry": "Media relations",
+  "layout": "Release feed and asset board",
+  "visualLanguage": "Modular monogram",
+  "interaction": "Choose mark colour",
+  "intent": "Download",
+  "complexity": "Multi-view · 5 routes",
+  "id": "60",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.mozilla.org/en-US/press/",
+      "interpretation": "A dated press index connects the announcement to approved visual resources and usage notes."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Media kit"
+    },
+    {
+      "path": "index.html#assets",
+      "label": "Artwork"
+    },
+    {
+      "path": "index.html#export",
+      "label": "Download"
+    },
+    {
+      "path": "index.html#release",
+      "label": "News"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Usage guide"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "#assets a",
+    "#download",
+    "=Download requested · foldline-dark.svg"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.mozilla.org/en-US/press/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Release feed and asset board · Choose mark colour",
+  "mobileNotes": "Check the artwork view and the media kit controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Sample release only.",
+  "task": "Choose mark colour → Artwork → Download → News → Usage guide",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
