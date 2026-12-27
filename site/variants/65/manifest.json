@@ -1,0 +1,66 @@
+{
+  "id": "65",
+  "title": "Moon Mail",
+  "industry": "Games",
+  "audience": "Puzzle players",
+  "style": "Retro pixel web",
+  "visualLanguage": "Retro pixel web",
+  "layout": "Arcade screen with command deck",
+  "interaction": "Program a delivery in three moves",
+  "goal": "Solve a puzzle",
+  "intent": "Solve a puzzle",
+  "strengths": "Retry without a timer",
+  "tradeoffs": "One short level",
+  "rationale": "The Smithsonian’s focus on game art prompted a low-resolution landscape where each command visibly moves the courier.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://americanart.si.edu/exhibitions/games"
+  ],
+  "researchRefs": [
+    "https://americanart.si.edu/exhibitions/games"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Play"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Manual"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Parcel"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Receipt"
+    }
+  ],
+  "task": "Play · What goes through the door? · Receipt · Stamp receipt",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://americanart.si.edu/exhibitions/games"
+  ],
+  "density": "Low",
+  "desktopNotes": "Arcade screen with command deck · Program a delivery in three moves",
+  "mobileNotes": "Check the manual view and the play controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One short level.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

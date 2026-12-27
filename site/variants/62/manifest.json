@@ -1,0 +1,69 @@
+{
+  "id": "62",
+  "title": "The Oriole",
+  "industry": "Cinema",
+  "audience": "Filmgoers",
+  "style": "Art Deco geometry",
+  "visualLanguage": "Art Deco geometry",
+  "layout": "Centered marquee and ticket stub",
+  "interaction": "Choose a screening and preview a ticket",
+  "goal": "Compare showtimes",
+  "intent": "Compare showtimes",
+  "strengths": "One film per choice",
+  "tradeoffs": "Space for a limited program",
+  "rationale": "The museum references describe geometric ornament and multiple Deco influences. Radiating lines frame an original skyline above a tear-off ticket.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
+    "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
+  ],
+  "researchRefs": [
+    "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
+    "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Showtimes"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Films"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Seating"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Ticket"
+    }
+  ],
+  "task": "Showtimes · Which part of the theatre? · Ticket · Make sample ticket",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
+    "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
+  ],
+  "density": "Low",
+  "desktopNotes": "Centered marquee and ticket stub · Choose a screening and preview a ticket",
+  "mobileNotes": "Check the films view and the showtimes controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Space for a limited program.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

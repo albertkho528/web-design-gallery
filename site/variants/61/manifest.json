@@ -1,0 +1,69 @@
+{
+  "id": "61",
+  "title": "Interval",
+  "industry": "Events",
+  "audience": "Conference visitors",
+  "style": "Swiss typography",
+  "visualLanguage": "Swiss typography",
+  "layout": "Asymmetric timetable",
+  "interaction": "Build a personal running order",
+  "goal": "Plan a visit",
+  "intent": "Plan a visit",
+  "strengths": "Times and room labels align",
+  "tradeoffs": "Sparse event descriptions",
+  "rationale": "Swiss typographic restraint keeps each time on one baseline. The task-list pattern lets visitors assemble a schedule without registration.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
+    "https://design-system.service.gov.uk/patterns/"
+  ],
+  "researchRefs": [
+    "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
+    "https://design-system.service.gov.uk/patterns/"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Schedule"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Talks"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Arrival"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Day plan"
+    }
+  ],
+  "task": "Schedule · How will you arrive? · Day plan · Prepare itinerary",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
+    "https://design-system.service.gov.uk/patterns/"
+  ],
+  "density": "High",
+  "desktopNotes": "Asymmetric timetable · Build a personal running order",
+  "mobileNotes": "Check the talks view and the schedule controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Sparse event descriptions.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "63",
+  "title": "Form Lesson",
+  "industry": "Education",
+  "audience": "Design students",
+  "style": "Bauhaus workshop",
+  "visualLanguage": "Bauhaus workshop",
+  "layout": "Square modular canvas with tool rail",
+  "interaction": "Rotate, recolor and swap shapes",
+  "goal": "Study balance",
+  "intent": "Study balance",
+  "strengths": "Immediate visual feedback",
+  "tradeoffs": "Fixed shape set",
+  "rationale": "The Bauhaus archive’s hands-on preliminary exercises suggested a canvas for testing changes to colour and balance.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
+  ],
+  "researchRefs": [
+    "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Canvas"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Exercises"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Critique"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Study"
+    }
+  ],
+  "task": "Canvas · What do you want to compare? · Study · File exercise",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Square modular canvas with tool rail · Rotate, recolor and swap shapes",
+  "mobileNotes": "Check the exercises view and the canvas controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Fixed shape set.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

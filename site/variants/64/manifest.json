@@ -1,0 +1,66 @@
+{
+  "id": "64",
+  "title": "Wiggle Works",
+  "industry": "Textiles",
+  "audience": "Surface designers",
+  "style": "Memphis pop",
+  "visualLanguage": "Memphis pop",
+  "layout": "Full bleed repeating fabric and floating ruler",
+  "interaction": "Scale and turn a repeat",
+  "goal": "Preview a textile",
+  "intent": "Preview a textile",
+  "strengths": "Large uninterrupted swatch",
+  "tradeoffs": "Screen colours are approximate",
+  "rationale": "The Design Museum’s account of Memphis patterns informed the collision of squiggles and angular marks. A large repeat shows the effect of spacing.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
+  ],
+  "researchRefs": [
+    "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Print"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Playbook"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Material"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Sample"
+    }
+  ],
+  "task": "Print · Choose a swatch base · Sample · Prepare swatch",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Full bleed repeating fabric and floating ruler · Scale and turn a repeat",
+  "mobileNotes": "Check the playbook view and the print controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Screen colours are approximate.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
