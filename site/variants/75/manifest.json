@@ -1,0 +1,69 @@
+{
+  "id": "75",
+  "title": "Desk Drawer",
+  "industry": "Creative archive",
+  "audience": "Zine editors",
+  "style": "Windowed desktop",
+  "visualLanguage": "Windowed desktop",
+  "layout": "Folder dock and resizable reader",
+  "interaction": "Open files and enlarge the reading pane",
+  "goal": "Assemble an issue",
+  "intent": "Assemble an issue",
+  "strengths": "Folders expose source material",
+  "tradeoffs": "Small screens stack windows",
+  "rationale": "A Smithsonian account of desktop-like internet art suggested treating navigation as opening an archive. The files and interface are original.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+    "https://sites.rhizome.org/artbase-re-design/docs/1_Report_ARTBASE-HISTORY_2020.pdf#page=4"
+  ],
+  "researchRefs": [
+    "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+    "https://sites.rhizome.org/artbase-re-design/docs/1_Report_ARTBASE-HISTORY_2020.pdf#page=4"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Files"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Index"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Layout"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Issue"
+    }
+  ],
+  "task": "Files · Choose an issue structure · Issue · Create production notes",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+    "https://sites.rhizome.org/artbase-re-design/docs/1_Report_ARTBASE-HISTORY_2020.pdf#page=4"
+  ],
+  "density": "High",
+  "desktopNotes": "Folder dock and resizable reader · Open files and enlarge the reading pane",
+  "mobileNotes": "Check the index view and the files controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small screens stack windows.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

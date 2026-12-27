@@ -1,0 +1,66 @@
+{
+  "id": "71",
+  "title": "Kiln Room",
+  "industry": "Museum",
+  "audience": "Exhibition visitors",
+  "style": "Museum object narrative",
+  "visualLanguage": "Museum object narrative",
+  "layout": "Dark vitrine with detail lenses",
+  "interaction": "Inspect a vessel by zone",
+  "goal": "Interpret an object",
+  "intent": "Interpret an object",
+  "strengths": "Close viewing with context",
+  "tradeoffs": "One fictional object",
+  "rationale": "The Met’s object records keep material and description close to a work. This invented teaching piece shows how a line can explain a making process.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.metmuseum.org/art/collection/search/327477"
+  ],
+  "researchRefs": [
+    "https://www.metmuseum.org/art/collection/search/327477"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Object"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Catalogue"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Lens"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Label"
+    }
+  ],
+  "task": "Object · Who will read the label? · Label · Prepare gallery label",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.metmuseum.org/art/collection/search/327477"
+  ],
+  "density": "Low",
+  "desktopNotes": "Dark vitrine with detail lenses · Inspect a vessel by zone",
+  "mobileNotes": "Check the catalogue view and the object controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One fictional object.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

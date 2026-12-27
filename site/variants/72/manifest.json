@@ -1,0 +1,69 @@
+{
+  "id": "72",
+  "title": "Juniper Isle",
+  "industry": "Travel",
+  "audience": "Slow travellers",
+  "style": "Illustrated cartography",
+  "visualLanguage": "Illustrated cartography",
+  "layout": "Map with floating numbered waypoints",
+  "interaction": "Explore stops and route notes",
+  "goal": "Plan a day walk",
+  "intent": "Plan a day walk",
+  "strengths": "Spatial context",
+  "tradeoffs": "Schematic distances",
+  "rationale": "StoryMaps guided tours connect a location with a narrative. Numbered buttons keep this fictional island navigable without dragging.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
+    "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
+  ],
+  "researchRefs": [
+    "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
+    "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Map"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Trail"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Pace"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Route"
+    }
+  ],
+  "task": "Map · How far would you like to explore? · Route · Pack route notes",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
+    "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Map with floating numbered waypoints · Explore stops and route notes",
+  "mobileNotes": "Check the trail view and the map controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Schematic distances.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

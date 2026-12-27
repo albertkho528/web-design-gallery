@@ -1,0 +1,69 @@
+{
+  "id": "73",
+  "title": "Undertow",
+  "industry": "Art prints",
+  "audience": "Collectors",
+  "style": "Panoramic print gallery",
+  "visualLanguage": "Panoramic print gallery",
+  "layout": "Horizontal filmstrip with a fixed scrubber",
+  "interaction": "Scrub between editions",
+  "goal": "Compare prints",
+  "intent": "Compare prints",
+  "strengths": "Adjacent works stay in view",
+  "tradeoffs": "Partial frames at edges",
+  "rationale": "WAI carousel guidance informed manual controls and a readable position indicator. The Webflow portfolio category suggested showing adjacent work.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
+    "https://webflow.com/made-in-webflow/popular"
+  ],
+  "researchRefs": [
+    "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
+    "https://webflow.com/made-in-webflow/popular"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Prints"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Series"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Frame"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Mockup"
+    }
+  ],
+  "task": "Prints · Choose the surround · Mockup · Make framing brief",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
+    "https://webflow.com/made-in-webflow/popular"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Horizontal filmstrip with a fixed scrubber · Scrub between editions",
+  "mobileNotes": "Check the series view and the prints controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Partial frames at edges.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

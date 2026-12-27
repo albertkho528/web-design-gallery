@@ -1,0 +1,69 @@
+{
+  "id": "74",
+  "title": "Over Under",
+  "industry": "Craft education",
+  "audience": "Weaving students",
+  "style": "Split scroll storytelling",
+  "visualLanguage": "Split scroll storytelling",
+  "layout": "Sticky loom beside long chapters",
+  "interaction": "Scroll or jump between weaving stages",
+  "goal": "Learn a process",
+  "intent": "Learn a process",
+  "strengths": "Diagram follows reading position",
+  "tradeoffs": "Long page",
+  "rationale": "ArcGIS StoryMaps sidecars pair persistent visuals with changing passages. Chapter buttons make every change available without scrolling.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
+    "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
+  ],
+  "researchRefs": [
+    "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
+    "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Loom"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Method"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Repeat"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Draft"
+    }
+  ],
+  "task": "Loom · Choose a weft sequence · Draft · Save weaving instructions",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
+    "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Sticky loom beside long chapters · Scroll or jump between weaving stages",
+  "mobileNotes": "Check the method view and the loom controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Long page.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
