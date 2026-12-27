@@ -1,0 +1,66 @@
+{
+  "id": "76",
+  "title": "Loop School",
+  "industry": "Systems education",
+  "audience": "Workshop facilitators",
+  "style": "Interactive diagram",
+  "visualLanguage": "Interactive diagram",
+  "layout": "Process graph with a live inspector",
+  "interaction": "Follow four connected process nodes",
+  "goal": "Explain a materials loop",
+  "intent": "Explain a materials loop",
+  "strengths": "Connections stay visible",
+  "tradeoffs": "Simplified process boundaries",
+  "rationale": "Carbon’s linked data views informed a diagram with a single detail inspector. The focus follows the selected process step.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+  ],
+  "researchRefs": [
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Loop"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Model"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Test"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Brief"
+    }
+  ],
+  "task": "Loop · Which constraint will you test? · Brief · Prepare facilitator brief",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Process graph with a live inspector · Follow four connected process nodes",
+  "mobileNotes": "Check the model view and the loop controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Simplified process boundaries.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

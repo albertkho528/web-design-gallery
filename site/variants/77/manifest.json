@@ -1,0 +1,69 @@
+{
+  "id": "77",
+  "title": "The Third Note",
+  "industry": "Publishing",
+  "audience": "Short fiction readers",
+  "style": "Typographic book spread",
+  "visualLanguage": "Typographic book spread",
+  "layout": "Facing leaves with a reading rail",
+  "interaction": "Turn spreads and adjust type",
+  "goal": "Read an original story",
+  "intent": "Read an original story",
+  "strengths": "Long-form reading with simple controls",
+  "tradeoffs": "Short single story",
+  "rationale": "The Library of Congress block-book collection and British Library digitisation work inspired paired leaves with stable page numbers and scalable text.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://wwws.loc.gov/rr/rarebook/rosenwald-block.html",
+    "https://www.bl.uk/collection/digitised-manuscripts-archives"
+  ],
+  "researchRefs": [
+    "https://wwws.loc.gov/rr/rarebook/rosenwald-block.html",
+    "https://www.bl.uk/collection/digitised-manuscripts-archives"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Read"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Afterword"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Bookmark"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Reading log"
+    }
+  ],
+  "task": "Read · What will you return to? · Reading log · Make reading slip",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://wwws.loc.gov/rr/rarebook/rosenwald-block.html",
+    "https://www.bl.uk/collection/digitised-manuscripts-archives"
+  ],
+  "density": "High",
+  "desktopNotes": "Facing leaves with a reading rail · Turn spreads and adjust type",
+  "mobileNotes": "Check the afterword view and the read controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Short single story.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

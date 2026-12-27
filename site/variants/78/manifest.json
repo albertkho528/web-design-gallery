@@ -1,0 +1,69 @@
+{
+  "id": "78",
+  "title": "Cut Club",
+  "industry": "Art workshops",
+  "audience": "Collage makers",
+  "style": "Maximalist cut paper",
+  "visualLanguage": "Maximalist cut paper",
+  "layout": "Overlapping pasteboard with layer switches",
+  "interaction": "Toggle three independent cutouts",
+  "goal": "Compose a print",
+  "intent": "Compose a print",
+  "strengths": "Combinations are reversible",
+  "tradeoffs": "Limited to a curated set",
+  "rationale": "MoMA’s cut paper material and the Design Museum’s discussion of clashing patterns prompted a layered field of original paper shapes.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html",
+    "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
+  ],
+  "researchRefs": [
+    "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html",
+    "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Layers"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Workshop"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Format"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edition"
+    }
+  ],
+  "task": "Layers · Choose the final crop · Edition · Prepare edition notes",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html",
+    "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Overlapping pasteboard with layer switches · Toggle three independent cutouts",
+  "mobileNotes": "Check the workshop view and the layers controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Limited to a curated set.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

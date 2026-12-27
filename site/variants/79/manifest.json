@@ -1,0 +1,66 @@
+{
+  "id": "79",
+  "title": "Soft Ground",
+  "industry": "Community gardens",
+  "audience": "Nature journal keepers",
+  "style": "Biomorphic paper forms",
+  "visualLanguage": "Biomorphic paper forms",
+  "layout": "Botanical wheel and observation prompts",
+  "interaction": "Change the focus of a field sketch",
+  "goal": "Start a field journal",
+  "intent": "Start a field journal",
+  "strengths": "Prompts encourage slow looking",
+  "tradeoffs": "Stylized plant shapes",
+  "rationale": "The relation between positive and negative shapes in MoMA’s cut-out material inspired an observation wheel that shifts the focus of a sketch.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html"
+  ],
+  "researchRefs": [
+    "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Observe"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Walk"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Medium"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Notebook"
+    }
+  ],
+  "task": "Observe · What will you draw with? · Notebook · Create notebook entry",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Creative experiences",
+  "interior": "guide-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html"
+  ],
+  "density": "Low",
+  "desktopNotes": "Botanical wheel and observation prompts · Change the focus of a field sketch",
+  "mobileNotes": "Check the walk view and the observe controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Stylized plant shapes.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
