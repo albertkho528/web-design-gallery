@@ -1,0 +1,77 @@
+{
+  "title": "Margins quarterly",
+  "audience": "Scholars",
+  "style": "Literary",
+  "goal": "Browse abstracts",
+  "strengths": "Readable article summaries",
+  "tradeoffs": "Compact issue only",
+  "rationale": "Article types anchor a numbered issue with abstracts directly under each title.",
+  "industry": "Publishing",
+  "layout": "Cover and contents",
+  "visualLanguage": "Letterpress and op art",
+  "interaction": "Expand abstract",
+  "intent": "Evaluate",
+  "complexity": "Multi-view · 5 routes",
+  "id": "43",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://journals.plos.org/plosone/",
+      "interpretation": "Article types anchor a numbered issue with abstracts directly under each title."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Issue"
+    },
+    {
+      "path": "index.html#papers",
+      "label": "Reader"
+    },
+    {
+      "path": "index.html#cite",
+      "label": "Citation"
+    },
+    {
+      "path": "index.html#list",
+      "label": "Reading list"
+    },
+    {
+      "path": "index.html#authors",
+      "label": "Authors"
+    }
+  ],
+  "flow": [
+    "#home a",
+    "[data-paper]:nth-child(2)",
+    "#papers a",
+    "#keep",
+    "=Mapping watermarks"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://journals.plos.org/plosone/"
+  ],
+  "density": "High",
+  "desktopNotes": "Cover and contents · Expand abstract",
+  "mobileNotes": "Check the reader view and the issue controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Compact issue only.",
+  "task": "Expand abstract → Reader → Citation → Reading list → Authors",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

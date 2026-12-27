@@ -1,0 +1,85 @@
+{
+  "id": "43",
+  "features": [
+    "Expand abstract",
+    "Reader",
+    "Citation",
+    "Reading list",
+    "Authors"
+  ],
+  "flow": "Expand abstract → Reader → Citation → Reading list → Authors",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#papers",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#papers",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#cite",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#cite",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#list",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#list",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#authors",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#authors",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    "#home a",
+    "[data-paper]:nth-child(2)",
+    "#papers a",
+    "#keep",
+    "=Mapping watermarks"
+  ]
+}

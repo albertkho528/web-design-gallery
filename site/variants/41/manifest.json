@@ -1,0 +1,79 @@
+{
+  "title": "Through the gates",
+  "audience": "Applicants",
+  "style": "Collegiate",
+  "goal": "Plan admission",
+  "strengths": "Separates entry routes",
+  "tradeoffs": "One route visible at a time",
+  "rationale": "Applicant categories become a switch that replaces the preparation checklist.",
+  "industry": "Higher education",
+  "layout": "Illustrated split guide",
+  "visualLanguage": "Warm campus lithograph",
+  "interaction": "Route selector",
+  "intent": "Prepare",
+  "complexity": "Multi-view · 5 routes",
+  "id": "41",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://mitadmissions.org/apply/",
+      "interpretation": "Applicant categories become a switch that replaces the preparation checklist."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Admissions"
+    },
+    {
+      "path": "index.html#study",
+      "label": "Degrees"
+    },
+    {
+      "path": "index.html#prepare",
+      "label": "Checklist"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "My plan"
+    },
+    {
+      "path": "index.html#visit",
+      "label": "Visit"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a:first-of-type",
+    "input:nth-of-type(1)",
+    "!1",
+    "!2",
+    "#prepare a",
+    "=Preparation complete"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://mitadmissions.org/apply/"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Illustrated split guide · Route selector",
+  "mobileNotes": "Check the checklist view and the admissions controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One route visible at a time.",
+  "task": "Route selector → Degrees → Checklist → My plan → Visit",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Bindery wiki",
+  "audience": "Makers",
+  "style": "Documentation",
+  "goal": "Learn terminology",
+  "strengths": "Persistent topic context",
+  "tradeoffs": "Limited depth",
+  "rationale": "A help index becomes a small linked glossary with related entries and a live breadcrumb.",
+  "industry": "Knowledge management",
+  "layout": "Sidebar and reading pane",
+  "visualLanguage": "Graph paper manual",
+  "interaction": "Follow related terms",
+  "intent": "Learn",
+  "complexity": "Multi-view · 5 routes",
+  "id": "45",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Help:Contents",
+      "interpretation": "A help index becomes a small linked glossary with related entries and a live breadcrumb."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Glossary"
+    },
+    {
+      "path": "index.html#fold",
+      "label": "Tutorial"
+    },
+    {
+      "path": "index.html#check",
+      "label": "Practice"
+    },
+    {
+      "path": "index.html#result",
+      "label": "Review"
+    },
+    {
+      "path": "index.html#tools",
+      "label": "Tools"
+    }
+  ],
+  "flow": [
+    "#home a",
+    "#fold a",
+    "#answers button",
+    "#answers button:nth-child(2)",
+    "=Correct!"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://en.wikipedia.org/wiki/Help:Contents"
+  ],
+  "density": "High",
+  "desktopNotes": "Sidebar and reading pane · Follow related terms",
+  "mobileNotes": "Check the practice view and the glossary controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Limited depth.",
+  "task": "Follow related terms → Tutorial → Practice → Review → Tools",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

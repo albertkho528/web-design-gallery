@@ -1,0 +1,78 @@
+{
+  "title": "Resonance atlas",
+  "audience": "Researchers",
+  "style": "Technical",
+  "goal": "Explore studies",
+  "strengths": "Pairs questions with methods",
+  "tradeoffs": "Abstract illustration needs a caption",
+  "rationale": "A topic-led research index becomes a set of instrument views with method notes.",
+  "industry": "Science",
+  "layout": "Instrument and project rail",
+  "visualLanguage": "Luminous wireframe",
+  "interaction": "Select experiment",
+  "intent": "Explore",
+  "complexity": "Multi-view · 5 routes",
+  "id": "42",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.media.mit.edu/research/",
+      "interpretation": "A topic-led research index becomes a set of instrument views with method notes."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Research"
+    },
+    {
+      "path": "index.html#protocol",
+      "label": "Methods"
+    },
+    {
+      "path": "index.html#notebook",
+      "label": "Notebook"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Review"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Glossary"
+    }
+  ],
+  "flow": [
+    "[data-choice]:nth-child(2)",
+    "#home a",
+    "#protocol a",
+    ":Expect a shorter tail",
+    "form button",
+    "=Expect a shorter tail"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://www.media.mit.edu/research/"
+  ],
+  "density": "Low",
+  "desktopNotes": "Instrument and project rail · Select experiment",
+  "mobileNotes": "Check the methods view and the research controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Abstract illustration needs a caption.",
+  "task": "Select experiment → Methods → Notebook → Review → Glossary",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

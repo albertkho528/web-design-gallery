@@ -1,0 +1,75 @@
+{
+  "title": "The Inlet Post",
+  "audience": "Local readers",
+  "style": "Broadsheet",
+  "goal": "Read local stories",
+  "strengths": "Strong priority cues",
+  "tradeoffs": "Dense on smaller screens",
+  "rationale": "Section labels distinguish the lead from shorter dispatches and opinion.",
+  "industry": "News",
+  "layout": "Masthead with three columns",
+  "visualLanguage": "Ink rules and maritime print",
+  "interaction": "Open story",
+  "intent": "Read",
+  "complexity": "Multi-view · 5 routes",
+  "id": "44",
+  "motion": "Static",
+  "research": [
+    {
+      "url": "https://www.theguardian.com/international",
+      "interpretation": "Section labels distinguish the lead from shorter dispatches and opinion."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Front page"
+    },
+    {
+      "path": "index.html#report",
+      "label": "Waterfront"
+    },
+    {
+      "path": "index.html#archive",
+      "label": "Archive"
+    },
+    {
+      "path": "index.html#opinion",
+      "label": "Opinion"
+    },
+    {
+      "path": "index.html#clips",
+      "label": "Clippings"
+    }
+  ],
+  "flow": [
+    "#home a",
+    "#clip",
+    "=Saved ·"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Information & learning",
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Read & discover",
+  "references": [
+    "https://www.theguardian.com/international"
+  ],
+  "density": "High",
+  "desktopNotes": "Masthead with three columns · Open story",
+  "mobileNotes": "Check the waterfront view and the front page controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Dense on smaller screens.",
+  "task": "Open story → Waterfront → Archive → Opinion → Clippings",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
