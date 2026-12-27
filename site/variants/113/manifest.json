@@ -1,0 +1,100 @@
+{
+  "id": "113",
+  "title": "Westward Desk",
+  "audience": "Buyers comparing neighborhoods",
+  "style": "Newspaper property pages",
+  "goal": "Build a viewing shortlist",
+  "strengths": "Supports a decision beyond list price",
+  "tradeoffs": "No live maps or market data",
+  "rationale": "Putting travel time beside each listing makes the tradeoff legible before a viewing.",
+  "sector": "Construction and property",
+  "subsector": "Real estate brokerage",
+  "intent": "Build a viewing shortlist",
+  "visual": "Newspaper property pages / fcfaf3 202820 9e361d ffffff e7e8da",
+  "layout": "Classified listings with side-by-side comparison",
+  "interaction": "Compare two homes then check a daily trip preference",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.redfin.com/",
+      "takeaway": "Combine a listing browse path with a buyer preparation guide."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Real estate brokerage",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "The walk home."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Listings"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Buyer notes"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Aster Row"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Bell Mews"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Ridge End"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan viewing"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Viewing agenda",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.redfin.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Newspaper property pages",
+  "density": "Medium",
+  "desktopNotes": "Classified listings with side-by-side comparison · Compare two homes then check a daily trip preference",
+  "mobileNotes": "Check the aster row view and the the walk home. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Compare two homes then check a daily trip preference",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

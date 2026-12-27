@@ -1,0 +1,100 @@
+{
+  "id": "114",
+  "title": "Solmere Quay",
+  "audience": "Prospective residents and visitors",
+  "style": "Coastal travel poster",
+  "goal": "Design a district walk",
+  "strengths": "Explains the public realm before sales",
+  "tradeoffs": "No unit availability",
+  "rationale": "A district walk ties the homes to public spaces and amenities.",
+  "sector": "Construction and property",
+  "subsector": "New development",
+  "intent": "Design a district walk",
+  "visual": "Coastal travel poster / f7eddc 113e52 124d62 ffffff f2ceaa",
+  "layout": "Waterfront panorama with destination selector",
+  "interaction": "Build a timed preview route through a mixed-use neighborhood",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.hudsonyardsnewyork.com/",
+      "takeaway": "Organize a mixed-use destination around what visitors want to do there."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "New development",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Meet the water."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Destinations"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "District story"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Tide square"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Arcade"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Garden deck"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan a walk"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Quay itinerary",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.hudsonyardsnewyork.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Coastal travel poster",
+  "density": "Medium",
+  "desktopNotes": "Waterfront panorama with destination selector · Build a timed preview route through a mixed-use neighborhood",
+  "mobileNotes": "Check the tide square view and the meet the water. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Build a timed preview route through a mixed-use neighborhood",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

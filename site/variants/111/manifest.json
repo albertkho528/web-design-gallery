@@ -1,0 +1,100 @@
+{
+  "id": "111",
+  "title": "Ledger Grove",
+  "audience": "Owners of small portfolios",
+  "style": "Quiet operations dashboard",
+  "goal": "Plan owner reporting",
+  "strengths": "Sets expectations for repeat work",
+  "tradeoffs": "Omits fees and leasing commissions",
+  "rationale": "A lightweight owner dashboard demonstrates what each reporting plan covers.",
+  "sector": "Construction and property",
+  "subsector": "Property management",
+  "intent": "Plan owner reporting",
+  "visual": "Quiet operations dashboard / eff4f6 122f40 13564d ffffff d7e6e7",
+  "layout": "Owner dashboard with expandable service register",
+  "interaction": "Translate unit count and reporting cadence into annual review load",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.realpropertymgt.com/",
+      "takeaway": "Separate the types of properties managed from the services owners can request."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Property management",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "A clearer month-end."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Service plans"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Owner handbook"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Essentials"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Caretaker"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Steward"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Model reporting"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Owner calendar",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.realpropertymgt.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Quiet operations dashboard",
+  "density": "Medium",
+  "desktopNotes": "Owner dashboard with expandable service register · Translate unit count and reporting cadence into annual review load",
+  "mobileNotes": "Check the essentials view and the a clearer month-end. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Translate unit count and reporting cadence into annual review load",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

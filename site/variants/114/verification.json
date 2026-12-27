@@ -1,0 +1,122 @@
+{
+  "id": "114",
+  "features": [
+    "Build a timed preview route through a mixed-use neighborhood",
+    "Destinations",
+    "District story",
+    "Tide square",
+    "Arcade",
+    "Garden deck",
+    "Plan a walk",
+    "Edit or accept local selections",
+    "Quay itinerary"
+  ],
+  "flow": "Build a timed preview route through a mixed-use neighborhood",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#browse",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#browse",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-1",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-1",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-2",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-2",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-3",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-3",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

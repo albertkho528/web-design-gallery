@@ -1,0 +1,100 @@
+{
+  "id": "112",
+  "title": "Brickberry",
+  "audience": "Apartment seekers",
+  "style": "Playful floor-plan atlas",
+  "goal": "Shortlist a rental tour",
+  "strengths": "Quick comparison without registration",
+  "tradeoffs": "Simulated inventory only",
+  "rationale": "A visible ceiling and drawn plans let renters narrow the list before rehearsing a visit.",
+  "sector": "Construction and property",
+  "subsector": "Rental leasing",
+  "intent": "Shortlist a rental tour",
+  "visual": "Playful floor-plan atlas / fff9ed 342153 6031a9 ffffff e8d9ff",
+  "layout": "Price filter over illustrated floor plans",
+  "interaction": "Filter by asking rent and test a move window against a monthly cap",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.avaloncommunities.com/",
+      "takeaway": "Bring community discovery and renter next steps into the same journey."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Rental leasing",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Find your little corner."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Apartments"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Tour guide"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Pip studio"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Plum one"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Bramble two"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Try a tour"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Rental tour card",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.avaloncommunities.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Playful floor-plan atlas",
+  "density": "Medium",
+  "desktopNotes": "Price filter over illustrated floor plans · Filter by asking rent and test a move window against a monthly cap",
+  "mobileNotes": "Check the pip studio view and the find your little corner. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Filter by asking rent and test a move window against a monthly cap",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
