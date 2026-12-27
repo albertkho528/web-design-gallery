@@ -1,6 +1,5 @@
 (()=>{
 const n=Number(document.body.dataset.page)
-if(!n)return
 const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)]
 const {i,articles:a,names,urls,title}=JSON.parse($('#model').textContent)
 const key='kho-demo-'+i
@@ -9,8 +8,16 @@ try{s=JSON.parse(sessionStorage.getItem(key))||{}}catch{}
 // File browsers may isolate sessionStorage for each physical page.
 // Transfer only this demo's numeric and boolean choices on local navigation.
 const fileMode=location.protocol==='file:'
-if(fileMode){
- const raw=new URLSearchParams(location.search).get('choices')
+let fallback=!fileMode&&location.hash.startsWith('#choices=')
+function storageNotice(){
+ if(document.getElementById('demoStorage'))return
+ const info=document.createElement('p');info.id='demoStorage';info.setAttribute('role','status')
+ info.textContent='Browser storage unavailable. This demo carries choices in the page address. Keep this tab open.'
+ const main=document.querySelector('main')||document.body;main.prepend(info)
+}
+if(fallback)storageNotice()
+if(fileMode||fallback){
+ const raw=new URLSearchParams(fileMode?location.search:location.hash.slice(1)).get('choices')
  if(raw)try{
   const draft=JSON.parse(raw)
   s={}
@@ -20,15 +27,37 @@ if(fileMode){
   }
  }catch{}
 }
-const localPath=url=>fileMode?url+'?choices='+encodeURIComponent(JSON.stringify(s)):url
-if(fileMode)document.addEventListener('click',event=>{
+function safeChoices(){
+ const draft={}
+ for(const [k,v] of Object.entries(s)){
+  if(/^[123](-[0123])?$/.test(k)&&(typeof v==='boolean'||(Number.isInteger(v)&&v>=0&&v<=100)))draft[k]=v
+
+ }
+ return 'choices='+encodeURIComponent(JSON.stringify(draft))
+}
+const localPath=url=>fileMode?url+'?'+safeChoices():fallback?url+'#'+safeChoices():url
+document.addEventListener('click',event=>{
+ if(!fileMode&&!fallback)return
+ const inPage=event.target.closest('a[href^="#"]')
+ if(fallback&&inPage){
+  const target=document.getElementById(inPage.hash.slice(1))
+  if(target){event.preventDefault();target.tabIndex=-1;target.focus();target.scrollIntoView()}
+  return
+ }
  const a=event.target.closest('a[href]')
  if(!a||!/^[-a-z0-9]+\.html$/.test(a.getAttribute('href')))return
  event.preventDefault()
  location.assign(localPath(a.getAttribute('href')))
 })
-function save(){try{sessionStorage.setItem(key,JSON.stringify(s))}catch{}}
+function save(){
+ if(!fallback)try{sessionStorage.setItem(key,JSON.stringify(s));return}catch{fallback=!fileMode}
+ if(fallback){
+  storageNotice()
+  try{history.replaceState(history.state,'','#'+safeChoices())}catch{}
+ }
+}
 const feedback=text=>$('#feedback').textContent=text
+if(!n)return
 const next=()=>{save();location.assign(localPath(urls[n+1]))}
 const result=$('#result')
 const entry=(k,content)=>'<div class="record"><h2>'+a[k-1][0]+'</h2><p>'+content+'</p><a href="'+urls[k]+'">Revisit '+names[k]+' ↗</a></div>'

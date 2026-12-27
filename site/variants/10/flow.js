@@ -51,7 +51,9 @@ function render(){
  form.onsubmit=e=>{
  e.preventDefault();
  const data=new FormData(form);
- location.href=paths[4]+'#'+fields.map((_,i)=>Number(data.get('q'+i))).join(',');
+ const hash='#'+fields.map((_,i)=>Number(data.get('q'+i))).join(',');
+ try{history.replaceState(history.state,'',hash)}catch{}
+ location.href=paths[4]+hash;
  };
  return;
  }
@@ -88,7 +90,7 @@ function render(){
  const w=a-2*b-(c-1)*16;
 row('Canvas · '+a+' px',b+' px margins, '+c+' columns, 16 px gutters.');row('Column width · '+(w/c).toFixed(2)+' px',a+' px total less '+2*b+' px of outer margins and '+(c-1)*16+' px of gutters. '+(w/c<150?'Narrow columns. Span multiple tracks for body text.':'Check line length against your longest project name.'));
 const grid=document.createElement('div');grid.style.cssText='display:flex;height:130px;padding-inline:'+100*b/a+'%;gap:'+100*16/(a-b*2)+'%;outline:1px solid';
-grid.setAttribute('aria-hidden','true');for(let k=0;k<c;k++){const band=document.createElement('div');band.style.cssText='flex:1;background:#ffea6244;border-inline:1px solid #ffea62';grid.append(band)}result.append(grid);
+grid.setAttribute('aria-hidden','true');for(let k=0;k<c;k++){const band=document.createElement('div');band.style.cssText='flex:1;min-width:0;background:linear-gradient(90deg,#ffea62 1px,#ffea6244 1px calc(100% - 1px),#ffea62 calc(100% - 1px))';grid.append(band)}result.append(grid);
  }
  save.onclick=()=>{
  const url=URL.createObjectURL(new Blob([document.title+'\nLocal demo\n\n'+result.innerText+'\n\n'+end.split('|')[1]],{type:'text/plain'}));

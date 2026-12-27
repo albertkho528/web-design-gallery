@@ -6,7 +6,7 @@ Responsive website studies for choosing a website direction. Search, filter by p
 
 Open `site/index.html` directly, or run `python3 -m http.server 8000 --directory site --bind 127.0.0.1` and visit http://127.0.0.1:8000/. No install or build is needed. In the portable archive, open the top-level `index.html`.
 
-Favorites use browser storage when available. File storage behavior varies by browser. Notes stay in memory until reload. Contact and pricing demos send nothing. The site uses no analytics, external fonts, API or database.
+Favorites sync across tabs when browser storage is available. A storage warning means changes are temporary. For demos 11–20, a storage failure keeps numeric and boolean sample choices in the local page fragment during navigation. Public gallery links and design briefs omit these choices. File storage behavior varies by browser. Notes stay in memory until reload. Contact and pricing demos send nothing. The site uses no analytics, external fonts, API or database.
 
 ## Edit and test
 

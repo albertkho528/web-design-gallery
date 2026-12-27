@@ -43,7 +43,9 @@ function render(){
  form.onsubmit=e=>{
  e.preventDefault();
  const data=new FormData(form);
- location.href=paths[4]+'#'+fields.map((_,i)=>Number(data.get('q'+i))).join(',');
+ const hash='#'+fields.map((_,i)=>Number(data.get('q'+i))).join(',');
+ try{history.replaceState(history.state,'',hash)}catch{}
+ location.href=paths[4]+hash;
  };
  return;
  }

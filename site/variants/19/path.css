@@ -106,6 +106,7 @@
 .v19 .data>div:nth-child(odd){border-right:3px solid}
 .v19 .data h2{font:700 16px monospace;text-transform:uppercase}
 .v19 .data p{font:clamp(18px,1.7vw,28px)/1.35 Arial}
+.v19 .tools>a{display:flex;width:fit-content;max-width:100%;min-height:44px;align-items:center}
 .v19 .tools button{margin:6px 0}
 .v19 .tools button[aria-pressed=true]{background:#d4ff00;color:#080808}
 .v20 .story{display:grid;grid-template-columns:1fr 1fr;gap:6vw}

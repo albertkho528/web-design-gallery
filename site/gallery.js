@@ -20,7 +20,30 @@ function element(tag,parent,content){
 }
 let interior=false;
 let saved=new Set(),pairs=new Set(),only=false,collection='',page=1,phone=false,current,fromCompare=false;
-try{saved=new Set(JSON.parse(localStorage.getItem(storeKey)||'[]').filter(id=>lookup.has(id)))}catch{}
+// Pending actions stay local if browser storage is unavailable.
+const pending=new Map();
+function loadSaved(){
+  const data=JSON.parse(localStorage.getItem(storeKey)||'[]');
+  const latest=new Set((Array.isArray(data)?data:[]).filter(id=>lookup.has(id)));
+  for(const [id,add] of pending)add?latest.add(id):latest.delete(id);
+  saved=latest;
+}
+function readSaved(){try{loadSaved()}catch{/* Keep the last readable choices. */}}
+readSaved();
+window.addEventListener('storage',event=>{
+  if(event.key!==storeKey && event.key!==null)return;
+  readSaved();
+  if(only&&!box.open&&!viewer.open){
+    const active=document.activeElement;
+    const card=active?.closest('article[data-id]');
+    render();
+    if(card){
+      const next=grid.querySelector('[data-id="'+card.dataset.id+'"]');
+      (next?.querySelector('.'+active.classList[0])||favorites).focus({preventScroll:true});
+    }
+  }else sync();
+  if(brief.open)refreshBrief();
+});
 const searchText=x=>[x.id,x.task,x.routes.map(r=>r.label).join(" "),x.title,x.sector,x.keywords,x.collection,x.rationale,x.description,...Object.keys(notes).map(key=>x[key])].join(' ').toLowerCase();
 const index=new Map(catalog.map(x=>[x.id,searchText(x)]));
 const sectorPicker={value:''}, controls={}, general='General studies';
@@ -76,7 +99,7 @@ function combo(parent,id,label,control,choose){
   };
   function mark(i){
     cursor=i;
-    for(const [j,el] of [...list.children].entries())el.setAttribute('aria-selected',String(i===j));
+    for(const [j,el] of [...list.querySelectorAll('[role=option]')].entries())el.setAttribute('aria-selected',String(i===j));
     if(i<0){input.removeAttribute('aria-activedescendant');return}
     const target=list.children[i];input.setAttribute('aria-activedescendant',target.id);
     if(target.offsetTop<list.scrollTop)list.scrollTop=target.offsetTop;
@@ -198,8 +221,24 @@ function sync(){
   if(current)mark(byId('saveCurrent'),current);
 }
 function save(x){
-  saved.has(x.id)?saved.delete(x.id):saved.add(x.id);
-  try{localStorage.setItem(storeKey,JSON.stringify([...saved]))}catch{}
+  const add=!saved.has(x.id);
+  pending.set(x.id,add);
+  add?saved.add(x.id):saved.delete(x.id);
+  try{
+    loadSaved();
+    localStorage.setItem(storeKey,JSON.stringify([...saved]));
+    pending.clear();
+    byId('saveWarning')?.remove();
+    if(viewer.open)text('linkStatus','');
+  }catch{
+    let warning=byId('saveWarning');
+    if(!warning){
+      warning=document.createElement('p');warning.id='saveWarning';warning.setAttribute('role','status');
+      byId('browse').after(warning);
+    }
+    warning.textContent='Storage unavailable. Shortlist changes are temporary. Download your brief before leaving.';
+    if(viewer.open)text('linkStatus','Temporary shortlist. Download before leaving.');
+  }
   if(only&&!viewer.open&&!box.open){render();favorites.focus()}else sync();
 }
 function pair(x){
@@ -240,6 +279,15 @@ function jump(i,link=true,state=""){
   const target=new URL(byId('full').href);
   // Pages redirects index.html to its directory. Keep hash changes in the same document.
   if(location.protocol!=='file:')target.pathname=target.pathname.replace(/\/index\.html$/, '/');
+  // Retain allowlisted demo choices inside this preview only. Never add
+  // temporary draft state to the public route or the brief.
+  if(+current.id>=11 && +current.id<=20){
+    try{
+      const active=new URL(frame.contentWindow.location.href);
+      if(active.origin===target.origin && active.pathname.startsWith(new URL(path(current),location.href).pathname)
+         && active.hash.startsWith('#choices='))target.hash=active.hash;
+    }catch{/* A local file can have an opaque origin. */}
+  }
   frame.src=target.href;
   // An interactive document can take input while illustrations are still loading.
   cancelAnimationFrame(previewCheck);
@@ -322,7 +370,7 @@ function route(){
 viewer.onclose=()=>{
   frame.removeAttribute('src');updateHash('');
   if(fromCompare){compare();byId('closeCompare').focus();fromCompare=false}
-  else if(only&&!saved.has(current.id)){render();favorites.focus()}
+  else if(only){render();favorites.focus()}
 };
 box.onclose=()=>{if(only){render();favorites.focus()}};
 function size(m){phone=m;press(byId('desktop'),!m);press(byId('mobile'),m);fit()}
@@ -355,14 +403,20 @@ function briefList(parent,items){
     element('div',li,item.details);
     element('p',li,item.task);
   }
-  if(!items.length)parent.textContent='Your shortlist is empty. Use Save on any design to include it.';
+  if(!items.length)element('li',parent,'Your shortlist is empty. Use Save on any design to include it.');
 }
-function briefOpen(){
+function refreshBrief(){
+  const focused=byId('shortlist').contains(document.activeElement)?document.activeElement.href:null;
   const list=byId('shortlist');list.replaceChildren();
   briefList(list,chosen());
-  brief.showModal();
+  if(pending.size)element('li',list,'Temporary changes. Download before leaving.');
+  if(focused)(Array.from(list.querySelectorAll('a')).find(a=>a.href===focused)||byId('intent')).focus({preventScroll:true});
+}
+function briefOpen(){
+  readSaved();refreshBrief();brief.showModal();
 }
 function downloadBrief(format='txt'){
+  readSaved();
   const items=chosen(), goals=byId('intent').value, notes=byId('notes').value;
   let file;
   if(format==='html'){
@@ -390,9 +444,9 @@ function downloadBrief(format='txt'){
 }
 function turn(delta){page+=delta;render();byId('browse').focus();byId('browse').scrollIntoView()}
 on('prev',()=>turn(-1));on('next',()=>turn(1));
-on('wide',()=>{grid.classList.remove('phone');interior=false;refresh()});
-on('narrow',()=>{grid.classList.add('phone');interior=false;refresh()});
-on('interiors',()=>{grid.classList.remove('phone');interior=true;refresh()});
+on('wide',()=>{grid.classList.remove('phone');interior=false;render()});
+on('narrow',()=>{grid.classList.add('phone');interior=false;render()});
+on('interiors',()=>{grid.classList.remove('phone');interior=true;render()});
 let browseState=null;
 const filterControls=[sectorPicker,query,...Object.keys(fields).map(select)];
 

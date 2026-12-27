@@ -31,4 +31,4 @@ files.forEach((b,i)=>b.onclick=()=>{
  $('#path').textContent='cat ./'+b.lastChild.textContent.trim();
  $('section').innerHTML='<h2>'+titles[i]+'</h2>'+details[i];
 });
-document.addEventListener('keydown',e=>{if(!modal.open&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&/^[123]$/.test(e.key))files[e.key-1].click()});
+document.addEventListener('keydown',e=>{if(files.includes(document.activeElement)&&!modal.open&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&/^[123]$/.test(e.key))files[e.key-1].click()});

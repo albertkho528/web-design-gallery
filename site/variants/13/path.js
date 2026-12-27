@@ -7,25 +7,58 @@ try{values=JSON.parse(sessionStorage.getItem(key))||{}}catch{}
 // File browsers may isolate sessionStorage for each physical page.
 // Transfer only this demo's numeric and boolean choices on local navigation.
 const fileMode=location.protocol==='file:'
-if(fileMode){
- const raw=new URLSearchParams(location.search).get('choices')
+let fallback=!fileMode&&location.hash.startsWith('#choices=')
+function storageNotice(){
+ if(document.getElementById('demoStorage'))return
+ const info=document.createElement('p');info.id='demoStorage';info.setAttribute('role','status')
+ info.textContent='Browser storage unavailable. This demo carries choices in the page address. Keep this tab open.'
+ const main=document.querySelector('main')||document.body;main.prepend(info)
+}
+if(fallback)storageNotice()
+if(fileMode||fallback){
+ const raw=new URLSearchParams(fileMode?location.search:location.hash.slice(1)).get('choices')
  if(raw)try{
   const draft=JSON.parse(raw)
   values={}
   for(const [k,v] of Object.entries(draft)){
    if(/^[123](-[0123])?$/.test(k)&&(typeof v==='boolean'||(Number.isInteger(v)&&v>=0&&v<=100)))values[k]=v
    if(k==='extras'&&Array.isArray(v))values.extras=v.filter(i=>[0,1,2].includes(i))
+   if(id===13&&k==='duration'&&/^\d+$/.test(String(v))&&Number(v)>=15&&Number(v)<=60&&Number(v)%5===0)values.duration=String(v)
+   if(id===15&&k==='count'&&/^\d+$/.test(String(v))&&Number(v)>=1&&Number(v)<=100)values.count=String(v)
   }
  }catch{}
 }
-const localPath=url=>fileMode?url+'?choices='+encodeURIComponent(JSON.stringify(values)):url
-if(fileMode)document.addEventListener('click',event=>{
+function safeChoices(){
+ const draft={}
+ for(const [k,v] of Object.entries(values)){
+  if(/^[123](-[0123])?$/.test(k)&&(typeof v==='boolean'||(Number.isInteger(v)&&v>=0&&v<=100)))draft[k]=v
+  if(k==='extras'&&Array.isArray(v))draft.extras=v.filter(i=>[0,1,2].includes(i))
+   if(id===13&&k==='duration'&&/^\d+$/.test(String(v))&&Number(v)>=15&&Number(v)<=60&&Number(v)%5===0)draft.duration=String(v)
+   if(id===15&&k==='count'&&/^\d+$/.test(String(v))&&Number(v)>=1&&Number(v)<=100)draft.count=String(v)
+ }
+ return 'choices='+encodeURIComponent(JSON.stringify(draft))
+}
+const localPath=url=>fileMode?url+'?'+safeChoices():fallback?url+'#'+safeChoices():url
+document.addEventListener('click',event=>{
+ if(!fileMode&&!fallback)return
+ const inPage=event.target.closest('a[href^="#"]')
+ if(fallback&&inPage){
+  const target=document.getElementById(inPage.hash.slice(1))
+  if(target){event.preventDefault();target.tabIndex=-1;target.focus();target.scrollIntoView()}
+  return
+ }
  const a=event.target.closest('a[href]')
  if(!a||!/^[-a-z0-9]+\.html$/.test(a.getAttribute('href')))return
  event.preventDefault()
  location.assign(localPath(a.getAttribute('href')))
 })
-const save=()=>{try{sessionStorage.setItem(key,JSON.stringify(values))}catch{}}
+function save(){
+ if(!fallback)try{sessionStorage.setItem(key,JSON.stringify(values));return}catch{fallback=!fileMode}
+ if(fallback){
+  storageNotice()
+  try{history.replaceState(history.state,'','#'+safeChoices())}catch{}
+ }
+}
 const route=n=>names[n].toLowerCase().replaceAll(' ','-')+'.html'
 const go=n=>{save();location.href=localPath(route(n))}
 const page=Number(document.body.dataset.page||0)
