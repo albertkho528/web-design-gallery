@@ -6,7 +6,15 @@ const put=(q,t)=>$(q).textContent=t;
 const items=['Clay mug','Tea bowl','Salt jar','Pourer','Bud vase'],qty=[21,15,6,14,9];let k=0,log=[];
 $('#items').innerHTML=items.map((x,i)=>'<button><div><i style="background:'+['#df8f62','#9bac9e','#dab56d','#776660','#bf8163'][i]+'"></i>'+x+'</div><span></span></button>').join('');
 function update(){press('#items button',k);put('h2',items[k]);put('output',qty[k]);$('nav button').disabled=!qty[k];all('nav button')[1].disabled=qty[k]>=9999;all('#items span').forEach((x,i)=>x.textContent='A'+(i+1)+' / '+qty[i])}
-bind('#items button',i=>{k=i;update()});bind('nav button',i=>{qty[k]+=i?1:-1;log.unshift('<p>'+items[k]+' '+(i?'+1':'−1')+' = '+qty[k]+'</p>');$('#history').innerHTML=log.join('');update()});update()
+let pending=null;
+bind('#items button',i=>{k=i;update()});
+bind('nav button',i=>{
+ qty[k]+=i?1:-1;
+ if(pending?.bin===k){
+  if(i)pending.received++;
+  else pending.removed++;
+ }
+ log.unshift('<p>'+items[k]+' '+(i?'+1':'−1')+' = '+qty[k]+'</p>');$('#history').innerHTML=log.join('');update()});update()
 ;(()=>{
 const pages=["Inventory", "Stocktake", "Reconcile", "Journal"],paths=["home", "stocktake", "reconcile", "journal"];
 
@@ -40,15 +48,30 @@ function mount(render,more){
  window.addEventListener('hashchange',load);load()
 }
 
-let pending=null,posted=false;
+let posted=false;
 function renderPage(r){
  if(r===1){
  view('Count every piece in the selected bin. Change bins in Inventory.',row('Selected bin','A'+(k+1)+' · '+items[k])+row('On hand',qty[k])+field('Physical count','Whole pieces')+choices('Reason',['Cycle count','Damaged ware','New delivery'])+saveBtn('Review difference'));
- if(pending&&pending[0]===k){$('#entry').value=pending[1];$('#panel select').value=pending[2]}
- $('#save').onclick=()=>{const s=$('#entry').value.trim();if(!/^[0-9]{1,4}$/.test(s)){put('#error','Use a whole number from 0 to 9999.');return}pending=[k,+s,$('#panel select').value];posted=false;go(2)}
+ if(pending?.bin===k){$('#entry').value=pending.count;$('#panel select').value=pending.reason}
+ $('#save').onclick=()=>{
+  const s=$('#entry').value.trim();
+  if(!/^[0-9]{1,4}$/.test(s)){put('#error','Use a whole number from 0 to 9999.');return}
+  // Recounting the same bin keeps the movements since its first review.
+  if(pending?.bin!==k)pending={bin:k,opening:qty[k],received:0,removed:0};
+  pending.count=+s;
+  pending.reason=$('#panel select').value;
+  posted=false;go(2)
+ }
  }else if(r===2){
  if(!pending)return view('No count waiting.',link(1,'Start a count'));
- const [j,n,reason]=pending;view(items[j]+' · '+reason,row('Current',qty[j])+row('Counted',n)+row('Difference',n-qty[j])+saveBtn('Apply correction')+link(1,'Recount'));
+ const {bin:j,count:n,reason,opening,received,removed}=pending;
+ const changes=[];
+ if(received)changes.push('Receipt +'+received);
+ if(removed)changes.push('Removal −'+removed);
+ const movement=changes.length?changes.join(' · ')+' since first review ('+opening+' → '+qty[j]+').':'No changes since first review.';
+ const context='<p id="correction-context"><strong>Bin A'+(j+1)+' · '+esc(items[j])+'</strong><br>'+esc(movement)+'</p>';
+ view(items[j]+' · '+reason,row('Current',qty[j])+row('Counted',n)+row('Difference',n-qty[j])+context+saveBtn('Apply correction')+link(1,'Recount'));
+ $('#save').setAttribute('aria-describedby','correction-context');
  $('#panel a').onclick=()=>{k=j;update()};
  $('#save').onclick=()=>{log.unshift('<p>'+items[j]+' · '+reason+' · '+qty[j]+' to '+n+'</p>');qty[j]=n;update();$('#history').innerHTML=log.join('');pending=null;posted=true;go(3)}
  }else view(posted?'Count posted.':'Adjustment history for this session.',(log.length?log.join(''):box('No adjustments','Use the stock slip or post a count.'))+link(0,'Return to inventory'))
