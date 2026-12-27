@@ -1,106 +1,90 @@
 (()=>{
-const page=+document.body.dataset.page;
-const {nameOf,names,paths}={"nameOf": "Quiet identity", "names": ["Index", "Web cases", "Finance cases", "Outline", "Draft"], "paths": ["index.html", "web-work.html", "finance.html", "conversation.html", "draft.html"]};
-const root=document.getElementById('workspace'), get=id=>document.getElementById(id);
-const old=/^#(?:classic$|[^!])/.test(location.hash)&&page>=3;
-if(old){
- document.body.className='inside p'+page;
- document.querySelector('link[href="journey.css"]').remove();
- document.title='Original worksheet · '+nameOf;
- document.body.innerHTML=get('classic').innerHTML;
- const script=document.createElement('script');script.src='flow.js';document.body.append(script);
-}else{
- const initial=location.hash.startsWith('#!')?new URLSearchParams(location.hash.slice(2)):new URLSearchParams();
- const state={}, defaults={},rules={};
- let bad=false;
- function field(key,value,pattern){
-  defaults[key]=String(value);rules[key]=pattern;
-  const saved=initial.get(key);
-  if(saved!==null&&!pattern.test(saved))bad=true;
-  state[key]=saved!==null&&pattern.test(saved)?saved:defaults[key];
- }
- const num=(key,n)=>field(key,n,/^\d{0,6}(?:\.\d{0,3})?$/);
- const choose=(k,n,max)=>field(k,n,new RegExp('^[0-'+max+']$'));
- const numOK=(k,l,h,step=1)=>state[k]!==''&&+state[k]>=l&&+state[k]<=h&&Math.abs(+state[k]/step-Math.round(+state[k]/step))<1e-7;
- const hash=()=> '#!'+new URLSearchParams(state);
- const link=(i,t=names[i],cl='')=>`<a class="${cl}" data-route="${i}" href="${paths[i]+hash()}" ${i===page?'aria-current="page"':''}>${t}</a>`;
- const btn=(key,value,text,active=false)=>`<button type="button" data-do="${key}" data-val="${value}" ${active?'aria-pressed="true"':''}>${text}</button>`;
- const options=(key,choices,label)=>`<label>${label}<select data-field="${key}">${choices.map((x,i)=>`<option value="${i}" ${+state[key]===i?'selected':''}>${x}</option>`).join('')}</select></label>`;
- const input=(k,label,lo,hi,step=1)=>`<label>${label}<input data-field="${k}" type="number" min="${lo}" max="${hi}" step="${step}" required value="${state[k]}"></label>`;
- const dollars=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
- const error=msg=>{const el=get('alert');el.textContent=msg;el.focus()};
- const message=msg=>{get('info').textContent=msg};
- const go=i=>{if(sync()){if(i===page){refresh();root.focus();return}location.href=paths[i]+hash()}};
- const download=(text,suffix='txt')=>{
- const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=nameOf+'.'+suffix;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
- };
- function sync(){
-  try{history.replaceState(history.state,'',hash())}
-  catch{error('The browser blocked saving this address. Copy the current choices before leaving.');return false}
-  connect();return true
- }
- function connect(){
- document.querySelectorAll('a').forEach(a=>{const i=paths.indexOf(a.getAttribute('href')?.split('#')[0]);if(i>=0&&!a.hasAttribute('data-classic'))a.href=paths[i]+hash()});
- }
- function refresh(focus){
- const active=document.activeElement,d=active?.dataset;
- const target=focus||(d?.do?'[data-do="'+d.do+'"][data-val="'+d.val+'"]':d?.field?'[data-field="'+d.field+'"]':null);
- root.innerHTML=view();connect();
- if(target)(root.querySelector(target)||root.querySelector('h1')||root).focus({preventScroll:true});
- }
- function mount(){
- if([...initial.keys()].some(k=>!(Object.hasOwn(rules,k)))||[...initial.keys()].length!==new Set(initial.keys()).size)bad=true;
- if(bad){Object.assign(state,defaults);error('Invalid saved choices. Defaults shown. Reset to clear this address.')}
- document.querySelectorAll('a.skip').forEach(a=>a.onclick=e=>{e.preventDefault();const el=get('content')||root;el.focus();el.scrollIntoView()});
- refresh();
- document.addEventListener('click',e=>{
- const b=e.target.closest('button[data-do]');if(!b)return;
- get('alert').textContent='';get('info').textContent='';
- const {do:key,val:v}=b.dataset;
- if(key==='reset'){Object.assign(state,defaults);bad=false;sync();refresh();message('Current choices reset. Earlier addresses and downloaded copies are unchanged.');return}
- action(key,v);
- });
- root.addEventListener('input',e=>{
- const k=e.target.dataset.field;if(!k)return;
- const val=e.target.value;
- if(!rules[k].test(val)){error('Check the format. Edit this field before continuing.');e.target.value=state[k];return}
- get('alert').textContent='';get('info').textContent='';
- state[k]=val;sync();change(k);
- });
- window.addEventListener('hashchange',()=>location.reload());
- window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
- }
-field('order','',/^(?!.*(.).*\1)[0-3]{0,4}$/);choose('topic',0,3);choose('end',0,2);
-const labels=[['A · Product enquiry','B · Languages'],['A · CMS','B · Page titles'],['A · Benchmark','B · Risk'],['A · Refinancing','B · Loss']];
-const cases=[
- ['Waterstop','Design and development','A waterproofing supplier in Batam needs to connect a product with the question a buyer wants to ask.','I designed and built the three-language catalogue and its interactive product presentation.','My role spans design and implementation. No other credit is claimed here.','A WhatsApp enquiry is available at the product level.','How does the enquiry keep a specific item in view?','How should the same product read in three languages?'],
- ['INTI Kepri','Front end and SEO','An editorial website needs structure for both visitors and future publishing.','I designed the interface and built the front end, including SEO.','Vincent Yongky Pratama built the infrastructure and CMS.','The interface and CMS responsibilities have separate owners.','Where does the page design depend on the CMS?','How would you review a new page title?'],
- ['Bitcoin research','Team analysis','A CUFE course project asks whether recent prices help predict tomorrow’s return.','I worked as part of the course team. We tested 30-day momentum and trailing volatility.','Team research. The results belong to the group.','On held-out 2024–2025 data, our forecast fell short of the historical mean.','Why use the historical mean as a baseline?','How does the volatility result differ?'],
- ['Market Lab','Interactive learning','A simulated money market puts a lender in front of a fictional shipyard promise.','I build interactive learning tools. This example links the assumed recovery to a visible payoff.','The shipyard is a fictional borrower.','A $9,918.48 purchase and $7,000 repayment leave a $2,918.48 loss.','How would you introduce the risk of refinancing?','Which assumption changes the loss most directly?']
-];
-cases.forEach((_,i)=>choose('q'+i,0,1));
+const page=+document.body.dataset.page,main=document.querySelector('main'),get=id=>document.getElementById(id)
+if(page>=3&&/^#(?:classic$|[0-9.,]+$)/.test(location.hash)){
+ document.body.className='inside p'+page;document.querySelector('link[href="journey.css"]').remove();document.title='Original worksheet · Quiet identity';document.body.innerHTML=get('classic').innerHTML;const script=document.createElement('script');script.src='flow.js';document.body.append(script);return
+}
+const paths=['index.html','web-work.html','finance.html','conversation.html','draft.html'],labels=['Index','Web cases','Finance cases','Credit check','Record'],legacy=[
+  "How does the enquiry keep a specific item in view?",
+  "How should the same product read in three languages?",
+  "Where does the page design depend on the CMS?",
+  "How would you review a new page title?",
+  "Why use the historical mean as a baseline?",
+  "How does the volatility result differ?",
+  "How would you introduce the risk of refinancing?",
+  "Which assumption changes the loss most directly?"
+],
+cases=[
+ ['Waterstop','Product inquiry','A catalog rehearsal follows a sample fitting from the language switcher to a draft inquiry. Who owned the handoff?',['Lay out the product tile','Connect the inquiry button'],['Layout desk','Integration desk','Language desk'],[
+ ['UI 14','Layout desk','Initialed the drawing for the tile, including the stock code and inquiry position.'],
+ ['QA 05','Language desk','Reviewed the French button label. No layout or code was assigned in this pass.'],
+ ['JS 09','Integration desk','Bound the inquiry button to the selected fitting and checked the code in a local draft.']],[0,2]],
+ ['INTI Kepri','Editorial system','An issue proof and its publishing tool have different authors. A sign-off is not a build credit.',['Build the issue header','Configure the publishing schema'],['Publishing desk','Interface desk','Copy desk'],[
+ ['CMS 06','Publishing desk','Created the publishing schema and mapped the required title and byline fields.'],
+ ['ED 18','Copy desk','Approved the headline. The issue header already existed at this point.'],
+ ['UI 11','Interface desk','Implemented the responsive issue header and the two-line title treatment.']],[2,0]],
+ ['Bitcoin research','Research exercise','A simulated return worksheet separates the person specifying the benchmark from the person checking a risk calculation. No financial results are asserted.',['Define the reference forecast','Validate the risk column'],['Calculations desk','Methods desk','Review desk'],[
+ ['QA 08','Review desk','Compared each risk entry with an independent check. Signed the validation sheet.'],
+ ['M 17','Methods desk','Specified the expanding historical mean as the reference forecast in the study plan.'],
+ ['C 04','Calculations desk','Generated a sample price series. No validation task appears in this entry.']],[1,0]],
+ ['Market Lab','Learning prototype','A mock lending lesson separates writing a scenario from implementing its payoff display.',['Write the shipyard scenario','Program the recovery control'],['Story desk','Illustration desk','Simulation desk'],[
+ ['A 12','Illustration desk','Supplied a crane silhouette for the lesson cover. The scenario was already written.'],
+ ['D 03','Simulation desk','Connected the recovery control to the payoff display and checked both endpoints.'],
+ ['S 02','Story desk','Drafted the narrative of a shipyard waiting for a replacement loan.']],[2,1]]
+]
+const initial=new URLSearchParams(location.hash.startsWith('#!')?location.hash.slice(2):''),defaults={topic:'0',order:'',end:'0',q0:'0',q1:'0',q2:'0',q3:'0',c0:'0000',c1:'0000',c2:'0000',c3:'0000',opened:'0000'}
+let state={...defaults},invalid=false
+for(const [k,v] of initial){
+ let re=k==='order'?/^(?!.*(.).*\1)[0-3]{0,4}$/:k==='topic'?/^[0-3]$/:k==='end'?/^[0-2]$/:k==='opened'?/^[01]{4}$/:k.startsWith('c')?/^[0-3]{4}$/:/^[01]$/
+ if(Object.hasOwn(defaults,k)&&re.test(v)&&initial.getAll(k).length===1)state[k]=v;else invalid=true
+}
+const normalize=()=>{if(page===1&&+state.topic>1)state.topic='0';if(page===2&&+state.topic<2)state.topic='2'}
+const hash=()=> '#!'+new URLSearchParams(state),seq=(a,f)=>a.map(f).join(''),link=(i,t=labels[i],cl='')=>`<a class="${cl}" href="${paths[i]+hash()}" data-route="${i}">${t}</a>`
+function sync(){
+ try{history.replaceState(history.state,'',hash())}catch{invalid=true}
+ document.querySelectorAll('[data-route]').forEach(a=>{a.href=paths[a.dataset.route]+hash();if(+a.dataset.route===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+}
+function mark(i){return `<svg viewBox="0 0 320 260" aria-hidden="true"><rect width="320" height="260" fill="#dffe72"/><g fill="none" stroke="#252322" stroke-width="19">${seq([0,1,2,3],(_,j)=>`<path transform="translate(${25+j*35} ${210-j*12})" d="${['M0 0V-86A48 48 0 0 1 96-86V0','M0 0h100v-130H0Z','M0 0l30-94 28 42 42-91','M0 0q93-10 100-135'][i]}"/>`)}</g><text x="265" y="235" font-size="25" font-family="monospace">0${i+1}</text></svg>`}
+function credit(i,j){
+ const c=cases[i],v=state['c'+i],who=+v[j*2]-1,src=+v[j*2+1]-1,doc=c[5][src],name=c[4][who]
+ let reason=who<0?'Assign a contributor.':src<0?'Choose source evidence.':doc[1]!==name?'Unsupported credit. The source is signed by '+doc[1]+'.':c[6][j]!==src?'Unsupported credit. This source documents another activity.':'Verified'
+ return {reason,name,doc,ok:reason==='Verified',work:c[3][j]}
+}
+function select(j,k,t,a,v){return `<label>${t}<select id="cell${2*j+k}" data-cell="${2*j+k}">${seq(['Choose…',...a],(x,h)=>`<option value="${h}" ${h===v?'selected':''}>${x}</option>`)}</select></label>`}
+function assess(){
+ let i=+state.topic
+ for(let j of [0,1]){let result=credit(i,j);get('test'+j).className=result.ok?'yes':'no';get('test'+j).textContent=result.reason}
+ get('msg').textContent=''
+}
+function register(i){return `<div class="register">${seq(cases,(c,j)=>`<button id="case${j}" data-case="${j}" aria-pressed="${j===i}"><small>0${j+1} / ${j<2?'WEB':'FIN'}</small> <strong>${c[0]}</strong><span>${j===i?'●':'→'}</span></button>`)}</div>`}
 function view(){
- const ids=[...state.order],index=cases.map(([h,r],i)=>btn('case',i,'0'+(i+1)+' / '+r+' — '+h,+state.topic===i)).join('');
- if(!page)return `<h2>Responsibilities</h2><div class="register">${index}</div>${link(3,'Outline · '+ids.length,'jump')}`;
- if(page<3){
- const i=Math.floor(+state.topic/2)===page-1?+state.topic:(page-1)*2,c=cases[i];
- return `<div class="register">${index}</div><article><div><small>CASE 0${i+1} · ${c[1]}</small><h1>${c[0]}</h1><p>${c[2]}</p></div><dl>${['My part','Attribution','Evidence'].map((t,j)=>`<dt>${t}</dt><dd>${c[j+3]}</dd>`).join('')}</dl></article><section>${options('q'+i,labels[i],'Take one question from this case')}<p class="prompt">${c[6+(+state["q"+i])]}</p>${btn('take',i,ids.includes(String(i))?'Question collected ✓':'Collect question +')} ${link(3,'Edit outline ('+ids.length+')')}</section>`;
- }
- const list=ids.map((id,j)=>{const x=cases[id];return `<li><h2>${x[0]}</h2><p>${x[5]}</p>${page===3?options('q'+id,labels[id],'Question '+(j+1))+'<p data-caption="q'+id+'">'+x[6+(+state['q'+id])]+'</p>'+btn('remove',id,'Remove '+x[0]):'<strong>'+x[6+(+state['q'+id])]+'</strong>'}</li>`}).join('');
- if(page===3)return `<h1>Conversation outline</h1><p>Collect questions from at least two cases. Edit your prompts before making an unsent copy.</p><ol>${list}</ol><div class="register">${index}</div>${options('end',['No closing prompt','What would you revisit first?','How would you test this with a reader?'],'Closing prompt')}<button class="primary" data-do="assemble">Assemble outline →</button>`;
- if(ids.length<2)return `<h1>Draft conversation</h1><p>${ids.length} of two required questions collected. The outline keeps your questions in collection order and includes the evidence for each.</p><ol>${list}</ol>${link(3,'Collect two case questions','jump')}`;
- return `<article class="letter"><small>UNSENT / CONVERSATION WITH ALBERT</small><h1>Let’s talk through ${ids.length} projects.</h1><ol>${list}</ol><p>${['','What would you revisit first?','How would you test this with a reader?'][state.end]}</p></article>${link(3,'Edit outline','jump')} ${btn('copy','','Save text')}`
+ const i=+state.topic,c=cases[i],kind=i<2?1:2,v=state['c'+i],started=state.opened[i]==='1',checked=[credit(i,0),credit(i,1)],complete=started&&checked.every(x=>x.ok)
+ const sources=`<div class="sources">${seq(c[5],([id,name,n])=>`<article><small>${id} / SOURCE</small><p>${n}</p><strong>Signed · ${name}</strong></article>`)}</div>`
+ if(!page)return `<div class="index"><div><small>QI / Independent study</small><h1>Who did<br>the work?</h1><p>Follow one case from the original notes to an evidence-backed credit. Choose a file to open its three sources.</p></div><div>${register(i)}<p>Only the selected case appears in your record.</p></div></div><section class="ribbon">${mark(i)}<div><small>Active file / 0${i+1}</small><h2>${c[0]}</h2><p>${c[2]}</p>${link(kind,'Read the sources →','solid')}</div></section><section class="method"><h2>How to read a credit</h2><p>A signature identifies the desk. The note identifies the work. Check both before assigning credit. These fictional exercises make no claims about real project contributors.</p></section>`
+ if(page<3)return `<div class="dossier"><aside><p><strong>Case index</strong></p>${register(i)}</aside><article class="active" data-case-id="${i}"><small>Case 0${i+1} / ${c[1]}</small><h1>${c[0]}</h1><p>${c[2]}</p><h2>Source slips</h2>${sources}<button class="solid" id="take" data-val="${i}">${started?'Resume':'Check'} ${c[0]} credits →</button></article></div>`
+ if(!started)return `<section class="empty"><small>File 0${i+1} / ${c[0]}</small><h1>${page===3?'No credits assigned':'No verified record'}</h1><p>Start with the source slips for one case. Match each activity to its contributor and evidence.</p>${link(kind,'Open '+c[0],'solid')} ${link(0,'Change file')}</section>`
+ if(page===3)return `<section class="check"><small>Single case / ${c[0]}</small><h1>Verify the credits</h1><p>Choose the desk responsible for each activity and the signed source that shows its work.</p>${seq(checked,(x,j)=>`<fieldset><legend>${j+1} / ${x.work}</legend>${select(j,0,'Contributor',c[4],+v[j*2])}${select(j,1,'Source',c[5].map(x=>x[0]),+v[j*2+1])}<output id="test${j}" role="status"></output></fieldset>`)}<div class="actions"><button id="check" class="solid">Check and open record →</button>${link(kind,'Return to case')}</div><h2>Evidence / ${c[0]}</h2>${sources}</section>`
+ if(!complete)return `<section class="empty"><small>${c[0]}</small><h1>Record withheld</h1><p>${checked.filter(x=>!x.ok).length} of 2 activities still need support.</p>${link(3,'Resolve credits','solid')}</section>`
+ return `<article class="record"><small>Responsibility record · fictional exercise</small><h1>${c[0]}</h1>${seq(checked,x=>`<section><h2>${x.work}</h2><strong>${x.name}</strong><p>${x.doc[0]} — ${x.doc[2]}</p></section>`)}<p>Two credits checked against the fictional source file. No other credit inferred.</p></article><div class="actions"><button id="export" class="solid">Export record (.txt)</button>${link(3,'Edit assignments')}</div>`
 }
-function change(k){if(page===3&&k.startsWith('q'))root.querySelector('[data-caption="'+k+'"]').textContent=cases[k.slice(1)][6+(+state[k])];if(page===1||page===2)root.querySelector('.prompt').textContent=cases[k.slice(1)][6+(+state[k])]}
-function action(k,v){
- if(k==='case'){state.topic=v;return go(+v<2?1:2)}
- if(k==='assemble')return state.order.length<2?error('Choose a second case and collect its question.'):go(4);
- if(k==='copy')return download(root.querySelector('.letter').innerText);
- if(k==='take'&&!state.order.includes(v))state.order+=v;
- if(k==='remove')state.order=state.order.replace(v,'');
- sync();refresh();message(state.order.length+' case questions in your outline.')
+function render(){
+ normalize();document.querySelector('nav').innerHTML=seq(labels,(t,i)=>link(i,t))
+ let saved=state.order?`<details class="saved"><summary>Previously saved questions (${state.order.length})</summary>${seq([...state.order],v=>'<p>'+cases[+v][0]+' · '+legacy[2*v+(+state['q'+v])]+'</p>')}<p>${['','What would you revisit first?','How would you test this with a reader?'][state.end]}</p><button id="old">Download previous outline</button></details>`:''
+ main.innerHTML='<div id="msg" role="alert"></div>'+view()+saved
+ if(get('cell0'))assess()
+ if(invalid)get('msg').textContent='Invalid saved fields ignored. Check the current choices.'
+ sync()
 }
-mount()
-
+function download(name,body){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/plain'}));a.download=name+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+main.onchange=e=>{if(!e.target.hasAttribute('data-cell'))return;let id='c'+state.topic,a=[...state[id]];a[+e.target.dataset.cell]=e.target.value;state[id]=a.join('');sync();assess()}
+document.onclick=e=>{
+ let b=e.target.closest('button');if(!b)return;let i=+state.topic
+ if(b.dataset.case!==undefined){let j=+b.dataset.case;state.topic=String(j);let p=j<2?1:2;if(page===p){render();get('case'+j).focus()}else location.href=paths[p]+hash()}
+ if(b.id==='take'){let arr=[...state.opened];arr[i]='1';state.opened=arr.join('');sync();location.href=paths[3]+hash()}
+ if(b.id==='check'){let j=[0,1].find(j=>!credit(i,j).ok);if(j===undefined)location.href=paths[4]+hash();else{get('msg').textContent='Activity '+(j+1)+' · '+credit(i,j).reason;get('cell'+(2*j+(state['c'+i][2*j]==='0'?0:1))).focus()}}
+ if(b.id==='export'&&get('workspace').querySelector('.record'))download('responsibility-'+(i+1),document.querySelector('.record').innerText)
+ if(b.id==='old')download('previous-outline',document.querySelector('.saved').innerText.split('Download previous')[0])
+ if(b.id==='reset'){state={...defaults};invalid=false;render();main.focus();get('msg').textContent='Reset complete. Previous history and downloads stay separate.'}
 }
-})();
+window.addEventListener('hashchange',()=>location.reload())
+render()
+})()

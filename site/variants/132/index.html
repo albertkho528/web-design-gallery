@@ -7,63 +7,651 @@ body{font-family:Georgia,serif}header{border:0;display:grid;grid-template-column
 @media(forced-colors:active){:focus-visible{outline:4px solid Highlight!important}}
 @media(max-width:760px){body{font-size:16px;padding:0 5vw}header{gap:.6em;padding:1em 0}nav{gap:.3em .85em}nav a{padding:6px 0}body .two{grid-template-columns:1fr}main{padding-top:1.4em}section,article,aside{padding:15px}footer{margin-top:2em}}
 @media print{body{background:white!important;color:black!important;font-size:11pt;display:block!important}header,nav,button,a,footer,.noprint{display:none!important}main{padding:0}main:after{content:"Fictional demo · Nothing booked or sent"}article,.line{break-inside:avoid}*{box-shadow:none!important;print-color-adjust:exact}svg{max-height:180px}}
-</style><a class=skip href="#main">Skip to content</a><header></header><main id=main tabindex="-1"></main><footer></footer><template><svg viewBox="0 0 500 440" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#364509" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><circle cx="250" cy="220" r="192" fill="#d6d979"/><g transform="rotate(-48 250 220)"><path d="M250 220Q180 110 250 48Q320 110 250 220" fill="#6f441c"/><path d="M250 204V70" fill="none"/></g><g transform="rotate(48 250 220)"><path d="M250 220Q180 110 250 48Q320 110 250 220" fill="#6f441c"/><path d="M250 204V70" fill="none"/></g><rect x="212" y="27" width="76" height="110" rx="12" fill="#364509"/><rect x="157" y="113" width="186" height="300" rx="40" fill="#364509"/><rect x="157" y="181" width="186" height="151" rx="0" fill="#f6f2cd"/><circle cx="250" cy="256" r="56" fill="#d6d979"/><path d="M250 214Q180 283 250 293Q320 283 250 214" fill="#6f441c"/></g></svg></template><script>
-const D={"pair": ["In the kitchen", "Spoon over white beans with coarse salt.", "Brush onto sliced aubergine before grilling.", "Whisk into a lemon sponge batter."], "n": 132, "title": "Terrace Press", "sub": "Food retail producer", "hero": "Oil from the ridge.", "intro": "Small harvests bottled by grove. Compare the bite of each pressing and pack a case for your kitchen.", "tag": "Harvest 08 • 500 ml glass", "menu": "Pressings", "guide": "Tasting bench", "cta": "Pack a case", "items": [["High stone", "28", "Bold • green almond", "Peppery and grassy with a long dry finish. The exposed upper terrace yields our punchiest oil."], ["West wall", "24", "Medium • tomato leaf", "A rounded oil from sheltered trees with a green scent that stands up to roasted vegetables."], ["Low garden", "22", "Soft • ripe apple", "Late fruit gives this mild press a buttery texture with a trace of orchard sweetness."]], "info": [["Warm the glass", "Pour a small amount into a clean tumbler and cup it in both hands. A short swirl releases the first green aromas."], ["Compare two", "Taste the gentlest oil first and the strongest last. A slice of apple between oils helps bring out the differences."], ["Keep the flavour", "Our opaque sleeves shield bottles from window light. The carton fits upright in a pantry away from the cooker."]], "a": "Wrap", "opts": ["Plain carton", "Gift sleeve +3 per bottle"], "b": "Dispatch", "slots": ["Monday", "Wednesday", "Friday"], "unit": "bottles", "lo": 1, "hi": 12, "result": "Case label"}
-const $=k=>document.querySelector(k),root=$('main'),art=$('template').innerHTML,key='hospitality-v2-'+D.n,init={i:null,a:null,b:null,q:D.lo,valid:false,finished:false,meta:{}}
-let s=structuredClone(init),r,err=''
+.bench,.trays,.cells,.dispatch{display:grid;gap:1rem;align-items:start}
+.bench{grid-template-columns:2.3fr 1fr}
+.trays{grid-template-columns:1fr 1fr}
+.tray{background:#cdc973;padding:.85rem;border:2px solid}
+.cells{grid-template-columns:repeat(3,1fr);gap:5px;margin-top:.6rem;align-items:stretch}
+.cells>*{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid;padding:.45em .12em;font-size:clamp(14px,1.12vw,18px);min-height:170px;margin:0;background:#fff9d6;border-radius:48px 48px 9px 9px}
+.cells svg{width:40px;height:72px;margin:.25em auto}
+.cells b{font:700 16px monospace}.cells span{font-size:14px}
+.station{background:#fff9d6;border:1px solid;padding:1rem}
+.station h2{margin:0 0 .3em}.station button{width:100%;margin:.25rem 0;padding:.6rem}.station select{font:inherit;background:white;color:inherit;padding:.6em}
+.dispatch{margin:1.5em 0;border-block:1px solid;padding-block:1em;grid-template-columns:repeat(3,1fr);align-items:center}
+.dispatch label{display:inline-block;margin:3px;padding:6px}
+.bill h2{margin:.15em 0}.bill p{margin:.25em 0}
+@media(max-width:1070px){.bench,.dispatch{grid-template-columns:1fr}.station button{width:auto;margin-right:.4em}.cells>*{font-size:16px}}
+@media(max-width:650px){.trays{grid-template-columns:1fr}.cells>*{font-size:14px;min-height:100px;border-radius:12px}.cells svg{height:40px}.tray{padding:8px}}
 
-const money=x=>'$'+Number(x).toLocaleString('en-US',{maximumFractionDigits:2}),h=x=>'<h1>'+x+'</h1>',H=x=>'<h2>'+x+'</h2>',p=x=>'<p>'+x+'</p>',tag=x=>'<small>'+x+'</small>',row=(...x)=>'<div class=row>'+x.join('')+'</div>',two=(x,y)=>'<div class=two><div>'+x+'</div><div>'+y+'</div></div>',grid=x=>'<div class=grid>'+x+'</div>',line=(x,y)=>'<div class=line>'+H(x)+p(y)+'</div>',card=(x,c='box')=>'<article class="'+c+'">'+x+'</article>',arr=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join(''),list=f=>arr(3,j=>f(j,D.items[j][0],+D.items[j][1],D.items[j][2],D.items[j][3])),svg=(x,t,w=500,d=250)=>'<svg role="img" aria-label="'+t+'" viewBox="0 0 '+w+' '+d+'">'+x+'</svg>',clock=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0'),L=(k,t,c='')=>'<a href="#'+k+'" class="'+c+'" '+(r===k?'aria-current=page':'')+'>'+t+'</a>',go=(k,t)=>L(k,t,'go'),btn=(k,t,on)=>'<button data-do="'+k+'" '+(on===undefined?'':'aria-pressed="'+!!on+'"')+'>'+t+'</button>',choose=(k,j,t)=>btn(k+j,t,s[k]===j),items=()=>D.items.map(x=>x[0]),opts={a:D.opts,b:D.slots,i:items()},picks=k=>opts[k].map((x,i)=>choose(k,i,x)).join(''),radio=k=>'<fieldset><legend>'+({a:D.a,b:D.b,i:D.menu}[k])+'</legend>'+opts[k].map((x,j)=>'<label><input name="'+k+'" type=radio value="'+j+'" '+(s[k]===j?'checked':'')+'>'+x+'</label>').join('')+'</fieldset>',info=i=>line(...D.info[i]),pair=i=>line(D.pair[0],D.pair[i+1]),pick=i=>go('pick'+i,'Use '+items()[i]),item=i=>L('item'+i,items()[i]),part=(k,x)=>s[k]===null?'Choose '+x:opts[k][s[k]],price=j=>money(D.items[j][1]),printBtn=btn('print','Print sample'),validQ=()=>Number.isInteger(s.q)&&s.q>=D.lo&&s.q<=D.hi
-function calc({i,a,b,q}){let base=+D.items[i][1],fee=D.n===125&&a===1?45:D.n===126&&a===1?8:0;if(D.n===132)fee=3*q*a;if(D.n===133)q=Math.ceil(q*(a+2)/8);if(D.n===134)fee=24*q*a;if(D.n===135)fee=5*a;return money(base)+' × '+q+(fee?' + '+money(fee)+' fee':'')+' = '+money(base*q+fee)}
+#storage:not(:empty){padding:1rem;border:2px solid} @media print{#storage{display:none}}</style><a class=skip href="#main">Skip to content</a><header></header><div id="storage" role="status"></div><main id=main tabindex="-1"></main><footer></footer><template><svg viewBox="0 0 500 440" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#364509" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><circle cx="250" cy="220" r="192" fill="#d6d979"/><g transform="rotate(-48 250 220)"><path d="M250 220Q180 110 250 48Q320 110 250 220" fill="#6f441c"/><path d="M250 204V70" fill="none"/></g><g transform="rotate(48 250 220)"><path d="M250 220Q180 110 250 48Q320 110 250 220" fill="#6f441c"/><path d="M250 204V70" fill="none"/></g><rect x="212" y="27" width="76" height="110" rx="12" fill="#364509"/><rect x="157" y="113" width="186" height="300" rx="40" fill="#364509"/><rect x="157" y="181" width="186" height="151" rx="0" fill="#f6f2cd"/><circle cx="250" cy="256" r="56" fill="#d6d979"/><path d="M250 214Q180 283 250 293Q320 283 250 214" fill="#6f441c"/></g></svg></template><script>
+const D = {
+  pair: [
+    "In the kitchen",
+    "Spoon over white beans with coarse salt.",
+    "Brush onto sliced aubergine before grilling.",
+    "Whisk into a lemon sponge batter.",
+  ],
+  n: 132,
+  title: "Terrace Press",
+  sub: "Food retail producer",
+  hero: "Oil from the ridge.",
+  intro:
+    "Small harvests bottled by grove. Compare the bite of each pressing and pack a case for your kitchen.",
+  tag: "Harvest 08 • 500 ml glass",
+  menu: "Pressings",
+  guide: "Tasting bench",
+  cta: "Pack a case",
+  items: [
+    [
+      "High stone",
+      "28",
+      "Bold • green almond",
+      "Peppery and grassy with a long dry finish. The exposed upper terrace yields our punchiest oil.",
+    ],
+    [
+      "West wall",
+      "24",
+      "Medium • tomato leaf",
+      "A rounded oil from sheltered trees with a green scent that stands up to roasted vegetables.",
+    ],
+    [
+      "Low garden",
+      "22",
+      "Soft • ripe apple",
+      "Late fruit gives this mild press a buttery texture with a trace of orchard sweetness.",
+    ],
+  ],
+  info: [
+    [
+      "Warm the glass",
+      "Pour a small amount into a clean tumbler and cup it in both hands. A short swirl releases the first green aromas.",
+    ],
+    [
+      "Compare two",
+      "Taste the gentlest oil first and the strongest last. A slice of apple between oils helps bring out the differences.",
+    ],
+    [
+      "Keep the flavour",
+      "Our opaque sleeves shield bottles from window light. The carton fits upright in a pantry away from the cooker.",
+    ],
+  ],
+  a: "Wrap",
+  opts: ["Plain carton", "Gift sleeve +3 per bottle"],
+  b: "Dispatch",
+  slots: ["Monday", "Wednesday", "Friday"],
+  unit: "bottles",
+  lo: 1,
+  hi: 12,
+  result: "Case label",
+};
+const $ = (k) => document.querySelector(k),
+  root = $("main"),
+  art = $("template").innerHTML,
+  key = "hospitality-v2-" + D.n,
+  init = {
+    i: null,
+    a: null,
+    b: null,
+    q: D.lo,
+    valid: false,
+    finished: false,
+    meta: {},
+  };
+let s = structuredClone(init),
+  r,
+  err = "";
 
-function extra({q,a,b,i}){
-return q*0.5+' litres · '+Math.ceil(q/6)+' carton(s) · '+(a?q:0)+' sleeve(s)'
+const money = (x) =>
+    "$" + Number(x).toLocaleString("en-US", { maximumFractionDigits: 2 }),
+  h = (x) => "<h1>" + x + "</h1>",
+  H = (x) => "<h2>" + x + "</h2>",
+  p = (x) => "<p>" + x + "</p>",
+  tag = (x) => "<small>" + x + "</small>",
+  row = (...x) => "<div class=row>" + x.join("") + "</div>",
+  two = (x, y) =>
+    "<div class=two><div>" + x + "</div><div>" + y + "</div></div>",
+  grid = (x) => "<div class=grid>" + x + "</div>",
+  line = (x, y) => "<div class=line>" + H(x) + p(y) + "</div>",
+  card = (x, c = "box") => '<article class="' + c + '">' + x + "</article>",
+  arr = (n, f) => Array.from({ length: n }, (_, j) => f(j)).join(""),
+  list = (f) =>
+    arr(3, (j) =>
+      f(j, D.items[j][0], +D.items[j][1], D.items[j][2], D.items[j][3]),
+    ),
+  svg = (x, t, w = 500, d = 250) =>
+    '<svg role="img" aria-label="' +
+    t +
+    '" viewBox="0 0 ' +
+    w +
+    " " +
+    d +
+    '">' +
+    x +
+    "</svg>",
+  clock = (t) => Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"),
+  L = (k, t, c = "") =>
+    '<a href="#' +
+    k +
+    '" class="' +
+    c +
+    '" ' +
+    (r === k ? "aria-current=page" : "") +
+    ">" +
+    t +
+    "</a>",
+  go = (k, t) => L(k, t, "go"),
+  btn = (k, t, on) =>
+    '<button data-do="' +
+    k +
+    '" ' +
+    (on === undefined ? "" : 'aria-pressed="' + !!on + '"') +
+    ">" +
+    t +
+    "</button>",
+  choose = (k, j, t) => btn(k + j, t, s[k] === j),
+  items = () => D.items.map((x) => x[0]),
+  opts = { a: D.opts, b: D.slots, i: items() },
+  picks = (k) => opts[k].map((x, i) => choose(k, i, x)).join(""),
+  radio = (k) =>
+    "<fieldset><legend>" +
+    { a: D.a, b: D.b, i: D.menu }[k] +
+    "</legend>" +
+    opts[k]
+      .map(
+        (x, j) =>
+          '<label><input name="' +
+          k +
+          '" type=radio value="' +
+          j +
+          '" ' +
+          (s[k] === j ? "checked" : "") +
+          ">" +
+          x +
+          "</label>",
+      )
+      .join("") +
+    "</fieldset>",
+  info = (i) => line(...D.info[i]),
+  pair = (i) => line(D.pair[0], D.pair[i + 1]),
+  pick = (i) => go("pick" + i, "Use " + items()[i]),
+  item = (i) => L("item" + i, items()[i]),
+  part = (k, x) => (s[k] === null ? "Choose " + x : opts[k][s[k]]),
+  price = (j) => money(D.items[j][1]),
+  printBtn = btn("print", "Print sample"),
+  validQ = () => Number.isInteger(s.q) && s.q >= D.lo && s.q <= D.hi;
+let locked = false,
+  previous = null;
+function warn() {
+  locked = true;
+  $("#storage").textContent =
+    "Storage unavailable or changed. Edits last until reload. Existing saved data is protected.";
 }
+function read() {
+  previous = sessionStorage.getItem(key);
+  return previous === null ? null : JSON.parse(previous);
+}
+function write(state) {
+  if (locked) return;
+  try {
+    if (sessionStorage.getItem(key) !== previous) throw Error();
+    const next = JSON.stringify(state);
+    sessionStorage.setItem(key, next);
+    previous = next;
+  } catch {
+    warn();
+  }
+}
+function download(name, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(
+    new Blob(["Fictional sample · No submission\n\n" + text], {
+      type: "text/plain",
+    }),
+  );
+  a.download = name + ".txt";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+const check = (t) => btn("check", t),
+  finish = (t) => go("finish", t),
+  edit = (t = "Edit") => L("plan", t),
+  again = () => L("reset", "Start over"),
+  nav = (...xs) => "<nav>" + xs.join("") + "</nav>",
+  home = L("home", "Home"),
+  menu = L("menu", D.menu),
+  guide = L("guide", D.guide),
+  plan = go("plan", D.cta),
+  brand = L("home", D.title + tag("Fictional demo")),
+  pickrow = () => list((i) => choose("i", i, items()[i] + " · " + price(i))),
+  details = (j) =>
+    tag(D.items[j][2] + " / " + price(j)) + h(items()[j]) + p(D.items[j][3]),
+  next = (j) => L("item" + ((j + 1) % 3), "Next · " + items()[(j + 1) % 3]);
+const mast = () => brand + nav(menu, " · ", guide, plan),
+  map = () =>
+    svg(
+      '<path d="M0 180L167 15L338 108L500 45V236H0" fill="#c2c64c"/>' +
+        arr(
+          5,
+          (j) =>
+            '<path fill="none" stroke="#535d16" stroke-width="3" d="M0 ' +
+            (190 + j * 10) +
+            "Q120 " +
+            (-70 + j * 54) +
+            " 300 " +
+            (135 + j * 19) +
+            "L500 " +
+            (70 + j * 28) +
+            '"/>',
+        ) +
+        arr(
+          3,
+          (j) =>
+            '<circle cx="' +
+            [154, 310, 423][j] +
+            '" cy="' +
+            [76, 135, 180][j] +
+            '" r="22" fill="#364509"/><text fill="white" font-size="23" x="' +
+            [146, 303, 415][j] +
+            '" y="' +
+            [84, 143, 188][j] +
+            '">' +
+            (j + 1) +
+            "</text>",
+        ),
+      "1 High stone, 2 West wall, 3 Low garden",
+    ),
+  crate = (q) =>
+    grid(
+      arr(
+        Math.ceil(q / 6),
+        (k) =>
+          "<div class=case>" +
+          arr(
+            6,
+            (j) =>
+              "<div>" +
+              (k * 6 + j < q
+                ? "<i></i>" + (k * 6 + j + 1)
+                : "<span>Empty</span>") +
+              "</div>",
+          ) +
+          "</div>",
+      ),
+    );
+Object.assign(init, { cells: Array(12).fill(null), pos: 0 });
+const position = (n) => (n < 6 ? "A" : "B") + ((n % 6) + 1),
+  filled = () => s.cells.filter(Boolean),
+  cartons = () =>
+    [0, 1].filter((k) => s.cells.slice(6 * k, 6 * k + 6).some(Boolean)),
+  sleeves = () => filled().filter((x) => x.wrap).length,
+  cost = () => filled().reduce((u, x) => u + Number(D.items[x.oil][1]), 0);
+function migrate(v) {
+  if (!v.cells) {
+    v.pos = 0;
+    v.cells = Array.from({ length: 12 }, (_, j) =>
+      j < v.q && Number.isInteger(v.q) && v.q <= 12 && v.i !== null
+        ? { oil: v.i, wrap: v.a === 1 }
+        : null,
+    );
+  }
+  if (
+    !Array.isArray(v.cells) ||
+    v.cells.length !== 12 ||
+    v.cells.some(
+      (x) => x !== null && (!index(x.oil, 3) || typeof x.wrap !== "boolean"),
+    ) ||
+    !index(v.pos, 12)
+  )
+    throw Error();
+  return v;
+}
+const missing = () =>
+  !filled().length
+    ? "Choose an oil for at least one cell."
+    : s.b === null
+      ? "Select a sample dispatch day."
+      : "";
+function calculate() {
+  s.q = filled().length;
+  s.valid = !missing();
+}
+function place(i) {
+  s.i = i;
+  s.cells[s.pos] = { oil: i, wrap: !!s.cells[s.pos]?.wrap };
+}
+function shortcut(k, v) {
+  if (k === "b") s.b = v;
+  else {
+    if (s.cells[s.pos]) s.pos = s.cells.findIndex((x) => !x);
+    if (s.pos === -1) {
+      s.pos = 0;
+      err = "Both cartons are full. Select a cell to replace its oil.";
+      return;
+    }
+    place(v);
+  }
+}
+function act(k) {
+  const j = +k.split("-").pop(),
+    x = s.cells[s.pos];
+  if (k.startsWith("cell-")) {
+    s.pos = j;
+    return false;
+  }
+  if (k.startsWith("oil-")) place(j);
+  if (k === "fill") {
+    if (!x) {
+      err = "Choose an oil in the selected cell first.";
+      return false;
+    }
+    const start = s.pos < 6 ? 0 : 6;
+    for (let c = start; c < start + 6; c++)
+      if (!s.cells[c]) s.cells[c] = { oil: x.oil, wrap: false };
+  }
+  if (k === "wrap" && x) x.wrap = !x.wrap;
+  if (k === "remove") s.cells[s.pos] = null;
+  if (k === "move") {
+    const to = +$("#destination").value;
+    if (!x || to === s.pos || !index(to, 12)) {
+      err = "Choose a different destination cell.";
+      return false;
+    }
+    s.cells[s.pos] = s.cells[to];
+    s.cells[to] = x;
+    s.pos = to;
+  }
+}
+const icon = (x) =>
+  '<svg aria-hidden="true" viewBox="0 0 52 84"><path d="M20 3H32V20Q44 25 44 34V79H8V34Q8 25 20 20Z" fill="' +
+  ["#364509", "#8a471d", "#627629"][x.oil] +
+  '" stroke="#f6f2cd" stroke-width="2"/><path d="M17 4H35" stroke="#c4a04d" stroke-width="6"/><rect x="12" y="38" width="28" height="26" fill="#fff1b9"/><circle cx="26" cy="51" r="' +
+  [10, 7, 4][x.oil] +
+  '" fill="#364509"/>' +
+  (x.wrap
+    ? '<path d="M6 28L46 64V78L6 42Z" fill="#f7c566" stroke="#472e13"/>'
+    : "") +
+  "</svg>";
+function tray(k, edit) {
+  return (
+    '<section class="tray">' +
+    tag("Carton " + (k ? "B" : "A")) +
+    '<div class="cells">' +
+    arr(6, (j) => {
+      const n = k * 6 + j,
+        x = s.cells[n];
+      const face =
+        "<b>" +
+        position(n) +
+        "</b>" +
+        (x
+          ? icon(x) +
+            items()[x.oil] +
+            "<span>" +
+            (x.wrap ? "Sleeve" : "Plain") +
+            "</span>"
+          : "<span>Empty</span>");
+      return edit
+        ? btn("cell-" + n, face, s.pos === n)
+        : "<div>" + face + "</div>";
+    }) +
+    "</div></section>"
+  );
+}
+function bill() {
+  return (
+    '<section class="bill" aria-live="polite">' +
+    tag(
+      s.q +
+        (s.q === 1 ? " bottle · " : " bottles · ") +
+        s.q / 2 +
+        (s.q === 2 ? " litre · " : " litres · ") +
+        cartons().length +
+        (cartons().length === 1 ? " carton" : " cartons"),
+    ) +
+    H(money(cost() + 3 * sleeves())) +
+    p(
+      money(cost()) +
+        " oil + " +
+        sleeves() +
+        (sleeves() === 1 ? " sleeve × $3" : " sleeves × $3"),
+    ) +
+    "</section>"
+  );
+}
+function planner() {
+  const x = s.cells[s.pos];
+  return (
+    tag("Tasting order / 500 ml each") +
+    h("Pack by position") +
+    p(
+      "Select a cell, then choose its oil. Fill the rest with plain bottles or compose a flight one by one.",
+    ) +
+    '<div class="bench"><div class="trays">' +
+    tray(0, true) +
+    tray(1, true) +
+    '</div><section class="station">' +
+    '<h2 id="editor" tabindex="-1">Cell ' +
+    position(s.pos) +
+    "</h2>" +
+    tag(x ? D.items[x.oil][2] : "Select a pressing") +
+    list((j, t) => btn("oil-" + j, t + " · " + price(j), x?.oil === j)) +
+    (x
+      ? "<hr>" +
+        btn("wrap", "Gift sleeve +$3", x.wrap) +
+        btn("fill", "Fill empty cells in " + position(s.pos)[0]) +
+        p("Filling leaves occupied positions unchanged.") +
+        '<label>Move to <select id="destination"><option value="-1">Cell…</option>' +
+        arr(12, (j) =>
+          j === s.pos
+            ? ""
+            : '<option value="' +
+              j +
+              '">' +
+              position(j) +
+              (s.cells[j] ? " · swap" : "") +
+              "</option>",
+        ) +
+        "</select></label>" +
+        btn("move", "Move or swap") +
+        btn("remove", "Remove bottle")
+      : "") +
+    btn("backgrid", "Back to carton") +
+    '</section></div><div class="dispatch">' +
+    radio("b") +
+    bill() +
+    check("Inspect the case label") +
+    "</div>"
+  );
+}
+function report(done) {
+  return (
+    tag(done ? "Sample label · No dispatch" : "Tasting order / review") +
+    h(D.slots[s.b] + " · " + s.q + (s.q === 1 ? " bottle" : " bottles")) +
+    bill() +
+    '<div class="trays">' +
+    cartons()
+      .map((k) => tray(k, false))
+      .join("") +
+    "</div>" +
+    "<ol>" +
+    s.cells
+      .map((x, j) =>
+        x
+          ? "<li>" +
+            position(j) +
+            " · " +
+            items()[x.oil] +
+            " · " +
+            price(x.oil) +
+            (x.wrap ? " + $3 sleeve" : " · plain") +
+            "</li>"
+          : "",
+      )
+      .join("") +
+    "</ol>"
+  );
+}
+
+function view(i, a, b, q, j, done) {
+  switch (r) {
+    case "home":
+      return (
+        h("A ridge in three pressings") +
+        two(
+          map(),
+          list((n, x, c, t) => row(H(n + 1 + ". " + item(n)), tag(t))) + plan,
+        ) +
+        info(1)
+      );
+    case "menu":
+      return (
+        h("The intensity scale") +
+        [2, 1, 0]
+          .map((n) =>
+            card(
+              row(H(item(n)), tag(D.items[n][2]), price(n), pick(n)) +
+                p(D.items[n][3]),
+            ),
+          )
+          .join("<br>") +
+        guide
+      );
+    case "guide":
+      return (
+        h("At the tasting bench") + two(art, info(0) + info(1)) + info(2) + plan
+      );
+    case "plan":
+      return planner();
+    case "review":
+    case "done":
+      return (
+        '<div id="proof">' +
+        report(done) +
+        "</div>" +
+        row(
+          edit("Edit plan"),
+          done
+            ? btn("export", "Save text") + printBtn + again()
+            : finish(D.n === 132 ? "Prepare label" : "Save trail card"),
+        )
+      );
+    default:
+      return (
+        tag("Grove " + (j + 1)) +
+        two(details(j) + pair(j) + pick(j), map()) +
+        next(j)
+      );
+  }
+}
+
+const index = (j, max) => Number.isInteger(j) && j >= 0 && j < max;
+s = structuredClone(init);
 try {
- const v=JSON.parse(sessionStorage.getItem(key))
- if(v && ['i','a','b'].every(k=>v[k]===null || (Number.isInteger(v[k]) && opts[k][v[k]]!==undefined))
-    && (v.q===null || Number.isFinite(v.q)) && typeof v.finished==='boolean'
-    && v.meta && typeof v.meta==='object' && !Array.isArray(v.meta) && Object.values(v.meta).every(x=>typeof x==='boolean')) s=v
-} catch {}
-function refresh(){s.valid=validQ()&&['a','b','i'].every(k=>Number.isInteger(s[k])&&opts[k][s[k]]!==undefined)}
-function quantity(step=false){let ok=validQ();return '<div class="qty"><label>'+D.unit+' ('+D.lo+'–'+D.hi+') <input required name=q type=number min="'+D.lo+'" max="'+D.hi+'" value="'+(s.q??'')+'" aria-invalid="'+!ok+'" aria-describedby=qhelp></label>'+(step?btn('minus','− 1')+btn('plus','+ 1'):'')+'<span id=qhelp '+(ok?'':'role=alert class=bad')+'>'+(ok?'':'Enter a whole number of '+D.unit+' from '+D.lo+' to '+D.hi+'.')+'</span></div>'}
-const missing=()=>!validQ()?'Correct the quantity before continuing.':'Still needed · '+['i','a','b'].filter(k=>s[k]===null).map(k=>({i:D.menu,a:D.a,b:D.b})[k]).join(' / '),out=()=>'<output aria-live=polite>'+(s.valid?calc(s):missing())+'</output>',check=t=>btn('check',t),finish=t=>go('finish',t),edit=(t='Edit')=>L('plan',t),again=()=>L('reset','Start over'),nav=(...xs)=>'<nav>'+xs.join('')+'</nav>',home=L('home','Home'),menu=L('menu',D.menu),guide=L('guide',D.guide),plan=go('plan',D.cta),brand=L('home',D.title+tag('Fictional demo')),pickrow=()=>list(i=>choose('i',i,items()[i]+' · '+price(i))),total=()=>tag('Sample total')+H(calc(s)),details=j=>tag(D.items[j][2]+' / '+price(j))+h(items()[j])+p(D.items[j][3]),next=j=>L('item'+(j+1)%3,'Next · '+items()[(j+1)%3])
-const mast=()=>brand+nav(menu,' · ',guide,plan),map=()=>svg('<path d="M0 180L167 15L338 108L500 45V236H0" fill="#c2c64c"/>'+arr(5,j=>'<path fill="none" stroke="#535d16" stroke-width="3" d="M0 '+(190+j*10)+'Q120 '+(-70+j*54)+' 300 '+(135+j*19)+'L500 '+(70+j*28)+'"/>')+arr(3,j=>'<circle cx="'+[154,310,423][j]+'" cy="'+[76,135,180][j]+'" r="22" fill="#364509"/><text fill="white" font-size="23" x="'+[146,303,415][j]+'" y="'+[84,143,188][j]+'">'+(j+1)+'</text>'),'1 High stone, 2 West wall, 3 Low garden'),crate=q=>grid(arr(Math.ceil(q/6),k=>'<div class=case>'+arr(6,j=>'<div>'+(k*6+j<q?'<i></i>'+(k*6+j+1):'<span>Empty</span>')+'</div>')+'</div>'))
-function view(i,a,b,q,j,done){switch(r){
-case 'home':return h('A ridge in three pressings')+two(map(),list((n,x,c,t)=>row(H(n+1+'. '+item(n)),tag(t)))+plan)+info(1)
-case 'menu':return h('The intensity scale')+[2,1,0].map(n=>card(row(H(item(n)),tag(D.items[n][2]),price(n),pick(n))+p(D.items[n][3]))).join('<br>')+guide
-case 'guide':return h('At the tasting bench')+two(art,info(0)+info(1))+info(2)+plan
-case 'plan':return h('Fill a carton')+two(quantity(true)+crate(q),pickrow()+radio('a')+radio('b')+out()+check('Inspect the case label'))
-case 'review':case 'done':return tag(done?'Sample case / not dispatched':'Packing proof')+h(items()[i])+two(crate(q),H('Dispatch · '+D.slots[b])+p(extra(s))+p(D.opts[a]+' · '+money(3*a*q))+out()+row(edit('Repack'),done?printBtn+again():finish('Prepare label')))+'<ol>'+arr(q,k=>'<li>'+items()[i]+' / carton '+(1+Math.floor(k/6))+' · cell '+(k%6+1)+'</li>')+'</ol>'
-default:return tag('Grove '+(j+1))+two(details(j)+pair(j)+pick(j),map())+next(j)}}
-
-function change(k,v){s[k]=v;s.finished=false;refresh()}
-function render(focus=''){
- r=location.hash.slice(1)||'home';refresh()
- if(/^(pick|slot)[012]$/.test(r)){let k=r.startsWith('pick')?'i':'b',v=+r.at(-1);if(opts[k][v])change(k,v);r='plan'}
- if(r==='reset'){s=structuredClone(init);r='plan'}
- if(r==='finish'&&s.valid){s.finished=true;r='done'}
- if((r==='review'||r==='done')&&(!s.valid||r==='done'&&!s.finished))r='plan'
- if(!/^(home|menu|item[012]|plan|guide|review|done)$/.test(r))r='home'
- if(location.hash&&location.hash!=='#'+r)history.replaceState(null,'','#'+r)
- let {i,a,b}=s,q=validQ()?s.q:0
- $('header').innerHTML=mast()
- $('footer').innerHTML=home+menu+guide+L('reset','Discard draft')+tag('Fictional sample · No payments, bookings or messages')
- const beforeQ=focus==='typing'&&$('[name=q]')
- root.innerHTML=view(i,a,b,q,+r.at(-1),r==='done')+'<div id=err role=alert tabindex="-1">'+err+'</div>'
- document.title=$('h1').textContent+' · '+D.title+' demo'
- try{sessionStorage.setItem(key,JSON.stringify(s))}catch{}
- if(beforeQ){$('[name=q]').replaceWith(beforeQ);beforeQ.setAttribute('aria-invalid',String(!validQ()));beforeQ.focus({preventScroll:true})}
- else if(focus){let e=err?$('#err'):$('[data-do="'+focus+'"]')||$('#'+focus)||root;e.focus();if(e===root)scrollTo(0,0)}
- err=''
+  const v = read();
+  if (v) {
+    if (
+      !["i", "a", "b"].every(
+        (k) => v[k] === null || index(v[k], opts[k].length),
+      ) ||
+      !(v.q === null || Number.isFinite(v.q)) ||
+      typeof v.finished !== "boolean" ||
+      !v.meta ||
+      typeof v.meta !== "object" ||
+      Array.isArray(v.meta) ||
+      !Object.values(v.meta).every((x) => typeof x === "boolean")
+    )
+      throw Error();
+    s = migrate(v);
+  }
+} catch {
+  warn();
 }
-document.addEventListener('input',e=>{let x=e.target;if(x.name==='q'){change('q',x.value===''?null:x.valueAsNumber);render('typing')}else if(x.type==='radio'){change(x.name,+x.value);render();$('input[name='+x.name+']:checked').focus()}else if(x.type==='checkbox'){s.meta[x.name]=x.checked;s.finished=false;render();$('input[name='+x.name+']').focus()}})
-document.addEventListener('click',e=>{let target=e.target.closest('[data-do]');if(!target)return;let k=target.dataset.do
- if(k==='print'){print();return}
- if(k==='check'){if(s.valid){location.hash='review';return}err=missing()}
- else if(k==='plus'||k==='minus')change('q',Math.max(D.lo,Math.min(D.hi,(s.q??D.lo)+(k==='plus'?1:-1))))
- else if(/^[iab]\d$/.test(k))change(k[0],+k[1])
- else act(k)
- render(k)})
-window.onhashchange=()=>{if(location.hash==='#main'){history.replaceState(null,'','#'+r);root.focus()}else render('page')}
-render()
-</script></html>
+function render(focus = "") {
+  r = location.hash.slice(1) || "home";
+  if (/^(pick|slot)[012]$/.test(r)) {
+    shortcut(r.startsWith("pick") ? "i" : "b", +r.at(-1));
+    s.finished = false;
+    r = "plan";
+  }
+  if (r === "reset") {
+    s = structuredClone(init);
+    r = "plan";
+  }
+  calculate();
+  if (!s.valid) s.finished = false;
+  if (r === "finish") {
+    if (s.valid) s.finished = true;
+    r = "done";
+  }
+  if (
+    (r === "review" || r === "done") &&
+    (!s.valid || (r === "done" && !s.finished))
+  ) {
+    err = "Complete this draft in the current tab before opening that page.";
+    r = "plan";
+  }
+  if (!/^(home|menu|item[012]|plan|guide|review|done)$/.test(r)) r = "home";
+  if (location.hash && location.hash !== "#" + r)
+    history.replaceState(null, "", "#" + r);
+  $("header").innerHTML = mast();
+  $("footer").innerHTML =
+    home +
+    menu +
+    guide +
+    L("reset", "Discard draft") +
+    tag("Fictional sample · No payments, bookings or messages");
+  root.dataset.route = r;
+  root.innerHTML =
+    '<div id=err role=alert tabindex="-1">' +
+    err +
+    "</div>" +
+    view(s.i, s.a, s.b, s.q, +r.at(-1), r === "done");
+  document.title = $("h1").textContent + " · " + D.title + " demo";
+  write(s);
+  if (focus) {
+    let el = err
+      ? $("#err")
+      : $('[data-do="' + focus + '"]') || $("#" + focus) || root;
+    el.focus();
+    if (el === root) scrollTo(0, 0);
+  }
+  err = "";
+}
+document.addEventListener("change", (e) => {
+  const t = e.target;
+  if (t.name === "b") {
+    s.b = +t.value;
+    s.finished = false;
+    render();
+    $("input[name=b]:checked").focus();
+  }
+});
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-do]");
+  if (!t) return;
+  const k = t.dataset.do;
+  if (k === "backgrid") {
+    document.querySelector("[data-do=cell-" + s.pos + "]").focus();
+    return;
+  }
+  if (k === "print") return window.print();
+  if (k === "export") return download(D.title, $("#proof").innerText);
+  if (k === "check") {
+    if (s.valid) {
+      location.hash = "review";
+      return;
+    }
+    err = missing();
+  } else if (act(k) !== false) s.finished = false;
+  render(
+    k.startsWith("cell-") || k === "move" || k === "remove" ? "editor" : k,
+  );
+});
+$(".skip").onclick = (e) => {
+  e.preventDefault();
+  root.focus();
+  root.scrollIntoView();
+};
+window.onhashchange = () => render("page");
+render();
+</script></body></html>

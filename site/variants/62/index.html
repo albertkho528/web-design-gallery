@@ -8,14 +8,14 @@
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
-</style><body>
+ .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:25px 0;padding:19px 0;border-block:6px dotted}.reels button{display:block;padding:9px;text-align:left}.reels svg{margin-bottom:10px}.run{display:flex;background:#38514a;margin:18px 0;height:20px}.run b{background:#fae2aa;border-right:2px solid #102c2b}.cinema{grid-template-columns:1.6fr 1fr}.cue{background:#fce4af;color:#102c2b;padding:25px}.cue pre{font-size:18px}.cue a{border:1px solid currentColor}main h1{font:normal clamp(38px,5vw,88px) Georgia}main button{margin:4px 0}.reels button[aria-pressed=true]{background:#ffda8a;color:#102c2b} @media(max-width:740px){.reels{grid-template-columns:1fr 1fr;gap:6px}.cinema{display:block}.reels button{font-size:16px}} </style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>The Oriole</strong><small>Fictional design demo</small></div><nav aria-label="Main"></nav></header>
 <main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
 <footer><nav aria-label="Return"></nav><span>Changes apply immediately in this tab. Reload starts over. No information is sent.</span><button data-act="reset">Reset demo</button></footer>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
-const ids=['home','guide','plan','review'],labels=["Repertory", "Films", "Hall", "Ticket"]
+const ids=['home','guide','plan','review'],labels=["Reels","Access","Running order","Cue sheet"]
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
 const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
@@ -25,21 +25,46 @@ const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
 const download=(text,label='Download notes')=>`<a class="dl" download="study-62.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('The Oriole · Fictional demo\n'+text)}">${label}</a>`
 let r=0,s
 
-const films=['Glass Avenue','After the Rain','The Last Lift'],areas=['Stalls D8','Balcony B3','Gallery C1'],time=[['16:10','20:10'],['13:00','18:45'],['15:30','21:10']],mins=[24,32,18]
-const init=()=>({f:0,h:0,z:-1})
-function act(a,i){if(a[0]==='f'){s.f=i;s.h=0;s.z=-1}else if(a[0]==='h'){s.h=i;s.z=-1}else s.z=i}
-function frame(i){return svg(`<rect width="600" height="310" fill="${['#954732','#255366','#4f3043'][i]}"/><circle cx="${[410,220,325][i]}" cy="116" r="87" fill="#ffd88c"/>`+rep(12,j=>`<rect x="${j*54}" y="${120+65*Math.sin(j*2+i)}" width="48" height="300" fill="#101e25"/>`)+rep(20,j=>`<path stroke="#f1ca88" d="M${j*30} 310L300 ${i*75+46}"/>`),600,310)}
-function render(){
- let {f,h,z}=s,slot=films[f]+' / '+time[f][h]+' · '+mins[f]+' min',pass=slot+' / '+areas[z]+' · 08 May · SAMPLE ONLY · No admission'
- let rail=`<aside><small>08 MAY / MAIN AUDITORIUM</small><h2>${films[f]}</h2>${group(time[f],'h',h)}<p>${slot}</p>${A(2,'See sightlines →')}<p>Changing the screening clears your area.</p></aside>`
- return `<div class="cinema"><section>`+[
-`<h1>Shorts at dusk</h1>`+films.map((n,i)=>B('f'+i,frame(i)+`<span>${n}<br><small>${mins[i]} min · ${time[i].join(' / ')}</small></span>`,i===f,'film')).join('')+A(1,'Read programme notes'),
-`<h1>${films[f]}</h1>${frame(f)}<p>${['A letter painter walks a deserted arcade, looking for the one gilded sign that still catches the light. Silent with title cards.','A station cleaner tracks a lost camera through reflections in the wet platform. Captions include the station announcements.','Two neighbours count the floors between them in a blackout. Watch the changing widths of the light beneath each door. Captioned.'][f]}</p>${group(films,'f',f)}`,
-`<h1>Pick a view</h1>${svg(`<path d="M50 60V330H530" stroke="#ffd88c" fill="none" stroke-width="7"/>`+rep(3,i=>`<path d="M50 140L${230+i*130} ${300-90*i}h100" stroke="${i===z?'#ffe19a':'#849c94'}" stroke-width="${i===z?8:3}"/><text x="${210+i*130}" y="${280-90*i}" fill="#ffe19a" font-size="32">${areas[i].split(' ')[1]}</text>`))}${group(areas,'z',z)}<p>${['Level entry, near the screen, straight view.','West stairs, elevated view of the entire screen.','Lift to upper level, side angle behind a rail.'][z]||'Select an area to inspect access and sightline.'}</p>${A(3,'Inspect ticket')}`,
-z<0?bad('Choose a seat for this screening.',2):`<figure>${frame(f)}<h1>${films[f]}</h1><h2>${areas[z]}</h2>${pass}</figure>${download(pass,'Download sample ticket')}`][r]+`</section>${rail}</div>`
+const films=['Glass Avenue','After the Rain','The Last Lift'],mins=[24,32,18,12],cc=[true,true,false,true],ad=[false,true,true,true]
+films.push('Paper Moons')
+const init=()=>({f:0,h:0,p:[],interval:5,access:0})
+function act(a,i){
+ if(a==='add'){if(!s.p.includes(s.f))s.p.push(s.f)}
+ else if(a[0]==='x')s.p.splice(i,1)
+ else if(a[0]==='u'&&i>0){let k=s.p.splice(i,1)[0];s.p.splice(i-1,0,k)}
+ else if(a[0]==='g')s.interval=i
+ else if(a[0]==='a')s.access=i
+ else if(a[0]==='f')s.f=i
+ else if(a[0]==='h')s.h=i
 }
-
-
+function frame(i){return svg(`<rect width="600" height="310" fill="${['#954732','#255366','#4f3043','#745325'][i]}"/><circle cx="${[410,220,325,82][i]}" cy="116" r="87" fill="#ffd88c"/>`+rep(12,j=>`<rect x="${j*54}" y="${120+65*Math.sin(j*2+i)}" width="48" height="300" fill="#101e25"/>`)+rep(20,j=>`<path stroke="#f1ca88" d="M${j*30} 310L300 ${i*75+46}"/>`),600,310)}
+const clock=m=>Math.floor(m/60)+':'+String(m%60).padStart(2,'0')
+function render(){
+ const {f,h,p,interval,access}=s,start=h?1210:970,accessNames=['Captions','Audio description','Both tracks'],issues=[],cues=[]
+ let end=start
+ p.forEach((k,j)=>{
+  if(j){cues.push(clock(end)+'   Interval · '+interval+' min');end+=interval}
+  cues.push(clock(end)+' – '+clock(end+mins[k])+'   '+films[k]+' / '+mins[k]+' min')
+  if(access!==1&&!cc[k])issues.push(films[k]+' lacks captions.')
+  if(access!==0&&!ad[k])issues.push(films[k]+' lacks audio description.')
+  end+=mins[k]
+ })
+ let used=end-start,left=60-used
+ if(left<0)issues.push(-left+' min over the limit. Shorten intervals or cut a reel.')
+ if(p.length<2)issues.push('Add at least two different shorts.')
+ let summary=clock(start)+' → '+clock(end)+' · '+used+' / 60 min · '+Math.abs(left)+(left<0?' over':' spare')
+ let sheet=['08 May · Auditorium II',accessNames[access]+' required',...cues,clock(end)+'   Lights up',summary].join('\n')
+ let strip=`<div class="reels">${rep(4,i=>B('f'+i,frame(i)+films[i]+'<br><small>'+mins[i]+' min'+(p.includes(i)?' · queued':'')+'</small>',i===f))}</div>`
+ let selection=`<h2>${films[f]}</h2><p>${['A sign painter searches for the last gilded letter still catching the light.','A station cleaner follows a lost camera in the reflections of a rain-soaked platform.','Two neighbours count the floors between them in a blackout.','A puppeteer packs a season of moons into a shoebox.'][f]}</p><p>Captions · ${cc[f]?'yes':'no'} / Description · ${ad[f]?'yes':'no'}</p>${p.includes(f)?A(2,'In running order'):B('add','+ Queue this film',undefined,'hot')}`
+ let meter=`<div class="run">${p.map((i,j)=>(j?`<i style="flex:${interval}"></i>`:'')+`<b style="flex:${mins[i]}"></b>`).join('')}<i style="flex:${Math.max(0,left)}"></i></div><p>${summary}</p>`
+ let line=p.map((i,j)=>`<hr><strong>${j+1} · ${films[i]}</strong><div class="row">${j?B('u'+j,'Move earlier'):''}${B('x'+j,'Cut '+films[i])}</div>`).join('')
+ let warn=issues.length?`<div role="alert" class="error">${issues.join('<br>')}${A(0,'Review reels')} ${A(2,'Adjust programme')}</div>`:''
+ return [
+ `<h1>One hour of shorts</h1><p>Curate a double or triple bill for 08 May. Include every interval in the hour and check the audience tracks.</p>${strip}<div class="cinema"><section>${selection}</section><aside>${meter}${A(1,'Set access needs →')}<p>${p.map(i=>films[i]).join(' / ')||'The projector is empty.'}</p></aside></div>`,
+ `<h1>Access copies</h1><p>Every film must support the requested tracks. Audio description narrates visual detail. Captions include dialogue and sounds.</p>${group(accessNames,'a',access)}<table><tr><th>Reel</th><th>Captions</th><th>Description</th></tr>${rep(4,i=>`<tr><th>${films[i]}</th><td>${cc[i]?'Yes':'Missing'}</td><td>${ad[i]?'Yes':'Missing'}</td></tr>`)}</table>${meter}${warn}${A(2,'Sequence reels')}`,
+ `<h1>Projection desk</h1><div class="cinema"><section>${meter}${line||A(0,'Add films')}${warn}</section><aside><h2>House down</h2>${group(['16:10','20:10'],'h',h)}<p>Between every pair</p>${[3,5,8].map(v=>B('g'+v,v+' min',interval===v)).join('')}${A(3)}</aside></div>`,
+ `<h1>Projection cues</h1><div class="cinema"><section class="cue"><pre>${sheet}</pre>${warn||download(sheet,'Download cue sheet')}</section><aside>${frame(p[0]??f)}<p>Opening frame · ${p.length?films[p[0]]:'undecided'}</p>${A(2,'Edit order')}</aside></div>`][r]
+}
 function draw(focus){
  root.innerHTML=render()
  if(!root.querySelector('h1')){
@@ -48,7 +73,7 @@ function draw(focus){
   heading.textContent=document.querySelector('header strong').textContent+' · '+labels[r]
   root.prepend(heading)
  }
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);if(b){b.focus({preventScroll:true});let v=b.getBoundingClientRect();if(v.top<5||v.bottom>innerHeight-5)b.scrollIntoView({block:'center'})}else root.focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)

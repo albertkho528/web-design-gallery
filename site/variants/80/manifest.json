@@ -2,22 +2,24 @@
   "id": "80",
   "title": "Court House",
   "industry": "Architecture",
-  "audience": "Residential clients",
+  "audience": "Residential design students",
   "style": "Minimal whitespace",
   "visualLanguage": "Minimal whitespace",
-  "layout": "Linked architectural drawing register",
-  "interaction": "Mark privacy and daylight questions room by room",
-  "goal": "Understand a spatial proposal",
-  "intent": "Understand a spatial proposal",
-  "strengths": "Mark privacy and daylight questions room by room",
+  "layout": "Courtyard ray sketch and paired sections",
+  "interaction": "Compare two screen heights and opening positions across two light tests",
+  "goal": "Compare design alternatives",
+  "intent": "Compare design alternatives",
+  "strengths": "Compare two screen heights and opening positions across two light tests",
   "tradeoffs": "Local session only. Reload clears the work.",
-  "rationale": "The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
+  "rationale": "Changing solar angles affect exposure. Test fixed rays against alternative screens, log unresolved sightlines and contrast two hours. This is independent of both a room-priority list and a dimension or footprint survey.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
+    "https://www.energy.gov/articles/energy-101-daylighting",
     "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
   ],
   "researchRefs": [
+    "https://www.energy.gov/articles/energy-101-daylighting",
     "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
   ],
   "desktop": "desktop.png",
@@ -25,22 +27,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Room plan"
+      "label": "Courtyard"
     },
     {
       "path": "index.html#guide",
-      "label": "Section"
+      "label": "Screens"
     },
     {
       "path": "index.html#plan",
-      "label": "Daylight"
+      "label": "Light tests"
     },
     {
       "path": "index.html#review",
-      "label": "Agenda"
+      "label": "Comparison"
     }
   ],
-  "task": "Mark privacy and daylight questions room by room",
+  "task": "Compare two screen heights and opening positions across two light tests",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -50,17 +52,19 @@
     "Desktop",
     "Mobile"
   ],
-  "purpose": "Plan a project",
+  "purpose": "Compare design alternatives",
   "references": [
+    "https://www.energy.gov/articles/energy-101-daylighting",
     "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
   ],
   "density": "Medium",
-  "desktopNotes": "Linked architectural drawing register · Mark privacy and daylight questions room by room",
-  "mobileNotes": "Use Section and Daylight from the compact menu. The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
+  "desktopNotes": "Courtyard ray sketch and paired sections · Compare two screen heights and opening positions across two light tests",
+  "mobileNotes": "Use Screens and Light tests to compare two screen heights and opening positions across two light tests.",
   "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Compare two screen heights and opening positions across two light tests"
 }

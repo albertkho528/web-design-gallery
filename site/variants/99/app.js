@@ -125,7 +125,7 @@ function mount(render,more){
 function stats(key){return state.habits.map((s,i)=>row(s,days.filter((d,j)=>state.logbook[key]?.[state.ids[i]+'-'+j]).length+' / 7')).join('')}
 function renderPage(r){
  if(r===1){
- view('Add a short, repeatable action. Habits and checks are stored in this browser when available.',grid('<h2>Your routines</h2>'+state.habits.map((s,i)=>row('Routine '+(i+1),s)).join(''),field('New routine','Water plants')+saveBtn('Add to week')),true);
+ view('Add a short, repeatable action. Habits and checks are stored in this browser when available.',grid('<h2>Your routines</h2><div id="roster">'+state.habits.map((s,i)=>row('Routine '+(i+1),s)).join('')+'</div>',field('New routine','Water plants')+saveBtn('Add to week')),true);
  $('#save').onclick=()=>accept(s=>{if(state.habits.some(x=>x.toLowerCase()===s.toLowerCase()))return put('#error','That routine already exists.');commit({name:s},()=>go(0))})
  }else if(r===2){
  view('Week beginning '+weekKey,stats(weekKey)+box('Reading your totals','Each marked day counts once. You can return to the week and toggle any day to correct it.',link(3,'See previous weeks')))
@@ -136,6 +136,7 @@ function renderPage(r){
 
 function resume(){
  sync();
+ if(route===1&&$('#roster'))$('#roster').innerHTML=state.habits.map((s,i)=>row('Routine '+(i+1),s)).join('')
  if(route>1)renderPage(route)
 }
 window.addEventListener('storage',e=>{if(e.key===key||e.key===null)resume()});

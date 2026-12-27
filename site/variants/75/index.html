@@ -50,7 +50,7 @@ function draw(focus){
   heading.textContent=document.querySelector('header strong').textContent+' · '+labels[r]
   root.prepend(heading)
  }
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root.querySelector('[data-act=f'+s.i+']')||root).focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)

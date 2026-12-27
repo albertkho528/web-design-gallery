@@ -1,58 +1,61 @@
 {
   "id": "03",
   "features": [
-    "Responsibility index",
-    "Case collection"
+    "Index",
+    "Web cases",
+    "Finance cases",
+    "Credit check",
+    "Responsibility record"
   ],
-  "flow": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
+  "flow": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
   "views": [
     {
-      "width": 320,
+      "width": 390,
       "path": "index.html",
       "pass": true
     },
     {
-      "width": 320,
+      "width": 390,
       "path": "web-work.html",
       "pass": true
     },
     {
-      "width": 320,
+      "width": 390,
       "path": "finance.html",
       "pass": true
     },
     {
-      "width": 320,
+      "width": 390,
       "path": "conversation.html",
       "pass": true
     },
     {
-      "width": 320,
+      "width": 390,
       "path": "draft.html",
       "pass": true
     },
     {
-      "width": 390,
+      "width": 320,
       "path": "index.html",
       "pass": true
     },
     {
-      "width": 390,
+      "width": 320,
       "path": "web-work.html",
       "pass": true
     },
     {
-      "width": 390,
+      "width": 320,
       "path": "finance.html",
       "pass": true
     },
     {
-      "width": 390,
+      "width": 320,
       "path": "conversation.html",
       "pass": true
     },
     {
-      "width": 390,
+      "width": 320,
       "path": "draft.html",
       "pass": true
     },
@@ -109,25 +112,44 @@
   ],
   "tasks": [
     {
-      "width": 320,
+      "width": 390,
+      "gallery": false,
       "pass": true
     },
     {
-      "width": 390,
+      "width": 320,
+      "gallery": false,
       "pass": true
     },
     {
       "width": 768,
+      "gallery": false,
       "pass": true
     },
     {
       "width": 1440,
+      "gallery": false,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "gallery": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "gallery": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "gallery": true,
       "pass": true
     }
   ],
   "keyboard": true,
-  "reducedMotion": true,
   "offline": true,
+  "localOnly": true,
   "consoleClean": true,
-  "localOnly": true
+  "reducedMotion": true
 }

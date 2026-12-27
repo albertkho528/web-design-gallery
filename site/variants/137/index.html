@@ -7,63 +7,537 @@ body{font-family:Georgia,serif;background:repeating-linear-gradient(#faf0e6,#faf
 @media(forced-colors:active){:focus-visible{outline:4px solid Highlight!important}}
 @media(max-width:760px){body{font-size:16px;padding:0 5vw}header{gap:.6em;padding:1em 0}nav{gap:.3em .85em}nav a{padding:6px 0}body .two{grid-template-columns:1fr}main{padding-top:1.4em}section,article,aside{padding:15px}footer{margin-top:2em}}
 @media print{body{background:white!important;color:black!important;font-size:11pt;display:block!important}header,nav,button,a,footer,.noprint{display:none!important}main{padding:0}main:after{content:"Fictional demo · Nothing booked or sent"}article,.line{break-inside:avoid}*{box-shadow:none!important;print-color-adjust:exact}svg{max-height:180px}}
-</style><a class=skip href="#main">Skip to content</a><header></header><main id=main tabindex="-1"></main><footer></footer><template><svg viewBox="0 0 500 440" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#48382d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><circle cx="246" cy="220" r="210" fill="#eccbb7"/><rect x="119" y="184" width="266" height="195" rx="0" fill="#faf0e6"/><rect x="298" y="83" width="44" height="100" rx="0" fill="#faf0e6"/><path d="M68 195L250 40L432 195Z" fill="#813e35"/><rect x="216" y="267" width="68" height="112" rx="27" fill="#813e35"/><rect x="142" y="242" width="44" height="66" rx="0" fill="#eccbb7"/><path d="M164 242v66m-22 -33h44" fill="none"/><rect x="315" y="242" width="44" height="66" rx="0" fill="#eccbb7"/><path d="M337 242v66m-22 -33h44" fill="none"/><circle cx="250" cy="143" r="26" fill="#faf0e6"/><path d="M55 379H445" fill="none"/></g></svg></template><script>
-const D={"pair": ["Morning view", "A low window catches the garden at sunrise.", "Draw the curtains to see the trail beyond the drying yard.", "The orchard canopy sits level with the window."], "n": 137, "title": "Thimble Rooms", "sub": "Guesthouse", "hero": "Boots off by the fire.", "intro": "Three upstairs rooms for two on the orchard path. Pick a breakfast basket and a walking route for tomorrow.", "tag": "Orchard lane • Arrive 3–7 pm", "menu": "Bedrooms", "guide": "Trail notes", "cta": "Plan a walking break", "items": [["Plum", "92", "Double • shared bath", "A sloped ceiling, patchwork quilt and window over the small plum garden. The landing bathroom is opposite."], ["Pear", "108", "Twin • shared bath", "Separate beds with reading lights and a long rail for drying coats. The landing bathroom is shared with Plum."], ["Apple", "132", "Double • en suite", "An old fireplace frames the washstand. A private shower room and a bench for boots sit by the door."]], "info": [["Mill loop", "Allow two hours for the level lane through the apple rows and back by the mill race. The old press marks halfway."], ["Beacon climb", "Allow four hours for a high path with stone steps above the sheep fields. Come down by the chapel track."], ["River path", "Allow three hours for the towpath to the lock and back. A farm gate opens onto the first bend below the house."]], "a": "Breakfast", "opts": ["Toast included", "Trail basket for two +14 daily"], "b": "First walk", "slots": ["Mill loop", "Beacon climb", "River path"], "unit": "nights", "lo": 1, "hi": 4, "result": "Walking card"}
-const $=k=>document.querySelector(k),root=$('main'),art=$('template').innerHTML,key='hospitality-v2-'+D.n,init={i:null,a:null,b:null,q:D.lo,valid:false,finished:false,meta:{}}
-let s=structuredClone(init),r,err=''
+.folio{display:grid;grid-template-columns:minmax(275px,1fr) 2.5fr;gap:2em;align-items:start}
+.binding{border-left:6px double;padding-left:1em}
+.binding h2{font-size:1.35em}.binding button{padding:.6em}
+.tab{border-block:1px dashed;padding:.8em 0;margin-block:1em}.tab p{margin:.12em 0}
+.leaves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:1.1rem;margin-bottom:1.5rem}
+.leaf{background:#fff9ea;border-top:5px solid var(--a);box-shadow:0 2px 0 #c9ad86,0 5px 0 #fff9ea,0 6px 0 #c9ad86;padding:1.25em;break-inside:avoid}
+.leaf svg{width:100%;height:122px}
+.leaf h2{font-family:Georgia,serif;font-weight:400;font-style:italic;margin:.3em 0}
+.leaf button{padding:.6em;font-size:16px}
+.blank{padding-block:2em;margin:1em 0;border-block:1px dotted}
+.routes{margin:.7em 0}
+@media(max-width:800px){.folio{display:block}.leaf{padding:.9em}.binding{padding-left:.75em}}
 
-const money=x=>'$'+Number(x).toLocaleString('en-US',{maximumFractionDigits:2}),h=x=>'<h1>'+x+'</h1>',H=x=>'<h2>'+x+'</h2>',p=x=>'<p>'+x+'</p>',tag=x=>'<small>'+x+'</small>',row=(...x)=>'<div class=row>'+x.join('')+'</div>',two=(x,y)=>'<div class=two><div>'+x+'</div><div>'+y+'</div></div>',grid=x=>'<div class=grid>'+x+'</div>',line=(x,y)=>'<div class=line>'+H(x)+p(y)+'</div>',card=(x,c='box')=>'<article class="'+c+'">'+x+'</article>',arr=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join(''),list=f=>arr(3,j=>f(j,D.items[j][0],+D.items[j][1],D.items[j][2],D.items[j][3])),svg=(x,t,w=500,d=250)=>'<svg role="img" aria-label="'+t+'" viewBox="0 0 '+w+' '+d+'">'+x+'</svg>',clock=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0'),L=(k,t,c='')=>'<a href="#'+k+'" class="'+c+'" '+(r===k?'aria-current=page':'')+'>'+t+'</a>',go=(k,t)=>L(k,t,'go'),btn=(k,t,on)=>'<button data-do="'+k+'" '+(on===undefined?'':'aria-pressed="'+!!on+'"')+'>'+t+'</button>',choose=(k,j,t)=>btn(k+j,t,s[k]===j),items=()=>D.items.map(x=>x[0]),opts={a:D.opts,b:D.slots,i:items()},picks=k=>opts[k].map((x,i)=>choose(k,i,x)).join(''),radio=k=>'<fieldset><legend>'+({a:D.a,b:D.b,i:D.menu}[k])+'</legend>'+opts[k].map((x,j)=>'<label><input name="'+k+'" type=radio value="'+j+'" '+(s[k]===j?'checked':'')+'>'+x+'</label>').join('')+'</fieldset>',info=i=>line(...D.info[i]),pair=i=>line(D.pair[0],D.pair[i+1]),pick=i=>go('pick'+i,'Use '+items()[i]),item=i=>L('item'+i,items()[i]),part=(k,x)=>s[k]===null?'Choose '+x:opts[k][s[k]],price=j=>money(D.items[j][1]),printBtn=btn('print','Print sample'),validQ=()=>Number.isInteger(s.q)&&s.q>=D.lo&&s.q<=D.hi
-function calc({i,a,b,q}){let base=+D.items[i][1],fee=D.n===125&&a===1?45:D.n===126&&a===1?8:0;if(D.n===132)fee=3*q*a;if(D.n===133)q=Math.ceil(q*(a+2)/8);if(D.n===134)fee=24*q*a;if(D.n===135)fee=5*a;if(D.n>=136)fee=[55*q,14*q,60,90,15*q][D.n-136]*a;return money(base)+' × '+q+(fee?' + '+money(fee)+' fee':'')+' = '+money(base*q+fee)}
+#storage:not(:empty){padding:1rem;border:2px solid} @media print{#storage{display:none}}</style><a class=skip href="#main">Skip to content</a><header></header><div id="storage" role="status"></div><main id=main tabindex="-1"></main><footer></footer><template><svg viewBox="0 0 500 440" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#48382d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><circle cx="246" cy="220" r="210" fill="#eccbb7"/><rect x="119" y="184" width="266" height="195" rx="0" fill="#faf0e6"/><rect x="298" y="83" width="44" height="100" rx="0" fill="#faf0e6"/><path d="M68 195L250 40L432 195Z" fill="#813e35"/><rect x="216" y="267" width="68" height="112" rx="27" fill="#813e35"/><rect x="142" y="242" width="44" height="66" rx="0" fill="#eccbb7"/><path d="M164 242v66m-22 -33h44" fill="none"/><rect x="315" y="242" width="44" height="66" rx="0" fill="#eccbb7"/><path d="M337 242v66m-22 -33h44" fill="none"/><circle cx="250" cy="143" r="26" fill="#faf0e6"/><path d="M55 379H445" fill="none"/></g></svg></template><script>
+const D = {
+  pair: [
+    "Morning view",
+    "A low window catches the garden at sunrise.",
+    "Draw the curtains to see the trail beyond the drying yard.",
+    "The orchard canopy sits level with the window.",
+  ],
+  n: 137,
+  title: "Thimble Rooms",
+  sub: "Guesthouse",
+  hero: "Boots off by the fire.",
+  intro:
+    "Three upstairs rooms for two on the orchard path. Pick a breakfast basket and a walking route for tomorrow.",
+  tag: "Orchard lane • Arrive 3–7 pm",
+  menu: "Bedrooms",
+  guide: "Trail notes",
+  cta: "Plan a walking break",
+  items: [
+    [
+      "Plum",
+      "92",
+      "Double • shared bath",
+      "A sloped ceiling, patchwork quilt and window over the small plum garden. The landing bathroom is opposite.",
+    ],
+    [
+      "Pear",
+      "108",
+      "Twin • shared bath",
+      "Separate beds with reading lights and a long rail for drying coats. The landing bathroom is shared with Plum.",
+    ],
+    [
+      "Apple",
+      "132",
+      "Double • en suite",
+      "An old fireplace frames the washstand. A private shower room and a bench for boots sit by the door.",
+    ],
+  ],
+  info: [
+    [
+      "Mill loop",
+      "Allow two hours for the level lane through the apple rows and back by the mill race. The old press marks halfway.",
+    ],
+    [
+      "Beacon climb",
+      "Allow four hours for a high path with stone steps above the sheep fields. Come down by the chapel track.",
+    ],
+    [
+      "River path",
+      "Allow three hours for the towpath to the lock and back. A farm gate opens onto the first bend below the house.",
+    ],
+  ],
+  a: "Breakfast",
+  opts: ["Toast included", "Trail basket for two +14 daily"],
+  b: "First walk",
+  slots: ["Mill loop", "Beacon climb", "River path"],
+  unit: "nights",
+  lo: 1,
+  hi: 4,
+  result: "Walking card",
+};
+const $ = (k) => document.querySelector(k),
+  root = $("main"),
+  art = $("template").innerHTML,
+  key = "hospitality-v2-" + D.n,
+  init = {
+    i: null,
+    a: null,
+    b: null,
+    q: D.lo,
+    valid: false,
+    finished: false,
+    meta: {},
+  };
+let s = structuredClone(init),
+  r,
+  err = "";
 
-function extra({q,a,b,i}){
-return 'Leave at 9 am · return '+['11 am','1 pm','noon'][b]+' · '+(a?q:'no')+' basket(s) for two'
+const money = (x) =>
+    "$" + Number(x).toLocaleString("en-US", { maximumFractionDigits: 2 }),
+  h = (x) => "<h1>" + x + "</h1>",
+  H = (x) => "<h2>" + x + "</h2>",
+  p = (x) => "<p>" + x + "</p>",
+  tag = (x) => "<small>" + x + "</small>",
+  row = (...x) => "<div class=row>" + x.join("") + "</div>",
+  two = (x, y) =>
+    "<div class=two><div>" + x + "</div><div>" + y + "</div></div>",
+  grid = (x) => "<div class=grid>" + x + "</div>",
+  line = (x, y) => "<div class=line>" + H(x) + p(y) + "</div>",
+  card = (x, c = "box") => '<article class="' + c + '">' + x + "</article>",
+  arr = (n, f) => Array.from({ length: n }, (_, j) => f(j)).join(""),
+  list = (f) =>
+    arr(3, (j) =>
+      f(j, D.items[j][0], +D.items[j][1], D.items[j][2], D.items[j][3]),
+    ),
+  svg = (x, t, w = 500, d = 250) =>
+    '<svg role="img" aria-label="' +
+    t +
+    '" viewBox="0 0 ' +
+    w +
+    " " +
+    d +
+    '">' +
+    x +
+    "</svg>",
+  clock = (t) => Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"),
+  L = (k, t, c = "") =>
+    '<a href="#' +
+    k +
+    '" class="' +
+    c +
+    '" ' +
+    (r === k ? "aria-current=page" : "") +
+    ">" +
+    t +
+    "</a>",
+  go = (k, t) => L(k, t, "go"),
+  btn = (k, t, on) =>
+    '<button data-do="' +
+    k +
+    '" ' +
+    (on === undefined ? "" : 'aria-pressed="' + !!on + '"') +
+    ">" +
+    t +
+    "</button>",
+  choose = (k, j, t) => btn(k + j, t, s[k] === j),
+  items = () => D.items.map((x) => x[0]),
+  opts = { a: D.opts, b: D.slots, i: items() },
+  picks = (k) => opts[k].map((x, i) => choose(k, i, x)).join(""),
+  radio = (k) =>
+    "<fieldset><legend>" +
+    { a: D.a, b: D.b, i: D.menu }[k] +
+    "</legend>" +
+    opts[k]
+      .map(
+        (x, j) =>
+          '<label><input name="' +
+          k +
+          '" type=radio value="' +
+          j +
+          '" ' +
+          (s[k] === j ? "checked" : "") +
+          ">" +
+          x +
+          "</label>",
+      )
+      .join("") +
+    "</fieldset>",
+  info = (i) => line(...D.info[i]),
+  pair = (i) => line(D.pair[0], D.pair[i + 1]),
+  pick = (i) => go("pick" + i, "Use " + items()[i]),
+  item = (i) => L("item" + i, items()[i]),
+  part = (k, x) => (s[k] === null ? "Choose " + x : opts[k][s[k]]),
+  price = (j) => money(D.items[j][1]),
+  printBtn = btn("print", "Print sample"),
+  validQ = () => Number.isInteger(s.q) && s.q >= D.lo && s.q <= D.hi;
+let locked = false,
+  previous = null;
+function warn() {
+  locked = true;
+  $("#storage").textContent =
+    "Storage unavailable or changed. Edits last until reload. Existing saved data is protected.";
 }
+function read() {
+  previous = sessionStorage.getItem(key);
+  return previous === null ? null : JSON.parse(previous);
+}
+function write(state) {
+  if (locked) return;
+  try {
+    if (sessionStorage.getItem(key) !== previous) throw Error();
+    const next = JSON.stringify(state);
+    sessionStorage.setItem(key, next);
+    previous = next;
+  } catch {
+    warn();
+  }
+}
+function download(name, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(
+    new Blob(["Fictional sample · No submission\n\n" + text], {
+      type: "text/plain",
+    }),
+  );
+  a.download = name + ".txt";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+const check = (t) => btn("check", t),
+  finish = (t) => go("finish", t),
+  edit = (t = "Edit") => L("plan", t),
+  again = () => L("reset", "Start over"),
+  nav = (...xs) => "<nav>" + xs.join("") + "</nav>",
+  home = L("home", "Home"),
+  menu = L("menu", D.menu),
+  guide = L("guide", D.guide),
+  plan = go("plan", D.cta),
+  brand = L("home", D.title + tag("Fictional demo")),
+  pickrow = () => list((i) => choose("i", i, items()[i] + " · " + price(i))),
+  details = (j) =>
+    tag(D.items[j][2] + " / " + price(j)) + h(items()[j]) + p(D.items[j][3]),
+  next = (j) => L("item" + ((j + 1) % 3), "Next · " + items()[(j + 1) % 3]);
+const mast = () => brand + nav(guide, menu, plan),
+  back = ["11 am", "1 pm", "noon"],
+  hint = ["4 km · level lane", "8 km · stone steps", "6 km · towpath"],
+  hill = (j) =>
+    svg(
+      '<path d="M0 130L' +
+        [
+          "70 110L160 99L228 118",
+          "80 80L146 12L222 62",
+          "58 104L126 82L230 98",
+        ][j] +
+        'L300 132Z" fill="#a1ad65" stroke="#48382d" stroke-width="3"/>',
+      hint[j],
+      300,
+      140,
+    ),
+  profile = (j) =>
+    "<div class=trail>" +
+    hill(j) +
+    "<div>" +
+    H(D.slots[j]) +
+    p(hint[j] + " / 9 am to " + back[j]) +
+    go("slot" + j, "Take this walk") +
+    "</div></div>";
+Object.assign(init, {
+  days: Array.from({ length: 4 }, () => ({ walk: null, basket: false })),
+});
+function migrate(v) {
+  if (!v.days)
+    v.days = Array.from({ length: 4 }, (_, n) => ({
+      walk: n < v.q ? v.b : null,
+      basket: n < v.q && v.a === 1,
+    }));
+  if (
+    !Array.isArray(v.days) ||
+    v.days.length !== 4 ||
+    v.days.some(
+      (x) =>
+        !x ||
+        (x.walk !== null && !index(x.walk, 3)) ||
+        typeof x.basket !== "boolean",
+    )
+  )
+    throw Error();
+  return v;
+}
+const active = () => s.days.slice(0, validQ() ? s.q : 0);
+const missing = () =>
+  !validQ()
+    ? "Choose 1 to 4 nights."
+    : s.i === null
+      ? "Choose an upstairs room."
+      : active().some((x) => x.walk === null)
+        ? "Choose a walk for morning " +
+          (1 + active().findIndex((x) => x.walk === null)) +
+          "."
+        : "";
+function calculate() {
+  s.valid = !missing();
+}
+function shortcut(k, v) {
+  if (k === "b") {
+    s.days[0].walk = v;
+    s.b = v;
+  } else s.i = v;
+}
+function act(k) {
+  const [, n, j] = k.split("-").map(Number);
+  if (k.startsWith("room-")) s.i = n;
+  if (k.startsWith("stay-")) s.q = n;
+  if (k.startsWith("walk-")) s.days[n].walk = j;
+  if (k.startsWith("basket-")) s.days[n].basket = !s.days[n].basket;
+  s.a = +s.days[0].basket;
+  s.b = s.days[0].walk;
+}
+function summary() {
+  const count = active().filter((x) => x.basket).length,
+    rate = s.i === null ? 0 : +D.items[s.i][1];
+  const km = active().reduce((v, x) => v + ([4, 8, 6][x.walk] || 0), 0);
+  return (
+    '<section class="tab" aria-live="polite">' +
+    tag("Walks selected · " + km + " km") +
+    (rate && validQ()
+      ? H(money(rate * s.q + 14 * count)) +
+        p(
+          items()[s.i] +
+            " · " +
+            s.q +
+            " × " +
+            money(rate) +
+            " = " +
+            money(rate * s.q),
+        ) +
+        p(
+          count +
+            (count === 1 ? " basket for two · " : " baskets for two · ") +
+            money(count * 14),
+        )
+      : p("Pick a room and nights to see your total.")) +
+    "</section>"
+  );
+}
+function morning(n, edit) {
+  const { walk: j, basket } = s.days[n];
+  return (
+    '<article class="leaf" aria-label="Morning ' +
+    (n + 1) +
+    '">' +
+    tag("Morning 0" + (n + 1)) +
+    (edit
+      ? '<div class="routes" role="group" aria-label="Morning ' +
+        (n + 1) +
+        ' route">' +
+        arr(3, (k) => btn("walk-" + n + "-" + k, D.slots[k], j === k)) +
+        "</div>"
+      : "") +
+    (j === null
+      ? '<div class="blank">' +
+        p("Choose a route to see when you’ll return.") +
+        "</div>"
+      : hill(j) +
+        H(D.slots[j]) +
+        tag(hint[j]) +
+        p("Leave 9 am · return " + back[j]) +
+        (edit ? "" : p(D.info[j][1]))) +
+    (edit ? btn("basket-" + n, "Trail basket for two +$14", basket) : "") +
+    p(basket ? "Basket packed · $14" : "Toast included · $0") +
+    "</article>"
+  );
+}
+function planner() {
+  return (
+    tag("Field journal / overnight walks") +
+    h("One walk each morning") +
+    '<div class="folio"><section class="binding">' +
+    H("Base room") +
+    list((n, t) => btn("room-" + n, t + " · " + price(n), s.i === n)) +
+    H("Nights") +
+    arr(4, (k) => btn("stay-" + (k + 1), String(k + 1), s.q === k + 1)) +
+    p(
+      "One morning per night. Shorten the stay to put later pages aside. Add nights back to recover them.",
+    ) +
+    summary() +
+    "</section>" +
+    '<div><div class="leaves">' +
+    arr(active().length, (n) => morning(n, true)) +
+    "</div>" +
+    check("Read walking card") +
+    "</div></div>"
+  );
+}
+function report(done) {
+  return (
+    tag(
+      done ? "Fictional walking card · No booking" : "Review the morning pages",
+    ) +
+    h(items()[s.i] + " · " + s.q + (s.q === 1 ? " night" : " nights")) +
+    summary() +
+    '<div class="leaves">' +
+    arr(s.q, (n) => morning(n, false)) +
+    "</div>"
+  );
+}
+
+function view(i, a, b, q, j, done) {
+  switch (r) {
+    case "home":
+      return (
+        tag("Guesthouse field notes") +
+        h("Where to after breakfast?") +
+        arr(3, profile) +
+        p(D.intro) +
+        plan
+      );
+    case "menu":
+      return (
+        h("Upstairs rooms") +
+        list(
+          (n, x, c, t) =>
+            line(item(n), t + " / " + price(n) + " per night") +
+            p(D.pair[n + 1]) +
+            pick(n),
+        ) +
+        guide
+      );
+    case "guide":
+      return h("Path journal") + arr(3, (n) => profile(n) + info(n)) + plan;
+    case "plan":
+      return planner();
+    case "review":
+    case "done":
+      return (
+        '<div id="proof">' +
+        report(done) +
+        "</div>" +
+        row(
+          edit("Edit plan"),
+          done
+            ? btn("export", "Save text") + printBtn + again()
+            : finish(D.n === 132 ? "Prepare label" : "Save trail card"),
+        )
+      );
+    default:
+      return details(j) + two(art, pair(j) + pick(j)) + next(j);
+  }
+}
+
+const index = (j, max) => Number.isInteger(j) && j >= 0 && j < max;
+s = structuredClone(init);
 try {
- const v=JSON.parse(sessionStorage.getItem(key))
- if(v && ['i','a','b'].every(k=>v[k]===null || (Number.isInteger(v[k]) && opts[k][v[k]]!==undefined))
-    && (v.q===null || Number.isFinite(v.q)) && typeof v.finished==='boolean'
-    && v.meta && typeof v.meta==='object' && !Array.isArray(v.meta) && Object.values(v.meta).every(x=>typeof x==='boolean')) s=v
-} catch {}
-function refresh(){s.valid=validQ()&&['a','b','i'].every(k=>Number.isInteger(s[k])&&opts[k][s[k]]!==undefined)}
-function quantity(step=false){let ok=validQ();return '<div class="qty"><label>'+D.unit+' ('+D.lo+'–'+D.hi+') <input required name=q type=number min="'+D.lo+'" max="'+D.hi+'" value="'+(s.q??'')+'" aria-invalid="'+!ok+'" aria-describedby=qhelp></label>'+(step?btn('minus','− 1')+btn('plus','+ 1'):'')+'<span id=qhelp '+(ok?'':'role=alert class=bad')+'>'+(ok?'':'Enter a whole number of '+D.unit+' from '+D.lo+' to '+D.hi+'.')+'</span></div>'}
-const missing=()=>!validQ()?'Correct the quantity before continuing.':'Still needed · '+['i','a','b'].filter(k=>s[k]===null).map(k=>({i:D.menu,a:D.a,b:D.b})[k]).join(' / '),out=()=>'<output aria-live=polite>'+(s.valid?calc(s):missing())+'</output>',check=t=>btn('check',t),finish=t=>go('finish',t),edit=(t='Edit')=>L('plan',t),again=()=>L('reset','Start over'),nav=(...xs)=>'<nav>'+xs.join('')+'</nav>',home=L('home','Home'),menu=L('menu',D.menu),guide=L('guide',D.guide),plan=go('plan',D.cta),brand=L('home',D.title+tag('Fictional demo')),pickrow=()=>list(i=>choose('i',i,items()[i]+' · '+price(i))),total=()=>tag('Sample total')+H(calc(s)),details=j=>tag(D.items[j][2]+' / '+price(j))+h(items()[j])+p(D.items[j][3]),next=j=>L('item'+(j+1)%3,'Next · '+items()[(j+1)%3])
-const mast=()=>brand+nav(guide,menu,plan),back=['11 am','1 pm','noon'],hint=['4 km · level lane','8 km · stone steps','6 km · towpath'],hill=j=>svg('<path d="M0 130L'+['70 110L160 99L228 118','80 80L146 12L222 62','58 104L126 82L230 98'][j]+'L300 132Z" fill="#a1ad65" stroke="#48382d" stroke-width="3"/>',hint[j],300,140),profile=j=>'<div class=trail>'+hill(j)+'<div>'+H(D.slots[j])+p(hint[j]+' / 9 am to '+back[j])+go('slot'+j,'Take this walk')+'</div></div>'
-function view(i,a,b,q,j,done){switch(r){
-case 'home':return tag('Guesthouse field notes')+h('Where to after breakfast?')+arr(3,profile)+p(D.intro)+plan
-case 'menu':return h('Upstairs rooms')+list((n,x,c,t)=>line(item(n),t+' / '+price(n)+' per night')+p(D.pair[n+1])+pick(n))+guide
-case 'guide':return h('Path journal')+arr(3,n=>profile(n)+info(n))+plan
-case 'plan':return h('Pack for the morning')+two(picks('b')+(b===null?guide:hill(b)+p(hint[b]+' • back at '+back[b]))+pickrow(),quantity(true)+radio('a')+p('A basket serves two each morning. Daily price applies to every night.')+out()+check('Read walking card'))
-case 'review':case 'done':return card(tag(done?'Pocket trail card':'Walking draft')+h(D.slots[b])+two(hill(b)+line('09:00 · '+hint[b],extra(s)),H(items()[i])+p(D.opts[a]+' · '+money(q*a*14))+out()+row(edit('Change route'),done?again():finish('Save trail card'))),'walk')+info(b)
-default:return details(j)+two(art,pair(j)+pick(j))+next(j)}}
-
-function change(k,v){s[k]=v;s.finished=false;refresh()}
-function render(focus=''){
- r=location.hash.slice(1)||'home';refresh()
- if(/^(pick|slot)[012]$/.test(r)){let k=r.startsWith('pick')?'i':'b',v=+r.at(-1);if(opts[k][v])change(k,v);r='plan'}
- if(r==='reset'){s=structuredClone(init);r='plan'}
- if(r==='finish'&&s.valid){s.finished=true;r='done'}
- if((r==='review'||r==='done')&&(!s.valid||r==='done'&&!s.finished))r='plan'
- if(!/^(home|menu|item[012]|plan|guide|review|done)$/.test(r))r='home'
- if(location.hash&&location.hash!=='#'+r)history.replaceState(null,'','#'+r)
- let {i,a,b}=s,q=validQ()?s.q:0
- $('header').innerHTML=mast()
- $('footer').innerHTML=home+menu+guide+L('reset','Discard draft')+tag('Fictional sample · No payments, bookings or messages')
- const beforeQ=focus==='typing'&&$('[name=q]')
- root.innerHTML=view(i,a,b,q,+r.at(-1),r==='done')+'<div id=err role=alert tabindex="-1">'+err+'</div>'
- document.title=$('h1').textContent+' · '+D.title+' demo'
- try{sessionStorage.setItem(key,JSON.stringify(s))}catch{}
- if(beforeQ){$('[name=q]').replaceWith(beforeQ);beforeQ.setAttribute('aria-invalid',String(!validQ()));beforeQ.focus({preventScroll:true})}
- else if(focus){let e=err?$('#err'):$('[data-do="'+focus+'"]')||$('#'+focus)||root;e.focus();if(e===root)scrollTo(0,0)}
- err=''
+  const v = read();
+  if (v) {
+    if (
+      !["i", "a", "b"].every(
+        (k) => v[k] === null || index(v[k], opts[k].length),
+      ) ||
+      !(v.q === null || Number.isFinite(v.q)) ||
+      typeof v.finished !== "boolean" ||
+      !v.meta ||
+      typeof v.meta !== "object" ||
+      Array.isArray(v.meta) ||
+      !Object.values(v.meta).every((x) => typeof x === "boolean")
+    )
+      throw Error();
+    s = migrate(v);
+  }
+} catch {
+  warn();
 }
-document.addEventListener('input',e=>{let x=e.target;if(x.name==='q'){change('q',x.value===''?null:x.valueAsNumber);render('typing')}else if(x.type==='radio'){change(x.name,+x.value);render();$('input[name='+x.name+']:checked').focus()}else if(x.type==='checkbox'){s.meta[x.name]=x.checked;s.finished=false;render();$('input[name='+x.name+']').focus()}})
-document.addEventListener('click',e=>{let target=e.target.closest('[data-do]');if(!target)return;let k=target.dataset.do
- if(k==='print'){print();return}
- if(k==='check'){if(s.valid){location.hash='review';return}err=missing()}
- else if(k==='plus'||k==='minus')change('q',Math.max(D.lo,Math.min(D.hi,(s.q??D.lo)+(k==='plus'?1:-1))))
- else if(/^[iab]\d$/.test(k))change(k[0],+k[1])
- else act(k)
- render(k)})
-window.onhashchange=()=>{if(location.hash==='#main'){history.replaceState(null,'','#'+r);root.focus()}else render('page')}
-render()
-</script></html>
+function render(focus = "") {
+  r = location.hash.slice(1) || "home";
+  if (/^(pick|slot)[012]$/.test(r)) {
+    shortcut(r.startsWith("pick") ? "i" : "b", +r.at(-1));
+    s.finished = false;
+    r = "plan";
+  }
+  if (r === "reset") {
+    s = structuredClone(init);
+    r = "plan";
+  }
+  calculate();
+  if (!s.valid) s.finished = false;
+  if (r === "finish") {
+    if (s.valid) s.finished = true;
+    r = "done";
+  }
+  if (
+    (r === "review" || r === "done") &&
+    (!s.valid || (r === "done" && !s.finished))
+  ) {
+    err = "Complete this draft in the current tab before opening that page.";
+    r = "plan";
+  }
+  if (!/^(home|menu|item[012]|plan|guide|review|done)$/.test(r)) r = "home";
+  if (location.hash && location.hash !== "#" + r)
+    history.replaceState(null, "", "#" + r);
+  $("header").innerHTML = mast();
+  $("footer").innerHTML =
+    home +
+    menu +
+    guide +
+    L("reset", "Discard draft") +
+    tag("Fictional sample · No payments, bookings or messages");
+  root.dataset.route = r;
+  root.innerHTML =
+    '<div id=err role=alert tabindex="-1">' +
+    err +
+    "</div>" +
+    view(s.i, s.a, s.b, s.q, +r.at(-1), r === "done");
+  document.title = $("h1").textContent + " · " + D.title + " demo";
+  write(s);
+  if (focus) {
+    let el = err
+      ? $("#err")
+      : $('[data-do="' + focus + '"]') || $("#" + focus) || root;
+    el.focus();
+    if (el === root) scrollTo(0, 0);
+  }
+  err = "";
+}
+document.addEventListener("change", (e) => {
+  const t = e.target;
+  if (t.name === "b") {
+    s.b = +t.value;
+    s.finished = false;
+    render();
+    $("input[name=b]:checked").focus();
+  }
+});
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-do]");
+  if (!t) return;
+  const k = t.dataset.do;
+  if (k === "backgrid") {
+    document.querySelector("[data-do=cell-" + s.pos + "]").focus();
+    return;
+  }
+  if (k === "print") return window.print();
+  if (k === "export") return download(D.title, $("#proof").innerText);
+  if (k === "check") {
+    if (s.valid) {
+      location.hash = "review";
+      return;
+    }
+    err = missing();
+  } else if (act(k) !== false) s.finished = false;
+  render(
+    k.startsWith("cell-") || k === "move" || k === "remove" ? "editor" : k,
+  );
+});
+$(".skip").onclick = (e) => {
+  e.preventDefault();
+  root.focus();
+  root.scrollIntoView();
+};
+window.onhashchange = () => render("page");
+render();
+</script></body></html>

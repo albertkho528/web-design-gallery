@@ -41,7 +41,7 @@ function mount(render,more){
 
 const models=['Air','Peak','Low'],info=['Lightest build with a soft case. Designed for short listening sessions and smaller bags.','Longest listening time and a rigid shell. The headband does not fold.','Folding headband and a full day of playback, with a soft travel sleeve.'];let model=0,list=[];
 function renderPage(r){
- if(r===1){view('What matters most on your next trip?',cols(['Lowest weight','Longest playback','Folding with 24 h playback'].map((s,i)=>box(s,['Keep the bag light.','Go longer between charges.','Pack flat for a long day.'][i],'<button class="priority">See match</button>')).join('')),true);bind('.priority',i=>{model=i;go(2)})
+ if(r===1){view('What matters most on your next trip?',cols(['Lowest weight','Longest playback','Folding with 24 h playback'].map((s,i)=>box(s,['Keep the bag light.','Go longer between charges.','Pack flat for a long day.'][i],'<button class="priority" aria-label="See match · '+s+'">See match</button>')).join('')),true);bind('.priority',i=>{model=i;go(2)})
  }else if(r===2){
  view(models[model]+' · '+info[model],grid(all('thead svg')[model].outerHTML,all('tbody tr').map(x=>row(x.cells[0].textContent,x.cells[model+1].textContent)).join('')+saveBtn(list.includes(model)?'View shortlist':'Add to shortlist')+link(1,'Try another priority')),true);
  $('#save').onclick=()=>{if(!list.includes(model))list.push(model);go(3)}

@@ -1,17 +1,37 @@
 {
   "id": "74",
   "features": [
-    "Repair a float and pass a shuttle through each row",
+    "Drive the shuttle from alternate edges, retension missed passes and log repairs",
     "Lesson",
     "Loom",
     "Inspect",
     "Draft"
   ],
-  "flow": "Repair a float and pass a shuttle through each row",
+  "flow": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
   "views": [
     {
       "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 320,
       "pass": true
     },
     {
@@ -20,8 +40,38 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 320,
+      "pass": true
+    },
+    {
       "path": "index.html#plan",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
       "pass": true
     },
     {
@@ -30,18 +80,8 @@
       "pass": true
     },
     {
-      "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 1440,
+      "path": "index.html#review",
+      "width": 768,
       "pass": true
     },
     {
@@ -52,7 +92,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

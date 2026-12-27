@@ -6,18 +6,20 @@
   "style": "Bauhaus workshop",
   "visualLanguage": "Bauhaus workshop",
   "layout": "Paired studio pinboard with geometric rulers",
-  "interaction": "Freeze a baseline and annotate a revision",
+  "interaction": "Isolate one visual change and annotate a paired composition",
   "goal": "Study balance",
   "intent": "Study balance",
-  "strengths": "Freeze a baseline and annotate a revision",
+  "strengths": "Isolate one visual change and annotate a paired composition",
   "tradeoffs": "Local session only. Reload clears the work.",
-  "rationale": "The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
+  "rationale": "Close looking informs the observation. The prompt checks the exact parameter before accepting a viewer note about this particular pair, distinct from regional poster critique.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
+    "https://pz.gse.harvard.edu/resources/see-think-wonder",
     "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
   ],
   "researchRefs": [
+    "https://pz.gse.harvard.edu/resources/see-think-wonder",
     "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
   ],
   "desktop": "desktop.png",
@@ -40,7 +42,7 @@
       "label": "Pin-up"
     }
   ],
-  "task": "Freeze a baseline and annotate a revision",
+  "task": "Isolate one visual change and annotate a paired composition",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -52,15 +54,17 @@
   ],
   "purpose": "Learn",
   "references": [
+    "https://pz.gse.harvard.edu/resources/see-think-wonder",
     "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
   ],
   "density": "Medium",
-  "desktopNotes": "Paired studio pinboard with geometric rulers · Freeze a baseline and annotate a revision",
-  "mobileNotes": "Use Easel and Critique from the compact menu. The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
+  "desktopNotes": "Paired studio pinboard with geometric rulers · Isolate one visual change and annotate a paired composition",
+  "mobileNotes": "Use Easel and Critique to isolate one visual change and annotate a paired composition.",
   "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Isolate one visual change and annotate a paired composition"
 }

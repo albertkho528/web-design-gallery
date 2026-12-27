@@ -58,6 +58,7 @@ function draw(focus){
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)
+ if(r===1&&s.i<4)s.i=4
  document.title=labels[r]+' · The Third Note · Design demo'
  document.body.dataset.route=ids[r]
  all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))

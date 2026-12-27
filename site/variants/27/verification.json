@@ -1,351 +1,134 @@
 {
   "id": "27",
-  "browser": "156.0.8078.79",
-  "source": "2a7bf585edb250c173e6975ab810adcdda07fccd01a63b673ce3ef0ecc5e913b",
+  "features": [
+    "Elevation",
+    "01 Survey plan",
+    "02 Section cuts",
+    "03 Discrepancies"
+  ],
+  "flow": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies.",
   "views": [
     {
       "width": 390,
       "path": "index.html#home",
-      "reload": true,
-      "history": false,
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#explore",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#guide",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#review",
-      "reload": true,
-      "history": true,
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "reload": true,
-      "history": false,
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#explore",
-      "reload": true,
-      "history": true,
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#guide",
-      "reload": true,
-      "history": true,
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#review",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#home",
-      "reload": true,
-      "history": false,
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#explore",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#guide",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#review",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#home",
-      "reload": true,
-      "history": false,
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#explore",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#guide",
-      "reload": true,
-      "history": true,
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#review",
-      "reload": true,
-      "history": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#explore",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#guide",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#review",
       "pass": true
     }
-  ],
-  "runs": [
-    {
-      "width": 390,
-      "height": 844,
-      "keyboard": [
-        [
-          "explore~cycle",
-          "explore"
-        ],
-        [
-          "#r1~Privacy",
-          "explore"
-        ],
-        [
-          "guide~Vertical",
-          "guide"
-        ],
-        [
-          "#cut0 End~Focus",
-          "guide"
-        ],
-        [
-          "review~Survey sheet",
-          "review"
-        ],
-        [
-          "#area =30~45 to 140",
-          "review"
-        ],
-        [
-          "#area =70~70 m\u00b2",
-          "review"
-        ],
-        [
-          "#phase End~Measure existing",
-          "review"
-        ]
-      ],
-      "reset": true,
-      "reducedMotion": true,
-      "focusVisible": true,
-      "overflow": false,
-      "consoleErrors": 0,
-      "externalRequests": 0
-    },
-    {
-      "width": 1440,
-      "height": 900,
-      "keyboard": [
-        [
-          "explore~cycle",
-          "explore"
-        ],
-        [
-          "#r1~Privacy",
-          "explore"
-        ],
-        [
-          "guide~Vertical",
-          "guide"
-        ],
-        [
-          "#cut0 End~Focus",
-          "guide"
-        ],
-        [
-          "review~Survey sheet",
-          "review"
-        ],
-        [
-          "#area =30~45 to 140",
-          "review"
-        ],
-        [
-          "#area =70~70 m\u00b2",
-          "review"
-        ],
-        [
-          "#phase End~Measure existing",
-          "review"
-        ]
-      ],
-      "reset": true,
-      "reducedMotion": true,
-      "focusVisible": true,
-      "overflow": false,
-      "consoleErrors": 0,
-      "externalRequests": 0
-    },
-    {
-      "width": 320,
-      "height": 568,
-      "keyboard": [
-        [
-          "explore~cycle",
-          "explore"
-        ],
-        [
-          "#r1~Privacy",
-          "explore"
-        ],
-        [
-          "guide~Vertical",
-          "guide"
-        ],
-        [
-          "#cut0 End~Focus",
-          "guide"
-        ],
-        [
-          "review~Survey sheet",
-          "review"
-        ],
-        [
-          "#area =30~45 to 140",
-          "review"
-        ],
-        [
-          "#area =70~70 m\u00b2",
-          "review"
-        ],
-        [
-          "#phase End~Measure existing",
-          "review"
-        ]
-      ],
-      "reset": true,
-      "reducedMotion": true,
-      "focusVisible": true,
-      "overflow": false,
-      "consoleErrors": 0,
-      "externalRequests": 0
-    },
-    {
-      "width": 768,
-      "height": 1024,
-      "keyboard": [
-        [
-          "explore~cycle",
-          "explore"
-        ],
-        [
-          "#r1~Privacy",
-          "explore"
-        ],
-        [
-          "guide~Vertical",
-          "guide"
-        ],
-        [
-          "#cut0 End~Focus",
-          "guide"
-        ],
-        [
-          "review~Survey sheet",
-          "review"
-        ],
-        [
-          "#area =30~45 to 140",
-          "review"
-        ],
-        [
-          "#area =70~70 m\u00b2",
-          "review"
-        ],
-        [
-          "#phase End~Measure existing",
-          "review"
-        ]
-      ],
-      "reset": true,
-      "reducedMotion": true,
-      "focusVisible": true,
-      "overflow": false,
-      "consoleErrors": 0,
-      "externalRequests": 0
-    }
-  ],
-  "features": [
-    "No. 3",
-    "01 Plan",
-    "02 Sections",
-    "03 Brief",
-    "Mark individual room priorities on a plan",
-    "Space by space survey brief"
-  ],
-  "flow": "Mark individual room priorities on a plan \u2192 Space by space survey brief",
-  "axe": [
-    [
-      "home",
-      []
-    ],
-    [
-      "explore",
-      []
-    ],
-    [
-      "guide",
-      []
-    ],
-    [
-      "review",
-      []
-    ],
-    [
-      "result",
-      []
-    ]
   ],
   "tasks": [
     {
       "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
+      "gallery": false,
       "pass": true
     },
     {
       "width": 320,
+      "gallery": false,
       "pass": true
     },
     {
       "width": 768,
+      "gallery": false,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "gallery": false,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "gallery": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "gallery": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "gallery": true,
       "pass": true
     }
   ],
   "keyboard": true,
-  "reducedMotion": true,
   "offline": true,
+  "localOnly": true,
   "consoleClean": true,
-  "localOnly": true
+  "reducedMotion": true
 }

@@ -23,58 +23,736 @@ main img{object-fit:contain;max-height:490px}.meter{margin:12px 0}.meter i{displ
 .results{background:#fdd361;padding:18px}input[type=search]{width:150px;height:44px;font:inherit}.stack i{display:block;max-width:160px;height:22px;border-bottom:6px solid;background:#978b72;margin:5px 0}.brand,h1{text-transform:uppercase}main img{height:200px}header{border-bottom:10px solid}
 
 
-</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><script>const data={"n": 115, "title": "Castlot", "sub": "Precast distribution", "h": "Precast by the pallet.", "lead": "Yard stock for streetscape works. Look up a unit, check its order multiple and draft a dispatch request.", "caption": "Lot 04 · Sample geometry", "group": "Stock codes", "guide": "Freight desk", "cta": "Build docket", "out": "Dispatch docket", "units": "Units required", "limit": 5000, "prompt": "Delivery zone", "opts": ["Central", "Outer ring", "Yard pickup"], "items": [["K-08", "Kerb · 42 kg", "Straight edging units packed eight to a pallet.", "A single stock line covers straight sections only. List corners and transitions separately. The sample weight excludes the pallet itself.", "8"], ["P-24", "Paver · 16 kg", "Square paving pieces for repeating courtyard grids.", "The pack contains twenty-four matching pieces. Keep cut pieces and spares in the requested quantity before rounding.", "24"], ["B-04", "Bench · 155 kg", "Low seat blocks shipped in groups of four.", "The sample assumes identical finish and size. Record any contrasting ends as a separate line for yard review.", "4"]], "notes": [["Count pieces", "Use a confirmed unit schedule. The docket rounds the requested pieces up to whole pallets and shows the extra quantity."], ["Check the zone", "Central and outer-ring drops use different planning desks. Pickup requests go to the yard queue in this demonstration."], ["Confirm handling", "Estimated net weights exclude packaging. A real delivery requires independent vehicle, access and unloading checks by the responsible team."]], "fact": "Pallet", "suffix": " units", "routes": {"home": "Dispatch yard", "browse": "Packing table", "guide": "Delivery zone", "view-1": "K-08", "view-2": "P-24", "view-3": "B-04", "plan": "Pallet docket", "review": "Load reconciliation", "result": "Freight docket"}};
-const {n,title,items:R,notes:N,opts:O,limit:max,h,lead,routes:L,alias={}}=data
-const $=s=>document.querySelector(s),M=$('main'),all=(a,f)=>a.map(f).join(''),each=f=>all(R,f),wrap=(t,c='')=>'<div class="'+c+'">'+t+'</div>',img=i=>'<img src="./'+i+'.svg" alt="'+R[i][0]+' illustration" width="760" height="600">',P=x=>'<p>'+x+'</p>',sm=x=>'<small>'+x+'</small>',H=x=>'<h2>'+x+'</h2>',sub=x=>'<h3>'+x+'</h3>',head=(x,y='',z='')=>(z?sm(z):'')+'<h1>'+x+'</h1>'+(y?P(y):''),titlepage=()=>head(h,p,eye)
-const A=(r,t=L[r],c='')=>'<a href="#'+r+'" class="'+c+'">'+t+'</a>',go=(r,t=L[r])=>A(r,t,'cta'),B=(k,t,on=null)=>'<button data-k="'+k+'" '+(on==null?'':'aria-pressed="'+on+'"')+'>'+t+'</button>',nav=(...keys)=>'<nav>'+all(keys,k=>A(k))+'</nav>',brand=A('home',title,'brand'),demo=sm('Fictional demo'),print=B('print','Print'),reset=B('reset','Discard draft'),notice='Fictional demo. Illustrative figures only. No live services or professional advice. No live connections or transactions. Nothing is sent. Reloading clears the activity.'
-const pair=(x,y)=>wrap('<strong>'+x+'</strong><span>'+y+'</span>','pair'),split=(x,y)=>wrap(wrap(x)+wrap(y),'split'),row=x=>wrap(x,'actions'),grid=x=>wrap(x,'gallery'),txt=i=>sm(R[i][1])+H(R[i][0])+P(R[i][2])+P(R[i][3]),faq=()=>all(N,([a,b],i)=>'<details '+(i?'':'open')+'><summary>'+a+'</summary>'+P(b)+'</details>'),notes=()=>all(N,([a,b])=>'<article>'+H(a)+P(b)+'</article>'),when=t=>String(Math.floor(t/60)%24).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
-const select=(k,t,list,v)=>'<label>'+t+'<select data-field="'+k+'">'+all(list,(x,i)=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+x+'</option>')+'</select></label>',num=(k,t,v,a,b,step=1)=>'<label>'+t+'<input type="number" data-field="'+k+'" min="'+a+'" max="'+b+'" step="'+step+'" value="'+(Number.isNaN(v)?'':v)+'"></label>',toggle=(a,x)=>a.includes(x)?a.filter(t=>t!==x):a.concat(x),route=k=>{location.hash=k},alertBox='<div id="alert" role="alert" tabindex="-1"></div>',fail=t=>{let x=$('#alert');x.textContent=t;x.focus();return false}
-let r='home',foot='',topbar,display,act,field=()=>{},live=()=>{},clear=()=>{},after=()=>{}
-let s=0,o=0,i=0,ready=false,approved=false
-const val=(j=s)=>+R[j][4],nameOf=(j=s)=>R[j][0],slot=(j=s)=>'view-'+(j+1),link=j=>A(slot(j)),indexLinks=()=>row(each((x,j)=>link(j))),pic=(j=s)=>img(j),pick=(j,t='Use '+nameOf(j))=>B('pick-'+j,t),switches=()=>row(each((x,j)=>B('slide-'+j,x[0],s===j).replace('<button','<button data-slide="'+j+'"'))),intro=(j=i)=>head(nameOf(j),R[j][2],R[j][1])+P(R[j][3]),options=()=>row(all(O,(x,j)=>B('opt-'+j,x,o===j))),valid=(v,m=max)=>Number.isInteger(v)&&v>0&&v<=m,ask=t=>B('check',t),accept=t=>row(B('finish',t)+A('plan','Edit draft')),review=()=>{ready=true;route('review')},changeItem=j=>{s=j},mark=t=>wrap(t,'paper'),bar=(x,t)=>wrap('<i style="width:'+Math.max(0,Math.min(100,x))+'%"></i>'+t,'meter')
-let choose=j=>{s=j},option=j=>{o=j}
-let orders=[0,0,0],qty=0,query=''
-const kg=[42,16,155],p=j=>Math.ceil(orders[j]/val(j)),weight=j=>p(j)*val(j)*kg[j],allkg=()=>orders.reduce((a,b,j)=>a+weight(j),0),stack=j=>wrap(Array.from({length:Math.min(p(j),6)},()=>'<i></i>').join('')+sm(p(j)+(+p(j)===1?' pallet':' pallets')+(p(j)>6?' · first 6 shown':'')),'stack'),lines=()=>each((x,j)=>orders[j]?mark(H(x[0])+stack(j)+pair(orders[j]+' requested',p(j)*val(j)-orders[j]+' extra')+pair('Net load',weight(j)+' kg')):''),desk=()=>['City dispatch','Regional team','Yard queue'][o],search=()=>each((x,j)=>x[0].includes(query.toUpperCase())?pair(link(j),x[1]+' · '+val(j)+' units / pallet'):'')||P('No codes match. Clear search or try K, P or B.')
-topbar=()=>brand+nav('browse','guide')+demo
-foot=reset+A('plan')
-display=()=>r==='home'?head('Yard dispatch','Find a stock code and build a mixed pallet docket. Net weights exclude packaging and vehicles.')+'<label>Find by code<input type="search" maxlength="4" data-field="search"></label>'+wrap(search(),'results')+row(B('clear','Clear search')+go('plan','Open docket'))+grid(each((x,j)=>pic(j))):r==='browse'?head('Packing table')+each((x,j)=>pair(link(j),kg[j]+' kg each · '+val(j)+' per pallet · '+kg[j]*val(j)+' kg packed'))+go('guide'):r==='guide'?head('Delivery zone')+options()+H(desk())+notes()+go('plan'):r.startsWith('view')?intro()+pair('Full pallet',val(i)+' × '+kg[i]+' kg')+pic(i)+pick(i):r==='plan'?head('Pallet docket',desk())+switches()+pair(nameOf()+' · '+val()+' per pallet',kg[s]+' kg per unit')+split(pic(),num('qty','Units · 1–5000',qty,1,max)+pair('Packed weight',kg[s]*val()+' kg per pallet'))+row(B('save','Replace line')+B('del','Remove line')+A('guide'))+grid(lines())+ask('Verify load'):r==='review'?head(allkg()+' kg',O[o]+' · '+desk())+lines()+accept('Issue sample docket'):head('Freight docket',desk()+' · no dispatch')+grid(lines())+H(allkg()+' kg total')
-after=()=>{if(r==='home')$('[type=search]').value=query}
-live=(k,v,t)=>{if(k==='search'){query=t.value;$('.results').innerHTML=search()}}
-choose=j=>{s=j;qty=orders[j]}
-field=(k,v)=>{if(k==='search')return false;qty=v}
-act=k=>{if(k==='clear'){query='';return}if(k==='del'){qty=orders[s]=0;return}if(k==='save'){if(!valid(qty))return fail('Enter 1–5000 units.');orders[s]=qty;return}if(!allkg()||qty!==orders[s])return fail('Save the line before verifying.');review()}
-clear=()=>{orders=[0,0,0];qty=0;query=''}
-function draw(change=false){
- const code=location.hash.slice(1)
- r=Object.hasOwn(L,code)?code:Object.hasOwn(alias,code)?alias[code]:'home'
- if(code==='main')r='home'
- if((r==='review'&&!ready)||(r==='result'&&!approved)){location.replace('#plan');r='plan'}
- i=r.startsWith('view-')?+r.slice(-1)-1:s
- const focused=document.activeElement?.dataset?.k,fieldId=document.activeElement?.dataset?.field
- $('header').innerHTML=topbar()
- M.innerHTML=alertBox+display()+(r==='result'?row(print+A('plan','Revise')+reset):'')
- $('footer').innerHTML=foot+P(notice)
- after()
- M.dataset.route=r;document.title=title+' · '+L[r]
- document.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+r)a.setAttribute('aria-current','page')})
- if(change||code==='main'){M.focus({preventScroll:true});scrollTo(0,0)}
- else if(focused||fieldId){let el=focused?$('[data-k="'+focused+'"]'):$('[data-field="'+fieldId+'"]');(el||M).focus({preventScroll:true})}
+.entry,.stock,.bays{display:grid;gap:1rem;grid-template-columns:1fr 1fr;align-items:center}
+.entry,.stock{border-top:2px solid;padding:1rem 0}
+.entry input{width:100%}
+.entry button,.stock button{padding:10px 14px}
+.entry .actions,.stock .actions{margin:.5em 0}
+.bays{grid-template-columns:repeat(3,1fr);align-items:stretch}
+.bay{border:2px solid var(--ink);padding:1rem;font:16px/1.4 monospace;background:white}
+.bay strong{font:bold clamp(28px,3vw,48px)/1.5 Arial;letter-spacing:-.045em}
+.first{background:var(--wash)}.yard{border-style:dashed}
+.scale{height:12px;background:#dfded9;border:1px solid}
+.scale i{display:block;height:100%;background:var(--ink)}
+.ticket{display:flex;justify-content:space-between;gap:.6em;flex-wrap:wrap;border-top:1px solid;padding:.6em 0}
+.stock h2{margin:0}.stock .pair{padding:0;border:0}
+.balance{background:var(--ink);color:var(--bg);padding:1.5em}
+.balance h2{margin:.35em 0;font-size:clamp(24px,3vw,50px);color:inherit}
+#storage:not(:empty){padding:12px;border:2px solid}
+@media(max-width:780px){.entry,.stock,.bays{grid-template-columns:1fr}.bay{padding:12px}.bay p{margin:.25em 0}}
+.bay small{display:block}
+.bay strong{display:block}
+.bay p{margin:.4em 0}
+.bay .ticket{padding-block:.65em}
+#storage:not(:empty){grid-column:1/-1}
+
+#storage:not(:empty){padding:1rem;border:2px solid} @media print{#storage{display:none}}</style><body><a href="#main" class="skip">Skip to content</a><header></header><main id="main" tabindex="-1"></main><footer></footer><div id="storage" role="status"></div><script>
+const data = {
+  n: 115,
+  title: "Castlot",
+  sub: "Precast distribution",
+  h: "Precast by the pallet.",
+  lead: "Yard stock for streetscape works. Look up a unit, check its order multiple and draft a dispatch request.",
+  caption: "Lot 04 · Sample geometry",
+  group: "Stock codes",
+  guide: "Freight desk",
+  cta: "Build docket",
+  out: "Dispatch docket",
+  units: "Units required",
+  limit: 5000,
+  prompt: "Delivery zone",
+  opts: ["Central", "Outer ring", "Yard pickup"],
+  items: [
+    [
+      "K-08",
+      "Kerb · 42 kg",
+      "Straight edging units packed eight to a pallet.",
+      "A single stock line covers straight sections only. List corners and transitions separately. The sample weight excludes the pallet itself.",
+      "8",
+    ],
+    [
+      "P-24",
+      "Paver · 16 kg",
+      "Square paving pieces for repeating courtyard grids.",
+      "The pack contains twenty-four matching pieces. Keep cut pieces and spares in the requested quantity before rounding.",
+      "24",
+    ],
+    [
+      "B-04",
+      "Bench · 155 kg",
+      "Low seat blocks shipped in groups of four.",
+      "The sample assumes identical finish and size. Record any contrasting ends as a separate line for yard review.",
+      "4",
+    ],
+  ],
+  notes: [
+    [
+      "Count pieces",
+      "Use a confirmed unit schedule. The docket rounds the requested pieces up to whole pallets and shows the extra quantity.",
+    ],
+    [
+      "Check the zone",
+      "Central and outer-ring drops use different planning desks. Pickup requests go to the yard queue in this demonstration.",
+    ],
+    [
+      "Confirm handling",
+      "Estimated net weights exclude packaging. A real delivery requires independent vehicle, access and unloading checks by the responsible team.",
+    ],
+  ],
+  fact: "Pallet",
+  suffix: " units",
+  routes: {
+    home: "Dispatch yard",
+    browse: "Packing table",
+    guide: "Delivery zone",
+    "view-1": "K-08",
+    "view-2": "P-24",
+    "view-3": "B-04",
+    plan: "Pallet docket",
+    review: "Load reconciliation",
+    result: "Freight docket",
+  },
+};
+const {
+  n,
+  title,
+  items: R,
+  notes: N,
+  opts: O,
+  limit: max,
+  h,
+  lead,
+  routes: L,
+  alias = {},
+} = data;
+const $ = (s) => document.querySelector(s),
+  M = $("main"),
+  all = (a, f) => a.map(f).join(""),
+  each = (f) => all(R, f),
+  wrap = (t, c = "") => '<div class="' + c + '">' + t + "</div>",
+  img = (i) =>
+    '<img src="./' +
+    i +
+    '.svg" alt="' +
+    R[i][0] +
+    ' illustration" width="760" height="600">',
+  P = (x) => "<p>" + x + "</p>",
+  sm = (x) => "<small>" + x + "</small>",
+  H = (x) => "<h2>" + x + "</h2>",
+  sub = (x) => "<h3>" + x + "</h3>",
+  head = (x, y = "", z = "") =>
+    (z ? sm(z) : "") + "<h1>" + x + "</h1>" + (y ? P(y) : ""),
+  titlepage = () => head(h, p, eye);
+const A = (r, t = L[r], c = "") =>
+    '<a href="#' + r + '" class="' + c + '">' + t + "</a>",
+  go = (r, t = L[r]) => A(r, t, "cta"),
+  B = (k, t, on = null) =>
+    '<button data-k="' +
+    k +
+    '" ' +
+    (on == null ? "" : 'aria-pressed="' + on + '"') +
+    ">" +
+    t +
+    "</button>",
+  nav = (...keys) => "<nav>" + all(keys, (k) => A(k)) + "</nav>",
+  brand = A("home", title, "brand"),
+  demo = sm("Fictional demo"),
+  print = B("print", "Print"),
+  reset = B("reset", "Discard draft"),
+  notice =
+    "Fictional demo. Illustrative figures only. No live services or professional advice. No live connections or transactions. Nothing is sent. The draft uses this tab when session storage is available.";
+const pair = (x, y) =>
+    wrap("<strong>" + x + "</strong><span>" + y + "</span>", "pair"),
+  split = (x, y) => wrap(wrap(x) + wrap(y), "split"),
+  row = (x) => wrap(x, "actions"),
+  grid = (x) => wrap(x, "gallery"),
+  txt = (i) => sm(R[i][1]) + H(R[i][0]) + P(R[i][2]) + P(R[i][3]),
+  faq = () =>
+    all(
+      N,
+      ([a, b], i) =>
+        "<details " +
+        (i ? "" : "open") +
+        "><summary>" +
+        a +
+        "</summary>" +
+        P(b) +
+        "</details>",
+    ),
+  notes = () => all(N, ([a, b]) => "<article>" + H(a) + P(b) + "</article>"),
+  when = (t) =>
+    String(Math.floor(t / 60) % 24).padStart(2, "0") +
+    ":" +
+    String(t % 60).padStart(2, "0");
+const select = (k, t, list, v) =>
+    "<label>" +
+    t +
+    '<select data-field="' +
+    k +
+    '">' +
+    all(
+      list,
+      (x, i) =>
+        '<option value="' +
+        i +
+        '" ' +
+        (i === v ? "selected" : "") +
+        ">" +
+        x +
+        "</option>",
+    ) +
+    "</select></label>",
+  num = (k, t, v, a, b, step = 1) =>
+    "<label>" +
+    t +
+    '<input type="number" data-field="' +
+    k +
+    '" min="' +
+    a +
+    '" max="' +
+    b +
+    '" step="' +
+    step +
+    '" value="' +
+    (Number.isNaN(v) ? "" : v) +
+    '"></label>',
+  toggle = (a, x) => (a.includes(x) ? a.filter((t) => t !== x) : a.concat(x)),
+  route = (k) => {
+    location.hash = k;
+  },
+  alertBox = '<div id="alert" role="alert" tabindex="-1"></div>',
+  fail = (t) => {
+    let x = $("#alert");
+    x.textContent = t;
+    x.focus();
+    return false;
+  };
+let r = "home",
+  foot = "",
+  topbar,
+  display,
+  act,
+  field = () => {},
+  live = () => {},
+  clear = () => {},
+  after = () => {};
+let s = 0,
+  o = 0,
+  i = 0,
+  ready = false,
+  approved = false;
+const val = (j = s) => +R[j][4],
+  nameOf = (j = s) => R[j][0],
+  slot = (j = s) => "view-" + (j + 1),
+  link = (j) => A(slot(j)),
+  indexLinks = () => row(each((x, j) => link(j))),
+  pic = (j = s) => img(j),
+  pick = (j, t = "Use " + nameOf(j)) => B("pick-" + j, t),
+  switches = () =>
+    row(
+      each((x, j) =>
+        B("slide-" + j, x[0], s === j).replace(
+          "<button",
+          '<button data-slide="' + j + '"',
+        ),
+      ),
+    ),
+  intro = (j = i) => head(nameOf(j), R[j][2], R[j][1]) + P(R[j][3]),
+  options = () => row(all(O, (x, j) => B("opt-" + j, x, o === j))),
+  valid = (v, m = max) => Number.isInteger(v) && v > 0 && v <= m,
+  ask = (t) => B("check", t),
+  accept = (t) => row(B("finish", t) + A("plan", "Edit draft")),
+  review = () => {
+    ready = true;
+    route("review");
+  },
+  changeItem = (j) => {
+    s = j;
+  },
+  mark = (t) => wrap(t, "paper"),
+  bar = (x, t) =>
+    wrap(
+      '<i style="width:' + Math.max(0, Math.min(100, x)) + '%"></i>' + t,
+      "meter",
+    );
+let choose = (j) => {
+    s = j;
+  },
+  option = (j) => {
+    o = j;
+  };
+let locked = false,
+  previous = null;
+function warn() {
+  locked = true;
+  $("#storage").textContent =
+    "Storage unavailable or changed. Edits last until reload. Existing saved data is protected.";
 }
-document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return
- let k=b.dataset.k
- if(k==='print')return window.print()
- if(k==='reset'){s=o=0;ready=approved=false;clear();if(r!=='home')return route('home');draw(true);return}
- if(k==='finish'&&ready){approved=true;route('result');return}
- if(!['review','result'].includes(r)){ready=approved=false}
- let j=+k.split('-').at(-1)
- if(k.startsWith('pick-')||k.startsWith('slide-')){ready=approved=false;choose(j);if(k.startsWith('pick-')&&r!=='plan')route('plan');else draw();return}
- if(k.startsWith('opt-')){option(j);draw();return}
- let res=act(k,+k.split('-').at(-1))
- if(res!==false)draw()
-})
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field){ready=approved=false}if(t.dataset.field&&field(t.dataset.field,t.value===''?NaN:+t.value,t)!==false){if(t.type==='number')setTimeout(()=>{if(t.isConnected&&!$('#alert')?.textContent)draw()},180);else draw()}})
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field){ready=approved=false;if(t.type==='number')field(t.dataset.field,t.value===''?NaN:+t.value,t);live(t.dataset.field,t.value===''?NaN:+t.value,t)}})
-$('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
-window.onhashchange=()=>draw(true);draw()
+function read() {
+  previous = sessionStorage.getItem(key);
+  return previous === null ? null : JSON.parse(previous);
+}
+function write(state) {
+  if (locked) return;
+  try {
+    if (sessionStorage.getItem(key) !== previous) throw Error();
+    const next = JSON.stringify(state);
+    sessionStorage.setItem(key, next);
+    previous = next;
+  } catch {
+    warn();
+  }
+}
+function download(name, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(
+    new Blob(["Fictional sample · No submission\n\n" + text], {
+      type: "text/plain",
+    }),
+  );
+  a.download = name + ".txt";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+let orders = [0, 0, 0],
+  qty = 0,
+  query = "",
+  a = [0, 0, 0],
+  b = [0, 0, 0];
+const kg = [42, 16, 155],
+  cap = 1200,
+  eachKg = (j) => kg[j] * val(j),
+  p = (j) => Math.ceil(orders[j] / val(j)),
+  total = (v) => v.reduce((u, x) => u + x, 0),
+  weight = (v) => total(v.map((n, j) => n * eachKg(j))),
+  packed = () => orders.map((_, j) => p(j)),
+  left = () => packed().map((x, j) => x - a[j] - b[j]),
+  net = () => weight(packed()),
+  spares = () => total(packed().map((x, j) => x * val(j) - orders[j])),
+  desk = () => ["City dispatch", "Regional team", "Yard queue"][o];
+const search = () =>
+  each((x, j) =>
+    x[0].includes(query.toUpperCase())
+      ? pair(link(j), x[1] + " · " + val(j) + " units / pallet")
+      : "",
+  ) || P("No codes match. Clear search or try K, P or B.");
+const issue = () =>
+  !net()
+    ? "Save a stock line to start."
+    : qty !== orders[s]
+      ? "Save or undo your unit change before continuing."
+      : total(left())
+        ? "Assign all pallets. " + total(left()) + " still in the yard."
+        : weight(a) > cap || weight(b) > cap
+          ? "Each sample load holds up to 1200 kg. Move pallets or reduce a stock line."
+          : "";
+const bay = (title, v, id) =>
+  '<section class="bay ' +
+  id +
+  '">' +
+  sm(title) +
+  "<strong>" +
+  weight(v) +
+  ' kg</strong><div class="scale"><i style="width:' +
+  Math.min(100, (weight(v) * 100) / cap) +
+  '%"></i></div>' +
+  P(
+    total(v) +
+      (total(v) === 1 ? " pallet · " : " pallets · ") +
+      (id === "yard"
+        ? "waiting"
+        : weight(v) > cap
+          ? weight(v) - cap + " kg over limit"
+          : cap - weight(v) + " kg free"),
+  ) +
+  each((x, j) =>
+    v[j]
+      ? '<div class="ticket">' +
+        x[0] +
+        " × " +
+        v[j] +
+        " <b>" +
+        v[j] * eachKg(j) +
+        " kg</b></div>"
+      : "",
+  ) +
+  "</section>";
+function ledger(edit) {
+  if (!net())
+    return P(
+      "Add units to see their packed weight. New pallets start in the yard.",
+    );
+  return (
+    '<div class="bays" aria-live="polite">' +
+    bay("Load A", a, "first") +
+    bay("Load B", b, "second") +
+    bay("Unallocated", left(), "yard") +
+    "</div>" +
+    each((x, j) =>
+      !orders[j]
+        ? ""
+        : '<section class="stock"><div>' +
+          H(x[0]) +
+          P(
+            orders[j] +
+              " requested · " +
+              (p(j) * val(j) - orders[j]) +
+              " spare",
+          ) +
+          sm(
+            p(j) +
+              (p(j) === 1 ? " pallet × " : " pallets × ") +
+              eachKg(j) +
+              " kg",
+          ) +
+          "</div><div>" +
+          pair("A " + a[j] + " / B " + b[j], left()[j] + " unallocated") +
+          (edit
+            ? row(
+                (left()[j]
+                  ? B("toA-" + j, "Yard → A") + B("toB-" + j, "Yard → B")
+                  : "") +
+                  (a[j]
+                    ? B("AB-" + j, "A → B") + B("outA-" + j, "A → Yard")
+                    : "") +
+                  (b[j]
+                    ? B("BA-" + j, "B → A") + B("outB-" + j, "B → Yard")
+                    : ""),
+              )
+            : "") +
+          "</div></section>",
+    ) +
+    '<div class="balance">' +
+    sm("Net reconciliation · A + B + yard") +
+    H(
+      weight(a) +
+        " + " +
+        weight(b) +
+        " + " +
+        weight(left()) +
+        " = " +
+        net() +
+        " kg",
+    ) +
+    P(
+      total(orders) +
+        " requested · " +
+        spares() +
+        " spare · " +
+        total(packed()) +
+        (total(packed()) === 1 ? " pallet" : " pallets"),
+    ) +
+    "</div>"
+  );
+}
+const planner = () =>
+  head(
+    "Split the load",
+    O[o] +
+      " / " +
+      desk() +
+      " · Sample limit 1200 kg per load, excluding packaging.",
+  ) +
+  '<div class="entry">' +
+  wrap(
+    sm("01 / Stock line") +
+      switches() +
+      P(val() + " per pallet · " + eachKg(s) + " kg packed"),
+  ) +
+  wrap(
+    num("qty", "Units · 1–5000", qty === 0 && !orders[s] ? "" : qty, 1, max) +
+      row(
+        B("save", orders[s] ? "Replace line" : "Add line") +
+          B("undo", "Undo input") +
+          (orders[s] ? B("del", "Remove line") : "") +
+          A("guide"),
+      ),
+  ) +
+  "</div>" +
+  H("02 / Allocate pallets") +
+  (net() > cap * 2
+    ? P(
+        "Combined weight exceeds both loads by " +
+          (net() - cap * 2) +
+          " kg. Reduce the request before assigning pallets.",
+      )
+    : "") +
+  P(
+    "Move one pallet per click. Adjust a line to release its excess pallets from B first.",
+  ) +
+  ledger(true) +
+  row(ask("Verify both loads"));
+const report = () =>
+  head(
+    r === "review" ? "Check the split" : "Freight docket",
+    O[o] + " · " + desk() + " · Fictional sample only. No dispatch.",
+  ) +
+  ledger(false) +
+  P("Both loads within the 1200 kg net limit. No pallets waiting.") +
+  (r === "review" ? accept("Issue sample docket") : "");
+after = () => {
+  for (const node of document.querySelectorAll(".stock button")) {
+    const [action, j] = node.dataset.k.split("-");
+    const [from, to] = node.textContent.split(" → ");
+    node.setAttribute(
+      "aria-label",
+      node.textContent +
+        " · Move one " +
+        nameOf(+j) +
+        " pallet from " +
+        from +
+        " to " +
+        to,
+    );
+  }
+  if (r === "home") $("[type=search]").value = query;
+};
+live = (k, v, t) => {
+  if (k === "search") {
+    query = t.value;
+    $(".results").innerHTML = search();
+  }
+};
+choose = (j) => {
+  s = j;
+  qty = orders[j];
+};
+field = (k, v) => {
+  if (k === "search") return false;
+  qty = v;
+  return false;
+};
+act = (k, j) => {
+  if (k === "clear") {
+    query = "";
+    return;
+  }
+  if (k === "undo") {
+    qty = orders[s];
+    return;
+  }
+  if (k === "save" || k === "del") {
+    if (k === "save" && !valid(qty)) return fail("Enter 1–5000 whole units.");
+    orders[s] = qty = k === "del" ? 0 : qty;
+    a[s] = Math.min(a[s], p(s));
+    b[s] = Math.min(b[s], p(s) - a[s]);
+    return;
+  }
+  if (k === "check") {
+    const msg = issue();
+    if (msg) return fail(msg);
+    review();
+    return;
+  }
+  const [from, to] = {
+    toA: [null, a],
+    toB: [null, b],
+    AB: [a, b],
+    BA: [b, a],
+    outA: [a, null],
+    outB: [b, null],
+  }[k.split("-")[0]];
+  if ((from || left())[j] < 1) return fail("No pallets remain here.");
+  if (to && weight(to) + eachKg(j) > cap)
+    return fail(
+      "This move exceeds 1200 kg. Use the other load or return a pallet to the yard.",
+    );
+  if (from) from[j]--;
+  if (to) to[j]++;
+};
+clear = () => {
+  orders = [0, 0, 0];
+  a = [0, 0, 0];
+  b = [0, 0, 0];
+  qty = 0;
+  query = "";
+};
+const key = "castlot-split-v1";
+function restore() {
+  try {
+    const v = read();
+    if (!v) return;
+    const arr = (x) =>
+      Array.isArray(x) &&
+      x.length === 3 &&
+      x.every((n) => Number.isInteger(n) && n >= 0 && n <= max);
+    if (
+      !arr(v.orders) ||
+      !arr(v.a) ||
+      !arr(v.b) ||
+      !R[v.s] ||
+      !O[v.o] ||
+      !Number.isInteger(v.s) ||
+      !Number.isInteger(v.o) ||
+      v.orders.some((n, j) => v.a[j] + v.b[j] > Math.ceil(n / val(j)))
+    )
+      throw Error();
+    ({ orders, a, b, s, o } = v);
+    qty = v.qty === null ? NaN : typeof v.qty === "number" ? v.qty : orders[s];
+    ready = !!v.ready && !issue();
+    approved = !!v.approved && ready;
+  } catch {
+    warn();
+  }
+}
+function persist() {
+  write({ s, o, orders, a, b, qty, ready, approved });
+}
+topbar = () => brand + nav("browse", "guide") + demo;
+foot = reset + A("plan");
+
+display = () =>
+  r === "home"
+    ? head(
+        "Yard dispatch",
+        "Find a stock code and build a mixed pallet docket. Net weights exclude packaging and vehicles.",
+      ) +
+      '<label>Find by code<input type="search" maxlength="4" data-field="search"></label>' +
+      wrap(search(), "results") +
+      row(B("clear", "Clear search") + go("plan", "Open docket")) +
+      grid(each((x, j) => pic(j)))
+    : r === "browse"
+      ? head("Packing table") +
+        each((x, j) =>
+          pair(
+            link(j),
+            kg[j] +
+              " kg each · " +
+              val(j) +
+              " per pallet · " +
+              kg[j] * val(j) +
+              " kg packed",
+          ),
+        ) +
+        go("guide")
+      : r === "guide"
+        ? head("Delivery zone") + options() + H(desk()) + notes() + go("plan")
+        : r.startsWith("view")
+          ? intro() +
+            pair("Full pallet", val(i) + " × " + kg[i] + " kg") +
+            pic(i) +
+            pick(i)
+          : r === "plan"
+            ? planner()
+            : report();
+function draw(change = false) {
+  const code = location.hash.slice(1);
+  r = Object.hasOwn(L, code)
+    ? code
+    : Object.hasOwn(alias, code)
+      ? alias[code]
+      : "home";
+  if (code === "main") r = "home";
+  if ((r === "review" && !ready) || (r === "result" && !approved)) {
+    location.replace("#plan");
+    r = "plan";
+  }
+  i = r.startsWith("view-") ? +r.slice(-1) - 1 : s;
+  const focused = document.activeElement?.dataset?.k,
+    fieldId = document.activeElement?.dataset?.field;
+  $("header").innerHTML = topbar();
+  M.innerHTML =
+    alertBox +
+    '<div id="proof">' +
+    display() +
+    "</div>" +
+    (r === "result"
+      ? row(
+          B("export", "Save text docket") + print + A("plan", "Revise") + reset,
+        )
+      : "");
+  $("footer").innerHTML = foot + P(notice);
+  after();
+  persist();
+  M.dataset.route = r;
+  document.title = title + " · " + L[r];
+  document.querySelectorAll("a").forEach((a) => {
+    if (a.hash === "#" + r) a.setAttribute("aria-current", "page");
+  });
+  if (change || code === "main") {
+    M.focus({ preventScroll: true });
+    scrollTo(0, 0);
+  } else if (focused || fieldId) {
+    let el = focused
+      ? $('[data-k="' + focused + '"]')
+      : $('[data-field="' + fieldId + '"]');
+    (el || $(".stock button") || $('[data-k="check"]') || M).focus({
+      preventScroll: true,
+    });
+  }
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  let k = b.dataset.k;
+  if (k === "export") return download(title, $("#proof").innerText);
+  if (k === "print") return window.print();
+  if (k === "reset") {
+    s = o = 0;
+    ready = approved = false;
+    clear();
+    if (r !== "home") return route("home");
+    draw(true);
+    return;
+  }
+  if (k === "finish" && ready) {
+    approved = true;
+    route("result");
+    return;
+  }
+  if (!["review", "result"].includes(r)) {
+    ready = approved = false;
+  }
+  let j = +k.split("-").at(-1);
+  if (k.startsWith("pick-") || k.startsWith("slide-")) {
+    ready = approved = false;
+    if (r === "plan" && orders[s] !== qty && !(Number.isNaN(qty) && !orders[s]))
+      return fail("Save or undo the open input first.");
+    choose(j);
+    if (k.startsWith("pick-") && r !== "plan") route("plan");
+    else draw();
+    return;
+  }
+  if (k.startsWith("opt-")) {
+    option(j);
+    draw();
+    return;
+  }
+  let res = act(k, +k.split("-").at(-1));
+  if (res !== false) draw();
+});
+document.addEventListener("change", (e) => {
+  const t = e.target;
+  if (t.dataset.field) {
+    ready = approved = false;
+  }
+  if (
+    t.dataset.field &&
+    field(t.dataset.field, t.value === "" ? NaN : +t.value, t) !== false
+  ) {
+    if (t.type === "number")
+      setTimeout(() => {
+        if (t.isConnected && !$("#alert")?.textContent) draw();
+      }, 180);
+    else draw();
+  }
+});
+document.addEventListener("input", (e) => {
+  const t = e.target;
+  if (t.dataset.field) {
+    ready = approved = false;
+    if (t.type === "number")
+      field(t.dataset.field, t.value === "" ? NaN : +t.value, t);
+    persist();
+    live(t.dataset.field, t.value === "" ? NaN : +t.value, t);
+  }
+});
+$(".skip").onclick = (e) => {
+  e.preventDefault();
+  M.focus();
+  M.scrollIntoView();
+};
+restore();
+window.onhashchange = () => draw(true);
+draw();
 </script></body></html>

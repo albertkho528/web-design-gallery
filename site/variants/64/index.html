@@ -41,7 +41,7 @@ function table(){
  let cloth=k=>`<figure>${fabric(k,44,66,k)}${B('f'+k,fabrics[k],s.f===k)}<p>${k?'Fine weave for folds':'Heavy weave for bags'}</p></figure>`
  return (r===2?`<div class="cloth">${cloth(0)+cloth(1)}</div>`:fabric(s.f,r?120:35,r?80:35,3,r===3))+`<pre>${info()}</pre>`+(r===3?download(info(),'Download swatch record'):A(r+1))
 }
-function render(){return `<section><h1>${['Test the repeat','Selvedge / 120 cm','Feel the weave','Registration sheet'][r]}</h1><div id="fabric">${table()}</div></section><aside>${[['size','Repeat · cm',6,30],['deg','Rotation · °',0,45]].map(([k,t,l,h])=>`<label>${t}<input aria-label="${k} number" type="number" min="${l}" max="${h}" value="${s[k]}" data-key="${k}"><input aria-label="${k} slider" type="range" min="${l}" max="${h}" value="${s[k]}" data-key="${k}"></label>`).join('')}<p>Each cut square allows for the full diagonal projection. Dashed marks show cut lines, without seam allowances.</p></aside>`}
+function render(){return `<section><h1>${['Test the repeat','Selvedge / 120 cm','Feel the weave','Registration sheet'][r]}</h1><div id="fabric">${table()}</div></section><aside>${[['size','Repeat · cm',6,30],['deg','Rotation · °',0,45]].map(([k,t,l,h])=>`<label>${t}<input aria-label="${t} number" type="number" min="${l}" max="${h}" value="${s[k]}" data-key="${k}"><input aria-label="${t} slider" type="range" min="${l}" max="${h}" value="${s[k]}" data-key="${k}"></label>`).join('')}<p>Each cut square allows for the full diagonal projection. Dashed marks show cut lines, without seam allowances.</p></aside>`}
 root.oninput=e=>{let k=e.target.dataset.key;s[k]=e.target.value;all('[data-key='+k+']').forEach(x=>{if(x!==e.target)x.value=s[k]});$('#fabric').innerHTML=table()}
 
 

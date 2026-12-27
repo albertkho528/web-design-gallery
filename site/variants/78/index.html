@@ -53,7 +53,7 @@ function render(){
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root.querySelector('[data-act=t'+focus.slice(1)+']')||root).focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)

@@ -11,204 +11,288 @@
     "West wall",
     "Low garden"
   ],
-  "flow": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "flow": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
   "views": [
     {
+      "id": "132",
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "132",
+      "width": 1440,
       "path": "index.html#menu",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "132",
+      "width": 1440,
       "path": "index.html#guide",
-      "width": 320,
-      "pass": true
+      "pass": true,
+      "issues": []
     },
     {
+      "id": "132",
+      "width": 1440,
       "path": "index.html#plan",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 1440,
+      "path": "index.html#item0",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 1440,
+      "path": "index.html#item1",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 1440,
+      "path": "index.html#item2",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#menu",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#guide",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#plan",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#item0",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#item1",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "path": "index.html#item2",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
       "width": 320,
-      "pass": true
+      "path": "index.html#home",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "path": "index.html#menu",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "path": "index.html#guide",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "path": "index.html#plan",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "path": "index.html#item0",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "path": "index.html#item1",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "path": "index.html#item2",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#home",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#menu",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#guide",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#plan",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#item0",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#item1",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "path": "index.html#item2",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true,
+      "source": "tasks.py"
+    },
+    {
+      "path": "index.html#done",
+      "width": 1440,
+      "pass": true,
+      "source": "tasks.py"
     },
     {
       "path": "index.html#review",
       "width": 320,
-      "pass": true
+      "pass": true,
+      "source": "tasks.py"
     },
     {
       "path": "index.html#done",
       "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#item0",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#item1",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#item2",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#menu",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#done",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#item0",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#item1",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#item2",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#menu",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 768,
-      "pass": true
+      "pass": true,
+      "source": "tasks.py"
     },
     {
       "path": "index.html#review",
       "width": 768,
-      "pass": true
+      "pass": true,
+      "source": "tasks.py"
     },
     {
       "path": "index.html#done",
       "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#item0",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#item1",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#item2",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#menu",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 1440,
-      "pass": true
+      "pass": true,
+      "source": "tasks.py"
     },
     {
       "path": "index.html#review",
-      "width": 1440,
-      "pass": true
+      "width": 390,
+      "pass": true,
+      "source": "tasks.py"
     },
     {
       "path": "index.html#done",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#item0",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#item1",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#item2",
-      "width": 1440,
-      "pass": true
+      "width": 390,
+      "pass": true,
+      "source": "tasks.py"
     }
   ],
   "tasks": [
     {
-      "width": 320,
-      "pass": true
-    },
-    {
-      "width": 390,
-      "pass": true
-    },
-    {
-      "width": 768,
-      "pass": true
-    },
-    {
+      "id": "132",
       "width": 1440,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "132",
+      "width": 768,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "storage": "normal",
+      "pass": true
+    },
+    {
+      "id": "132",
+      "width": 320,
+      "storage": "quota",
+      "pass": true
+    },
+    {
+      "id": "132",
+      "width": 390,
+      "storage": "blocked",
       "pass": true
     }
   ],

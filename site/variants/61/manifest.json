@@ -6,19 +6,21 @@
   "style": "Swiss typography",
   "visualLanguage": "Swiss typography",
   "layout": "Room and time matrix",
-  "interaction": "Build a programme with timed walks",
+  "interaction": "Resolve a three-minute changeover using the workshop matrix and export each walk",
   "goal": "Plan a visit",
   "intent": "Plan a visit",
-  "strengths": "Build a programme with timed walks",
+  "strengths": "Resolve a three-minute changeover using the workshop matrix and export each walk",
   "tradeoffs": "Local session only. Reload clears the work.",
-  "rationale": "The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
+  "rationale": "Separate rooms need a visible transfer. A same-room replacement resolves a five-minute walk where independent talk lists cannot.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
+    "https://www.congress.ch/",
     "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
     "https://design-system.service.gov.uk/patterns/"
   ],
   "researchRefs": [
+    "https://www.congress.ch/",
     "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
     "https://design-system.service.gov.uk/patterns/"
   ],
@@ -42,7 +44,7 @@
       "label": "My day"
     }
   ],
-  "task": "Build a programme with timed walks",
+  "task": "Resolve a three-minute changeover using the workshop matrix and export each walk",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -54,16 +56,18 @@
   ],
   "purpose": "Plan a visit",
   "references": [
+    "https://www.congress.ch/",
     "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
     "https://design-system.service.gov.uk/patterns/"
   ],
   "density": "High",
-  "desktopNotes": "Room and time matrix · Build a programme with timed walks",
-  "mobileNotes": "Use Book and Entrances from the compact menu. The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
+  "desktopNotes": "Room and time matrix · Resolve a three-minute changeover using the workshop matrix and export each walk",
+  "mobileNotes": "Use Book and Entrances to resolve a three-minute changeover using the workshop matrix and export each walk.",
   "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Resolve a three-minute changeover using the workshop matrix and export each walk"
 }

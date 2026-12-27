@@ -1,17 +1,37 @@
 {
   "id": "73",
   "features": [
-    "Order selected editions with individual sizes and frames",
+    "Place framed prints around obstructions and export hanger coordinates",
     "Hanging room",
     "Scale",
     "Mounts",
     "Wall proof"
   ],
-  "flow": "Order selected editions with individual sizes and frames",
+  "flow": "Place framed prints around obstructions and export hanger coordinates",
   "views": [
     {
       "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 320,
       "pass": true
     },
     {
@@ -20,8 +40,38 @@
       "pass": true
     },
     {
+      "path": "index.html#guide",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 320,
+      "pass": true
+    },
+    {
       "path": "index.html#plan",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
       "pass": true
     },
     {
@@ -30,18 +80,8 @@
       "pass": true
     },
     {
-      "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#guide",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 1440,
+      "path": "index.html#review",
+      "width": 768,
       "pass": true
     },
     {
@@ -52,7 +92,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

@@ -7,12 +7,12 @@
   "style": "Cottage notebook",
   "goal": "Plan a walking break",
   "intent": "Plan a walking break",
-  "strengths": "Bath sharing and walk durations",
-  "tradeoffs": "All rooms upstairs",
-  "rationale": "Surface terrain and duration with each trail. Choose a trail by terrain and finish time and budget daily baskets.",
+  "strengths": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
+  "tradeoffs": "One to four nights. The three fictional walks start at 9 am.",
+  "rationale": "Compare round-trip distances alongside route conditions. Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
   "visual": "Cottage notebook • faf0e6 48382d 813e35 eccbb7",
-  "layout": "Trail profiles and walking card",
-  "interaction": "Choose a trail by terrain and finish time and budget daily baskets.",
+  "layout": "Trail profiles and a separate journal page per morning",
+  "interaction": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
   "motion": "Static",
   "research": [
     {
@@ -30,6 +30,10 @@
     {
       "url": "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk",
       "takeaway": "Surface terrain and duration with each trail."
+    },
+    {
+      "url": "https://www.nps.gov/care/planyourvisit/hiking.htm",
+      "takeaway": "Compare round-trip distances alongside route conditions."
     }
   ],
   "desktop": "desktop.png",
@@ -89,18 +93,19 @@
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
     "https://www.bedandbreakfast.eu",
-    "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk"
+    "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk",
+    "https://www.nps.gov/care/planyourvisit/hiking.htm"
   ],
   "visualLanguage": "Cottage notebook",
   "density": "Medium",
-  "desktopNotes": "Trail profiles and walking card",
-  "mobileNotes": "Labeled controls and price intervals wrap. Choose a trail by terrain and finish time and budget daily baskets.",
+  "desktopNotes": "Trail profiles and a separate journal page per morning.",
+  "mobileNotes": "The daily pages stack in order and show route profile, return time and individual breakfast.",
   "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
-  "task": "Choose a trail by terrain and finish time and budget daily baskets.",
+  "task": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
   },
-  "distinctness": "Choose a trail by terrain and finish time and budget daily baskets."
+  "distinctness": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total."
 }

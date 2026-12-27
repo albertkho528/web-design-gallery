@@ -3,17 +3,17 @@
   "title": "Void / Span",
   "industry": "Architecture",
   "audience": "Prospective commissioners",
-  "style": "Restrained architectural monograph",
-  "visualLanguage": "Restrained architectural monograph",
-  "layout": "Measured drawing index",
-  "interaction": "Mark individual room priorities on a plan",
-  "goal": "Prepare a project conversation",
-  "intent": "Prepare a project conversation",
+  "style": "Architectural elevations and measured linework",
+  "visualLanguage": "Architectural elevations and measured linework",
+  "layout": "Measured plan with witness lines and section key",
+  "interaction": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies.",
+  "goal": "Reconcile a survey",
+  "intent": "Reconcile a survey",
   "motion": "Static",
   "complexity": "Multi-view",
-  "strengths": "Spatial reasoning",
-  "tradeoffs": "Single featured commission",
-  "rationale": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines.",
+  "strengths": "Live closure and footprint differences",
+  "tradeoffs": "Single rectangular courtyard only",
+  "rationale": "Keep a plan, drawn sections and a record of what remains uncertain. Distinguish the schematic drawing from the measurements used in the exercise.",
   "research": [
     {
       "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
@@ -22,38 +22,42 @@
     {
       "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
       "application": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines."
+    },
+    {
+      "url": "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings",
+      "application": "Keep a plan, drawn sections and a record of what remains uncertain. Distinguish the schematic drawing from the measurements used in the exercise."
     }
   ],
   "researchRefs": [
-    "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+    "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+    "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings"
   ],
   "desktop": "desktop.png",
   "mobile": "mobile.png",
   "routes": [
     {
       "path": "index.html#home",
-      "label": "No. 3"
+      "label": "Elevation"
     },
     {
       "path": "index.html#explore",
-      "label": "01 Plan"
+      "label": "01 Survey plan"
     },
     {
       "path": "index.html#guide",
-      "label": "02 Sections"
+      "label": "02 Section cuts"
     },
     {
       "path": "index.html#review",
-      "label": "03 Brief"
+      "label": "03 Discrepancies"
     }
   ],
   "features": [
-    "No. 3",
-    "01 Plan",
-    "02 Sections",
-    "03 Brief",
-    "Mark individual room priorities on a plan",
-    "Space by space survey brief"
+    "Elevation",
+    "01 Survey plan",
+    "02 Section cuts",
+    "03 Discrepancies",
+    "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies."
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -66,17 +70,18 @@
   ],
   "purpose": "Plan a project",
   "references": [
-    "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+    "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+    "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings"
   ],
   "density": "Medium",
-  "desktopNotes": "Measured drawing index",
-  "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
-  "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
-  "task": "Mark individual room priorities on a plan → Space by space survey brief",
+  "desktopNotes": "Measured plan with witness lines and section key",
+  "mobileNotes": "All controls reflow into reading order. Sample data only.",
+  "accessibility": "Keyboard controls and text equivalents for graphics. Local feedback and reduced motion.",
+  "task": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
   },
-  "description": "Space by space survey brief"
+  "description": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies."
 }

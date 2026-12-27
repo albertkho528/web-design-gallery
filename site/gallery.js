@@ -227,7 +227,24 @@ function sync(){
   if(current)mark(byId('saveCurrent'),current);
   for(const btn of all('#columns [data-save-id]'))mark(btn,lookup.get(btn.dataset.saveId));
 }
+// Future incompatible writers can raise this version before saving.
+const writerKey='ak-favorites-writer',writerVersion=1;
 function save(x){
+  try{
+    const version=Number(localStorage.getItem(writerKey));
+    if(version>writerVersion){
+      const message='A newer gallery is open. Refresh this tab before changing your shortlist.';
+      if(viewer.open)text('linkStatus',message);
+      else{
+        const target=box.open?byId('columns'):byId('browse');
+        let notice=target.querySelector('.refresh-needed');
+        if(!notice){notice=document.createElement('p');notice.className='refresh-needed';notice.setAttribute('role','alert');target.prepend(notice)}
+        notice.textContent=message;
+      }
+      return;
+    }
+    if(version<writerVersion)localStorage.setItem(writerKey,String(writerVersion));
+  }catch{/* Private browsing can still use the temporary shortlist. */}
   const add=!saved.has(x.id);
   pending.set(x.id,add);
   add?saved.add(x.id):saved.delete(x.id);

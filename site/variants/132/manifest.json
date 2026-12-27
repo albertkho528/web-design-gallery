@@ -7,12 +7,12 @@
   "style": "Harvest label",
   "goal": "Pack a case",
   "intent": "Pack a case",
-  "strengths": "Per-bottle gift pricing",
-  "tradeoffs": "Single grove per case",
-  "rationale": "Describe differences in oils through their flavor profiles. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "strengths": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
+  "tradeoffs": "Twelve bottles maximum. Dispatch days are illustrative.",
+  "rationale": "Give each position an independent flavor choice. Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
   "visual": "Harvest label • f6f2cd 364509 6f441c d6d979",
-  "layout": "Harvest atlas and packing grid",
-  "interaction": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "layout": "Olive ridge and two editable six-cell cartons",
+  "interaction": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
   "motion": "Static",
   "research": [
     {
@@ -30,6 +30,10 @@
     {
       "url": "https://www.californiaoliveranch.com/articles/grades-of-olive-oil",
       "takeaway": "Describe differences in oils through their flavor profiles."
+    },
+    {
+      "url": "https://mountdoraoliveoil.com/build-your-own-set-of-6/",
+      "takeaway": "Give each position an independent flavor choice."
     }
   ],
   "desktop": "desktop.png",
@@ -89,18 +93,19 @@
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
     "https://www.brightland.co",
-    "https://www.californiaoliveranch.com/articles/grades-of-olive-oil"
+    "https://www.californiaoliveranch.com/articles/grades-of-olive-oil",
+    "https://mountdoraoliveoil.com/build-your-own-set-of-6/"
   ],
   "visualLanguage": "Harvest label",
   "density": "Medium",
-  "desktopNotes": "Harvest atlas and packing grid",
-  "mobileNotes": "Labeled controls and price intervals wrap. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "desktopNotes": "Olive ridge and two editable six-cell cartons.",
+  "mobileNotes": "Selecting a numbered cell focuses the editor. Back to carton returns focus to that position.",
   "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
-  "task": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "task": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
   },
-  "distinctness": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons."
+  "distinctness": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label."
 }

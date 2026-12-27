@@ -25,29 +25,36 @@ const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
 const download=(text,label='Download notes')=>`<a class="dl" download="study-74.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Over Under · Fictional demo\n'+text)}">${label}</a>`
 let r=0,s
 
-const init=()=>({row:0,done:0,problem:'',p:Array.from({length:36},(_,i)=>i===8?false:!!((i+Math.floor(i/6))%2))})
+const init=()=>({row:0,done:0,loose:false,history:[],problem:'',p:Array.from({length:36},(_,i)=>i===8?false:!!((i+Math.floor(i/6))%2))})
 function act(a,i){s.problem=''
- if(a==='pass'){
- if(s.row!==s.done)s.problem='Return to row '+(s.done+1)+' to continue from the leading edge.'
- else if(s.p.slice(6*s.row,6*s.row+6).some((x,j)=>x!==Boolean((j+s.row+Number(s.p[0]))%2)))s.problem='Thread caught. Check the marked crossings in Inspect.'
- else {s.done++;s.row=Math.min(5,s.done)}
+ const record=x=>s.history.push('Row '+(s.row+1)+' · '+x)
+ if(a==='tighten'){if(s.loose){s.loose=false;record('Retensioned the '+(s.done%2?'right':'left')+' edge');s.row=s.done}}
+ else if(a==='pass'||a==='back'){
+ if(s.done===6)return
+ if(s.loose)s.problem='Slack carries into later rows. Retension at the leading edge.'
+ else if(s.row!==s.done){s.problem='Missed row '+(s.done+1)+'. Restore tension before continuing.';s.loose=true;record('Missed row '+(s.done+1))}
+ else if((a==='back')!==!!(s.done%2)){s.loose=true;s.problem='Wrong direction. The shuttle left a loose loop.';record('Missed pass from the wrong edge')}
+ else if(s.p.slice(6*s.row,6*s.row+6).some((x,j)=>x!==Boolean((j+s.row+Number(s.p[0]))%2))){s.problem='Thread caught. Check the marked crossings in Inspect.';record('Snag at shuttle')}
+ else {record(s.done%2?'Secured toward left':'Secured toward right');s.done++;s.row=Math.min(5,s.done)}
  }else if(a==='edge'){s.row=Math.min(s.done,5)}
- else if(a==='reverse'){s.p=s.p.map(x=>!x);s.done=s.row=0}else if(a[0]==='c'){s.p[i]=!s.p[i];s.row=Math.floor(i/6);s.done=Math.min(s.done,s.row)}else s.row=(s.row+(a==='next'?1:5))%6;return 'Row '+(s.row+1)+': '+row(s.row)}
+ else if(a==='reverse'){record('Reversed cloth and reset tension');s.loose=false;s.p=s.p.map(x=>!x);s.done=s.row=0}else if(a[0]==='c'){s.p[i]=!s.p[i];s.row=Math.floor(i/6);record('Changed column '+(1+i%6)+' to '+(s.p[i]?'over':'under')+(s.done>s.row?' and released later rows':''));s.done=Math.min(s.done,s.row)}else s.row=(s.row+(a==='next'?1:5))%6;return 'Row '+(s.row+1)+': '+row(s.row)}
 function row(j){return s.p.slice(6*j,6*j+6).map(x=>x?'over':'under').join(' ')}
 function render(){
  let miss=s.p.map((x,i)=>x!==Boolean((i+Math.floor(i/6)+Number(s.p[0]))%2)),errors=miss.flatMap((x,i)=>x?['row '+(1+Math.floor(i/6))+', column '+(i%6+1)]:[])
  let chart=rep(6,j=>(j+1)+' / '+row(j)+(j%2?' · pass left':' · pass right')+'\n')
+ chart+='\nRepair record\n'+s.history.join('\n')
+ let shuttle=`<div class="shuttle"><b>${s.done===6?'Finished':s.loose?'Slack · restore tension':'Shuttle on '+(s.done%2?'right':'left')+' · row '+(s.done+1)}</b>${svg(`<path d="M0 34H600" stroke="#204b55" stroke-width="4"/><g transform="translate(${s.done%2?428:0},0)"><path d="M0 34Q85 -27 172 34Q85 95 0 34" fill="#9f411c"/><rect x="50" y="20" width="72" height="28" rx="9" fill="#fff2dc"/></g>`,600,68)}${s.done===6?'':s.loose?B('tighten','Retension row '+(s.done+1),undefined,'hot'):B('pass','Pass right →')+B('back','← Pass left')+B('edge','Go to leading edge')}<p role="status">${s.problem}</p></div>`
  return `<div class="work"><aside><div class="row"><strong>Secured · ${s.done}/6</strong>${rep(6,j=>'<span style="height:12px;width:6%;background:'+(j<s.done?'#204b55':'#b99c76')+'"></span>')}</div><div class="loom">${rep(36,i=>B('c'+i,s.p[i]?'O':'U',s.p[i],(r===2&&miss[i]?'miss ':'')+(s.row===Math.floor(i/6)?'current':'')).replace('<button',`<button aria-label="Row ${1+Math.floor(i/6)} column ${1+i%6}, ${s.p[i]?'over':'under'}"`))}</div><p>O = teal weft over · U = gold warp visible</p></aside><section><h1>${['Plain weave','Pass '+(s.row+1),'Find a float','Draft chart'][r]}</h1>`+[
  `<p>Read across each row from the left. Each new pass begins on the opposite side of the warp from the previous one. A misplaced crossing catches the shuttle. Repair it and secure all six passes. Editing a row unravels that row and those after it.</p>${A(1,'Work row by row')}`,
  `<p>Push the shuttle along the underlined row. Repair any snag before the next pass. The direction reverses after each row.</p>${A(2)}`,
  errors.length?`<p>Relative to the first crossing, switch these cells to restore alternation.</p><pre>${errors.join('\n')}</pre>`:`<p>Alternation holds in both directions.</p>${s.done===6?A(3):A(1,'Finish weaving')}`,
- errors.length?bad('Broken alternation. Locate the mismatches before using the draft.',2):s.done<6?bad('Finish all six shuttle passes to lock the repair.',1):`<pre>${chart}</pre>`+download(chart,'Download row directions')][r]+`<hr>${s.done<6?B('pass',s.row%2?'← Pass left':'Pass right →',undefined,'hot')+B('edge','Go to leading edge'):'All six rows secure'}<p role="status">${s.problem}</p><p>Row ${s.row+1} · ${row(s.row)}</p><div class="row">${B('prev','Previous row')+B('next','Next row')+B('reverse','Reverse every crossing')}</div></section></div>`
+ errors.length?bad('Broken alternation. Locate the mismatches before using the draft.',2):s.done<6?bad('Finish all six shuttle passes to lock the repair.',1):`<pre>${chart}</pre>`+download(chart,'Download draft and repair record')][r]+`<hr>${shuttle}<p>Start from the shuttle side. Missing a pass leaves slack until you retension the edge.</p><details><summary>Repair history · ${s.history.length}</summary><pre>${s.history.join('\n')||'No passes yet.'}</pre></details><p>Row ${s.row+1} · ${row(s.row)}</p><div class="row">${B('prev','Previous row')+B('next','Next row')+B('reverse','Reverse every crossing')}</div></section></div>`
 }
 
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);if(b){b.focus({preventScroll:true});let v=b.getBoundingClientRect();if(v.top<5||v.bottom>innerHeight-5)b.scrollIntoView({block:'center'})}else root.focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)

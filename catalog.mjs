@@ -68,6 +68,7 @@ const items=ids.map(id=>{
   hashes.add(hash);
   for(const [,path] of html.matchAll(/\b(?:src|href)=["']([^"']+)["']/gi)){
     if(path.startsWith('#')||path.startsWith('data:'))continue;
+    if(path==='../../index.html'&&existsSync('site/index.html'))continue; // Back to the gallery when scripts are disabled.
     if(id==='154'&&path==='${work[j]}.svg#paper')continue;
     if(path==='./${i}.svg'){
       for(const i of [0,1,2])assert(existsSync(dir+id+'/'+i+'.svg'),id+' missing illustration');

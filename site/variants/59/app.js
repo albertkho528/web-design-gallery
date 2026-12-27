@@ -35,6 +35,10 @@ const q=s=>document.querySelector(s),qa=s=>Array.from(document.querySelectorAll(
 const key='study.v3.'+site.id;
 let s=structuredClone(initial),local=true,page;
 let unreadable=false;
+function validDraft(v){
+ const index=(i,items)=>Number.isInteger(i)&&i>=0&&i<items.length
+ return index(v.i,subjects)&&index(v.j,subjects)&&index(v.line,lines[v.i])&&!Array.isArray(v.drafts)&&Object.values(v.drafts).every(x=>typeof x==='string')&&v.path.every(t=>t&&index(t.i,subjects)&&index(t.j,subjects)&&index(t.line,lines[t.i])&&typeof t.reason==='string'&&t.key===[t.i,t.j,t.line].join('-'))
+}
 function compatible(record,shape){
  if(Array.isArray(shape))return Array.isArray(record)&&(!shape.length||(((typeof shape[0]==='string')||record.length===shape.length)&&shape.every((v,i)=>compatible(record[i],v))));
  if(typeof shape==='object')return record!==null&&typeof record==='object'&&Object.entries(shape).every(([k,v])=>compatible(record[k],v));
@@ -43,7 +47,7 @@ function compatible(record,shape){
 try{
  const raw=sessionStorage.getItem(key);
  if(raw!==null){
-  try{const record=JSON.parse(raw);if(!compatible(record,initial))throw Error();s=record}
+  try{const record=JSON.parse(raw);if(!compatible(record,initial)||!validDraft(record))throw Error();s=record}
   catch{unreadable=true}
  }
 }catch{local=false}

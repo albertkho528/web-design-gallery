@@ -8,14 +8,14 @@
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
-</style><body>
+main{max-width:1440px;margin:auto}main h1{font:normal clamp(38px,5vw,89px)/1.05 Georgia}main h2{font:normal 32px Georgia}main section{padding:18px 0}.section{display:grid;grid-template-columns:2fr 1fr;align-items:center;gap:3vw}.section figure{background:#f3f2eb}.section figcaption{padding:16px;font:16px/1.5 Arial}main button{margin:4px 0}article{padding:20px 0}figure svg{max-height:none}main pre{font:16px/1.6 Arial}.drawings figure{background:#f3f2eb;padding:14px} @media(max-width:740px){.section{display:block}.drawings svg{max-height:none}} </style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>Court House</strong><small>Fictional design demo</small></div><nav aria-label="Main"></nav></header>
 <main tabindex="-1"></main><div class="sr" role="status" id="status"></div>
 <footer><nav aria-label="Return"></nav><span>Changes apply immediately in this tab. Reload starts over. No information is sent.</span><button data-act="reset">Reset demo</button></footer>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
-const ids=['home','guide','plan','review'],labels=["Room plan", "Section", "Daylight", "Agenda"]
+const ids=['home','guide','plan','review'],labels=["Courtyard","Screens","Light tests","Comparison"]
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const B=(action,label,active,cls='')=>`<button class="${cls}" data-act="${action}" ${active===undefined?'':'aria-pressed="'+!!active+'"'}>${label}</button>`
 const A=(i,t)=>`<a href="#${ids[i]}">${t||labels[i]}</a>`,group=(list,k,v)=>list.map((t,i)=>B(k+i,t,i===v)).join('')
@@ -26,29 +26,46 @@ const download=(text,label='Download notes')=>`<a class="dl" download="study-80.
 let r=0,s
 
 const rooms=['Entry','Court','Studio','Library'],privacy=['Screen the sightline from the path','Protect views from the upper landing','Conceal the workbench from guests','Shield the reading chair from the street'],day=['Open a sidelight above the door','Widen the roof opening','Test a north-facing clerestory','Bring afternoon light to the shelves']
-const init=()=>({i:1,p:[0,0,0,0],hour:0})
-function act(a,i){if(a[0]==='q')s.p[s.i]^=i;else if(a[0]==='h')s.hour=i;else s.i=i}
-function diagram(k){
- let x=[20,192,358,518],hi=s.i
- let boxes=rep(4,j=>`<rect x="${x[j]}" y="${k?101:55}" width="${j===0?170:159}" height="${k?146:220}" fill="${j===hi?'#c7d8b4':'#f8f8f4'}" stroke="#323b35" stroke-width="${j===hi?5:2}"/><text x="${x[j]+75}" y="186" font-size="31" text-anchor="middle">0${j+1}</text>`)
- let extra=k?`<path d="M0 250H700M12 98H190M350 98H685" stroke="#333" stroke-width="8"/><path d="M270 238V64" stroke="#445444" stroke-width="5"/><circle cx="270" cy="69" r="48" fill="#899c7d"/><path d="M${s.hour?638:44} 15L${x[hi]+17} 239h120Z" fill="#f1c049" opacity=".45"/>`:`<path d="M17 248H67A50 50 0 0 0 17 198M358 200h60a60 60 0 0 1 -60 60M638 49V13L625 34H651L638 13" stroke="#202826" fill="none" stroke-width="3"/><text x="660" y="27" font-size="22">N</text><circle cx="268" cy="122" r="35" fill="#859d70"/>`
- return `<figure>${svg(boxes+extra,700,306)}<figcaption>${k?'A–A section / '+(s.hour?'afternoon':'morning'):'01 plan / north up'} · ${rooms[hi]}</figcaption></figure>`
+const init=()=>({i:0,h:0,options:[{height:0,sill:0,tests:[false,false]},{height:1,sill:0,tests:[false,false]}]})
+const hours=['09:00','15:00'],levels=[1.2,1.5,1.8],openings=[.65,1.25,1.55]
+function act(a,i){
+ let item=s.options[s.i]
+ if(a==='observe'){item.tests[s.h]=true;return 'Test recorded for '+hours[s.h]}
+ if(a[0]==='v')s.i=i
+ if(a[0]==='t')s.h=i
+ if(a[0]==='s'||a[0]==='o'){
+ let k=a[0]==='s'?'height':'sill'
+ if(item[k]!==i){item[k]=i;item.tests=[false,false];return 'Geometry changed. Repeat both tests for this screen.'}
+ }
+}
+function model(i,h){
+ let item=s.options[i],level=levels[item.height],sill=openings[item.sill],top=sill+1.05
+ const trace=(z,ink)=>{
+ let y=x=>1.1+(z-1.1)*(500-x)/450
+ let stop=y(200)<=level?200:y(340)<=sill||y(340)>=top?340:500
+ return {stop,svg:`<path d="M50 ${320-70*z}L${stop} ${320-70*y(stop)}" stroke="${ink}" stroke-width="3" stroke-dasharray="${ink==='#99420c'?'12 4':'none'}"/><circle cx="${stop}" cy="${320-70*y(stop)}" r="6" fill="${ink}"/>`}
+ }
+ let view=trace(1.6,'#173a38'),sun=trace(h?3.95:2,'#99420c')
+ const cause=t=>t.stop===200?'screen':t.stop===340?'wall':'desk'
+ let text=hours[h]+' · '+(sun.stop===500?'Sun reaches desk':'Sun cut by '+cause(sun))+' · '+(view.stop===500?'Unresolved sightline from lane':'Desk concealed by '+cause(view))
+ let drawing=svg(`<rect width="600" height="355" fill="#f3f2eb"/><path d="M0 320H600V355H0Z" fill="#c5ccb8"/><path d="M340 320V${320-70*sill} M340 ${320-70*top}V108H600" fill="none" stroke="#25372e" stroke-width="12"/><rect x="194" y="${320-level*70}" width="12" height="${level*70}" fill="#626f45"/><path d="M457 320V243H560V320" fill="none" stroke="#25372e" stroke-width="6"/><circle cx="50" cy="208" r="11" fill="#173a38"/><path d="M50 222V273L33 320M50 273L66 320" stroke="#173a38" stroke-width="5" fill="none"/><circle cx="50" cy="${320-70*(h?3.95:2)}" r="25" fill="#f5b861"/>${view.svg+sun.svg}`,600,355)
+ return {text,drawing,spec:'Screen '+(i?'B':'A')+' · '+level+' m high · opening '+sill.toFixed(2)+'–'+top.toFixed(2)+' m'}
 }
 function render(){
- let i=s.i,marks=rooms.flatMap((v,j)=>s.p[j]?[v+' / '+[s.p[j]&1?privacy[j]:'',s.p[j]&2?day[j]:''].filter(Boolean).join(' + ')+(s.p[j]===3?' · Resolve view versus light':'')]:[])
- let aside=`<aside><h1>Room 0${i+1}</h1>${group(rooms.map((v,j)=>'0'+(j+1)+' / '+v+(s.p[j]?' *':'')),'r',i)}<p>Schematic proposal. A star marks an open question.</p></aside>`
- let pair=`<div class="drawings">${diagram(0)+diagram(1)}</div>`,issues=`<div class="issues">${[privacy,day].map((a,k)=>`<div>${B('q'+(k+1),(s.p[i]&(k+1)?'Unmark ':'Mark ')+(k?'daylight':'privacy'),s.p[i]&(k+1))}<p>${a[i]}</p></div>`).join('')}</div>`
- return `<div class="register">${aside}<section>`+[
- diagram(0)+`<p>A linear home wraps a single open court. Select a room number in the register to follow its questions through the drawings.</p>${A(1,'Read the section')}`+issues,
- diagram(1)+`<p>The roof breaks over the court. The amber wedge locates a question for the design team. It is a diagram, not a measured sunlight prediction.</p>${group(['Morning','Afternoon'],'h',s.hour)} ${A(2)}`+issues,
- pair+`<p>Mark either question or both. Change rooms to add more items to the same agenda.</p>${issues}${A(3)}`,
- pair+(!marks.length?bad('Mark at least one design question.',2):`<h2>Open questions</h2>${marks.map(t=>`<article>${t}</article>`).join('')}${download(marks.join('\n'),'Download meeting agenda')}`)][r]+'</section></div>'
+ let {i,h,options}=s,item=options[i],m=model(i,h),select=group(['A','B'],'v',i),time=group(hours,'t',h)
+ let sketch=`<figure>${m.drawing}<figcaption>${m.spec}<br>${m.text}</figcaption></figure>`
+ let pending=options.flatMap((o,k)=>hours.filter((x,j)=>!o.tests[j]).map(x=>(k?'B':'A')+' '+x))
+ let report=options.map((o,k)=>model(k,0).spec+'\n'+hours.map((x,j)=>model(k,j).text).join('\n')).join('\n\n')
+ let check=options[0].height===options[1].height?bad('Use two different screen heights.',1):pending.length?bad('Still to observe: '+pending.join(', '),2):''
+ if(r===3)return `<h1>Two sections</h1><p>Review the drawings at either hour. Only recorded hours appear in the comparison below.</p>${time}<div class="drawings">${rep(2,k=>`<figure>${model(k,h).drawing}<h2>${model(k,h).spec}</h2>${hours.map((x,j)=>`<p>${options[k].tests[j]?model(k,j).text:x+' · untested'}</p>`).join('')}</figure>`)}</div>${check||download(report+'\nIllustrative, fixed rays only.','Export light and sightline study')}`
+ return `<h1>${['A desk by the lane','Adjust the threshold','Follow the rays'][r]}</h1><div class="section">${sketch}<section>`+[
+ `<h2>Light without a view?</h2><p>Keep a reader out of view from the lane while admitting direct sun. Compare two screens at two hours.</p>${time}<p>The solid line starts at a passerby’s eye. The dashed line follows the sun to the first obstruction.</p>${A(1,'Test two sections →')}`,
+ `<h2>Alternative ${i?'B':'A'}</h2>${select}<p>Screen height</p>${group(levels.map(x=>x+' m'),'s',item.height)}<p>Opening base · fixed 1.05 m aperture</p>${group(openings.map(x=>x+' m'),'o',item.sill)}<p>Changing a section clears only its own observations.</p>${A(2)}`,
+ `<h2>Alternative ${i?'B':'A'}</h2>${select}<hr>${time}<p>Check both hours for each design.</p>${B('observe',item.tests[h]?'Recorded ✓':'Record '+hours[h],item.tests[h])}<p>${pending.length?pending.join(' / ')+' remaining':'Four observations complete.'}</p>${A(3)}`][r]+`</section></div><article><strong>Model notes</strong><p>Eye level 1.60 m, reading surface 1.10 m. An opaque screen and the wall interrupt straight rays. The two sun angles are fixed examples. These sketches do not predict daylight at a real address.</p></article>`
 }
-
-
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);if(b){b.focus({preventScroll:true});let v=b.getBoundingClientRect();if(v.top<5||v.bottom>innerHeight-5)b.scrollIntoView({block:'center'})}else root.focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)

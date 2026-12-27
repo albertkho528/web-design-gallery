@@ -16,7 +16,7 @@ function render(r){
  return `<h1>Lab notebook</h1><p>${s.records.filter(x=>x.attempts.some(a=>a.ok)).length} of 3 topics mastered. Each attempt records the submitted mix.</p>${s.records.map((x,j)=>`<section class="result"><div><h2>${props[j]}</h2><small>${x.attempts.some(a=>a.ok)?'Mastered':'In practice'}</small></div><div>${x.attempts.slice().reverse().map(y=>`<p><b>${y.ok?'Correct':'Try again'} · ${y.v}${data[j][2]}</b> / ${y.answer}<br>${data[j][8]}</p>`).join('')||'No attempts yet.'}</div>${button('again'+j,'Practise '+props[j])}</section>`).join('')}${link('home','Choose challenge')}`
 }
 function reading(){let i=s.i,v=s.records[i].value,d=data[i];return v+d[2]+' · '+(v===d[1]?'Exact match':(v<d[1]?'Increase by ':'Decrease by ')+Math.abs(v-d[1])+d[2])}
-function edit(el){let v=+el.value;s.records[s.i].value=v;q('#read').textContent=reading();q('#err').textContent='';el.removeAttribute('aria-invalid');q('.samples section:last-child b').textContent=hsl(s.i,v);q('.samples section:last-child .swatch').style.background='hsl('+hsl(s.i,v)+')'}
+function edit(el){let v=+el.value;s.records[s.i].value=v;q('#read').textContent=reading();q('#err').textContent='';el.removeAttribute('aria-invalid');el.setAttribute('aria-describedby','read');q('.samples section:last-child b').textContent=hsl(s.i,v);q('.samples section:last-child .swatch').style.background='hsl('+hsl(s.i,v)+')'}
 function act(a,k){
  let f=s.records[s.i],d=data[s.i];
  if(a==='topic'){s.i=k;paint('[data-act=topic'+k+']')}
@@ -30,6 +30,10 @@ const q=s=>document.querySelector(s),qa=s=>Array.from(document.querySelectorAll(
 const key='study.v3.'+site.id;
 let s=structuredClone(initial),local=true,page;
 let unreadable=false;
+function validDraft(v){
+ const index=(i,items)=>Number.isInteger(i)&&i>=0&&i<items.length
+ return index(v.i,data)&&v.records.every((f,j)=>Number.isInteger(f.value)&&f.value>=0&&f.value<=data[j][3]&&f.attempts.every(t=>t&&typeof t.answer==='string'&&typeof t.ok==='boolean'&&Number.isInteger(t.v)&&t.v>=0&&t.v<=data[j][3]))
+}
 function compatible(record,shape){
  if(Array.isArray(shape))return Array.isArray(record)&&(!shape.length||(((typeof shape[0]==='string')||record.length===shape.length)&&shape.every((v,i)=>compatible(record[i],v))));
  if(typeof shape==='object')return record!==null&&typeof record==='object'&&Object.entries(shape).every(([k,v])=>compatible(record[k],v));
@@ -38,7 +42,7 @@ function compatible(record,shape){
 try{
  const raw=sessionStorage.getItem(key);
  if(raw!==null){
-  try{const record=JSON.parse(raw);if(!compatible(record,initial))throw Error();s=record}
+  try{const record=JSON.parse(raw);if(!compatible(record,initial)||!validDraft(record))throw Error();s=record}
   catch{unreadable=true}
  }
 }catch{local=false}
@@ -48,7 +52,7 @@ const opt=(values,i)=>values.map((v,j)=>`<option value="${j}" ${i===j?'selected'
 const tabs=(arr,current,key)=>arr.map((v,i)=>button(key+i,v,'aria-pressed="'+(current===i)+'"')).join('');
 const link=(r,t)=>`<a class="cta" href="#${r}">${t} →</a>`;
 const hint='<p id="err" role="alert"></p>';
-function fail(msg,id){q('#err').textContent=msg;let a=q(id);a.setAttribute('aria-invalid','true');a.setAttribute('aria-describedby','err');a.focus()}
+function fail(msg,id){q('#err').textContent=msg;let a=q(id);a.setAttribute('aria-invalid','true');a.setAttribute('aria-describedby','read err');a.focus()}
 function paint(focus){q('main').innerHTML=render(page);keep();if(focus){const t=q(focus)||q('h1');t.tabIndex=t.tagName==='H1'?-1:t.tabIndex;t.focus()}}
 function load(){
  page=site.paths.indexOf(location.hash.slice(1));if(page<0)page=0;

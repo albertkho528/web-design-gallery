@@ -6,19 +6,21 @@
   "style": "Panoramic print gallery",
   "visualLanguage": "Panoramic print gallery",
   "layout": "Dimensioned wall with active print tray",
-  "interaction": "Order selected editions with individual sizes and frames",
+  "interaction": "Place framed prints around obstructions and export hanger coordinates",
   "goal": "Compare prints",
   "intent": "Compare prints",
-  "strengths": "Order selected editions with individual sizes and frames",
+  "strengths": "Place framed prints around obstructions and export hanger coordinates",
   "tradeoffs": "Local session only. Reload clears the work.",
-  "rationale": "The full wall stays visible at every width. A selected work carries its size and mount through reordering, scale comparison and framing notes.",
+  "rationale": "Set spacing and translate layout into hanging marks. Each mount adds to the fixed paper width. The result locates all hangers on a rail rather than pricing a diptych.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
+    "https://www.framebridge.com/blogs/how-tos/how-to-hang-a-personalized-one-of-a-kind-gallery-wall",
     "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
     "https://webflow.com/made-in-webflow/popular"
   ],
   "researchRefs": [
+    "https://www.framebridge.com/blogs/how-tos/how-to-hang-a-personalized-one-of-a-kind-gallery-wall",
     "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
     "https://webflow.com/made-in-webflow/popular"
   ],
@@ -42,7 +44,7 @@
       "label": "Wall proof"
     }
   ],
-  "task": "Order selected editions with individual sizes and frames",
+  "task": "Place framed prints around obstructions and export hanger coordinates",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -54,16 +56,18 @@
   ],
   "purpose": "Read & discover",
   "references": [
+    "https://www.framebridge.com/blogs/how-tos/how-to-hang-a-personalized-one-of-a-kind-gallery-wall",
     "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
     "https://webflow.com/made-in-webflow/popular"
   ],
   "density": "Medium",
-  "desktopNotes": "Dimensioned wall with active print tray · Order selected editions with individual sizes and frames",
-  "mobileNotes": "Use Scale and Mounts from the compact menu. The full wall stays visible at every width. A selected work carries its size and mount through reordering, scale comparison and framing notes.",
+  "desktopNotes": "Dimensioned wall with active print tray · Place framed prints around obstructions and export hanger coordinates",
+  "mobileNotes": "Use Scale and Mounts to place framed prints around obstructions and export hanger coordinates.",
   "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Place framed prints around obstructions and export hanger coordinates"
 }

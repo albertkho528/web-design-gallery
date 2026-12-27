@@ -16,24 +16,26 @@ function storageNotice(){
  const main=document.querySelector('main')||document.body;main.prepend(info)
 }
 if(fallback)storageNotice()
+function compatibleDraft(obj){
+ if(!obj||typeof obj!=='object'||Array.isArray(obj))return false
+ if(i===19&&Object.values(obj).filter(Boolean).length>2)return false
+ return Object.entries(obj).every(([k,v])=>/^[123]$/.test(k)&&
+ (i===16?Number.isInteger(v)&&v>=0&&(k==='2'?[0,45,90].includes(v):v<=(k==='1'?40:84)):typeof v==='boolean'))
+}
+if(!compatibleDraft(s)){s={};fallback=true;storageNotice()}
 if(fileMode||fallback){
  const raw=new URLSearchParams(fileMode?location.search:location.hash.slice(1)).get('choices')
  if(raw)try{
-  const draft=JSON.parse(raw)
-  s={}
-  for(const [k,v] of Object.entries(draft)){
-   if(/^[123](-[0123])?$/.test(k)&&(typeof v==='boolean'||(Number.isInteger(v)&&v>=0&&v<=100)))s[k]=v
-   if(k==='extras'&&Array.isArray(v))s.extras=v.filter(i=>[0,1,2].includes(i))
-  }
- }catch{}
+  const src=JSON.parse(raw),tagged=src&&Object.hasOwn(src,'version')
+  const draft=tagged?src.data:src
+  if((tagged&&(src.version!==1||src.demo!==i))||!compatibleDraft(draft))throw Error()
+  s=draft
+ }catch{
+  s={};storageNotice();document.getElementById('demoStorage').textContent='This link does not contain valid choices for this demo. Start again.'
+ }
 }
 function safeChoices(){
- const draft={}
- for(const [k,v] of Object.entries(s)){
-  if(/^[123](-[0123])?$/.test(k)&&(typeof v==='boolean'||(Number.isInteger(v)&&v>=0&&v<=100)))draft[k]=v
-
- }
- return 'choices='+encodeURIComponent(JSON.stringify(draft))
+ return 'choices='+encodeURIComponent(JSON.stringify({version:1,demo:i,data:s}))
 }
 const localPath=url=>fileMode?url+'?'+safeChoices():fallback?url+'#'+safeChoices():url
 document.addEventListener('click',event=>{

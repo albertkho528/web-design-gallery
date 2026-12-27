@@ -1,31 +1,27 @@
 {
   "id": "58",
   "features": [
-    "Sequence a venue walk",
+    "Explore venue signs and test a day-specific transfer with a choice of crossings",
+    "Programme",
     "Show notes",
     "My weekend",
     "Venues"
   ],
-  "flow": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
+  "flow": "Explore venue signs and test a day-specific transfer with a choice of crossings",
   "views": [
     {
       "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 390,
       "pass": true
     },
     {
-      "path": "index.html#event",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#saved",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#map",
-      "width": 390,
+      "path": "index.html#home",
+      "width": 768,
       "pass": true
     },
     {
@@ -35,42 +31,12 @@
     },
     {
       "path": "index.html#event",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#saved",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#map",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
       "width": 320,
       "pass": true
     },
     {
       "path": "index.html#event",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#saved",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#map",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
-      "width": 768,
+      "width": 390,
       "pass": true
     },
     {
@@ -79,49 +45,54 @@
       "pass": true
     },
     {
-      "path": "index.html#saved",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#map",
-      "width": 768,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
-      "width": 1024,
-      "pass": true
-    },
-    {
       "path": "index.html#event",
-      "width": 1024,
+      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#saved",
-      "width": 1024,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#saved",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#saved",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#saved",
+      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#map",
-      "width": 1024,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#map",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#map",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#map",
+      "width": 1440,
       "pass": true
     }
   ],
   "journeys": [
     {
-      "width": 390,
-      "input": "touch",
-      "errors": [],
-      "passed": true,
-      "reset": true,
-      "focus": true,
-      "back": true,
-      "reducedMotion": true
-    },
-    {
-      "width": 1440,
+      "width": 320,
       "input": "keyboard activation",
       "errors": [],
       "passed": true,
@@ -131,8 +102,8 @@
       "reducedMotion": true
     },
     {
-      "width": 320,
-      "input": "touch",
+      "width": 390,
+      "input": "keyboard activation",
       "errors": [],
       "passed": true,
       "reset": true,
@@ -151,7 +122,7 @@
       "reducedMotion": true
     },
     {
-      "width": 1024,
+      "width": 1440,
       "input": "keyboard activation",
       "errors": [],
       "passed": true,
@@ -163,15 +134,11 @@
   ],
   "tasks": [
     {
-      "width": 390,
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "pass": true
-    },
-    {
       "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
       "pass": true
     },
     {
@@ -179,7 +146,7 @@
       "pass": true
     },
     {
-      "width": 1024,
+      "width": 1440,
       "pass": true
     }
   ],
@@ -189,6 +156,10 @@
   "consoleClean": true,
   "localOnly": true,
   "steps": [
-    "See public.py branch 58"
+    "Select Saturday",
+    "Save both venues",
+    "Check the River arch conflict",
+    "Switch to Sun Lane",
+    "Recheck and save the notes"
   ]
 }

@@ -3,18 +3,23 @@
   "audience": "Festival visitors",
   "style": "Electric marquee lettering on midnight plum",
   "goal": "Plan a programme",
-  "strengths": "Visible changeovers",
+  "strengths": "Explore venue signs and test a day-specific transfer with a choice of crossings",
   "tradeoffs": "Two fictional venues",
-  "rationale": "A venue map and equivalent list lead to an ordered walk between performances.",
+  "rationale": "Include transit time in the programme. The festival detour changes arrival on Saturday, unlike selecting a different workshop in Interval.",
   "industry": "Culture",
   "layout": "Street diagram with stage rail",
   "visualLanguage": "Electric marquee lettering on midnight plum",
-  "interaction": "Sequence a venue walk",
+  "interaction": "Explore venue signs and test a day-specific transfer with a choice of crossings",
   "intent": "Attend",
   "complexity": "Four linked workspaces",
   "id": "58",
   "motion": "None",
   "research": [
+    {
+      "url": "https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/",
+      "interpretation": "Include transit time in the programme. The festival detour changes arrival on Saturday, unlike selecting a different workshop in Interval.",
+      "influence": "Include transit time in the programme. The festival detour changes arrival on Saturday, unlike selecting a different workshop in Interval."
+    },
     {
       "url": "https://www.edfringe.com/",
       "interpretation": "Separate planning a visit from programme browsing.",
@@ -39,7 +44,7 @@
       "label": "Venues"
     }
   ],
-  "flow": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
+  "flow": "Explore venue signs and test a day-specific transfer with a choice of crossings",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Information & learning",
@@ -53,13 +58,14 @@
   ],
   "purpose": "Book a visit",
   "references": [
+    "https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/",
     "https://www.edfringe.com/"
   ],
   "density": "Low",
-  "desktopNotes": "Street diagram with stage rail",
-  "mobileNotes": "Map with an equivalent stage list",
+  "desktopNotes": "Street diagram with stage rail · Explore venue signs and test a day-specific transfer with a choice of crossings",
+  "mobileNotes": "Use Show notes and My weekend to explore venue signs and test a day-specific transfer with a choice of crossings.",
   "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
-  "task": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
+  "task": "Explore venue signs and test a day-specific transfer with a choice of crossings",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

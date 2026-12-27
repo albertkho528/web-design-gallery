@@ -143,37 +143,38 @@ const catalog = [
     "id": "03",
     "title": "Quiet identity",
     "audience": "Recruiters",
-    "style": "Minimal",
-    "goal": "Introduce yourself",
-    "strengths": "Responsibility index · Case collection",
-    "tradeoffs": "Project evidence starts collapsed",
-    "rationale": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
+    "style": "Minimal ink and citrus editorial index",
+    "goal": "Verify credit",
+    "strengths": "Trace each credit to its source",
+    "tradeoffs": "One fictional case per record",
+    "rationale": "Separate contributions by activity. A role needs its own evidence before it appears in a record.",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Professional services",
-    "layout": "Index",
-    "interaction": "Case collection",
+    "layout": "Evidence register and signed source slips",
+    "interaction": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
     "density": "Low",
     "motion": "Static",
-    "mobileNotes": "The mark moves above the introduction",
-    "accessibility": "Expand the project names to read their descriptions.",
+    "mobileNotes": "All controls reflow into reading order. Sample data only.",
+    "accessibility": "Keyboard controls and text equivalents for graphics. Local feedback and reduced motion.",
     "collection": "Portfolio studies",
-    "visualLanguage": "Minimal",
+    "visualLanguage": "Minimal ink and citrus editorial index",
     "devices": [
       "Desktop",
       "Mobile"
     ],
-    "desktopNotes": "Responsibility index · Case collection",
+    "desktopNotes": "Evidence register and signed source slips",
     "mobile": "mobile.png",
     "schemaVersion": 2,
-    "description": "Minimal",
+    "description": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
     "intendedAudience": "Recruiters",
     "references": [
       "https://www.pentagram.com/work",
       "https://www.w3.org/WAI/tutorials/forms/multi-page/",
       "https://design-system.service.gov.uk/patterns/check-answers/",
       "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03",
-      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState",
+      "https://credit.niso.org/"
     ],
     "scope": "Full website",
     "routes": [
@@ -190,11 +191,11 @@ const catalog = [
         "path": "finance.html"
       },
       {
-        "label": "Outline",
+        "label": "Credit check",
         "path": "conversation.html"
       },
       {
-        "label": "Draft",
+        "label": "Responsibility record",
         "path": "draft.html"
       }
     ],
@@ -205,7 +206,30 @@ const catalog = [
     },
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
-    "task": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
+    "task": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
+    "features": [
+      "Index",
+      "Web cases",
+      "Finance cases",
+      "Credit check",
+      "Responsibility record",
+      "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record."
+    ],
+    "intent": "Verify credit",
+    "research": [
+      {
+        "url": "https://credit.niso.org/",
+        "application": "Separate contributions by activity. A role needs its own evidence before it appears in a record."
+      }
+    ],
+    "researchRefs": [
+      "https://www.pentagram.com/work",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03",
+      "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState",
+      "https://credit.niso.org/"
+    ],
     "sector": "General studies",
     "keywords": ""
   },
@@ -1940,17 +1964,17 @@ const catalog = [
     "title": "Void / Span",
     "industry": "Architecture",
     "audience": "Prospective commissioners",
-    "style": "Restrained architectural monograph",
-    "visualLanguage": "Restrained architectural monograph",
-    "layout": "Measured drawing index",
-    "interaction": "Mark individual room priorities on a plan",
-    "goal": "Prepare a project conversation",
-    "intent": "Prepare a project conversation",
+    "style": "Architectural elevations and measured linework",
+    "visualLanguage": "Architectural elevations and measured linework",
+    "layout": "Measured plan with witness lines and section key",
+    "interaction": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies.",
+    "goal": "Reconcile a survey",
+    "intent": "Reconcile a survey",
     "motion": "Static",
     "complexity": "Multi-view",
-    "strengths": "Spatial reasoning",
-    "tradeoffs": "Single featured commission",
-    "rationale": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines.",
+    "strengths": "Live closure and footprint differences",
+    "tradeoffs": "Single rectangular courtyard only",
+    "rationale": "Keep a plan, drawn sections and a record of what remains uncertain. Distinguish the schematic drawing from the measurements used in the exercise.",
     "research": [
       {
         "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
@@ -1959,38 +1983,42 @@ const catalog = [
       {
         "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
         "application": "Section cuts show how the body meets a screen and a sill, connecting privacy to real sightlines."
+      },
+      {
+        "url": "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings",
+        "application": "Keep a plan, drawn sections and a record of what remains uncertain. Distinguish the schematic drawing from the measurements used in the exercise."
       }
     ],
     "researchRefs": [
-      "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+      "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+      "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings"
     ],
     "desktop": "desktop.png",
     "mobile": "mobile.png",
     "routes": [
       {
         "path": "index.html#home",
-        "label": "No. 3"
+        "label": "Elevation"
       },
       {
         "path": "index.html#explore",
-        "label": "01 Plan"
+        "label": "01 Survey plan"
       },
       {
         "path": "index.html#guide",
-        "label": "02 Sections"
+        "label": "02 Section cuts"
       },
       {
         "path": "index.html#review",
-        "label": "03 Brief"
+        "label": "03 Discrepancies"
       }
     ],
     "features": [
-      "No. 3",
-      "01 Plan",
-      "02 Sections",
-      "03 Brief",
-      "Mark individual room priorities on a plan",
-      "Space by space survey brief"
+      "Elevation",
+      "01 Survey plan",
+      "02 Section cuts",
+      "03 Discrepancies",
+      "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies."
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -2003,19 +2031,20 @@ const catalog = [
     ],
     "purpose": "Plan a project",
     "references": [
-      "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+      "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+      "https://historicengland.org.uk/images-books/publications/understanding-historic-buildings"
     ],
     "density": "Medium",
-    "desktopNotes": "Measured drawing index",
-    "mobileNotes": "Reflow checked at 320, 390 and 768 px.",
-    "accessibility": "Keyboard task, reduced motion, labeled inputs and focus checks.",
-    "task": "Mark individual room priorities on a plan → Space by space survey brief",
+    "desktopNotes": "Measured plan with witness lines and section key",
+    "mobileNotes": "All controls reflow into reading order. Sample data only.",
+    "accessibility": "Keyboard controls and text equivalents for graphics. Local feedback and reduced motion.",
+    "task": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "description": "Space by space survey brief",
+    "description": "Close a missing opening against two wall returns and reconcile the courtyard footprint against a target before exporting discrepancies.",
     "sector": "General studies",
     "keywords": ""
   },
@@ -4505,18 +4534,23 @@ const catalog = [
     "audience": "Festival visitors",
     "style": "Electric marquee lettering on midnight plum",
     "goal": "Plan a programme",
-    "strengths": "Visible changeovers",
+    "strengths": "Explore venue signs and test a day-specific transfer with a choice of crossings",
     "tradeoffs": "Two fictional venues",
-    "rationale": "A venue map and equivalent list lead to an ordered walk between performances.",
+    "rationale": "Include transit time in the programme. The festival detour changes arrival on Saturday, unlike selecting a different workshop in Interval.",
     "industry": "Culture",
     "layout": "Street diagram with stage rail",
     "visualLanguage": "Electric marquee lettering on midnight plum",
-    "interaction": "Sequence a venue walk",
+    "interaction": "Explore venue signs and test a day-specific transfer with a choice of crossings",
     "intent": "Attend",
     "complexity": "Four linked workspaces",
     "id": "58",
     "motion": "None",
     "research": [
+      {
+        "url": "https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/",
+        "interpretation": "Include transit time in the programme. The festival detour changes arrival on Saturday, unlike selecting a different workshop in Interval.",
+        "influence": "Include transit time in the programme. The festival detour changes arrival on Saturday, unlike selecting a different workshop in Interval."
+      },
       {
         "url": "https://www.edfringe.com/",
         "interpretation": "Separate planning a visit from programme browsing.",
@@ -4541,7 +4575,7 @@ const catalog = [
         "label": "Venues"
       }
     ],
-    "flow": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
+    "flow": "Explore venue signs and test a day-specific transfer with a choice of crossings",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Information & learning",
@@ -4555,13 +4589,14 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
+      "https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/",
       "https://www.edfringe.com/"
     ],
     "density": "Low",
-    "desktopNotes": "Street diagram with stage rail",
-    "mobileNotes": "Map with an equivalent stage list",
+    "desktopNotes": "Street diagram with stage rail · Explore venue signs and test a day-specific transfer with a choice of crossings",
+    "mobileNotes": "Use Show notes and My weekend to explore venue signs and test a day-specific transfer with a choice of crossings.",
     "accessibility": "Keyboard controls, named navigation and in-place validation. No motion.",
-    "task": "Pick a day, explore stage stories and plan a two-show walk with transfer time.",
+    "task": "Explore venue signs and test a day-specific transfer with a choice of crossings",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -4727,19 +4762,21 @@ const catalog = [
     "style": "Swiss typography",
     "visualLanguage": "Swiss typography",
     "layout": "Room and time matrix",
-    "interaction": "Build a programme with timed walks",
+    "interaction": "Resolve a three-minute changeover using the workshop matrix and export each walk",
     "goal": "Plan a visit",
     "intent": "Plan a visit",
-    "strengths": "Build a programme with timed walks",
+    "strengths": "Resolve a three-minute changeover using the workshop matrix and export each walk",
     "tradeoffs": "Local session only. Reload clears the work.",
-    "rationale": "The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
+    "rationale": "Separate rooms need a visible transfer. A same-room replacement resolves a five-minute walk where independent talk lists cannot.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
+      "https://www.congress.ch/",
       "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
       "https://design-system.service.gov.uk/patterns/"
     ],
     "researchRefs": [
+      "https://www.congress.ch/",
       "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
       "https://design-system.service.gov.uk/patterns/"
     ],
@@ -4763,7 +4800,7 @@ const catalog = [
         "label": "My day"
       }
     ],
-    "task": "Build a programme with timed walks",
+    "task": "Resolve a three-minute changeover using the workshop matrix and export each walk",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4775,18 +4812,20 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
+      "https://www.congress.ch/",
       "https://www.houseofswitzerland.org/swiss-stories-archives/swiss-new-style",
       "https://design-system.service.gov.uk/patterns/"
     ],
     "density": "High",
-    "desktopNotes": "Room and time matrix · Build a programme with timed walks",
-    "mobileNotes": "Use Book and Entrances from the compact menu. The entrance and the order of the selected workshops determine each transfer. A tabular timetable exposes concurrent alternatives.",
+    "desktopNotes": "Room and time matrix · Resolve a three-minute changeover using the workshop matrix and export each walk",
+    "mobileNotes": "Use Book and Entrances to resolve a three-minute changeover using the workshop matrix and export each walk.",
     "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Resolve a three-minute changeover using the workshop matrix and export each walk",
     "sector": "General studies",
     "keywords": ""
   },
@@ -4794,23 +4833,25 @@ const catalog = [
     "id": "62",
     "title": "The Oriole",
     "industry": "Cinema",
-    "audience": "Filmgoers",
+    "audience": "Festival programmers",
     "style": "Art Deco geometry",
     "visualLanguage": "Art Deco geometry",
-    "layout": "Illustrated cinema calendar with showtime rail",
-    "interaction": "Match a film, performance and sightline",
-    "goal": "Compare showtimes",
-    "intent": "Compare showtimes",
-    "strengths": "Match a film, performance and sightline",
+    "layout": "Illustrated reel strip and projection desk",
+    "interaction": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
+    "goal": "Curate a programme",
+    "intent": "Curate a programme",
+    "strengths": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
     "tradeoffs": "Local session only. Reload clears the work.",
-    "rationale": "Frame illustrations identify the film across the schedule, projection notes, auditorium section and perforated ticket.",
+    "rationale": "Screening changes can affect access tracks. The projectionist must check each reel, reconcile intermissions and time every cue. No performance inventory or ticket.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
+      "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=programme-changes-lff",
       "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
       "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
     ],
     "researchRefs": [
+      "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=programme-changes-lff",
       "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
       "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
     ],
@@ -4819,22 +4860,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Repertory"
+        "label": "Reels"
       },
       {
         "path": "index.html#guide",
-        "label": "Films"
+        "label": "Access"
       },
       {
         "path": "index.html#plan",
-        "label": "Hall"
+        "label": "Running order"
       },
       {
         "path": "index.html#review",
-        "label": "Ticket"
+        "label": "Cue sheet"
       }
     ],
-    "task": "Match a film, performance and sightline",
+    "task": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4844,20 +4885,22 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "purpose": "Book a visit",
+    "purpose": "Curate a programme",
     "references": [
+      "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=programme-changes-lff",
       "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
       "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
     ],
     "density": "Low",
-    "desktopNotes": "Illustrated cinema calendar with showtime rail · Match a film, performance and sightline",
-    "mobileNotes": "Use Films and Hall from the compact menu. Frame illustrations identify the film across the schedule, projection notes, auditorium section and perforated ticket.",
+    "desktopNotes": "Illustrated reel strip and projection desk · Sequence short films with access tracks and intervals in a sixty-minute projection window",
+    "mobileNotes": "Use Access and Running order to sequence short films with access tracks and intervals in a sixty-minute projection window.",
     "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
     "sector": "General studies",
     "keywords": ""
   },
@@ -4869,18 +4912,20 @@ const catalog = [
     "style": "Bauhaus workshop",
     "visualLanguage": "Bauhaus workshop",
     "layout": "Paired studio pinboard with geometric rulers",
-    "interaction": "Freeze a baseline and annotate a revision",
+    "interaction": "Isolate one visual change and annotate a paired composition",
     "goal": "Study balance",
     "intent": "Study balance",
-    "strengths": "Freeze a baseline and annotate a revision",
+    "strengths": "Isolate one visual change and annotate a paired composition",
     "tradeoffs": "Local session only. Reload clears the work.",
-    "rationale": "The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
+    "rationale": "Close looking informs the observation. The prompt checks the exact parameter before accepting a viewer note about this particular pair, distinct from regional poster critique.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
+      "https://pz.gse.harvard.edu/resources/see-think-wonder",
       "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
     ],
     "researchRefs": [
+      "https://pz.gse.harvard.edu/resources/see-think-wonder",
       "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
     ],
     "desktop": "desktop.png",
@@ -4903,7 +4948,7 @@ const catalog = [
         "label": "Pin-up"
       }
     ],
-    "task": "Freeze a baseline and annotate a revision",
+    "task": "Isolate one visual change and annotate a paired composition",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -4915,17 +4960,19 @@ const catalog = [
     ],
     "purpose": "Learn",
     "references": [
+      "https://pz.gse.harvard.edu/resources/see-think-wonder",
       "https://www.bauhaus.de/en/join-in/formats/bauhaus-lab-online/"
     ],
     "density": "Medium",
-    "desktopNotes": "Paired studio pinboard with geometric rulers · Freeze a baseline and annotate a revision",
-    "mobileNotes": "Use Easel and Critique from the compact menu. The comparison tracks the angle, colour and horizontal weight of the actual two compositions.",
+    "desktopNotes": "Paired studio pinboard with geometric rulers · Isolate one visual change and annotate a paired composition",
+    "mobileNotes": "Use Easel and Critique to isolate one visual change and annotate a paired composition.",
     "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Isolate one visual change and annotate a paired composition",
     "sector": "General studies",
     "keywords": ""
   },
@@ -5561,19 +5608,21 @@ const catalog = [
     "style": "Panoramic print gallery",
     "visualLanguage": "Panoramic print gallery",
     "layout": "Dimensioned wall with active print tray",
-    "interaction": "Order selected editions with individual sizes and frames",
+    "interaction": "Place framed prints around obstructions and export hanger coordinates",
     "goal": "Compare prints",
     "intent": "Compare prints",
-    "strengths": "Order selected editions with individual sizes and frames",
+    "strengths": "Place framed prints around obstructions and export hanger coordinates",
     "tradeoffs": "Local session only. Reload clears the work.",
-    "rationale": "The full wall stays visible at every width. A selected work carries its size and mount through reordering, scale comparison and framing notes.",
+    "rationale": "Set spacing and translate layout into hanging marks. Each mount adds to the fixed paper width. The result locates all hangers on a rail rather than pricing a diptych.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
+      "https://www.framebridge.com/blogs/how-tos/how-to-hang-a-personalized-one-of-a-kind-gallery-wall",
       "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
       "https://webflow.com/made-in-webflow/popular"
     ],
     "researchRefs": [
+      "https://www.framebridge.com/blogs/how-tos/how-to-hang-a-personalized-one-of-a-kind-gallery-wall",
       "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
       "https://webflow.com/made-in-webflow/popular"
     ],
@@ -5597,7 +5646,7 @@ const catalog = [
         "label": "Wall proof"
       }
     ],
-    "task": "Order selected editions with individual sizes and frames",
+    "task": "Place framed prints around obstructions and export hanger coordinates",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5609,18 +5658,20 @@ const catalog = [
     ],
     "purpose": "Read & discover",
     "references": [
+      "https://www.framebridge.com/blogs/how-tos/how-to-hang-a-personalized-one-of-a-kind-gallery-wall",
       "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
       "https://webflow.com/made-in-webflow/popular"
     ],
     "density": "Medium",
-    "desktopNotes": "Dimensioned wall with active print tray · Order selected editions with individual sizes and frames",
-    "mobileNotes": "Use Scale and Mounts from the compact menu. The full wall stays visible at every width. A selected work carries its size and mount through reordering, scale comparison and framing notes.",
+    "desktopNotes": "Dimensioned wall with active print tray · Place framed prints around obstructions and export hanger coordinates",
+    "mobileNotes": "Use Scale and Mounts to place framed prints around obstructions and export hanger coordinates.",
     "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Place framed prints around obstructions and export hanger coordinates",
     "sector": "General studies",
     "keywords": ""
   },
@@ -5632,19 +5683,21 @@ const catalog = [
     "style": "Split scroll storytelling",
     "visualLanguage": "Split scroll storytelling",
     "layout": "Repair loom with a directional shuttle",
-    "interaction": "Repair a float and pass a shuttle through each row",
+    "interaction": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
     "goal": "Learn a process",
     "intent": "Learn a process",
-    "strengths": "Repair a float and pass a shuttle through each row",
+    "strengths": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
     "tradeoffs": "Local session only. Reload clears the work.",
-    "rationale": "Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
+    "rationale": "The shuttle affects edge tension. A correct pattern alone cannot finish the cloth. A loose loop blocks progress and becomes part of its repair history.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
+      "https://schachtspindle.com/blogs/archives/weaving-better-selvedges",
       "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
       "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
     ],
     "researchRefs": [
+      "https://schachtspindle.com/blogs/archives/weaving-better-selvedges",
       "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
       "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
     ],
@@ -5668,7 +5721,7 @@ const catalog = [
         "label": "Draft"
       }
     ],
-    "task": "Repair a float and pass a shuttle through each row",
+    "task": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -5680,18 +5733,20 @@ const catalog = [
     ],
     "purpose": "Learn",
     "references": [
+      "https://schachtspindle.com/blogs/archives/weaving-better-selvedges",
       "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
       "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
     ],
     "density": "Medium",
-    "desktopNotes": "Repair loom with a directional shuttle · Repair a float and pass a shuttle through each row",
-    "mobileNotes": "Use Loom and Inspect from the compact menu. Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
+    "desktopNotes": "Repair loom with a directional shuttle · Drive the shuttle from alternate edges, retension missed passes and log repairs",
+    "mobileNotes": "Use Loom and Inspect to drive the shuttle from alternate edges, retension missed passes and log repairs.",
     "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
     "sector": "General studies",
     "keywords": ""
   },
@@ -6048,22 +6103,24 @@ const catalog = [
     "id": "80",
     "title": "Court House",
     "industry": "Architecture",
-    "audience": "Residential clients",
+    "audience": "Residential design students",
     "style": "Minimal whitespace",
     "visualLanguage": "Minimal whitespace",
-    "layout": "Linked architectural drawing register",
-    "interaction": "Mark privacy and daylight questions room by room",
-    "goal": "Understand a spatial proposal",
-    "intent": "Understand a spatial proposal",
-    "strengths": "Mark privacy and daylight questions room by room",
+    "layout": "Courtyard ray sketch and paired sections",
+    "interaction": "Compare two screen heights and opening positions across two light tests",
+    "goal": "Compare design alternatives",
+    "intent": "Compare design alternatives",
+    "strengths": "Compare two screen heights and opening positions across two light tests",
     "tradeoffs": "Local session only. Reload clears the work.",
-    "rationale": "The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
+    "rationale": "Changing solar angles affect exposure. Test fixed rays against alternative screens, log unresolved sightlines and contrast two hours. This is independent of both a room-priority list and a dimension or footprint survey.",
     "motion": "Static",
     "complexity": "Moderate",
     "research": [
+      "https://www.energy.gov/articles/energy-101-daylighting",
       "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
     ],
     "researchRefs": [
+      "https://www.energy.gov/articles/energy-101-daylighting",
       "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
     ],
     "desktop": "desktop.png",
@@ -6071,22 +6128,22 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Room plan"
+        "label": "Courtyard"
       },
       {
         "path": "index.html#guide",
-        "label": "Section"
+        "label": "Screens"
       },
       {
         "path": "index.html#plan",
-        "label": "Daylight"
+        "label": "Light tests"
       },
       {
         "path": "index.html#review",
-        "label": "Agenda"
+        "label": "Comparison"
       }
     ],
-    "task": "Mark privacy and daylight questions room by room",
+    "task": "Compare two screen heights and opening positions across two light tests",
     "schemaVersion": 2,
     "scope": "Full website",
     "collection": "Creative experiences",
@@ -6096,19 +6153,21 @@ const catalog = [
       "Desktop",
       "Mobile"
     ],
-    "purpose": "Plan a project",
+    "purpose": "Compare design alternatives",
     "references": [
+      "https://www.energy.gov/articles/energy-101-daylighting",
       "https://www.archdaily.com/1030879/the-courtyard-house-dwell/6840f33ac985fd018a4f9cb4-the-courtyard-house-dwell-floor-plan-and-section"
     ],
     "density": "Medium",
-    "desktopNotes": "Linked architectural drawing register · Mark privacy and daylight questions room by room",
-    "mobileNotes": "Use Section and Daylight from the compact menu. The same numbered space is highlighted in plan and section. Independently marked issues become a room-specific discussion agenda.",
+    "desktopNotes": "Courtyard ray sketch and paired sections · Compare two screen heights and opening positions across two light tests",
+    "mobileNotes": "Use Screens and Light tests to compare two screen heights and opening positions across two light tests.",
     "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "flow": "Compare two screen heights and opening positions across two light tests",
     "sector": "General studies",
     "keywords": ""
   },
@@ -8988,15 +9047,15 @@ const catalog = [
     "audience": "Site procurement teams",
     "style": "Warehouse docket",
     "goal": "Pallet docket",
-    "strengths": "Ordering units and freight visible together",
-    "tradeoffs": "Product suitability requires separate review",
-    "rationale": "Packing tables must distinguish per-piece weight and whole-pallet quantity",
+    "strengths": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
+    "tradeoffs": "Sample loads have a 1200 kg net limit each. No vehicle or packaging model.",
+    "rationale": "Show why a discrete packing unit constrains the load. Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
     "sector": "Construction & property",
     "subsector": "Precast distribution",
     "intent": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
     "visual": "Searchable stock-code yard with pallet stack diagrams / f6f4e9 292823 543a16 ffffff fdd361 Arial",
-    "layout": "Searchable stock-code yard with pallet stack diagrams",
-    "interaction": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+    "layout": "Stock ledger with two load bays and a waiting area",
+    "interaction": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
     "motion": "Reduced motion support",
     "research": [
       {
@@ -9014,6 +9073,10 @@ const catalog = [
       {
         "url": "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15",
         "takeaway": "Packing tables must distinguish per-piece weight and whole-pallet quantity"
+      },
+      {
+        "url": "https://www.brookemapackaging.com/tools/pallet-calculator",
+        "takeaway": "Show why a discrete packing unit constrains the load."
       }
     ],
     "desktop": "desktop.png",
@@ -9073,19 +9136,21 @@ const catalog = [
       "https://www.oldcastleinfrastructure.com/",
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15"
+      "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15",
+      "https://www.brookemapackaging.com/tools/pallet-calculator"
     ],
     "visualLanguage": "Warehouse docket",
     "density": "Medium",
-    "desktopNotes": "Searchable stock-code yard with pallet stack diagrams",
-    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "desktopNotes": "Stock ledger with two load bays and a waiting area.",
+    "mobileNotes": "The two loads and waiting yard stack above single-pallet controls.",
     "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
-    "task": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+    "task": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
     "keywords": "construction architecture real estate property engineering renovation contractors"
   },
   {
@@ -10804,12 +10869,12 @@ const catalog = [
     "style": "Harvest label",
     "goal": "Pack a case",
     "intent": "Pack a case",
-    "strengths": "Per-bottle gift pricing",
-    "tradeoffs": "Single grove per case",
-    "rationale": "Describe differences in oils through their flavor profiles. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "strengths": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
+    "tradeoffs": "Twelve bottles maximum. Dispatch days are illustrative.",
+    "rationale": "Give each position an independent flavor choice. Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
     "visual": "Harvest label • f6f2cd 364509 6f441c d6d979",
-    "layout": "Harvest atlas and packing grid",
-    "interaction": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "layout": "Olive ridge and two editable six-cell cartons",
+    "interaction": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
     "motion": "Static",
     "research": [
       {
@@ -10827,6 +10892,10 @@ const catalog = [
       {
         "url": "https://www.californiaoliveranch.com/articles/grades-of-olive-oil",
         "takeaway": "Describe differences in oils through their flavor profiles."
+      },
+      {
+        "url": "https://mountdoraoliveoil.com/build-your-own-set-of-6/",
+        "takeaway": "Give each position an independent flavor choice."
       }
     ],
     "desktop": "desktop.png",
@@ -10886,20 +10955,21 @@ const catalog = [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "https://www.brightland.co",
-      "https://www.californiaoliveranch.com/articles/grades-of-olive-oil"
+      "https://www.californiaoliveranch.com/articles/grades-of-olive-oil",
+      "https://mountdoraoliveoil.com/build-your-own-set-of-6/"
     ],
     "visualLanguage": "Harvest label",
     "density": "Medium",
-    "desktopNotes": "Harvest atlas and packing grid",
-    "mobileNotes": "Labeled controls and price intervals wrap. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "desktopNotes": "Olive ridge and two editable six-cell cartons.",
+    "mobileNotes": "Selecting a numbered cell focuses the editor. Back to carton returns focus to that position.",
     "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
-    "task": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "task": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "distinctness": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "distinctness": "Choose the oil for each position. Wrap individual bottles, move or swap them between cartons and inspect a cell-by-cell label.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -11339,12 +11409,12 @@ const catalog = [
     "style": "Cottage notebook",
     "goal": "Plan a walking break",
     "intent": "Plan a walking break",
-    "strengths": "Bath sharing and walk durations",
-    "tradeoffs": "All rooms upstairs",
-    "rationale": "Surface terrain and duration with each trail. Choose a trail by terrain and finish time and budget daily baskets.",
+    "strengths": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
+    "tradeoffs": "One to four nights. The three fictional walks start at 9 am.",
+    "rationale": "Compare round-trip distances alongside route conditions. Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
     "visual": "Cottage notebook • faf0e6 48382d 813e35 eccbb7",
-    "layout": "Trail profiles and walking card",
-    "interaction": "Choose a trail by terrain and finish time and budget daily baskets.",
+    "layout": "Trail profiles and a separate journal page per morning",
+    "interaction": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
     "motion": "Static",
     "research": [
       {
@@ -11362,6 +11432,10 @@ const catalog = [
       {
         "url": "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk",
         "takeaway": "Surface terrain and duration with each trail."
+      },
+      {
+        "url": "https://www.nps.gov/care/planyourvisit/hiking.htm",
+        "takeaway": "Compare round-trip distances alongside route conditions."
       }
     ],
     "desktop": "desktop.png",
@@ -11421,20 +11495,21 @@ const catalog = [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "https://www.bedandbreakfast.eu",
-      "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk"
+      "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk",
+      "https://www.nps.gov/care/planyourvisit/hiking.htm"
     ],
     "visualLanguage": "Cottage notebook",
     "density": "Medium",
-    "desktopNotes": "Trail profiles and walking card",
-    "mobileNotes": "Labeled controls and price intervals wrap. Choose a trail by terrain and finish time and budget daily baskets.",
+    "desktopNotes": "Trail profiles and a separate journal page per morning.",
+    "mobileNotes": "The daily pages stack in order and show route profile, return time and individual breakfast.",
     "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
-    "task": "Choose a trail by terrain and finish time and budget daily baskets.",
+    "task": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "distinctness": "Choose a trail by terrain and finish time and budget daily baskets.",
+    "distinctness": "Pick a room and stay length. Plan each morning’s walk and basket, compare return times and save a pocket itinerary with the stay total.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {

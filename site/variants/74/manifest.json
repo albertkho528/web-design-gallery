@@ -6,19 +6,21 @@
   "style": "Split scroll storytelling",
   "visualLanguage": "Split scroll storytelling",
   "layout": "Repair loom with a directional shuttle",
-  "interaction": "Repair a float and pass a shuttle through each row",
+  "interaction": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
   "goal": "Learn a process",
   "intent": "Learn a process",
-  "strengths": "Repair a float and pass a shuttle through each row",
+  "strengths": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
   "tradeoffs": "Local session only. Reload clears the work.",
-  "rationale": "Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
+  "rationale": "The shuttle affects edge tension. A correct pattern alone cannot finish the cloth. A loose loop blocks progress and becomes part of its repair history.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
+    "https://schachtspindle.com/blogs/archives/weaving-better-selvedges",
     "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
     "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
   ],
   "researchRefs": [
+    "https://schachtspindle.com/blogs/archives/weaving-better-selvedges",
     "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
     "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
   ],
@@ -42,7 +44,7 @@
       "label": "Draft"
     }
   ],
-  "task": "Repair a float and pass a shuttle through each row",
+  "task": "Drive the shuttle from alternate edges, retension missed passes and log repairs",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -54,16 +56,18 @@
   ],
   "purpose": "Learn",
   "references": [
+    "https://schachtspindle.com/blogs/archives/weaving-better-selvedges",
     "https://storymaps.arcgis.com/stories/68673c6b75ec417abf4603021ab2d6d0",
     "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-arcgis-storymaps-april-2020"
   ],
   "density": "Medium",
-  "desktopNotes": "Repair loom with a directional shuttle · Repair a float and pass a shuttle through each row",
-  "mobileNotes": "Use Loom and Inspect from the compact menu. Over and under switches update a text pattern, the illustrated cloth and an inspection that accepts either valid starting orientation.",
+  "desktopNotes": "Repair loom with a directional shuttle · Drive the shuttle from alternate edges, retension missed passes and log repairs",
+  "mobileNotes": "Use Loom and Inspect to drive the shuttle from alternate edges, retension missed passes and log repairs.",
   "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Drive the shuttle from alternate edges, retension missed passes and log repairs"
 }

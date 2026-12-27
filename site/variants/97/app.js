@@ -43,6 +43,10 @@ const q=s=>document.querySelector(s),qa=s=>Array.from(document.querySelectorAll(
 const key='study.v3.'+site.id;
 let s=structuredClone(initial),local=true,page;
 let unreadable=false;
+function validDraft(v){
+ const index=(i,items)=>Number.isInteger(i)&&i>=0&&i<items.length
+ return index(v.i,cases)&&index(v.filter,[0,1,2])&&v.files.every(f=>f.history.every(x=>typeof x==='string'))
+}
 function compatible(record,shape){
  if(Array.isArray(shape))return Array.isArray(record)&&(!shape.length||(((typeof shape[0]==='string')||record.length===shape.length)&&shape.every((v,i)=>compatible(record[i],v))));
  if(typeof shape==='object')return record!==null&&typeof record==='object'&&Object.entries(shape).every(([k,v])=>compatible(record[k],v));
@@ -51,7 +55,7 @@ function compatible(record,shape){
 try{
  const raw=sessionStorage.getItem(key);
  if(raw!==null){
-  try{const record=JSON.parse(raw);if(!compatible(record,initial))throw Error();s=record}
+  try{const record=JSON.parse(raw);if(!compatible(record,initial)||!validDraft(record))throw Error();s=record}
   catch{unreadable=true}
  }
 }catch{local=false}

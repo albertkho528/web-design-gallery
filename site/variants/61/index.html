@@ -25,25 +25,31 @@ const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
 const download=(text,label='Download notes')=>`<a class="dl" download="study-61.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent('Interval · Fictional demo\n'+text)}">${label}</a>`
 let r=0,s
 
-const times=['09:00','10:15','11:30','14:00'],names=['Shop signs','Paper folding','Public type','Ink mixing','Film titles','Grid systems','Open critique','Print exchange'],notes=['Mara Lee traces shop signs on translucent sheets. Bring one letter to redraw.','Theo Roy folds a one-sheet book. Paper and bone folders provided.','Lin Sun compares platform signs at two reading distances.','Pia Kol makes three secondaries with two inks at a time. Aprons supplied.','Ali Bell storyboards six opening frames with pencil on index cards.','Elio Chan fits the same page to two grids. Bring a ruler.','Bo Park hosts a pin-up. Share one draft or join as an observer.','Luz Rey runs a print swap. Bring two copies of a small edition.'],doors=['Tram stop','Cycle lane']
+const times=['09:00','10:03','11:30','14:00'],names=['Shop signs','Paper folding','Public type','Ink mixing','Film titles','Grid systems','Open critique','Print exchange'],notes=['Mara Lee traces shop signs on translucent sheets. Bring one letter to redraw.','Theo Roy folds a one-sheet book. Paper and bone folders provided.','Lin Sun compares platform signs at two reading distances.','Pia Kol makes three secondaries with two inks at a time. Aprons supplied.','Ali Bell storyboards six opening frames with pencil on index cards.','Elio Chan fits the same page to two grids. Bring a ruler.','Bo Park hosts a pin-up. Share one draft or join as an observer.','Luz Rey runs a print swap. Bring two copies of a small edition.'],doors=['Tram stop','Cycle lane']
 const init=()=>({p:[],door:0,list:false})
 function act(a,i){if(a[0]==='t'){s.p=s.p.includes(i)?s.p.filter(x=>x!==i):[...s.p.filter(x=>x>>1!==i>>1),i].sort();return s.p.length+' workshops'}if(a==='list')s.list=!s.list;if(a[0]==='d')s.door=i}
 const line=i=>times[i>>1]+' · '+names[i]+' / Room '+(i%2?'B':'A')
 function render(){
- let book=s.p.map((i,j)=>line(i)+'\n'+(!j?doors[s.door]+' → '+(s.door===i%2?'3':'8')+' min walk':i%2===s.p[j-1]%2?'Stay in this room':'Cross the courtyard · 5 min'))
+ let conflict=false
+ let stamp=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),at=i=>[540,603,690,840][i>>1]
+ let book=s.p.map((i,j)=>{
+ let prev=s.p[j-1],walk=j?(prev%2===i%2?0:5):(s.door===i%2?3:8),leave=j?at(prev)+60:at(i)-walk,gap=at(i)-leave-walk
+ if(gap<0)conflict=true
+ return line(i)+'\n'+stamp(leave)+' '+(j?(walk?'Cross the courtyard':'Stay in this room'):doors[s.door])+' · '+walk+' min walk → '+stamp(leave+walk)+'\n'+(gap<0?(-gap)+' min late. Replace with '+names[i^1]+' in the same room.':gap+' min spare')
+ })
  let title=['Type in use.','Workshop book','First steps','Your timeline'][r]
  const row=i=>B('t'+i,names[i]+`<small>${s.p.includes(i)?'− Remove':'+ Select'}</small>`,s.p.includes(i))
  return `<h1>${title} <span class="red">/ ${s.p.length}</span></h1>`+[
-`<div class="strip"><b>14 June / Basel · 60 min sessions</b>${B('list',s.list?'Grid view':'List view')}</div><p>One workshop per hour. Choosing its neighbour replaces it.</p>`+(s.list?names.map((n,i)=>B('t'+i,line(i),s.p.includes(i))).join(''):`<div class="slot"><span>Start</span><span>Room A</span><span>Room B</span></div>`+rep(4,i=>`<div class="slot"><span>${times[i]}</span>${row(2*i)+row(2*i+1)}</div>`))+A(2,'Plan your arrival →'),
+`<div class="strip"><b>14 June / Basel · 60 min sessions</b>${B('list',s.list?'Grid view':'List view')}</div><p>Choose one per start. Switching rooms takes five minutes. At 10:03 stay in your first room or miss the opening.</p>`+(s.list?names.map((n,i)=>B('t'+i,line(i),s.p.includes(i))).join(''):`<div class="slot"><span>Start</span><span>Room A</span><span>Room B</span></div>`+rep(4,i=>`<div class="slot"><span>${times[i]}</span>${row(2*i)+row(2*i+1)}</div>`))+A(2,'Plan your arrival →'),
 rep(8,i=>`<article><b>${line(i)}</b><div><p>${notes[i]}</p>${row(i)}</div></article>`),
 `<div class="route">${svg(`<path d="M60 68H540V296H60Z M300 68V296" stroke="black" stroke-width="6" fill="none"/><path d="M${s.door?460:140} 345V250H${s.p[0]%2?460:140}V192" fill="none" stroke="#c32608" stroke-width="14"/><g text-anchor="middle" font-size="30"><text x="140" y="155">A</text><text x="460" y="155">B</text><text x="140" y="385">Tram</text><text x="460" y="385">Cycle</text></g>`)}<section><h2>Enter from</h2>${group(doors,'d',s.door)}<p>A is closest to the tram. B faces the cycle lane. Allow five minutes between rooms.</p>${book.length?`<pre>${book[0]}</pre>`:bad('Choose a workshop for walking times.',0)}${A(3)}</section></div>`,
-book.length?book.map((x,j)=>`<article><pre>${x}</pre>${B('t'+s.p[j],'Remove '+names[s.p[j]])}</article>`).join('')+download(book.join('\n\n'),'Download itinerary')+B('print','Print'):bad('Your timeline needs at least one workshop.',0)][r]
+book.length?book.map((x,j)=>`<article><pre>${x}</pre>${B('t'+s.p[j],'Remove '+names[s.p[j]])}</article>`).join('')+(conflict?bad('Tight transfer at 10:03. Change workshops or keep the same room.',0)+B('t'+(s.p[1]^1),'Replace with '+names[s.p[1]^1]):download(book.join('\n\n'),'Download itinerary')+B('print','Print')):bad('Your timeline needs at least one workshop.',0)][r]
 }
 
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);if(b){b.focus({preventScroll:true});let v=b.getBoundingClientRect();if(v.top<5||v.bottom>innerHeight-5)b.scrollIntoView({block:'center'})}else root.focus()}
 }
 function route(){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)

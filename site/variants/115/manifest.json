@@ -4,15 +4,15 @@
   "audience": "Site procurement teams",
   "style": "Warehouse docket",
   "goal": "Pallet docket",
-  "strengths": "Ordering units and freight visible together",
-  "tradeoffs": "Product suitability requires separate review",
-  "rationale": "Packing tables must distinguish per-piece weight and whole-pallet quantity",
+  "strengths": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
+  "tradeoffs": "Sample loads have a 1200 kg net limit each. No vehicle or packaging model.",
+  "rationale": "Show why a discrete packing unit constrains the load. Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
   "sector": "Construction and property",
   "subsector": "Precast distribution",
   "intent": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
   "visual": "Searchable stock-code yard with pallet stack diagrams / f6f4e9 292823 543a16 ffffff fdd361 Arial",
-  "layout": "Searchable stock-code yard with pallet stack diagrams",
-  "interaction": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+  "layout": "Stock ledger with two load bays and a waiting area",
+  "interaction": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
   "motion": "Reduced motion support",
   "research": [
     {
@@ -30,6 +30,10 @@
     {
       "url": "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15",
       "takeaway": "Packing tables must distinguish per-piece weight and whole-pallet quantity"
+    },
+    {
+      "url": "https://www.brookemapackaging.com/tools/pallet-calculator",
+      "takeaway": "Show why a discrete packing unit constrains the load."
     }
   ],
   "desktop": "desktop.png",
@@ -89,17 +93,19 @@
     "https://www.oldcastleinfrastructure.com/",
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15"
+    "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15",
+    "https://www.brookemapackaging.com/tools/pallet-calculator"
   ],
   "visualLanguage": "Warehouse docket",
   "density": "Medium",
-  "desktopNotes": "Searchable stock-code yard with pallet stack diagrams",
-  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "desktopNotes": "Stock ledger with two load bays and a waiting area.",
+  "mobileNotes": "The two loads and waiting yard stack above single-pallet controls.",
   "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
-  "task": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+  "task": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Round each stock code to whole pallets. Move pallets between two sample loads and the yard. Verify the weight, requested units and surplus before saving the docket."
 }

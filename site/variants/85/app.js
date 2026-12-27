@@ -11,7 +11,7 @@ function render(r){
  let selector=`<label>Project <select id="project">${opt(titles,i)}</select></label>`,suggest=['Clarify scope and timeline.','Check that the estimate covers deliverables.','Resolve feedback on the proposal.','Prepare the project handoff.'][f.stage];
  if(r===1)return `<div class="line"><h1>${titles[i]}</h1>${selector}</div>${total}<div class="duo"><article><small>Activity / $${cost[i]}</small><ol>${f.events.map(t=>'<li>'+esc(t)+'</li>').join('')}</ol></article><section><label>${titles[i]} stage <select id="stage">${opt(phases,f.stage)}</select></label><p class="spaced">${suggest}</p>${link('follow-up','Plan action for '+titles[i])}</section></div>`;
  if(r===2)return `<h1>Next conversation</h1><article class="sheet">${selector}<p class="spaced">${phases[f.stage]} · ${suggest}</p><label>Action for ${titles[i]}<textarea id="draft" rows="3" maxlength="160">${esc(f.draft)}</textarea></label><div class="line"><label>Due <select id="due">${opt(due,f.due)}</select></label>${button('add','Schedule locally','class="primary"')}</div>${hint}</article>`;
- return `<h1>Agenda</h1>${total}${[...due,'Completed'].map((label,j)=>`<section class="group"><h2>${label}</h2><div>${s.tasks.map((t,k)=>(t.done?3:t.due)!==j?'':`<div class="line task"><div><b>${titles[t.i]}</b><p>${esc(t.text)}</p></div>${t.done?'':`<label>Move <select id="move${k}" aria-label="Reschedule ${titles[t.i]} action ${k+1}">${opt(due,t.due)}</select></label>`}${button('done'+k,(t.done?'Restore ':'Complete ')+titles[t.i]+' #'+(k+1))}</div>`).join('')||'No actions'}</div></section>`).join('')}${link('home','Review pipeline')}`
+ return `<h1>Agenda</h1><p role="alert" id="duplicate"></p>${total}${[...due,'Completed'].map((label,j)=>`<section class="group"><h2>${label}</h2><div>${s.tasks.map((t,k)=>(t.done?3:t.due)!==j?'':`<div class="line task"><div><b>${titles[t.i]}</b><p>${esc(t.text)}</p></div>${t.done?'':`<label>Move <select id="move${k}" aria-label="Reschedule ${titles[t.i]} action ${k+1}">${opt(due,t.due)}</select></label>`}${button('done'+k,(t.done?'Restore ':'Complete ')+titles[t.i]+' #'+(k+1))}</div>`).join('')||'No actions'}</div></section>`).join('')}${link('home','Review pipeline')}`
 }
 function edit(el){
  let i=+el.value,f=s.deals[s.i];
@@ -28,13 +28,22 @@ function act(a,k){
  if(a==='add'){let f=s.deals[s.i],text=f.draft.trim();if(text.length<3)return fail('Describe the action in at least three characters.','#draft');
  if(s.tasks.some(t=>t.i===s.i&&!t.done&&t.text===text))return fail('Already scheduled. Change the due date in Agenda.','#draft');
  s.tasks.push({text,i:s.i,due:f.due,done:false});f.events.push('Scheduled · '+text+' / '+due[f.due]);f.draft='';f.due=0;go('agenda')}
- if(a==='done'){let t=s.tasks[k];t.done=!t.done;s.deals[t.i].events.push((t.done?'Completed':'Restored')+' · '+t.text);paint('[data-act=done'+k+']')}
+ if(a==='done'){let t=s.tasks[k];
+ if(t.done&&s.tasks.some(x=>!x.done&&x.i===t.i&&x.text===t.text)){
+  q('#duplicate').textContent='This action is already open. Change its due date instead.'
+  return
+ }
+ t.done=!t.done;s.deals[t.i].events.push((t.done?'Completed':'Restored')+' · '+t.text);paint('[data-act=done'+k+']')}
 }
 'use strict';
 const q=s=>document.querySelector(s),qa=s=>Array.from(document.querySelectorAll(s)),esc=v=>String(v).replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const key='study.v3.'+site.id;
 let s=structuredClone(initial),local=true,page;
 let unreadable=false;
+function validDraft(v){
+ const index=(i,items)=>Number.isInteger(i)&&i>=0&&i<items.length
+ return index(v.i,titles)&&index(v.mode,[0,1])&&v.deals.every(d=>index(d.stage,phases)&&index(d.due,due)&&d.events.every(x=>typeof x==='string'))&&v.tasks.every(t=>t&&index(t.i,titles)&&index(t.due,due)&&typeof t.done==='boolean'&&typeof t.text==='string')
+}
 function compatible(record,shape){
  if(Array.isArray(shape))return Array.isArray(record)&&(!shape.length||(((typeof shape[0]==='string')||record.length===shape.length)&&shape.every((v,i)=>compatible(record[i],v))));
  if(typeof shape==='object')return record!==null&&typeof record==='object'&&Object.entries(shape).every(([k,v])=>compatible(record[k],v));
@@ -43,7 +52,7 @@ function compatible(record,shape){
 try{
  const raw=sessionStorage.getItem(key);
  if(raw!==null){
-  try{const record=JSON.parse(raw);if(!compatible(record,initial))throw Error();s=record}
+  try{const record=JSON.parse(raw);if(!compatible(record,initial)||!validDraft(record))throw Error();s=record}
   catch{unreadable=true}
  }
 }catch{local=false}

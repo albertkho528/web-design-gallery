@@ -2,23 +2,25 @@
   "id": "62",
   "title": "The Oriole",
   "industry": "Cinema",
-  "audience": "Filmgoers",
+  "audience": "Festival programmers",
   "style": "Art Deco geometry",
   "visualLanguage": "Art Deco geometry",
-  "layout": "Illustrated cinema calendar with showtime rail",
-  "interaction": "Match a film, performance and sightline",
-  "goal": "Compare showtimes",
-  "intent": "Compare showtimes",
-  "strengths": "Match a film, performance and sightline",
+  "layout": "Illustrated reel strip and projection desk",
+  "interaction": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
+  "goal": "Curate a programme",
+  "intent": "Curate a programme",
+  "strengths": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
   "tradeoffs": "Local session only. Reload clears the work.",
-  "rationale": "Frame illustrations identify the film across the schedule, projection notes, auditorium section and perforated ticket.",
+  "rationale": "Screening changes can affect access tracks. The projectionist must check each reel, reconcile intermissions and time every cue. No performance inventory or ticket.",
   "motion": "Static",
   "complexity": "Moderate",
   "research": [
+    "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=programme-changes-lff",
     "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
     "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
   ],
   "researchRefs": [
+    "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=programme-changes-lff",
     "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
     "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
   ],
@@ -27,22 +29,22 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Repertory"
+      "label": "Reels"
     },
     {
       "path": "index.html#guide",
-      "label": "Films"
+      "label": "Access"
     },
     {
       "path": "index.html#plan",
-      "label": "Hall"
+      "label": "Running order"
     },
     {
       "path": "index.html#review",
-      "label": "Ticket"
+      "label": "Cue sheet"
     }
   ],
-  "task": "Match a film, performance and sightline",
+  "task": "Sequence short films with access tracks and intervals in a sixty-minute projection window",
   "schemaVersion": 2,
   "scope": "Full website",
   "collection": "Creative experiences",
@@ -52,18 +54,20 @@
     "Desktop",
     "Mobile"
   ],
-  "purpose": "Book a visit",
+  "purpose": "Curate a programme",
   "references": [
+    "https://whatson.bfi.org.uk/lff/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=programme-changes-lff",
     "https://www.vam.ac.uk/articles/an-introduction-to-art-deco/",
     "https://store.metmuseum.org/blog/celebrating-a-century-of-art-deco"
   ],
   "density": "Low",
-  "desktopNotes": "Illustrated cinema calendar with showtime rail · Match a film, performance and sightline",
-  "mobileNotes": "Use Films and Hall from the compact menu. Frame illustrations identify the film across the schedule, projection notes, auditorium section and perforated ticket.",
+  "desktopNotes": "Illustrated reel strip and projection desk · Sequence short films with access tracks and intervals in a sixty-minute projection window",
+  "mobileNotes": "Use Access and Running order to sequence short films with access tracks and intervals in a sixty-minute projection window.",
   "accessibility": "Keyboard controls, visible focus, live changes and text equivalents. Changes last until reload.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "flow": "Sequence short films with access tracks and intervals in a sixty-minute projection window"
 }

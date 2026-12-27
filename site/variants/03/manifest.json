@@ -2,37 +2,38 @@
   "id": "03",
   "title": "Quiet identity",
   "audience": "Recruiters",
-  "style": "Minimal",
-  "goal": "Introduce yourself",
-  "strengths": "Responsibility index · Case collection",
-  "tradeoffs": "Project evidence starts collapsed",
-  "rationale": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline.",
+  "style": "Minimal ink and citrus editorial index",
+  "goal": "Verify credit",
+  "strengths": "Trace each credit to its source",
+  "tradeoffs": "One fictional case per record",
+  "rationale": "Separate contributions by activity. A role needs its own evidence before it appears in a record.",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Professional services",
-  "layout": "Index",
-  "interaction": "Case collection",
+  "layout": "Evidence register and signed source slips",
+  "interaction": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
   "density": "Low",
   "motion": "Static",
-  "mobileNotes": "The mark moves above the introduction",
-  "accessibility": "Expand the project names to read their descriptions.",
+  "mobileNotes": "All controls reflow into reading order. Sample data only.",
+  "accessibility": "Keyboard controls and text equivalents for graphics. Local feedback and reduced motion.",
   "collection": "Portfolio studies",
-  "visualLanguage": "Minimal",
+  "visualLanguage": "Minimal ink and citrus editorial index",
   "devices": [
     "Desktop",
     "Mobile"
   ],
-  "desktopNotes": "Responsibility index · Case collection",
+  "desktopNotes": "Evidence register and signed source slips",
   "mobile": "mobile.png",
   "schemaVersion": 2,
-  "description": "Minimal",
+  "description": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
   "intendedAudience": "Recruiters",
   "references": [
     "https://www.pentagram.com/work",
     "https://www.w3.org/WAI/tutorials/forms/multi-page/",
     "https://design-system.service.gov.uk/patterns/check-answers/",
     "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03",
-    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState"
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState",
+    "https://credit.niso.org/"
   ],
   "scope": "Full website",
   "routes": [
@@ -49,11 +50,11 @@
       "path": "finance.html"
     },
     {
-      "label": "Outline",
+      "label": "Credit check",
       "path": "conversation.html"
     },
     {
-      "label": "Draft",
+      "label": "Responsibility record",
       "path": "draft.html"
     }
   ],
@@ -64,5 +65,28 @@
   },
   "interior": "interior-desktop.png",
   "interiorRoute": 1,
-  "task": "Collect one question from each of several project cases and assemble an editable, unsent discussion outline."
+  "task": "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record.",
+  "features": [
+    "Index",
+    "Web cases",
+    "Finance cases",
+    "Credit check",
+    "Responsibility record",
+    "Match two contributions to named roles and source evidence on one fictional case, resolve unsupported credit and export a responsibility record."
+  ],
+  "intent": "Verify credit",
+  "research": [
+    {
+      "url": "https://credit.niso.org/",
+      "application": "Separate contributions by activity. A role needs its own evidence before it appears in a record."
+    }
+  ],
+  "researchRefs": [
+    "https://www.pentagram.com/work",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03",
+    "https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState",
+    "https://credit.niso.org/"
+  ]
 }

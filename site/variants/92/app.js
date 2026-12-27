@@ -49,13 +49,13 @@ function mount(render,more){
  window.addEventListener('hashchange',load);load()
 }
 
-let queue=[],sheet='';
+let queue=[],sheet='',draftName='';
 function lines(q){let t=0;return q.map(i=>{let n=Number(tags[i].split(' ')[2]),s=row(t+'–'+(t+n)+' s',clips[i]);t+=n;return s}).join('')}
 function renderPage(r){
  if(r===1){view(clips[current],box(tags[current],['Steady drops on a metal awning.','A single bell above waterfront noise.','Layered evening chirps.','A carriage crossing a bridge.','Passing tires in light rain.','A creaking mooring line.'][current])+'<div class="wave">'+Array.from({length:48},(_,j)=>'<i style="height:'+(14+Math.abs(Math.sin(j*3.4+current))*80)+'%"></i>').join('')+'</div><small>Illustrative waveform · metadata only, no audio file</small>'+saveBtn('Add to sequence'));$('#save').onclick=()=>{queue.push(current);go(2)}
  }else if(r===2){
  view('Clips play in insertion order on this planning sheet.',queue.length?lines(queue)+link(0,'Find another clip')+'<button id="undo">Remove last clip</button>'+field('Sequence name','Harbor opening')+saveBtn('Generate cue sheet'):link(0,'Choose a recording first'));
- if(queue.length){$('#undo').onclick=()=>{queue.pop();renderPage(2);put('#removed','Last clip removed');($('#undo')||$('#panel h1')).focus()};$('#save').onclick=()=>accept(s=>{sheet=box(s,queue.length+' clips · timing snapshot')+lines(queue);go(3)})}
+ if(queue.length){$('#entry').value=draftName;$('#entry').oninput=e=>draftName=e.target.value;$('#undo').onclick=()=>{queue.pop();renderPage(2);put('#removed','Last clip removed');($('#undo')||$('#panel h1')).focus()};$('#save').onclick=()=>accept(s=>{sheet=box(s,queue.length+' clips · timing snapshot')+lines(queue);go(3)})}
  }else view(sheet?'Cue sheet ready.':'No cue sheet yet.',sheet+link(2,'Edit sequence'))
 }
 
