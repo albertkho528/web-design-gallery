@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Cinematic landscape and numbered chapters",
   "intendedAudience": "Visitors who enjoy a guided introduction",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

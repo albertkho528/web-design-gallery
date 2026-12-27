@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Japanese-inspired spatial composition with an ink landscape",
   "intendedAudience": "Readers who prefer a quiet portfolio",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

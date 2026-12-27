@@ -28,7 +28,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Editorial",
     "intendedAudience": "Researchers",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "02",
@@ -59,7 +66,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Illustrated",
     "intendedAudience": "Students",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "03",
@@ -90,7 +104,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Minimal",
     "intendedAudience": "Recruiters",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "04",
@@ -121,7 +142,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Playful",
     "intendedAudience": "Explorers",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "05",
@@ -152,7 +180,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Dashboard",
     "intendedAudience": "Analysts",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "06",
@@ -183,7 +218,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Translucent glass and spectral line art",
     "intendedAudience": "Creative founders",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "07",
@@ -214,7 +256,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Dark terminal with a keyboard-driven file list",
     "intendedAudience": "Technical recruiters and research readers",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "08",
@@ -245,7 +294,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Bright product showcase with an embedded scenario",
     "intendedAudience": "Students and product teams",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "09",
@@ -276,7 +332,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Graphic Bento with oversized symbols",
     "intendedAudience": "Visual browsers and small businesses",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "10",
@@ -307,7 +370,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Cobalt drafting sheet with exploded project layers",
     "intendedAudience": "Engineering teams and technically curious clients",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "11",
@@ -338,7 +408,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Technical blue, heavy sans serif and isometric illustration",
     "intendedAudience": "Business owners with a specific website problem",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "12",
@@ -369,7 +446,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Hand-drawn storefront, warm serif lettering and awning",
     "intendedAudience": "Local shops and community groups",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "13",
@@ -400,7 +484,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Navy and brass editorial layout with a persistent contents rail",
     "intendedAudience": "Organizations evaluating a potential collaborator",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "14",
@@ -431,7 +522,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Oversized grotesque headlines and graphic poster carousel",
     "intendedAudience": "Creative teams looking for work samples",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "15",
@@ -462,7 +560,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Compact lavender configurator with diagram icons",
     "intendedAudience": "Buyers comparing website options",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "16",
@@ -493,7 +598,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Cinematic landscape and numbered chapters",
     "intendedAudience": "Visitors who enjoy a guided introduction",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "17",
@@ -524,7 +636,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Newsprint magazine with an illustrated lead",
     "intendedAudience": "Readers interested in method and context",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "18",
@@ -555,7 +674,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Playful illustrated desktop with a project switcher",
     "intendedAudience": "Creative teams and curious learners",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "19",
@@ -586,7 +712,14 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Brutalist grid with a type-led project index",
     "intendedAudience": "Recruiters and design-conscious clients",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   },
   {
     "id": "20",
@@ -617,6 +750,13 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Japanese-inspired spatial composition with an ink landscape",
     "intendedAudience": "Readers who prefer a quiet portfolio",
-    "references": []
+    "references": [],
+    "scope": "Original concept",
+    "routes": [
+      {
+        "label": "Home",
+        "path": "index.html"
+      }
+    ]
   }
 ];

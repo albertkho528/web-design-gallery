@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Editorial",
   "intendedAudience": "Researchers",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

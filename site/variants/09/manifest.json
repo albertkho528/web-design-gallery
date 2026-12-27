@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Graphic Bento with oversized symbols",
   "intendedAudience": "Visual browsers and small businesses",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

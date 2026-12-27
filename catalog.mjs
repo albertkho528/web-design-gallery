@@ -21,6 +21,28 @@ const items=ids.map(id=>{
     assert(/^[\w.-]+\.(png|webp|jpe?g)$/i.test(name));
     assert(read(name).length>1000,id+' screenshot');
   }
+  const full=x.scope==='Full website';
+  assert(full||(+id<=20&&x.scope==='Original concept'),id+' invalid scope');
+  assert(Array.isArray(x.routes)&&x.routes.length>=(full?4:1),id+' routes');
+  const paths=new Set();
+  for(const {path,label} of x.routes){
+    assert(label?.trim()&&/^[a-z0-9_./-]+\.html(?:[?#][a-z0-9_./?=&%-]*)?$/i.test(path)&&!path.startsWith('/')&&!path.includes('..'),id+' unsafe route '+path);
+    assert(existsSync(dir+id+'/'+path.split(/[?#]/)[0]),id+' missing route '+path);
+    assert(!paths.has(path),id+' repeated route');
+    paths.add(path);
+  }
+  if(full){
+    assert(/^[\w.-]+\.(png|webp|jpe?g)$/i.test(x.interior)&&read(x.interior).length>1000,id+' interior image');
+    assert(!read(x.interior).equals(read(x.desktop)),id+' repeated image');
+    assert(Number.isInteger(x.interiorRoute)&&x.interiorRoute>0&&x.routes[x.interiorRoute],id+' interior route');
+    const ledger=JSON.parse(read('verification.json'));
+    assert(ledger.id===id&&ledger.flow?.length>15&&ledger.features?.length>=2,id+' task and features');
+    for(const width of [390,1440]){
+      for(const path of paths)assert(ledger.views.some(v=>v.path===path&&v.width===width&&v.pass===true),id+' '+path+' '+width);
+      assert(ledger.tasks.some(t=>t.width===width&&t.pass===true),id+' task '+width);
+    }
+    for(const key of ['keyboard','reducedMotion','offline','consoleClean','localOnly'])assert(ledger[key]===true,id+' '+key);
+  }
   const html=read('index.html').toString();
   const hash=createHash('sha256').update(html).digest('hex');
   assert(!hashes.has(hash),id+' identical page');

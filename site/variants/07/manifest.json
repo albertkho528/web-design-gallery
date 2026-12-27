@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Dark terminal with a keyboard-driven file list",
   "intendedAudience": "Technical recruiters and research readers",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

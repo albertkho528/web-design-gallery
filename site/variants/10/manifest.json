@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Cobalt drafting sheet with exploded project layers",
   "intendedAudience": "Engineering teams and technically curious clients",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

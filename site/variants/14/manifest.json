@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Oversized grotesque headlines and graphic poster carousel",
   "intendedAudience": "Creative teams looking for work samples",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

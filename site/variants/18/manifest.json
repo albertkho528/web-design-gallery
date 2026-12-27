@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Playful illustrated desktop with a project switcher",
   "intendedAudience": "Creative teams and curious learners",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

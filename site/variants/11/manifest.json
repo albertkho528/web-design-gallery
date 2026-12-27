@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Technical blue, heavy sans serif and isometric illustration",
   "intendedAudience": "Business owners with a specific website problem",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Translucent glass and spectral line art",
   "intendedAudience": "Creative founders",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

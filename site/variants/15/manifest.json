@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Compact lavender configurator with diagram icons",
   "intendedAudience": "Buyers comparing website options",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

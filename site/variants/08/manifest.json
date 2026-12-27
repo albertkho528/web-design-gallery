@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Bright product showcase with an embedded scenario",
   "intendedAudience": "Students and product teams",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 # Albert Kho · Design library
 
-Twenty responsive portfolio studies for choosing a website direction. Filter by style, audience or goal, then open an interactive preview and switch between 390 px and 1440 px. Use **Open tab** for a full-size view. Save favorites, add notes to **Design brief** and download a text copy.
+Responsive website studies for choosing a website direction. Search, filter by purpose, layout or interaction, compare up to three studies, then open an interactive preview and switch between 390 px and 1440 px. Use **Open tab** for a full-size view. Use **Interiors** to see verified inner pages when available. Save favorites, add notes to **Design brief** and download a text copy.
 
 ## Run locally
 
@@ -10,7 +10,7 @@ Favorites use browser storage when available. File storage behavior varies by br
 
 ## Edit and test
 
-Each `site/variants/NN/` folder contains a standalone page, its manifest and desktop and mobile PNGs. Edit that page directly. Update the matching entry in `site/catalog.js` when changing the title, rationale, strengths, tradeoffs or filters. The catalog uses short shared filter terms while manifests describe the specific audience and visual direction.
+Each `site/variants/NN/` folder contains a standalone page, its manifest and desktop and mobile PNGs. Edit that page directly. Edit its manifest and run `node catalog.mjs --write`. See [research and taxonomy](RESEARCH.md) for scope and verification requirements. The generated catalog works offline without requesting JSON.
 
 Run `node check.mjs` to verify the inventory and local assets. For browser checks, follow [the design guide](DESIGN.md). The static publishing directory is `site` on `main`. A host can run `node check.mjs` from the repository root before publishing.
 

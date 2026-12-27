@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Brutalist grid with a type-led project index",
   "intendedAudience": "Recruiters and design-conscious clients",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

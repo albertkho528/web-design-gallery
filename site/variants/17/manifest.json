@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Newsprint magazine with an illustrated lead",
   "intendedAudience": "Readers interested in method and context",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Navy and brass editorial layout with a persistent contents rail",
   "intendedAudience": "Organizations evaluating a potential collaborator",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }

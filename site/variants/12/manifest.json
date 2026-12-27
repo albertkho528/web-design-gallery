@@ -27,5 +27,12 @@
   "schemaVersion": 2,
   "description": "Hand-drawn storefront, warm serif lettering and awning",
   "intendedAudience": "Local shops and community groups",
-  "references": []
+  "references": [],
+  "scope": "Original concept",
+  "routes": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    }
+  ]
 }
