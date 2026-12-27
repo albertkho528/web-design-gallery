@@ -36,3 +36,25 @@ dt{font-weight:bold;font-size:14px;color:#43544b;margin-top:10px}dd{margin:0;ove
 .sector{flex:0 1 300px}.sector select{margin:0}
 @media(max-width:760px){.sector{flex:1 0 100%}.search{flex:auto;min-width:100%}}
 [hidden]{display:none!important}
+
+/* Searchable facets */
+#collections span,#studies span,[role=option] span{margin-left:.6em;font:12px monospace}
+#quick,#chips,#studies{display:flex;flex-wrap:wrap;gap:8px}
+#quick{flex:0 1 40%;min-width:300px}
+#quick .picker{flex:1;min-width:0}
+#chips:not(:empty),#studies{margin-top:12px}
+#chips button,#studies button{border-radius:8px;overflow-wrap:anywhere;font-size:14px}
+#chips button{background:#e7efe9;color:#163e30}
+.picker{position:relative;min-width:0}
+.picker input{margin:0;padding-right:26px;text-overflow:ellipsis}
+.picker input::placeholder,#search::placeholder{color:#485850;opacity:1}
+.picker:after{content:"";position:absolute;right:13px;top:18px;width:6px;height:6px;border:solid #264538;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);pointer-events:none}
+[role=listbox]{position:absolute;z-index:10;top:100%;left:0;width:max(100%,min(300px,78vw));max-height:min(290px,40vh);overflow:auto;overscroll-behavior:contain;border:1px solid #8d998e;border-radius:10px;background:white;padding:4px;box-shadow:0 8px 20px #122f2417}
+#panel [role=listbox],#quick .picker:last-child [role=listbox]{width:100%}
+[role=listbox]>div{padding:12px 10px;font:15px/1.4 Arial;display:flex;justify-content:space-between;align-items:center;border-radius:6px;overflow-wrap:anywhere;color:#1f3a2e}
+[role=option]{cursor:pointer}
+[role=option]:hover,[role=option][aria-selected=true]{background:#21483c;color:white}
+@media(max-width:850px){#quick{flex:1 0 100%;min-width:0}#quick .picker:last-child [role=listbox]{right:0;left:auto;width:min(300px,78vw)}.tools .search{flex:1;min-width:100px}}
+@media(max-width:560px){#collections,#studies{display:grid;grid-template-columns:1fr 1fr;gap:4px}#collections button,#studies button{padding:6px 4px;min-height:44px;font-size:13px}#collections span,#studies span{margin-left:4px}.picker input{padding-left:8px}.intro p{display:none}.intro{margin:20px 0}.tools{margin-top:10px}#panel:not([hidden]){gap:7px}}
+@media(max-width:370px){#quick{gap:4px}.picker input{padding-right:6px;font-size:16px}.picker:after{display:none}}
+@media(max-width:560px){.tools .search{flex:1 0 100%}.tools>button{flex:1}.intro{margin:15px 0}#collections button{font-size:14px}}

@@ -64,7 +64,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Pair a finding with a seminar prompt to file a qualified interpretation.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -133,7 +133,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -202,7 +202,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Combine a project-specific question and follow-up into an unsent note.",
-    "sector": "Professional services",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -270,7 +270,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Choose departure and duration to build an ordered tour with linked reading stops.",
-    "sector": "Technology",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -339,7 +339,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -408,7 +408,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Pair purpose with a three-swatch color direction and hex values.",
-    "sector": "Technology",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -477,7 +477,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Match claims to evidence and review the reason for a pass or mismatch.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -546,7 +546,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Run a position settlement and compare it with the 70% stress example.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -615,7 +615,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Generate a project-specific review check from a visitor goal.",
-    "sector": "Technology",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -684,7 +684,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Compute track widths and draw a scaled example with margins and gutters.",
-    "sector": "Engineering",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -754,7 +754,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
-    "sector": "Professional services",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -824,7 +824,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey.",
-    "sector": "Professional services",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -894,7 +894,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -964,7 +964,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
-    "sector": "Design",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1034,7 +1034,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
-    "sector": "Professional services",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1104,7 +1104,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Follow the harbor story through three decisions. In this fictional companion to Market Lab, a yard must bridge the gap between finishing a ship and collecting the final invoice.",
-    "sector": "Design",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1174,7 +1174,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
-    "sector": "Finance",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1244,7 +1244,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Open a desk drawer, try a challenge and collect a note for each solved puzzle. You can retry every experiment.",
-    "sector": "Technology",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1314,7 +1314,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Pick two projects and compare the public evidence for each. Turn the gaps in the record into interview questions.",
-    "sector": "Design",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1384,7 +1384,7 @@ const catalog = [
     "interior": "interior-desktop.png",
     "interiorRoute": 1,
     "task": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
-    "sector": "Design",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1461,7 +1461,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Beverage",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1538,7 +1538,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Home retail",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1615,7 +1615,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Craft marketplace",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1692,7 +1692,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Restaurant",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1769,7 +1769,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Hospitality",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1846,7 +1846,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Real estate",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -1923,7 +1923,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Architecture",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2000,7 +2000,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Fashion",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2077,7 +2077,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Beauty",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2154,7 +2154,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Wellness",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2231,7 +2231,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Auto service",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2308,7 +2308,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Contractor",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2385,7 +2385,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Healthcare access",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2462,7 +2462,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Legal intake",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2539,7 +2539,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Logistics",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2616,7 +2616,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Industrial supply",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2693,7 +2693,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Subscription",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2770,7 +2770,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Live events",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2847,7 +2847,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Travel",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -2924,7 +2924,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Local print services",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3005,7 +3005,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Higher education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3085,7 +3085,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Science",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3164,7 +3164,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Publishing",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3241,7 +3241,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "News",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3320,7 +3320,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Knowledge management",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3398,7 +3398,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Libraries",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3477,7 +3477,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Museum",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3556,7 +3556,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Public services",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3635,7 +3635,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Nonprofit",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3714,7 +3714,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Charity",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3788,7 +3788,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Community",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3866,7 +3866,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Events",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -3940,7 +3940,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "School",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4020,7 +4020,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Online education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4100,7 +4100,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Language education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4184,7 +4184,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Careers",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4264,7 +4264,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Environment",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4338,7 +4338,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Culture",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4414,7 +4414,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Magazine",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4493,7 +4493,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Media relations",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4564,7 +4564,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Events",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4635,7 +4635,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Cinema",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4703,7 +4703,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4771,7 +4771,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Textiles",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4839,7 +4839,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Games",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4907,7 +4907,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Travel",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -4978,7 +4978,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Photography",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5049,7 +5049,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Merchandise",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5117,7 +5117,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Performing arts",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5188,7 +5188,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Typography",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5256,7 +5256,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Museum",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5327,7 +5327,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Travel",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5398,7 +5398,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Art prints",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5469,7 +5469,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Craft education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5540,7 +5540,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Creative archive",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5608,7 +5608,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Systems education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5679,7 +5679,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Publishing",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5750,7 +5750,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Art workshops",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5818,7 +5818,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Community gardens",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5886,7 +5886,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Architecture",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -5955,7 +5955,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Outdoor recreation",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6024,7 +6024,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Media analytics",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6093,7 +6093,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Infrastructure",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6162,7 +6162,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Retail",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6231,7 +6231,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Sales",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6300,7 +6300,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Publishing",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6369,7 +6369,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Scheduling",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6438,7 +6438,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Personal budgeting",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6507,7 +6507,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Environmental research",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6576,7 +6576,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Consumer products",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6645,7 +6645,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Knowledge management",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6714,7 +6714,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Search software",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6783,7 +6783,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Developer education",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6852,7 +6852,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Language learning",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6921,7 +6921,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Online courses",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -6990,7 +6990,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Collaboration",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -7059,7 +7059,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Customer service",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -7128,7 +7128,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Design tools",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -7197,7 +7197,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Personal productivity",
+    "sector": "General studies",
     "keywords": ""
   },
   {
@@ -7266,7 +7266,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
-    "sector": "Whiteboarding",
+    "sector": "General studies",
     "keywords": ""
   },
   {

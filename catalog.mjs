@@ -28,7 +28,7 @@ const items=ids.map(id=>{
   }
   const sector=sectors.find(s=>+id>=s.start&&+id<=s.end);
   if(+id>=101)assert(sector,id+' sector missing');
-  x.sector=sector?.name||x.industry;
+  x.sector=sector?.name||'General studies';
   x.keywords=[x.keywords||'',sector?.terms||''].join(' ').trim();
   for(const k of ['desktop','mobile',...(x.interior?['interior']:[])]){
     const thumb=x.thumbs[k];
@@ -43,6 +43,9 @@ const items=ids.map(id=>{
     assert(existsSync(dir+id+'/'+path.split(/[?#]/)[0]),id+' missing route '+path);
     assert(!paths.has(path),id+' repeated route');
     paths.add(path);
+  }
+  if(x.routes.some(r=>r.requiresDraft)){
+    assert(x.routes.some(r=>!r.requiresDraft&&r.path.endsWith(x.draftStart||'#plan')),id+' missing draft entry');
   }
   if(full){
     assert(/^[\w.-]+\.(png|webp|jpe?g)$/i.test(x.interior)&&read(x.interior).length>1000,id+' interior image');

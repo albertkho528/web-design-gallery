@@ -5,7 +5,7 @@ if(typeof catalog!=='undefined' && Array.isArray(catalog) && catalog.length &&
 const byId=id=>document.getElementById(id);
 const all=selector=>[...document.querySelectorAll(selector)];
 const lookup=new Map(catalog.map(x=>[x.id,x]));
-const fields={purpose:'Purpose',industry:'Industry',style:'Visual language',layout:'Layout',interaction:'Interaction',density:'Content density',motion:'Motion',audience:'Audience',goal:'Goal'};
+const fields={purpose:'Purpose',industry:'Business type',style:'Visual language',layout:'Layout',interaction:'Interaction',density:'Content density',motion:'Motion',audience:'Audience',goal:'Goal'};
 const notes={...fields,desktopNotes:'Desktop',mobileNotes:'Mobile',strengths:'Strengths',tradeoffs:'Tradeoffs',accessibility:'Accessibility considerations'};
 const path=x=>'variants/'+x.id+'/';
 const storeKey='ak-favorites-v1',limit=12;
@@ -23,52 +23,126 @@ let saved=new Set(),pairs=new Set(),only=false,collection='',page=1,phone=false,
 try{saved=new Set(JSON.parse(localStorage.getItem(storeKey)||'[]').filter(id=>lookup.has(id)))}catch{}
 const searchText=x=>[x.id,x.task,x.routes.map(r=>r.label).join(" "),x.title,x.sector,x.keywords,x.collection,x.rationale,x.description,...Object.keys(notes).map(key=>x[key])].join(' ').toLowerCase();
 const index=new Map(catalog.map(x=>[x.id,searchText(x)]));
-const select=key=>byId(key+'Filter');
-text('edition',catalog.length+' distinct concepts · '+new Set(catalog.map(x=>x.collection)).size+' collections');
-const upgraded=catalog.filter(x=>x.scope==='Full website'&&Number(x.id)<=20).length;
-const added=catalog.filter(x=>x.scope==='Full website'&&Number(x.id)>20).length;
-text('counts',upgraded+' upgraded sites · '+added+' new sites · '+(catalog.length-upgraded-added)+' original concepts');
-const sectorPicker=byId('sector');
-sectorPicker.add(new Option('All sectors ('+catalog.length+')',''));
-for(const sector of [...new Set(catalog.map(x=>x.sector))].sort()){
-  const count=catalog.filter(x=>x.sector===sector).length;
-  sectorPicker.add(new Option(sector+' ('+count+')',sector));
+const sectorPicker={value:''}, controls={}, general='General studies';
+const select=k=>controls[k];
+const tally=rows=>rows.reduce((m,x)=>m.set(x,(m.get(x)||0)+1),new Map());
+const full=catalog.filter(x=>x.scope==='Full website');
+const counts=tally(full.map(x=>x.sector)), groups=tally(full.filter(x=>x.sector===general).map(x=>x.collection));
+const published=m=>[...m].filter(([,n])=>n>=10);
+const sectors=new Map(published(counts).filter(([k])=>k!==general));
+text('edition',catalog.length+' designs · '+sectors.size+' business sectors · '+published(groups).length+' study collections');
+text('counts',full.length+' full websites · '+(catalog.length-full.length)+' original concepts');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+function near(a,b){
+  if(a.length<4||Math.abs(a.length-b.length)>1)return false;
+  if(a.length>b.length)return near(b,a);
+  let i=0;
+  while(i<a.length&&a[i]===b[i])i++;
+  return a.slice(i+Number(a.length===b.length))===b.slice(i+1)||
+    (a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
 }
-sectorPicker.onchange=refresh;
-for(const group of ['',...new Set(catalog.map(x=>x.collection))]){
-  const btn=element('button',byId('collections'),group||'All designs');
-  btn.dataset.group=group;
-  btn.onclick=()=>{collection=group;refresh()};
+function rank(term,label){
+  const name=norm(label);
+  if(name.startsWith(term))return 0;
+  const parts=name.split(' ');
+  return term.split(' ').every(t=>parts.some(w=>w.startsWith(t)))?1:
+    name.includes(term)?2:term.split(' ').every(t=>parts.some(w=>w.includes(t)||near(t,w)))?3:4;
 }
+function setSector(k){
+  sectorPicker.value=k;collection='';select('industry').value='';refresh();
+}
+function pill(parent,label,n,fn){
+  const b=element('button',byId(parent),label);element('span',b,n);b.onclick=fn;return b;
+}
+for(const [k,n] of [['',catalog.length],...published(counts).filter(([s])=>s===general),...[...sectors].slice(0,4)]){
+  const b=pill('collections',k||'All designs',n,()=>setSector(k));b.dataset.group=k;
+}
+for(const [k,n] of published(groups)){
+  const b=pill('studies',k,n,()=>{collection=collection===k?'':k;select('industry').value='';refresh()});b.dataset.group=k;
+}
+function combo(parent,id,label,control,choose){
+  const box=element('div',byId(parent));box.className='picker';
+  const input=element('input',box),list=element('div',box),hint=element('div',box);
+  input.id=id;list.id=id+'List';input.autocomplete='off';
+  input.setAttribute('aria-label',label);input.setAttribute('role','combobox');
+  input.setAttribute('aria-expanded','false');input.setAttribute('aria-controls',list.id);
+  input.setAttribute('aria-autocomplete','list');list.setAttribute('role','listbox');
+  list.setAttribute('aria-label',label);list.hidden=true;
+  hint.className='sr';hint.setAttribute('role','status');
+  let cursor=-1,rows=[];
+  const close=()=>{
+    list.hidden=true;input.value='';input.placeholder=control.value||label;
+    input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');hint.textContent='';
+  };
+  function mark(i){
+    cursor=i;
+    for(const [j,el] of [...list.children].entries())el.setAttribute('aria-selected',String(i===j));
+    if(i<0){input.removeAttribute('aria-activedescendant');return}
+    const target=list.children[i];input.setAttribute('aria-activedescendant',target.id);
+    if(target.offsetTop<list.scrollTop)list.scrollTop=target.offsetTop;
+    if(target.offsetTop+target.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTop=target.offsetTop+target.offsetHeight-list.clientHeight;
+  }
+  function apply(i){if(rows[i]){close();choose(rows[i][0])}}
+  function open(){
+    const t=norm(input.value);
+    rows=[...control.options].map(([k,n])=>[k,n,rank(t,k)]).filter(r=>r[2]<4)
+      .sort((a,b)=>a[2]-b[2]||b[1]-a[1]||a[0].localeCompare(b[0]));
+    const count=rows.length;rows=rows.slice(0,12);
+    list.replaceChildren();list.hidden=false;list.scrollTop=0;input.setAttribute('aria-expanded','true');
+    rows.forEach(([k,n],i)=>{
+      const opt=element('div',list,k);element('span',opt,n);opt.id=id+'Opt'+i;
+      opt.setAttribute('role','option');opt.onmousedown=e=>e.preventDefault();opt.onclick=()=>apply(i);
+    });
+    const message=count>12?'Showing 12 of '+count+'. Type to narrow.':count?count+' matches':'No matches. Try another term.';
+    if(!count||count>12)element('div',list,message).setAttribute('role','presentation');
+    hint.textContent=message;mark(t&&rows.length?0:-1);
+  }
+  input.oninput=open;input.onclick=open;input.onblur=close;
+  input.onkeydown=e=>{
+    if(e.key==='Escape'){close();return}
+    if(e.key==='Enter'){e.preventDefault();if(list.hidden)open();else apply(Math.max(0,cursor));return}
+    if(!['ArrowUp','ArrowDown'].includes(e.key))return;
+    e.preventDefault();if(list.hidden)open();
+    if(rows.length)mark(cursor<0?(e.key==='ArrowUp'?rows.length-1:0):(cursor+(e.key==='ArrowUp'?-1:1)+rows.length)%rows.length);
+  };
+  control.sync=close;close();
+}
+sectorPicker.options=sectors;
+combo('quick','sector','Find a sector',sectorPicker,setSector);
 for(const [k,label] of Object.entries(fields)){
-  const s=element('select',element('label',byId('panel'),label));
-  s.id=k+'Filter';s.add(new Option('Any',''));
-  for(const value of [...new Set(catalog.map(x=>x[k]))].sort())s.add(new Option(value,value));
-  s.onchange=refresh;
+  const c=controls[k]={value:''};
+  combo(k==='industry'?'quick':'panel',k+'Filter',label,c,v=>{c.value=v;refresh()});
 }
-function filterCount(){return Object.keys(fields).filter(k=>select(k).value).length}
 function refresh(){page=1;render()}
 function render(){
   const tokens=query.value.trim().toLowerCase().split(/\s+/);
-  const matches=catalog.filter(x=>(!sectorPicker.value||sectorPicker.value===x.sector)&&(!interior||x.interior)&&(!only||saved.has(x.id))&&(!collection||x.collection===collection)
-    &&tokens.every(t=>index.get(x.id).includes(t))
-    &&Object.keys(fields).every(k=>!select(k).value||select(k).value===x[k]));
+  const active=Object.keys(fields).filter(k=>select(k).value);
+  const pool=catalog.filter(x=>(!sectorPicker.value||sectorPicker.value===x.sector)&&(!interior||x.interior)&&(!only||saved.has(x.id))&&(!collection||x.collection===collection)&&tokens.every(t=>index.get(x.id).includes(t)));
+  const accepts=(x,except)=>active.every(k=>k===except||select(k).value===x[k]);
+  const matches=pool.filter(x=>accepts(x));
   for(const k of Object.keys(fields)){
-    const eligible=new Set(catalog.filter(x=>(!sectorPicker.value||x.sector===sectorPicker.value)&&
-      (!collection||x.collection===collection)&&(!only||saved.has(x.id))&&
-      (!interior||x.interior)&&tokens.every(t=>index.get(x.id).includes(t))&&
-      Object.keys(fields).every(key=>key===k||!select(key).value||select(key).value===x[key])).map(x=>x[k]));
-    for(const option of select(k).options){
-      option.disabled=Boolean(option.value)&&!option.selected&&!eligible.has(option.value);
-      option.hidden=option.disabled;
-    }
+    select(k).options=tally(pool.filter(x=>accepts(x,k)).map(x=>x[k]));select(k).sync();
   }
+  sectorPicker.sync();
+  for(const btn of all('#collections button'))press(btn,btn.dataset.group===sectorPicker.value);
+  byId('studies').hidden=sectorPicker.value!==general;
+  for(const btn of all('#studies button'))press(btn,btn.dataset.group===collection);
+  const chips=byId('chips');chips.replaceChildren();
+  function chip(title,fn){
+    const b=element('button',chips,title+' ×');b.setAttribute('aria-label','Remove '+title);
+    b.onclick=()=>{fn();byId('reset').focus()};
+  }
+  if(sectorPicker.value)chip(sectorPicker.value,()=>setSector(''));
+  if(collection)chip(collection,()=>{collection='';refresh()});
+  for(const k of active)chip(fields[k]+' · '+select(k).value,()=>{select(k).value='';refresh()});
+  if(query.value.trim())chip(query.value.trim(),()=>{query.value='';refresh()});
+  if(only)chip('Shortlist',()=>favorites.click());
+  text('filters',active.length?'Filters ('+active.length+')':'Filters');
+
   const pages=Math.max(1,Math.ceil(matches.length/limit));
   page=Math.min(page,pages);
-  for(const btn of all('#collections button'))press(btn,btn.dataset.group===collection);
-  text('filters',filterCount()?'Filters ('+filterCount()+')':'Filters');
   press(favorites,only);
-  text('status',matches.length?matches.length+' of '+catalog.length+' designs':'No matches. Reset to see all designs.');
+  text('status',matches.length?matches.length+' of '+catalog.length+' designs':'No matches. Remove a filter or select Reset.');
   text('page',page+' / '+pages);byId('prev').disabled=page===1;byId('next').disabled=page===pages;
   const fragment=document.createDocumentFragment();
   for(const x of matches.slice((page-1)*limit,page*limit)){
@@ -196,7 +270,7 @@ function preview(x,link=true,i=0,state=""){
   text('heading',x.title);frame.title='Interactive preview of '+x.title;
   byId('routeBar').hidden=x.routes.length<2;
   byId('route').replaceChildren(...x.routes.map((r,n)=>{
-    const option=new Option(r.label+(r.requiresDraft?' · finish plan first':''),String(n));
+    const option=new Option(r.label+(r.requiresDraft?' · complete task first':''),String(n));
     option.disabled=Boolean(r.requiresDraft);
     return option;
   }));
@@ -214,7 +288,7 @@ function route(){
   const [id,num,state]=location.hash.replace(/^#design-/,'').split('/');
   const x=lookup.get(id);
   const wanted=x?.routes[Number(num)-1];
-  if(wanted?.requiresDraft)preview(x,true,x.routes.findIndex(r=>r.path.endsWith('#plan')));
+  if(wanted?.requiresDraft)preview(x,true,Math.max(0,x.routes.findIndex(r=>r.path.endsWith(x.draftStart||'#plan'))));
   else if(x)preview(x,false,wanted?Number(num)-1:0,state);
   else if(viewer.open)viewer.close();
 }
@@ -251,7 +325,11 @@ on('prev',()=>turn(-1));on('next',()=>turn(1));
 on('wide',()=>{grid.classList.remove('phone');interior=false;refresh()});
 on('narrow',()=>{grid.classList.add('phone');interior=false;refresh()});
 on('interiors',()=>{grid.classList.remove('phone');interior=true;refresh()});
+let browseState=null;
+const filterControls=[sectorPicker,query,...Object.keys(fields).map(select)];
+
 on('reset',()=>{
+  browseState=null;
   for(const key of Object.keys(fields))select(key).value='';
   sectorPicker.value='';only=false;collection='';interior=false;grid.classList.remove('phone');query.value='';refresh();
 });
@@ -259,7 +337,17 @@ on('filters',()=>{
   const panel=byId('panel');panel.hidden=!panel.hidden;
   byId('filters').setAttribute('aria-expanded',String(!panel.hidden));
 });
-on('favorites',()=>{only=!only;refresh()});
+on('favorites',()=>{
+  if(!only){
+    browseState={values:filterControls.map(control=>control.value),collection,page};
+    filterControls.forEach(control=>control.value='');
+    collection='';page=1;
+  }else if(browseState){
+    filterControls.forEach((control,i)=>control.value=browseState.values[i]);
+    collection=browseState.collection;page=browseState.page;browseState=null;
+  }
+  only=!only;render();
+});
 on('openBrief',briefOpen);on('compare',compare);on('closeCompare',()=>box.close());
 on('saveCurrent',()=>save(current));query.oninput=refresh;
 window.addEventListener('hashchange',route);

@@ -6,9 +6,10 @@
 <div class="intro"><div><small id="edition">@COUNT@ designs</small><h1>Find your direction.</h1><div id="counts"></div></div><p>Explore full websites, compare up to three and save favorites for your brief. The collection explores a range of possibilities. It can’t cover every combination.</p></div>
 <nav id="browse" aria-label="Browse designs" tabindex="-1">
 <div id="collections"></div>
-<div class="tools"><label class="sector"><span class="sr">Business sector</span><select id="sector"></select></label><label class="search"><span class="sr">Search designs</span><input type="search" id="search" placeholder="Search industries, tasks and styles"></label>
+<div id="studies" hidden></div>
+<div class="tools"><div id="quick"></div><label class="search"><span class="sr">Search designs</span><input type="search" id="search" autocomplete="off" placeholder="Search by name, task or style"></label>
 <button id="filters" aria-expanded="false" aria-controls="panel">Filters</button><button id="reset">Reset</button></div>
-<div id="panel" hidden></div>
+<div id="panel" hidden></div><div id="chips"></div>
 </nav>
 <div class="row"><p id="status" role="status">Browse the first 12 designs or <a href="#directory">open the full index</a></p><div class="switch"><button aria-pressed="true" id="wide">Desktop</button><button aria-pressed="false" id="narrow">Mobile</button><button aria-pressed="false" id="interiors">Interiors</button></div></div>
 <div id="grid">@CARDS@</div>
