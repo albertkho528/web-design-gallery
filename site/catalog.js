@@ -11762,28 +11762,32 @@ const catalog = [
     "id": "141",
     "title": "Rue Pollen",
     "audience": "Slow fashion shoppers",
-    "style": "Soft tailoring scrapbook",
+    "style": "Painted railway luggage and station tickets",
     "goal": "Build a summer outfit",
     "strengths": "Compare garment widths",
     "tradeoffs": "Four garments",
-    "rationale": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate.",
+    "rationale": "Name the measurement point and distinguish a flat width from body circumference. The samples use garment widths only.",
     "sector": "Retail & ecommerce",
     "subsector": "Independent boutique",
     "intent": "Build a summer outfit",
-    "visual": "Soft tailoring scrapbook",
-    "layout": "Wardrobe collage and sticky hem rail",
-    "interaction": "Pair separates and assign sizes independently",
+    "visual": "Painted railway luggage and station tickets",
+    "layout": "Open suitcase with a two-stop weather brief",
+    "interaction": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.whering.co/",
         "takeaway": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate."
+      },
+      {
+        "url": "https://propercloth.com/sizes/measure-body",
+        "takeaway": "Name the measurement point and distinguish a flat width from body circumference. The samples use garment widths only."
       }
     ],
     "desktop": "desktop.png",
-    "visualLanguage": "Soft tailoring scrapbook",
+    "visualLanguage": "Painted railway luggage and station tickets",
     "scope": "Full website",
-    "task": "Pair separates and assign sizes independently",
+    "task": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
     "industry": "Independent boutique",
     "mobile": "mobile.png",
     "interior": "detail.png",
@@ -11799,15 +11803,15 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Look rail"
+        "label": "Railway case"
       },
       {
         "path": "index.html#patterns",
-        "label": "Pattern notes"
+        "label": "Cloth notebook"
       },
       {
         "path": "index.html#fit",
-        "label": "Flat measurements"
+        "label": "Measure flat"
       },
       {
         "path": "index.html#parcel",
@@ -11816,9 +11820,9 @@ const catalog = [
       }
     ],
     "features": [
-      "Look rail",
-      "Pattern notes",
-      "Flat measurements",
+      "Railway case",
+      "Cloth notebook",
+      "Measure flat",
       "Outfit card"
     ],
     "devices": [
@@ -11826,13 +11830,19 @@ const catalog = [
       "Mobile"
     ],
     "references": [
-      "https://www.whering.co/"
+      "https://www.whering.co/",
+      "https://propercloth.com/sizes/measure-body"
     ],
     "density": "Medium",
-    "desktopNotes": "Wardrobe collage and sticky hem rail",
-    "mobileNotes": "Use the flat measurements view at phone width. Choices clear on reload.",
+    "desktopNotes": "Open suitcase with a two-stop weather brief",
+    "mobileNotes": "Stacked controls with in-flow actions. Local choices reset on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
     "draftStart": "#home",
+    "description": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
+    "researchRefs": [
+      "https://www.whering.co/",
+      "https://propercloth.com/sizes/measure-body"
+    ],
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12452,28 +12462,32 @@ const catalog = [
     "id": "150",
     "title": "Arc & Lune",
     "audience": "Small-batch jewelry buyers",
-    "style": "Midnight velvet and brass",
+    "style": "Copper drafting marks on midnight blue",
     "goal": "Build a pair of earrings",
     "strengths": "Size difference visible",
     "tradeoffs": "Screen scale illustrative",
-    "rationale": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters.",
+    "rationale": "Show placement and diameter together. The gauge is an illustrative styling tool and cannot determine physical fit.",
     "sector": "Retail & ecommerce",
     "subsector": "Jewelry",
     "intent": "Build a pair of earrings",
-    "visual": "Midnight velvet and brass",
-    "layout": "Radial jeweler case and suspended scale drawing",
-    "interaction": "Build asymmetric left and right hoops with separate diameters and metals",
+    "visual": "Copper drafting marks on midnight blue",
+    "layout": "Bilateral placement instrument and difference scale",
+    "interaction": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
     "motion": "Static",
     "research": [
       {
         "url": "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
         "takeaway": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters."
+      },
+      {
+        "url": "https://www.mariatash.com/pages/size-guide",
+        "takeaway": "Show placement and diameter together. The gauge is an illustrative styling tool and cannot determine physical fit."
       }
     ],
     "desktop": "desktop.png",
-    "visualLanguage": "Midnight velvet and brass",
+    "visualLanguage": "Copper drafting marks on midnight blue",
     "scope": "Full website",
-    "task": "Build asymmetric left and right hoops with separate diameters and metals",
+    "task": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
     "industry": "Jewelry",
     "mobile": "mobile.png",
     "interior": "detail.png",
@@ -12489,11 +12503,11 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Display case"
+        "label": "Left placement"
       },
       {
         "path": "index.html#right",
-        "label": "Second hoop"
+        "label": "Right comparison"
       },
       {
         "path": "index.html#bench",
@@ -12506,8 +12520,8 @@ const catalog = [
       }
     ],
     "features": [
-      "Display case",
-      "Second hoop",
+      "Left placement",
+      "Right comparison",
       "Pairing tray",
       "Presentation"
     ],
@@ -12516,41 +12530,51 @@ const catalog = [
       "Mobile"
     ],
     "references": [
-      "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get"
+      "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
+      "https://www.mariatash.com/pages/size-guide"
     ],
     "density": "Medium",
-    "desktopNotes": "Radial jeweler case and suspended scale drawing",
-    "mobileNotes": "Use the pairing tray view at phone width. Choices clear on reload.",
+    "desktopNotes": "Bilateral placement instrument and difference scale",
+    "mobileNotes": "Stacked controls with in-flow actions. Local choices reset on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
     "draftStart": "#home",
+    "description": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
+    "researchRefs": [
+      "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
+      "https://www.mariatash.com/pages/size-guide"
+    ],
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
     "id": "151",
     "title": "Minute Register",
     "audience": "Mechanical watch collectors",
-    "style": "Museum archive in oxblood ink",
+    "style": "Museum register and engraved technical plates",
     "goal": "Compare numbered editions",
     "strengths": "Provenance separate from condition",
     "tradeoffs": "No valuation",
-    "rationale": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records.",
+    "rationale": "Separate documented provenance from visible evidence. A case mark cannot establish service history or value.",
     "sector": "Retail & ecommerce",
     "subsector": "Watch collectibles",
     "intent": "Compare numbered editions",
-    "visual": "Museum archive in oxblood ink",
-    "layout": "Stepped chronology and illustrated accession sheets",
-    "interaction": "Record condition observations tied to a specific fictional watch",
+    "visual": "Museum register and engraved technical plates",
+    "layout": "Stepped chronology with an exploded instrument study",
+    "interaction": "Compare two editions and pin visible dial, case and crown observations with uncertainty.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
         "takeaway": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records."
+      },
+      {
+        "url": "https://www.hodinkee.com/articles/seven-questions-to-ask-before-buying-a-vintage-watch",
+        "takeaway": "Separate documented provenance from visible evidence. A case mark cannot establish service history or value."
       }
     ],
     "desktop": "desktop.png",
-    "visualLanguage": "Museum archive in oxblood ink",
+    "visualLanguage": "Museum register and engraved technical plates",
     "scope": "Full website",
-    "task": "Record condition observations tied to a specific fictional watch",
+    "task": "Compare two editions and pin visible dial, case and crown observations with uncertainty.",
     "industry": "Watch collectibles",
     "mobile": "mobile.png",
     "interior": "detail.png",
@@ -12566,40 +12590,46 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Edition chronology"
+        "label": "Chronology"
       },
       {
         "path": "index.html#folio",
-        "label": "Provenance file"
+        "label": "Provenance"
       },
       {
         "path": "index.html#lens",
-        "label": "Condition lens"
+        "label": "Inspection"
       },
       {
         "path": "index.html#record",
-        "label": "Annotated extract",
+        "label": "Archive extract",
         "requiresDraft": true
       }
     ],
     "features": [
-      "Edition chronology",
-      "Provenance file",
-      "Condition lens",
-      "Annotated extract"
+      "Chronology",
+      "Provenance",
+      "Inspection",
+      "Archive extract"
     ],
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "references": [
-      "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports"
+      "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
+      "https://www.hodinkee.com/articles/seven-questions-to-ask-before-buying-a-vintage-watch"
     ],
     "density": "Medium",
-    "desktopNotes": "Stepped chronology and illustrated accession sheets",
-    "mobileNotes": "Use the condition lens view at phone width. Choices clear on reload.",
+    "desktopNotes": "Stepped chronology with an exploded instrument study",
+    "mobileNotes": "Stacked controls with in-flow actions. Local choices reset on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
     "draftStart": "#home",
+    "description": "Compare two editions and pin visible dial, case and crown observations with uncertainty.",
+    "researchRefs": [
+      "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
+      "https://www.hodinkee.com/articles/seven-questions-to-ask-before-buying-a-vintage-watch"
+    ],
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -13870,20 +13900,24 @@ const catalog = [
     "sector": "Professional services",
     "subsector": "Cybersecurity consultancy",
     "audience": "Business continuity teams",
-    "style": "Facilitator cue cards",
+    "style": "Juniper green and enamel clock dials",
     "goal": "Rehearse coordination",
-    "strengths": "Role-specific checklists",
-    "tradeoffs": "One outage scenario",
-    "rationale": "A missing shift rota creates a communications exercise with different duties for each participant.",
+    "strengths": "Decision-dependent debrief",
+    "tradeoffs": "Single fictional shift",
+    "rationale": "Different first calls reveal different evidence and change the appropriate second response.",
     "intent": "Rehearse coordination",
-    "visual": "Facilitator cue cards",
-    "layout": "Tabletop exercise with three roles",
-    "interaction": "Choose a role, respond to two simulated updates and review the handoff checklist",
+    "visual": "Juniper green and enamel clock dials",
+    "layout": "Incident timeline with role stations",
+    "interaction": "Choose a role, verify shift reports and record an owned follow-up",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5",
         "takeaway": "Separate facilitator material from role actions during a tabletop exercise."
+      },
+      {
+        "url": "https://www.atlassian.com/team-playbook/plays/incident-response-communications",
+        "takeaway": "Separate verified facts from unconfirmed reports and schedule the next update."
       }
     ],
     "routes": [
@@ -13921,22 +13955,23 @@ const catalog = [
     "scope": "Full website",
     "collection": "Business collections",
     "purpose": "Manage work",
-    "visualLanguage": "Facilitator cue cards",
+    "visualLanguage": "Juniper green and enamel clock dials",
     "density": "Medium",
-    "desktopNotes": "Role table and timed injects · Role-specific checklists",
-    "mobileNotes": "Try 09.00 outage and check the result at phone width.",
-    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "desktopNotes": "Incident timeline with role stations · Decision-dependent debrief",
+    "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+    "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "references": [
-      "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5"
+      "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5",
+      "https://www.atlassian.com/team-playbook/plays/incident-response-communications"
     ],
     "mobile": "mobile.png",
     "interior": "inside-desktop.png",
     "interiorRoute": 1,
-    "task": "Choose a role and rehearse a handoff during a simulated scheduling outage.",
+    "task": "Choose a role, verify shift reports and record an owned follow-up",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -14032,20 +14067,24 @@ const catalog = [
     "sector": "Professional services",
     "subsector": "Photography",
     "audience": "Independent retail labels",
-    "style": "Analog contact print",
+    "style": "Six original paper-lamp studies",
     "goal": "Curate a shot sequence",
-    "strengths": "Exportable ordered list",
-    "tradeoffs": "Illustrated studies",
-    "rationale": "Each frame has a role in a product story and can move earlier in the selection.",
+    "strengths": "Independent illustrated viewpoints",
+    "tradeoffs": "Text export only",
+    "rationale": "A paired comparator makes it possible to judge a crease against the whole lamp before export.",
     "intent": "Curate a shot sequence",
-    "visual": "Analog contact print",
-    "layout": "Six-frame light table",
-    "interaction": "Inspect illustrations, reorder a multi-frame sequence and export a selection list",
+    "visual": "Six original paper-lamp studies",
+    "layout": "Light table and paired proofs",
+    "interaction": "Compare angles and order a selection covering a detail and an establishing view",
     "motion": "Static",
     "research": [
       {
         "url": "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html",
         "takeaway": "Flag images for a select group before final ordering."
+      },
+      {
+        "url": "https://helpx.adobe.com/lightroom/desktop/organize-photos/compare-photos.html",
+        "takeaway": "Place two photographs side by side to inspect differences."
       }
     ],
     "routes": [
@@ -14084,22 +14123,23 @@ const catalog = [
     "scope": "Full website",
     "collection": "Business collections",
     "purpose": "Create",
-    "visualLanguage": "Analog contact print",
+    "visualLanguage": "Six original paper-lamp studies",
     "density": "Medium",
-    "desktopNotes": "Six-frame light table · Exportable ordered list",
-    "mobileNotes": "Try Light table and check the result at phone width.",
-    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "desktopNotes": "Light table and paired proofs · Independent illustrated viewpoints",
+    "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+    "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "references": [
-      "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html"
+      "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html",
+      "https://helpx.adobe.com/lightroom/desktop/organize-photos/compare-photos.html"
     ],
     "mobile": "mobile.png",
     "interior": "inside-desktop.png",
     "interiorRoute": 1,
-    "task": "Inspect illustrations, reorder a multi-frame sequence and export a selection list",
+    "task": "Compare angles and order a selection covering a detail and an establishing view",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -14114,20 +14154,24 @@ const catalog = [
     "sector": "Professional services",
     "subsector": "Research consultancy",
     "audience": "Service designers",
-    "style": "Footnoted field journal",
+    "style": "Indigo field lab",
     "goal": "Compare observations",
-    "strengths": "Traceable source labels",
-    "tradeoffs": "One fictional session",
-    "rationale": "A reader builds an interpretation by selecting separate observations from the return counter archive.",
+    "strengths": "Draft survives changes to the evidence",
+    "tradeoffs": "Four fictional observations",
+    "rationale": "Two accounts can point in different directions. Separate what happened from what a reviewer thinks it means.",
     "intent": "Compare observations",
-    "visual": "Footnoted field journal",
-    "layout": "Research archive and paired citations",
-    "interaction": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+    "visual": "Indigo field lab",
+    "layout": "Kiosk action map with paired evidence lanes",
+    "interaction": "Classify two indexed kiosk observations and file a qualified interpretation",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
         "takeaway": "Separate observed behavior from interpretation during synthesis."
+      },
+      {
+        "url": "https://docs.dovetail.com/help/channels/evidence",
+        "takeaway": "Keep the underlying data points accessible when reviewing an interpretation."
       }
     ],
     "routes": [
@@ -14166,22 +14210,23 @@ const catalog = [
     "scope": "Full website",
     "collection": "Business collections",
     "purpose": "Create",
-    "visualLanguage": "Footnoted field journal",
+    "visualLanguage": "Indigo field lab",
     "density": "Medium",
-    "desktopNotes": "Research archive and paired citations · Traceable source labels",
-    "mobileNotes": "Try Comparison notebook and check the result at phone width.",
-    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "desktopNotes": "Kiosk action map with paired evidence lanes · Draft survives changes to the evidence",
+    "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+    "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "references": [
-      "https://www.gov.uk/service-manual/user-research/analyse-a-research-session"
+      "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+      "https://docs.dovetail.com/help/channels/evidence"
     ],
     "mobile": "mobile.png",
     "interior": "inside-desktop.png",
     "interiorRoute": 2,
-    "task": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+    "task": "Classify two indexed kiosk observations and file a qualified interpretation",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -14278,20 +14323,24 @@ const catalog = [
     "sector": "Professional services",
     "subsector": "Wayfinding design consultancy",
     "audience": "Cultural venue operators",
-    "style": "Civic signage",
+    "style": "Yellow civic sign system",
     "goal": "Annotate a sign schedule",
-    "strengths": "Visitor-level orientation",
-    "tradeoffs": "One library route",
-    "rationale": "A contradictory room name becomes visible at each turn in a first-person library walkthrough.",
+    "strengths": "Step-free choice and mismatch locations",
+    "tradeoffs": "One fictional building",
+    "rationale": "Destination, route and arrival are checked independently so a corrected directory alone cannot finish the walk.",
     "intent": "Annotate a sign schedule",
-    "visual": "Civic signage",
-    "layout": "Walkable room sequence",
-    "interaction": "Walk three signs, normalize room names and run a consistency check",
+    "visual": "Yellow civic sign system",
+    "layout": "Entrance plan, stair fork and room check",
+    "interaction": "Follow a library map, select a path and verify the room marker",
     "motion": "Static",
     "research": [
       {
         "url": "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around",
         "takeaway": "Repeat destination names at decision points so visitors can keep their bearings."
+      },
+      {
+        "url": "https://www.pentagram.com/work/walknyc/story",
+        "takeaway": "Give maps and wayfinding signs a clear location and repeat destination information at decision points."
       }
     ],
     "routes": [
@@ -14329,22 +14378,23 @@ const catalog = [
     "scope": "Full website",
     "collection": "Business collections",
     "purpose": "Create",
-    "visualLanguage": "Civic signage",
+    "visualLanguage": "Yellow civic sign system",
     "density": "Medium",
-    "desktopNotes": "Walkable room sequence · Visitor-level orientation",
-    "mobileNotes": "Try Stair hall and check the result at phone width.",
-    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "desktopNotes": "Entrance plan, stair fork and room check · Step-free choice and mismatch locations",
+    "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+    "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "references": [
-      "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around"
+      "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around",
+      "https://www.pentagram.com/work/walknyc/story"
     ],
     "mobile": "mobile.png",
     "interior": "inside-desktop.png",
     "interiorRoute": 1,
-    "task": "Walk three signs, normalize room names and run a consistency check",
+    "task": "Follow a library map, select a path and verify the room marker",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -14764,20 +14814,24 @@ const catalog = [
     "sector": "Professional services",
     "subsector": "Sustainability compliance consultancy",
     "audience": "Reporting coordinators",
-    "style": "Environmental record stamps",
+    "style": "Moss and cobalt document register",
     "goal": "Track source gaps",
-    "strengths": "Ownership of open items",
-    "tradeoffs": "No compliance score",
-    "rationale": "A period gap and a competing version require different follow-up records.",
+    "strengths": "Reversible month-specific decisions",
+    "tradeoffs": "One fictional quarter",
+    "rationale": "A source stays unchanged while the review decision, reason and responsible desk are tracked separately.",
     "intent": "Track source gaps",
-    "visual": "Environmental record stamps",
-    "layout": "Coverage register and responsibility ledger",
-    "interaction": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+    "visual": "Moss and cobalt document register",
+    "layout": "Period coverage strip with side-by-side source trays",
+    "interaction": "Compare date evidence, reconcile versions and assign only unresolved questions",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
         "takeaway": "Distinguish missing information from other dimensions of data quality."
+      },
+      {
+        "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+        "takeaway": "Show saved answers and let people revise individual inputs without re-entering other information."
       }
     ],
     "routes": [
@@ -14816,22 +14870,23 @@ const catalog = [
     "scope": "Full website",
     "collection": "Business collections",
     "purpose": "Manage work",
-    "visualLanguage": "Environmental record stamps",
+    "visualLanguage": "Moss and cobalt document register",
     "density": "Medium",
-    "desktopNotes": "Coverage register and responsibility ledger · Ownership of open items",
-    "mobileNotes": "Try Source inspection and check the result at phone width.",
-    "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+    "desktopNotes": "Period coverage strip with side-by-side source trays · Reversible month-specific decisions",
+    "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+    "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "references": [
-      "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+      "https://design-system.service.gov.uk/patterns/check-answers/"
     ],
     "mobile": "mobile.png",
     "interior": "inside-desktop.png",
     "interiorRoute": 1,
-    "task": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+    "task": "Compare date evidence, reconcile versions and assign only unresolved questions",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -14969,11 +15024,13 @@ const catalog = [
       },
       {
         "path": "index.html#questions",
-        "label": "Pinned questions"
+        "label": "Pinned questions",
+        "requiresDraft": true
       },
       {
         "path": "index.html#sequence",
-        "label": "Visit sequence"
+        "label": "Visit sequence",
+        "requiresDraft": true
       },
       {
         "path": "index.html#answers",
@@ -15011,6 +15068,7 @@ const catalog = [
       "customize": "questions",
       "finish": "sequence"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15068,7 +15126,8 @@ const catalog = [
       },
       {
         "path": "index.html#difference",
-        "label": "Difference report"
+        "label": "Difference report",
+        "requiresDraft": true
       }
     ],
     "devices": [
@@ -15102,6 +15161,7 @@ const catalog = [
       "customize": "overlay",
       "finish": "difference"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15159,7 +15219,8 @@ const catalog = [
       },
       {
         "path": "index.html#walk",
-        "label": "Walk sheet"
+        "label": "Walk sheet",
+        "requiresDraft": true
       }
     ],
     "devices": [
@@ -15193,6 +15254,7 @@ const catalog = [
       "customize": "route",
       "finish": "walk"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15242,7 +15304,8 @@ const catalog = [
       },
       {
         "path": "index.html#note",
-        "label": "My room note"
+        "label": "My room note",
+        "requiresDraft": true
       },
       {
         "path": "index.html#participation",
@@ -15280,6 +15343,7 @@ const catalog = [
       "customize": "note",
       "finish": "note"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15333,7 +15397,8 @@ const catalog = [
       },
       {
         "path": "index.html#agenda",
-        "label": "Agenda"
+        "label": "Agenda",
+        "requiresDraft": true
       },
       {
         "path": "index.html#house",
@@ -15371,6 +15436,7 @@ const catalog = [
       "customize": "diary",
       "finish": "agenda"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15416,7 +15482,8 @@ const catalog = [
       },
       {
         "path": "index.html#compare",
-        "label": "Side by side"
+        "label": "Side by side",
+        "requiresDraft": true
       },
       {
         "path": "index.html#terms",
@@ -15454,6 +15521,7 @@ const catalog = [
       "customize": "budget",
       "finish": "compare"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15495,15 +15563,18 @@ const catalog = [
       },
       {
         "path": "index.html#weight",
-        "label": "Weight"
+        "label": "Weight",
+        "requiresDraft": true
       },
       {
         "path": "index.html#match",
-        "label": "Convert"
+        "label": "Convert",
+        "requiresDraft": true
       },
       {
         "path": "index.html#sheet",
-        "label": "Worksheet"
+        "label": "Worksheet",
+        "requiresDraft": true
       },
       {
         "path": "index.html#teaching",
@@ -15541,6 +15612,7 @@ const catalog = [
       "customize": "weight",
       "finish": "sheet"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15683,7 +15755,8 @@ const catalog = [
       },
       {
         "path": "index.html#handoff",
-        "label": "Handover"
+        "label": "Handover",
+        "requiresDraft": true
       },
       {
         "path": "index.html#help",
@@ -15721,6 +15794,7 @@ const catalog = [
       "customize": "waiting",
       "finish": "handoff"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15762,7 +15836,8 @@ const catalog = [
       },
       {
         "path": "index.html#week",
-        "label": "Seven-day board"
+        "label": "Seven-day board",
+        "requiresDraft": true
       },
       {
         "path": "index.html#desks",
@@ -15804,6 +15879,7 @@ const catalog = [
       "customize": "overlap",
       "finish": "week"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15849,11 +15925,13 @@ const catalog = [
       },
       {
         "path": "index.html#visitor",
-        "label": "Visitor side"
+        "label": "Visitor side",
+        "requiresDraft": true
       },
       {
         "path": "index.html#staff",
-        "label": "Desk side"
+        "label": "Desk side",
+        "requiresDraft": true
       },
       {
         "path": "index.html#about",
@@ -15891,6 +15969,7 @@ const catalog = [
       "customize": "display",
       "finish": "visitor"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -15936,7 +16015,8 @@ const catalog = [
       },
       {
         "path": "index.html#return",
-        "label": "Reverse directions"
+        "label": "Reverse directions",
+        "requiresDraft": true
       },
       {
         "path": "index.html#visitors",
@@ -15974,6 +16054,7 @@ const catalog = [
       "customize": "path",
       "finish": "return"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16020,7 +16101,8 @@ const catalog = [
       },
       {
         "path": "index.html#rounds",
-        "label": "Round cards"
+        "label": "Round cards",
+        "requiresDraft": true
       },
       {
         "path": "index.html#code",
@@ -16059,6 +16141,7 @@ const catalog = [
       "customize": "courts",
       "finish": "rounds"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16100,11 +16183,13 @@ const catalog = [
       },
       {
         "path": "index.html#host",
-        "label": "Facilitator"
+        "label": "Facilitator",
+        "requiresDraft": true
       },
       {
         "path": "index.html#handout",
-        "label": "Participant sheet"
+        "label": "Participant sheet",
+        "requiresDraft": true
       },
       {
         "path": "index.html#rules",
@@ -16142,6 +16227,7 @@ const catalog = [
       "customize": "host",
       "finish": "handout"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16179,7 +16265,8 @@ const catalog = [
       },
       {
         "path": "index.html#intervals",
-        "label": "Next openings"
+        "label": "Next openings",
+        "requiresDraft": true
       },
       {
         "path": "index.html#equivalent",
@@ -16233,6 +16320,7 @@ const catalog = [
       "customize": "intervals",
       "finish": "intervals"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16274,11 +16362,13 @@ const catalog = [
       },
       {
         "path": "index.html#exhibit",
-        "label": "Exhibition"
+        "label": "Exhibition",
+        "requiresDraft": true
       },
       {
         "path": "index.html#reader",
-        "label": "Large-print guide"
+        "label": "Large-print guide",
+        "requiresDraft": true
       },
       {
         "path": "index.html#labels",
@@ -16316,6 +16406,7 @@ const catalog = [
       "customize": "exhibit",
       "finish": "reader"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16357,11 +16448,13 @@ const catalog = [
       },
       {
         "path": "index.html#priority",
-        "label": "Priority desk"
+        "label": "Priority desk",
+        "requiresDraft": true
       },
       {
         "path": "index.html#printout",
-        "label": "Handout"
+        "label": "Handout",
+        "requiresDraft": true
       },
       {
         "path": "index.html#policy",
@@ -16399,6 +16492,7 @@ const catalog = [
       "customize": "priority",
       "finish": "printout"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16444,7 +16538,8 @@ const catalog = [
       },
       {
         "path": "index.html#card",
-        "label": "Time card"
+        "label": "Time card",
+        "requiresDraft": true
       },
       {
         "path": "index.html#notes",
@@ -16482,6 +16577,7 @@ const catalog = [
       "customize": "timeline",
       "finish": "card"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16527,7 +16623,8 @@ const catalog = [
       },
       {
         "path": "index.html#reminder",
-        "label": "Reminder cards"
+        "label": "Reminder cards",
+        "requiresDraft": true
       },
       {
         "path": "index.html#club",
@@ -16565,6 +16662,7 @@ const catalog = [
       "customize": "helpers",
       "finish": "reminder"
     },
+    "draftStart": "#home",
     "keywords": "healthcare wellness clinics fitness wellbeing"
   },
   {
@@ -16685,11 +16783,13 @@ const catalog = [
       },
       {
         "path": "index.html#swap",
-        "label": "Behind the counter"
+        "label": "Behind the counter",
+        "requiresDraft": true
       },
       {
         "path": "index.html#book",
-        "label": "My phrases"
+        "label": "My phrases",
+        "requiresDraft": true
       },
       {
         "path": "index.html#circles",
@@ -16722,6 +16822,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -16757,11 +16858,13 @@ const catalog = [
       },
       {
         "path": "index.html#cover",
-        "label": "Missing row"
+        "label": "Missing row",
+        "requiresDraft": true
       },
       {
         "path": "index.html#coach",
-        "label": "Next exercise"
+        "label": "Next exercise",
+        "requiresDraft": true
       },
       {
         "path": "index.html#pods",
@@ -16794,6 +16897,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -16833,7 +16937,8 @@ const catalog = [
       },
       {
         "path": "index.html#pace",
-        "label": "Pacing review"
+        "label": "Pacing review",
+        "requiresDraft": true
       },
       {
         "path": "index.html#methods",
@@ -16866,6 +16971,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -16901,11 +17007,13 @@ const catalog = [
       },
       {
         "path": "index.html#receive",
-        "label": "Incoming board"
+        "label": "Incoming board",
+        "requiresDraft": true
       },
       {
         "path": "index.html#record",
-        "label": "Handoff history"
+        "label": "Handoff history",
+        "requiresDraft": true
       },
       {
         "path": "index.html#labs",
@@ -16938,6 +17046,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -16977,7 +17086,8 @@ const catalog = [
       },
       {
         "path": "index.html#log",
-        "label": "Rehearsal log"
+        "label": "Rehearsal log",
+        "requiresDraft": true
       },
       {
         "path": "index.html#studios",
@@ -17010,6 +17120,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17045,11 +17156,13 @@ const catalog = [
       },
       {
         "path": "index.html#tests",
-        "label": "Run checks"
+        "label": "Run checks",
+        "requiresDraft": true
       },
       {
         "path": "index.html#history",
-        "label": "Revision trail"
+        "label": "Revision trail",
+        "requiresDraft": true
       },
       {
         "path": "index.html#spec",
@@ -17086,6 +17199,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17121,11 +17235,13 @@ const catalog = [
       },
       {
         "path": "index.html#marks",
-        "label": "Marginalia"
+        "label": "Marginalia",
+        "requiresDraft": true
       },
       {
         "path": "index.html#syllabus",
-        "label": "Reading list"
+        "label": "Reading list",
+        "requiresDraft": true
       },
       {
         "path": "index.html#term",
@@ -17158,6 +17274,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17193,7 +17310,8 @@ const catalog = [
       },
       {
         "path": "index.html#outcomes",
-        "label": "Compare runs"
+        "label": "Compare runs",
+        "requiresDraft": true
       },
       {
         "path": "index.html#assumptions",
@@ -17226,6 +17344,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17261,11 +17380,13 @@ const catalog = [
       },
       {
         "path": "index.html#fold",
-        "label": "Fold along"
+        "label": "Fold along",
+        "requiresDraft": true
       },
       {
         "path": "index.html#display",
-        "label": "Show the street"
+        "label": "Show the street",
+        "requiresDraft": true
       },
       {
         "path": "index.html#club",
@@ -17298,6 +17419,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17337,7 +17459,8 @@ const catalog = [
       },
       {
         "path": "index.html#notebook",
-        "label": "Field notebook"
+        "label": "Field notebook",
+        "requiresDraft": true
       },
       {
         "path": "index.html#camp",
@@ -17370,6 +17493,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17409,7 +17533,8 @@ const catalog = [
       },
       {
         "path": "index.html#retry",
-        "label": "Try again"
+        "label": "Try again",
+        "requiresDraft": true
       },
       {
         "path": "index.html#lessons",
@@ -17442,6 +17567,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17481,7 +17607,8 @@ const catalog = [
       },
       {
         "path": "index.html#export",
-        "label": "Review file"
+        "label": "Review file",
+        "requiresDraft": true
       },
       {
         "path": "index.html#brief",
@@ -17514,6 +17641,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17553,7 +17681,8 @@ const catalog = [
       },
       {
         "path": "index.html#card",
-        "label": "Bench card"
+        "label": "Bench card",
+        "requiresDraft": true
       },
       {
         "path": "index.html#glossary",
@@ -17586,6 +17715,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17630,7 +17760,8 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "Review marks"
+        "label": "Review marks",
+        "requiresDraft": true
       },
       {
         "path": "index.html#sketch",
@@ -17663,6 +17794,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#sort",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17702,7 +17834,8 @@ const catalog = [
       },
       {
         "path": "index.html#packet",
-        "label": "Print packet"
+        "label": "Print packet",
+        "requiresDraft": true
       },
       {
         "path": "index.html#key",
@@ -17735,6 +17868,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17770,11 +17904,13 @@ const catalog = [
       },
       {
         "path": "index.html#inventory",
-        "label": "Supply check"
+        "label": "Supply check",
+        "requiresDraft": true
       },
       {
         "path": "index.html#walk",
-        "label": "Host walkthrough"
+        "label": "Host walkthrough",
+        "requiresDraft": true
       },
       {
         "path": "index.html#kits",
@@ -17807,6 +17943,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17846,11 +17983,13 @@ const catalog = [
       },
       {
         "path": "index.html#evidence",
-        "label": "Match evidence"
+        "label": "Match evidence",
+        "requiresDraft": true
       },
       {
         "path": "index.html#revision",
-        "label": "Author response"
+        "label": "Author response",
+        "requiresDraft": true
       },
       {
         "path": "index.html#session",
@@ -17883,6 +18022,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17918,7 +18058,8 @@ const catalog = [
       },
       {
         "path": "index.html#compare",
-        "label": "Compare waves"
+        "label": "Compare waves",
+        "requiresDraft": true
       },
       {
         "path": "index.html#teams",
@@ -17926,7 +18067,8 @@ const catalog = [
       },
       {
         "path": "index.html#agenda",
-        "label": "Delivery brief"
+        "label": "Delivery brief",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -17955,6 +18097,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -17990,11 +18133,13 @@ const catalog = [
       },
       {
         "path": "index.html#topics",
-        "label": "Prioritize questions"
+        "label": "Prioritize questions",
+        "requiresDraft": true
       },
       {
         "path": "index.html#agenda",
-        "label": "Meeting agenda"
+        "label": "Meeting agenda",
+        "requiresDraft": true
       },
       {
         "path": "index.html#norms",
@@ -18027,6 +18172,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {
@@ -18062,15 +18208,18 @@ const catalog = [
       },
       {
         "path": "index.html#audit",
-        "label": "Audit entries"
+        "label": "Audit entries",
+        "requiresDraft": true
       },
       {
         "path": "index.html#allocate",
-        "label": "Fill the gap"
+        "label": "Fill the gap",
+        "requiresDraft": true
       },
       {
         "path": "index.html#summary",
-        "label": "Learning record"
+        "label": "Learning record",
+        "requiresDraft": true
       },
       {
         "path": "index.html#rules",
@@ -18103,6 +18252,7 @@ const catalog = [
     },
     "mobile": "mobile.png",
     "interior": "interior.png",
+    "draftStart": "#home",
     "keywords": "courses education training learning schools"
   },
   {

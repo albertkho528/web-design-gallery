@@ -30,6 +30,7 @@ display=()=>{
  if(r==='terms')return head(L[r])+each((x,i)=>wrap(txt(i),'rule'))+faq()+go('budget')
  if(r==='plot')return head('When does a pass cost less?')+split(graph(),H('5 weekday visits')+P('Four tickets cost $36. At five visits the $38 weekday card costs $7 less than tickets.')+H('6 all-floor visits')+P('At six visits the $54 pass ties ticket cost. From seven it costs less. Compare access before choosing.')+go('budget'))
  if(r==='budget')return head('Set your ceiling','Extras apply once per month to each pass.')+tools()+cards()+B('compare','Compare affordable options')
+ if([0,1,2].every(i=>cost(i)>budget))return head('All rates exceed this limit.')+go('budget')
  return head(L[r],visits+' visits · $'+budget+' budget · '+[locker?'Locker':'',guest?'Guest':''].join(' '))+cards()+P('Weekday card excludes weekends. Sample USD arithmetic only.')+row(go('budget','Rework figures')+reset)
 }
 field=(k,v,t)=>{if(!t.value||!t.validity.valid){t.value=k==='visits'?visits:budget;return fail('Use a whole number in the indicated range. Previous number restored.')}if(k==='budget')budget=v;else visits=v}
@@ -56,7 +57,11 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value,t)!==false)draw()})
+document.addEventListener('change',e=>{const t=e.target;if(!t.dataset.field||field(t.dataset.field,+t.value,t)===false)return
+ if(t.type!=='number')return draw()
+ $('#alert').textContent=''
+ $('.gallery').outerHTML=cards()
+ })
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

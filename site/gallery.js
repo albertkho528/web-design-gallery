@@ -305,6 +305,7 @@ function jump(i,link=true,state=""){
     try{
       const doc=frame.contentDocument;
       if(!doc)return;
+      if(doc.URL!=='about:blank'&&routePath(new URL(doc.URL))===routePath(target))bindEscape(doc);
       if(doc.readyState==='loading'||doc.URL==='about:blank'||routePath(new URL(doc.URL))!==routePath(target)){
         previewCheck=requestAnimationFrame(whenReady);
       }else bindPreview();
@@ -336,17 +337,25 @@ function syncRoute(){
 }
 let previewCheck=0;
 const boundPreviews=new WeakSet();
+// Images may still be loading when the first control receives focus.
+const escapeDocuments=new WeakSet();
+function bindEscape(doc){
+  if(escapeDocuments.has(doc))return;
+  escapeDocuments.add(doc);
+  doc.addEventListener('keydown',event=>{
+      if(event.key==='Escape'&&!event.defaultPrevented&&!doc.querySelector('dialog[open]')&&viewer.open){
+        event.preventDefault();viewer.close();
+      }
+    })
+}
 function bindPreview(){
   const doc=frame.contentDocument;
   if(!doc||boundPreviews.has(doc))return;
   boundPreviews.add(doc);
   syncRoute();
   try{frame.contentWindow.addEventListener('hashchange',syncRoute);frame.contentWindow.addEventListener('popstate',syncRoute);
-    frame.contentDocument.addEventListener('keydown',event=>{
-      if(event.key==='Escape'&&!event.defaultPrevented&&!frame.contentDocument.querySelector('dialog[open]')&&viewer.open){
-        event.preventDefault();viewer.close();
-      }
-    })}catch{}
+    bindEscape(doc)
+  }catch{}
 }
 frame.onload=()=>{cancelAnimationFrame(previewCheck);bindPreview()};
 function preview(x,link=true,i=0,state="",explain=false){

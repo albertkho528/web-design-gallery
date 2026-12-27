@@ -2,28 +2,32 @@
   "id": "141",
   "title": "Rue Pollen",
   "audience": "Slow fashion shoppers",
-  "style": "Soft tailoring scrapbook",
+  "style": "Painted railway luggage and station tickets",
   "goal": "Build a summer outfit",
   "strengths": "Compare garment widths",
   "tradeoffs": "Four garments",
-  "rationale": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate.",
+  "rationale": "Name the measurement point and distinguish a flat width from body circumference. The samples use garment widths only.",
   "sector": "Retail and e-commerce",
   "subsector": "Independent boutique",
   "intent": "Build a summer outfit",
-  "visual": "Soft tailoring scrapbook",
-  "layout": "Wardrobe collage and sticky hem rail",
-  "interaction": "Pair separates and assign sizes independently",
+  "visual": "Painted railway luggage and station tickets",
+  "layout": "Open suitcase with a two-stop weather brief",
+  "interaction": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.whering.co/",
       "takeaway": "A digital wardrobe suggests keeping an assembled look visible while editing the fit of each separate."
+    },
+    {
+      "url": "https://propercloth.com/sizes/measure-body",
+      "takeaway": "Name the measurement point and distinguish a flat width from body circumference. The samples use garment widths only."
     }
   ],
   "desktop": "desktop.png",
-  "visualLanguage": "Soft tailoring scrapbook",
+  "visualLanguage": "Painted railway luggage and station tickets",
   "scope": "Full website",
-  "task": "Pair separates and assign sizes independently",
+  "task": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
   "industry": "Independent boutique",
   "mobile": "mobile.png",
   "interior": "detail.png",
@@ -39,15 +43,15 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Look rail"
+      "label": "Railway case"
     },
     {
       "path": "index.html#patterns",
-      "label": "Pattern notes"
+      "label": "Cloth notebook"
     },
     {
       "path": "index.html#fit",
-      "label": "Flat measurements"
+      "label": "Measure flat"
     },
     {
       "path": "index.html#parcel",
@@ -56,9 +60,9 @@
     }
   ],
   "features": [
-    "Look rail",
-    "Pattern notes",
-    "Flat measurements",
+    "Railway case",
+    "Cloth notebook",
+    "Measure flat",
     "Outfit card"
   ],
   "devices": [
@@ -66,11 +70,17 @@
     "Mobile"
   ],
   "references": [
-    "https://www.whering.co/"
+    "https://www.whering.co/",
+    "https://propercloth.com/sizes/measure-body"
   ],
   "density": "Medium",
-  "desktopNotes": "Wardrobe collage and sticky hem rail",
-  "mobileNotes": "Use the flat measurements view at phone width. Choices clear on reload.",
+  "desktopNotes": "Open suitcase with a two-stop weather brief",
+  "mobileNotes": "Stacked controls with in-flow actions. Local choices reset on reload.",
   "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
-  "draftStart": "#home"
+  "draftStart": "#home",
+  "description": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
+  "researchRefs": [
+    "https://www.whering.co/",
+    "https://propercloth.com/sizes/measure-body"
+  ]
 }

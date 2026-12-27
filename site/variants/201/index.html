@@ -37,12 +37,12 @@ function act(c,i,j,k){
 if(c==='fruit'){s.item=i;s.role=0;s.done=false;draw(k)}
 if(c==='how')tell('That asks for a price. Use medio for half.')
 if(c==='half'){s.role=1;s.words=[['Quisiera '+fruit[s.item]+'.','I would like '+english[s.item]+'.'],['Medio kilo, por favor.','Half a kilo, please.']];s.done=false;jump('swap')}
-if(c==='price'){if(i!==s.item)return tell('Divide the price per kilo by two and try again.');s.words[2]=[i?'Tres euros.':'Dos euros.',i?'Three euros.':'Two euros.'];s.done=true;draw(k);tell('Sale complete. Three phrase cards are ready.')}
+if(c==='price'){if(i!==s.item){s.done=false;s.words=s.words.slice(0,2);draw(k);return tell('Divide the price per kilo by two and try again.')};s.words[2]=[i?'Tres euros.':'Dos euros.',i?'Three euros.':'Two euros.'];s.done=true;draw(k);tell('Sale complete. Three phrase cards are ready.')}
 if(c==='copy')exportText('market',s.words.map(x=>x.join(' — ')).join('\n'))
 }
 $('header').innerHTML=logo+nav('circles','book')+demo+go('stall','Start speaking')
 $('footer').innerHTML=link('home',brand+' ↑')+p('Fictional learning demo. Local session only. No registration, submission or payment.')+b('restart','Reset demo')
-function render(move=true){save();route=location.hash.slice(1);if(!Object.hasOwn(routes,route))route='home';$('#notice').textContent='';main.dataset.route=route;main.innerHTML=view(route);document.title=routes[route]+' · '+brand+' demo';document.querySelectorAll('header a').forEach(a=>a.hash==='#'+route?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(move){main.focus({preventScroll:true});scrollTo(0,0)}}
+function render(move=true){save();route=location.hash.slice(1);if(!Object.hasOwn(routes,route))route='home';$('#notice').textContent='';main.dataset.route=route;main.innerHTML=view(route);main.querySelectorAll('.bubble,.mine,[data-action^=fruit-],[data-action^=price-],[data-action=how],[data-action=half],.talk h1').forEach(el=>{if(el.tagName!=='H1'||route==='stall')el.lang='es'});document.title=routes[route]+' · '+brand+' demo';document.querySelectorAll('header a').forEach(a=>a.hash==='#'+route?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(move){main.focus({preventScroll:true});scrollTo(0,0)}}
 document.addEventListener('click',e=>{let el=e.target.closest('[data-action]');if(!el)return;let k=el.dataset.action;if(k==='restart'){s=structuredClone(initial);return jump('home')}let [cmd,i,j]=k.split('-');act(cmd,+i,+j,k);save()})
 history.scrollRestoration='manual';window.onhashchange=()=>render();render()
 </script></body></html>

@@ -4,20 +4,24 @@
   "sector": "Professional services",
   "subsector": "Wayfinding design consultancy",
   "audience": "Cultural venue operators",
-  "style": "Civic signage",
+  "style": "Yellow civic sign system",
   "goal": "Annotate a sign schedule",
-  "strengths": "Visitor-level orientation",
-  "tradeoffs": "One library route",
-  "rationale": "A contradictory room name becomes visible at each turn in a first-person library walkthrough.",
+  "strengths": "Step-free choice and mismatch locations",
+  "tradeoffs": "One fictional building",
+  "rationale": "Destination, route and arrival are checked independently so a corrected directory alone cannot finish the walk.",
   "intent": "Annotate a sign schedule",
-  "visual": "Civic signage",
-  "layout": "Walkable room sequence",
-  "interaction": "Walk three signs, normalize room names and run a consistency check",
+  "visual": "Yellow civic sign system",
+  "layout": "Entrance plan, stair fork and room check",
+  "interaction": "Follow a library map, select a path and verify the room marker",
   "motion": "Static",
   "research": [
     {
       "url": "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around",
       "takeaway": "Repeat destination names at decision points so visitors can keep their bearings."
+    },
+    {
+      "url": "https://www.pentagram.com/work/walknyc/story",
+      "takeaway": "Give maps and wayfinding signs a clear location and repeat destination information at decision points."
     }
   ],
   "routes": [
@@ -55,22 +59,23 @@
   "scope": "Full website",
   "collection": "Business collections",
   "purpose": "Create",
-  "visualLanguage": "Civic signage",
+  "visualLanguage": "Yellow civic sign system",
   "density": "Medium",
-  "desktopNotes": "Walkable room sequence · Visitor-level orientation",
-  "mobileNotes": "Try Stair hall and check the result at phone width.",
-  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "desktopNotes": "Entrance plan, stair fork and room check · Step-free choice and mismatch locations",
+  "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+  "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "references": [
-    "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around"
+    "https://tfl.gov.uk/help-with-travel/ways-to-travel/find-your-way-around",
+    "https://www.pentagram.com/work/walknyc/story"
   ],
   "mobile": "mobile.png",
   "interior": "inside-desktop.png",
   "interiorRoute": 1,
-  "task": "Walk three signs, normalize room names and run a consistency check",
+  "task": "Follow a library map, select a path and verify the room marker",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

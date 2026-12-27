@@ -41,7 +41,7 @@ if(c==='alt')s.rev=i
 if(c==='file'){if(!s.notes.length||!s.rev)return tell('Attach a note and select a revision.');return jump('export')}
 if(c==='del')s.notes.splice(i,1)
 if(c==='download'){exportText('offset-review','Offset Room • Open Studio\nRevision: '+alts[s.rev]+'\n'+textNotes().join('\n'));return tell('Review file prepared.')}
-draw(k)}
+const repeat=c==='area'&&document.activeElement.closest('.panel');draw(k);if(repeat)document.querySelector('.panel [data-action='+k+']')?.focus()}
 $('header').innerHTML=nav('brief','pin','compare','export')+demo+logo
 $('footer').innerHTML=link('home',brand+' ↑')+p('Fictional learning demo. Local session only. No registration, submission or payment.')+b('restart','Reset demo')
 function render(move=true){save();route=location.hash.slice(1);if(!Object.hasOwn(routes,route))route='home';$('#notice').textContent='';main.dataset.route=route;main.innerHTML=view(route);document.title=routes[route]+' · '+brand+' demo';document.querySelectorAll('header a').forEach(a=>a.hash==='#'+route?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(move){main.focus({preventScroll:true});scrollTo(0,0)}}

@@ -34,7 +34,7 @@ if(r==='forecast')return h('Guess the minimum')+big('At which recording time wil
 if(r==='survey')return h('Track the shadow')+split(wrap('',sky(s.time)+'<label>Move sun • 09 to 15<input id="sun" type="range" min="9" max="15" value="'+s.time+'"></label>'),box('<h2>'+s.time+':00 / '+lengths[s.time-9]+' cm</h2>'+p('Record at 09, 12 and 15. Use the arrow keys to adjust the hour.')+actions(b('take','Record this hour'),link('notebook'))+list(times,t=>line(t+':00 • '+(s.points[t]?s.points[t]+' cm':'Missing')))))
 return h(s.published?'Field note 01 • local':'Draft observations')+p('Predicted minimum • '+(s.prediction?s.prediction+':00':'not selected'))+list(times,t=>line(bar('<b>'+t+':00</b>',s.points[t]?s.points[t]+' cm':'No reading')))+(s.published?pop('<h2>Shortest • 12:00</h2>'+p((s.prediction===12?'Prediction matched.':'Your prediction differed.')+' The noon reading was 12 cm, compared with 35 cm at nine and 28 cm at three. This conclusion concerns the recorded times only.')):actions(b('publish','Publish locally'),link('survey'),link('forecast')))
 }
-document.addEventListener('input',e=>{if(e.target.id==='sun'){s.time=+e.target.value;render(false);$('#sun').focus()}})
+document.addEventListener('input',e=>{if(e.target.id==='sun'){s.time=+e.target.value;save();$('.sky').outerHTML=sky(s.time);$('main h2').textContent=s.time+':00 / '+lengths[s.time-9]+' cm'}})
 function act(c,i,j,k){
 if(c==='guess'){if(s.prediction!==i){s.points={};s.published=false}s.prediction=i;draw(k)}
 if(c==='start'){if(!s.prediction)return tell('Choose an hour first.');jump('survey')}

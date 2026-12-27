@@ -6,7 +6,7 @@
     "09.20 update",
     "09.45 debrief"
   ],
-  "flow": "Choose a role and rehearse a handoff during a simulated scheduling outage.",
+  "flow": "Choose a role, verify shift reports and record an owned follow-up",
   "views": [
     {
       "path": "index.html#home",
@@ -50,6 +50,26 @@
     },
     {
       "path": "index.html#home",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#outage",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#update",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#debrief",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
@@ -79,6 +99,10 @@
       "pass": true
     },
     {
+      "width": 820,
+      "pass": true
+    },
+    {
       "width": 1440,
       "pass": true
     }
@@ -93,5 +117,10 @@
     1440
   ],
   "galleryWorkflow": 1440,
-  "axeScreensAt320": 4
+  "axeScreensAt320": 4,
+  "runtime": "Chromium 156 / loopback HTTP",
+  "galleryWorkflowWidths": [
+    390,
+    1440
+  ]
 }

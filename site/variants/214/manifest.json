@@ -40,7 +40,8 @@
     },
     {
       "path": "index.html#review",
-      "label": "Review marks"
+      "label": "Review marks",
+      "requiresDraft": true
     },
     {
       "path": "index.html#sketch",
@@ -72,5 +73,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#sort"
 }

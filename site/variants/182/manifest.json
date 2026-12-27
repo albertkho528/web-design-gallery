@@ -53,7 +53,8 @@
     },
     {
       "path": "index.html#difference",
-      "label": "Difference report"
+      "label": "Difference report",
+      "requiresDraft": true
     }
   ],
   "devices": [
@@ -86,5 +87,6 @@
     "choose": "overlay",
     "customize": "overlay",
     "finish": "difference"
-  }
+  },
+  "draftStart": "#home"
 }

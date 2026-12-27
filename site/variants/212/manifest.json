@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#export",
-      "label": "Review file"
+      "label": "Review file",
+      "requiresDraft": true
     },
     {
       "path": "index.html#brief",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

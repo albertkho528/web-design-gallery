@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#packet",
-      "label": "Print packet"
+      "label": "Print packet",
+      "requiresDraft": true
     },
     {
       "path": "index.html#key",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#swap",
-      "label": "Behind the counter"
+      "label": "Behind the counter",
+      "requiresDraft": true
     },
     {
       "path": "index.html#book",
-      "label": "My phrases"
+      "label": "My phrases",
+      "requiresDraft": true
     },
     {
       "path": "index.html#circles",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

@@ -39,7 +39,7 @@ function act(c,i){
 if(c==='print')return window.print()
 if(c==='open'){s.page=i;return jump('preview')}
 if(c==='pick'){s.pages=toggle(s.pages,s.page);s.built=false;draw('pick')}
-if(c==='build'){if(!s.pages.length)return tell('Choose a worksheet first.');let a=read('a'),b=read('b');if(a===null||b===null||a+b===0)return tell('Set at least one copy, up to ten per room.');s.counts=[a,b];s.built=true;jump('packet')}}
+if(c==='build'){s.built=false;save();if(!s.pages.length)return tell('Choose a worksheet first.');let a=read('a'),b=read('b');if(a===null||b===null||a+b===0)return tell('Set at least one copy, up to ten per room.');s.counts=[a,b];s.built=true;jump('packet')}}
 $('header').innerHTML=logo+nav('preview','key')+demo+go('classes','Copy desk')
 $('footer').innerHTML=link('home',brand+' ↑')+p('Fictional learning demo. Local session only. No registration, submission or payment.')+b('restart','Reset demo')
 function render(move=true){save();route=location.hash.slice(1);let anchor=/^section[012]$/.test(route)?route:'';if(anchor)route='chapter';if(!Object.hasOwn(routes,route))route='home';$('#notice').textContent='';main.dataset.route=route;main.innerHTML=view(route);document.title=routes[route]+' · '+brand+' demo';document.querySelectorAll('header a').forEach(a=>a.hash==='#'+route?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(move){main.focus({preventScroll:true});scrollTo(0,0);if(anchor)document.getElementById(anchor)?.focus()}}

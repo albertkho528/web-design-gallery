@@ -38,9 +38,10 @@ let j=s.at,i=s.rooms[j]
 return h('Host walkthrough')+(short().some(Boolean)?go('inventory'):s.complete?pop('<h2>All three tables visited</h2>'+steps(s.rooms,x=>kits[x]+' • '+prompts[x])+p('Close by inviting each table to share a different ending.')):split(floor(false),box(small('Stop '+(j+1)+' • '+tables[j])+'<h2>'+kits[i]+'</h2>'+p('Set out '+needs[i]+' '+supplies[i].toLowerCase()+'.')+big(prompts[i])+b('next',j===2?'Close circle':'Visit next table'))))
 }
 function deficits(){return list(short(),(v,i)=>line(supplies[i]+' • '+(v?v+' short':'ready')))}
-document.addEventListener('input',e=>{if(route==='inventory'){s.stock=supplies.map((_,i)=>read('s'+i)??0);s.complete=false;$('#missing').innerHTML=deficits();save()}})
+document.addEventListener('input',e=>{if(route==='inventory'){s.stock=supplies.map((_,i)=>read('s'+i)??0);s.at=0;s.complete=false;$('#missing').innerHTML=deficits();save()}})
+document.addEventListener('change',()=>{if(route==='layout'){s.rooms=tables.map((_,i)=>val('t'+i)-1);s.at=0;s.complete=false;save()}})
 function act(c){
-if(c==='place'){s.rooms=tables.map((_,i)=>val('t'+i)-1);if(!arranged())return tell('Use every kit once.');s.complete=false;jump('inventory')}
+if(c==='place'){s.complete=false;s.at=0;s.rooms=tables.map((_,i)=>val('t'+i)-1);save();if(!arranged())return tell('Use every kit once.');s.complete=false;jump('inventory')}
 if(c==='tour'){if(short().some(Boolean))return tell('Resolve the shortages first.');s.at=0;s.complete=false;jump('walk')}
 if(c==='next'){if(s.at===2)s.complete=true;else s.at++;render()}}
 $('header').innerHTML=demo+logo+nav('kits','layout','walk')

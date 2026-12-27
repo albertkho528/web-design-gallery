@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#cover",
-      "label": "Missing row"
+      "label": "Missing row",
+      "requiresDraft": true
     },
     {
       "path": "index.html#coach",
-      "label": "Next exercise"
+      "label": "Next exercise",
+      "requiresDraft": true
     },
     {
       "path": "index.html#pods",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

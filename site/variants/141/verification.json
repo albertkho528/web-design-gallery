@@ -1,81 +1,105 @@
 {
   "id": "141",
   "features": [
-    "Look rail",
-    "Pattern notes",
-    "Flat measurements",
+    "Railway case",
+    "Cloth notebook",
+    "Measure flat",
     "Outfit card"
   ],
-  "flow": "Pair separates and assign sizes independently",
+  "flow": "Pack a top and bottom for different weather, compare flat widths to a sample and fold a measured pair.",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 390,
       "path": "index.html#patterns",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 390,
       "path": "index.html#fit",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 390,
       "path": "index.html#parcel",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#patterns",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#fit",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#parcel",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#patterns",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#fit",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#parcel",
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#patterns",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#fit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#parcel",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 390,
+      "pass": true
+    },
+    {
       "width": 320,
       "pass": true
     },
     {
-      "width": 390,
+      "width": 820,
       "pass": true
     },
     {
@@ -84,14 +108,13 @@
     }
   ],
   "keyboard": true,
-  "reducedMotion": true,
   "offline": true,
+  "reducedMotion": true,
   "consoleClean": true,
   "localOnly": true,
-  "galleryRoutes": [
+  "runtime": "156.0.8078.79",
+  "galleryWorkflowWidths": [
     390,
     1440
-  ],
-  "galleryWorkflow": 1440,
-  "axeScreensAt320": 4
+  ]
 }

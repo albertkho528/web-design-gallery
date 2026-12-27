@@ -41,7 +41,8 @@
     },
     {
       "path": "index.html#return",
-      "label": "Reverse directions"
+      "label": "Reverse directions",
+      "requiresDraft": true
     },
     {
       "path": "index.html#visitors",
@@ -78,5 +79,6 @@
     "choose": "path",
     "customize": "path",
     "finish": "return"
-  }
+  },
+  "draftStart": "#home"
 }

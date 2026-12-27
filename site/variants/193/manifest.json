@@ -42,7 +42,8 @@
     },
     {
       "path": "index.html#rounds",
-      "label": "Round cards"
+      "label": "Round cards",
+      "requiresDraft": true
     },
     {
       "path": "index.html#code",
@@ -80,5 +81,6 @@
     "choose": "assign",
     "customize": "courts",
     "finish": "rounds"
-  }
+  },
+  "draftStart": "#home"
 }

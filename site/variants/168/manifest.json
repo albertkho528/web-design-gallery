@@ -4,20 +4,24 @@
   "sector": "Professional services",
   "subsector": "Cybersecurity consultancy",
   "audience": "Business continuity teams",
-  "style": "Facilitator cue cards",
+  "style": "Juniper green and enamel clock dials",
   "goal": "Rehearse coordination",
-  "strengths": "Role-specific checklists",
-  "tradeoffs": "One outage scenario",
-  "rationale": "A missing shift rota creates a communications exercise with different duties for each participant.",
+  "strengths": "Decision-dependent debrief",
+  "tradeoffs": "Single fictional shift",
+  "rationale": "Different first calls reveal different evidence and change the appropriate second response.",
   "intent": "Rehearse coordination",
-  "visual": "Facilitator cue cards",
-  "layout": "Tabletop exercise with three roles",
-  "interaction": "Choose a role, respond to two simulated updates and review the handoff checklist",
+  "visual": "Juniper green and enamel clock dials",
+  "layout": "Incident timeline with role stations",
+  "interaction": "Choose a role, verify shift reports and record an owned follow-up",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5",
       "takeaway": "Separate facilitator material from role actions during a tabletop exercise."
+    },
+    {
+      "url": "https://www.atlassian.com/team-playbook/plays/incident-response-communications",
+      "takeaway": "Separate verified facts from unconfirmed reports and schedule the next update."
     }
   ],
   "routes": [
@@ -55,22 +59,23 @@
   "scope": "Full website",
   "collection": "Business collections",
   "purpose": "Manage work",
-  "visualLanguage": "Facilitator cue cards",
+  "visualLanguage": "Juniper green and enamel clock dials",
   "density": "Medium",
-  "desktopNotes": "Role table and timed injects · Role-specific checklists",
-  "mobileNotes": "Try 09.00 outage and check the result at phone width.",
-  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "desktopNotes": "Incident timeline with role stations · Decision-dependent debrief",
+  "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+  "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "references": [
-    "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5"
+    "https://www.cisa.gov/sites/default/files/publications/2%2520-%2520CTEP%2520Exercise%2520Planner%2520Handbook%2520%25282020%2529%2520FINAL_508.pdf#page=5",
+    "https://www.atlassian.com/team-playbook/plays/incident-response-communications"
   ],
   "mobile": "mobile.png",
   "interior": "inside-desktop.png",
   "interiorRoute": 1,
-  "task": "Choose a role and rehearse a handoff during a simulated scheduling outage.",
+  "task": "Choose a role, verify shift reports and record an owned follow-up",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

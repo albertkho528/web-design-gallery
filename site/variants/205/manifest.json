@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#log",
-      "label": "Rehearsal log"
+      "label": "Rehearsal log",
+      "requiresDraft": true
     },
     {
       "path": "index.html#studios",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

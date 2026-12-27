@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#card",
-      "label": "Bench card"
+      "label": "Bench card",
+      "requiresDraft": true
     },
     {
       "path": "index.html#glossary",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

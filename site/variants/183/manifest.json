@@ -53,7 +53,8 @@
     },
     {
       "path": "index.html#walk",
-      "label": "Walk sheet"
+      "label": "Walk sheet",
+      "requiresDraft": true
     }
   ],
   "devices": [
@@ -86,5 +87,6 @@
     "choose": "route",
     "customize": "route",
     "finish": "walk"
-  }
+  },
+  "draftStart": "#home"
 }

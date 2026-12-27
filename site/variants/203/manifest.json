@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#pace",
-      "label": "Pacing review"
+      "label": "Pacing review",
+      "requiresDraft": true
     },
     {
       "path": "index.html#methods",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

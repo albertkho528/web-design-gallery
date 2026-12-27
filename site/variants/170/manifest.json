@@ -4,20 +4,24 @@
   "sector": "Professional services",
   "subsector": "Photography",
   "audience": "Independent retail labels",
-  "style": "Analog contact print",
+  "style": "Six original paper-lamp studies",
   "goal": "Curate a shot sequence",
-  "strengths": "Exportable ordered list",
-  "tradeoffs": "Illustrated studies",
-  "rationale": "Each frame has a role in a product story and can move earlier in the selection.",
+  "strengths": "Independent illustrated viewpoints",
+  "tradeoffs": "Text export only",
+  "rationale": "A paired comparator makes it possible to judge a crease against the whole lamp before export.",
   "intent": "Curate a shot sequence",
-  "visual": "Analog contact print",
-  "layout": "Six-frame light table",
-  "interaction": "Inspect illustrations, reorder a multi-frame sequence and export a selection list",
+  "visual": "Six original paper-lamp studies",
+  "layout": "Light table and paired proofs",
+  "interaction": "Compare angles and order a selection covering a detail and an establishing view",
   "motion": "Static",
   "research": [
     {
       "url": "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html",
       "takeaway": "Flag images for a select group before final ordering."
+    },
+    {
+      "url": "https://helpx.adobe.com/lightroom/desktop/organize-photos/compare-photos.html",
+      "takeaway": "Place two photographs side by side to inspect differences."
     }
   ],
   "routes": [
@@ -56,22 +60,23 @@
   "scope": "Full website",
   "collection": "Business collections",
   "purpose": "Create",
-  "visualLanguage": "Analog contact print",
+  "visualLanguage": "Six original paper-lamp studies",
   "density": "Medium",
-  "desktopNotes": "Six-frame light table · Exportable ordered list",
-  "mobileNotes": "Try Light table and check the result at phone width.",
-  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "desktopNotes": "Light table and paired proofs · Independent illustrated viewpoints",
+  "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+  "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "references": [
-    "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html"
+    "https://helpx.adobe.com/lightroom-classic/help/flag-label-rate-photos.html",
+    "https://helpx.adobe.com/lightroom/desktop/organize-photos/compare-photos.html"
   ],
   "mobile": "mobile.png",
   "interior": "inside-desktop.png",
   "interiorRoute": 1,
-  "task": "Inspect illustrations, reorder a multi-frame sequence and export a selection list",
+  "task": "Compare angles and order a selection covering a detail and an establishing view",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

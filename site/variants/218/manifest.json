@@ -31,7 +31,8 @@
     },
     {
       "path": "index.html#compare",
-      "label": "Compare waves"
+      "label": "Compare waves",
+      "requiresDraft": true
     },
     {
       "path": "index.html#teams",
@@ -39,7 +40,8 @@
     },
     {
       "path": "index.html#agenda",
-      "label": "Delivery brief"
+      "label": "Delivery brief",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

@@ -2,28 +2,32 @@
   "id": "150",
   "title": "Arc & Lune",
   "audience": "Small-batch jewelry buyers",
-  "style": "Midnight velvet and brass",
+  "style": "Copper drafting marks on midnight blue",
   "goal": "Build a pair of earrings",
   "strengths": "Size difference visible",
   "tradeoffs": "Screen scale illustrative",
-  "rationale": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters.",
+  "rationale": "Show placement and diameter together. The gauge is an illustrative styling tool and cannot determine physical fit.",
   "sector": "Retail and e-commerce",
   "subsector": "Jewelry",
   "intent": "Build a pair of earrings",
-  "visual": "Midnight velvet and brass",
-  "layout": "Radial jeweler case and suspended scale drawing",
-  "interaction": "Build asymmetric left and right hoops with separate diameters and metals",
+  "visual": "Copper drafting marks on midnight blue",
+  "layout": "Bilateral placement instrument and difference scale",
+  "interaction": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
   "motion": "Static",
   "research": [
     {
       "url": "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
       "takeaway": "A stack can vary shape and proportion. Two independent settings show the effect of mixing metals and diameters."
+    },
+    {
+      "url": "https://www.mariatash.com/pages/size-guide",
+      "takeaway": "Show placement and diameter together. The gauge is an illustrative styling tool and cannot determine physical fit."
     }
   ],
   "desktop": "desktop.png",
-  "visualLanguage": "Midnight velvet and brass",
+  "visualLanguage": "Copper drafting marks on midnight blue",
   "scope": "Full website",
-  "task": "Build asymmetric left and right hoops with separate diameters and metals",
+  "task": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
   "industry": "Jewelry",
   "mobile": "mobile.png",
   "interior": "detail.png",
@@ -39,11 +43,11 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Display case"
+      "label": "Left placement"
     },
     {
       "path": "index.html#right",
-      "label": "Second hoop"
+      "label": "Right comparison"
     },
     {
       "path": "index.html#bench",
@@ -56,8 +60,8 @@
     }
   ],
   "features": [
-    "Display case",
-    "Second hoop",
+    "Left placement",
+    "Right comparison",
     "Pairing tray",
     "Presentation"
   ],
@@ -66,11 +70,17 @@
     "Mobile"
   ],
   "references": [
-    "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get"
+    "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
+    "https://www.mariatash.com/pages/size-guide"
   ],
   "density": "Medium",
-  "desktopNotes": "Radial jeweler case and suspended scale drawing",
-  "mobileNotes": "Use the pairing tray view at phone width. Choices clear on reload.",
+  "desktopNotes": "Bilateral placement instrument and difference scale",
+  "mobileNotes": "Stacked controls with in-flow actions. Local choices reset on reload.",
   "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
-  "draftStart": "#home"
+  "draftStart": "#home",
+  "description": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
+  "researchRefs": [
+    "https://mejuri.com/sg/en/edit/ear-piercing-advice-what-piercing-to-get",
+    "https://www.mariatash.com/pages/size-guide"
+  ]
 }

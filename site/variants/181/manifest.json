@@ -45,11 +45,13 @@
     },
     {
       "path": "index.html#questions",
-      "label": "Pinned questions"
+      "label": "Pinned questions",
+      "requiresDraft": true
     },
     {
       "path": "index.html#sequence",
-      "label": "Visit sequence"
+      "label": "Visit sequence",
+      "requiresDraft": true
     },
     {
       "path": "index.html#answers",
@@ -86,5 +88,6 @@
     "choose": "welcome",
     "customize": "questions",
     "finish": "sequence"
-  }
+  },
+  "draftStart": "#home"
 }

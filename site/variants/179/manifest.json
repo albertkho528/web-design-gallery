@@ -4,20 +4,24 @@
   "sector": "Professional services",
   "subsector": "Sustainability compliance consultancy",
   "audience": "Reporting coordinators",
-  "style": "Environmental record stamps",
+  "style": "Moss and cobalt document register",
   "goal": "Track source gaps",
-  "strengths": "Ownership of open items",
-  "tradeoffs": "No compliance score",
-  "rationale": "A period gap and a competing version require different follow-up records.",
+  "strengths": "Reversible month-specific decisions",
+  "tradeoffs": "One fictional quarter",
+  "rationale": "A source stays unchanged while the review decision, reason and responsible desk are tracked separately.",
   "intent": "Track source gaps",
-  "visual": "Environmental record stamps",
-  "layout": "Coverage register and responsibility ledger",
-  "interaction": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+  "visual": "Moss and cobalt document register",
+  "layout": "Period coverage strip with side-by-side source trays",
+  "interaction": "Compare date evidence, reconcile versions and assign only unresolved questions",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
       "takeaway": "Distinguish missing information from other dimensions of data quality."
+    },
+    {
+      "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+      "takeaway": "Show saved answers and let people revise individual inputs without re-entering other information."
     }
   ],
   "routes": [
@@ -56,22 +60,23 @@
   "scope": "Full website",
   "collection": "Business collections",
   "purpose": "Manage work",
-  "visualLanguage": "Environmental record stamps",
+  "visualLanguage": "Moss and cobalt document register",
   "density": "Medium",
-  "desktopNotes": "Coverage register and responsibility ledger · Ownership of open items",
-  "mobileNotes": "Try Source inspection and check the result at phone width.",
-  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "desktopNotes": "Period coverage strip with side-by-side source trays · Reversible month-specific decisions",
+  "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+  "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "references": [
-    "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+    "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+    "https://design-system.service.gov.uk/patterns/check-answers/"
   ],
   "mobile": "mobile.png",
   "interior": "inside-desktop.png",
   "interiorRoute": 1,
-  "task": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+  "task": "Compare date evidence, reconcile versions and assign only unresolved questions",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

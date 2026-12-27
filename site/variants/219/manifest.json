@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#topics",
-      "label": "Prioritize questions"
+      "label": "Prioritize questions",
+      "requiresDraft": true
     },
     {
       "path": "index.html#agenda",
-      "label": "Meeting agenda"
+      "label": "Meeting agenda",
+      "requiresDraft": true
     },
     {
       "path": "index.html#norms",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

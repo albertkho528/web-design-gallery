@@ -35,12 +35,13 @@ if(r==='abstracts')return h('Two short drafts')+list(papers,(a,i)=>line(small('P
 if(r==='margins')return h(t[0])+p('Reviewer • add one question per sentence.')+many(2,i=>wrap('markup',big(t[i+1])+select('q'+i,'Margin '+(i+1),['Select a question',...questions],s.notes[i]+1)))+actions(b('attach','Pass to evidence desk'),link('abstracts'))
 if(s.notes.includes(-1))return h('Review a draft first')+go('abstracts')
 if(r==='evidence')return h('Match the records')+many(2,i=>box(p(t[i+1])+small(questions[s.notes[i]])+select('link'+i,'Relevant evidence or gap '+(i+1),['Select',t[4],t[3]],s.links[i]||0)))+actions(b('match','Switch to author'),link('margins'))
-return h('Author response')+(!s.edited?go('evidence'):wrap('journal',small(t[0])+'<h2>Original inference</h2>'+p(t[2])+steps(s.notes,(x,i)=>questions[x]+' — '+t[i+3])+'<h2>Revised conclusion</h2>'+wrap('abstract',t[5])+actions(link('abstracts','Review another draft'),link('session'))))
+return h('Author response')+(!s.edited||s.links.join()!=='2,1'?go('evidence'):wrap('journal',small(t[0])+'<h2>Original inference</h2>'+p(t[2])+steps(s.notes,(x,i)=>questions[x]+' — '+t[i+3])+'<h2>Revised conclusion</h2>'+wrap('abstract',t[5])+actions(link('abstracts','Review another draft'),link('session'))))
 }
+document.addEventListener('change',()=>{if(route==='evidence'){s.links=[val('link0'),val('link1')];s.edited=false;save()}})
 function act(c,i){
 if(c==='read'){s=structuredClone(initial);s.paper=i;jump('margins')}
-if(c==='attach'){s.notes=[val('q0')-1,val('q1')-1];s.edited=false;if(s.notes.includes(-1))return tell('Annotate both sentences.');jump('evidence')}
-if(c==='match'){s.links=[val('link0'),val('link1')];if(s.links.join()!=='2,1')return tell('Match the first sentence to an observation and the second to a missing measure.');s.edited=true;jump('revision')}}
+if(c==='attach'){s.notes=[val('q0')-1,val('q1')-1];s.edited=false;save();if(s.notes.includes(-1))return tell('Annotate both sentences.');jump('evidence')}
+if(c==='match'){s.links=[val('link0'),val('link1')];s.edited=false;save();if(s.links.join()!=='2,1')return tell('Match the first sentence to an observation and the second to a missing measure.');s.edited=true;jump('revision')}}
 $('header').innerHTML=logo+nav('session','abstracts','revision')+demo
 $('footer').innerHTML=link('home',brand+' ↑')+p('Fictional learning demo. Local session only. No registration, submission or payment.')+b('restart','Reset demo')
 function render(move=true){save();route=location.hash.slice(1);let anchor=/^section[012]$/.test(route)?route:'';if(anchor)route='chapter';if(!Object.hasOwn(routes,route))route='home';$('#notice').textContent='';main.dataset.route=route;main.innerHTML=view(route);document.title=routes[route]+' · '+brand+' demo';document.querySelectorAll('header a').forEach(a=>a.hash==='#'+route?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(move){main.focus({preventScroll:true});scrollTo(0,0);if(anchor)document.getElementById(anchor)?.focus()}}

@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#receive",
-      "label": "Incoming board"
+      "label": "Incoming board",
+      "requiresDraft": true
     },
     {
       "path": "index.html#record",
-      "label": "Handoff history"
+      "label": "Handoff history",
+      "requiresDraft": true
     },
     {
       "path": "index.html#labs",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

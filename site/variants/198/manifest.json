@@ -41,7 +41,8 @@
     },
     {
       "path": "index.html#card",
-      "label": "Time card"
+      "label": "Time card",
+      "requiresDraft": true
     },
     {
       "path": "index.html#notes",
@@ -78,5 +79,6 @@
     "choose": "timeline",
     "customize": "timeline",
     "finish": "card"
-  }
+  },
+  "draftStart": "#home"
 }

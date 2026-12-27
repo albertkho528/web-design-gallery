@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#marks",
-      "label": "Marginalia"
+      "label": "Marginalia",
+      "requiresDraft": true
     },
     {
       "path": "index.html#syllabus",
-      "label": "Reading list"
+      "label": "Reading list",
+      "requiresDraft": true
     },
     {
       "path": "index.html#term",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

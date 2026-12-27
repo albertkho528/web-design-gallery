@@ -37,11 +37,13 @@
     },
     {
       "path": "index.html#exhibit",
-      "label": "Exhibition"
+      "label": "Exhibition",
+      "requiresDraft": true
     },
     {
       "path": "index.html#reader",
-      "label": "Large-print guide"
+      "label": "Large-print guide",
+      "requiresDraft": true
     },
     {
       "path": "index.html#labels",
@@ -78,5 +80,6 @@
     "choose": "wall",
     "customize": "exhibit",
     "finish": "reader"
-  }
+  },
+  "draftStart": "#home"
 }

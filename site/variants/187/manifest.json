@@ -37,15 +37,18 @@
     },
     {
       "path": "index.html#weight",
-      "label": "Weight"
+      "label": "Weight",
+      "requiresDraft": true
     },
     {
       "path": "index.html#match",
-      "label": "Convert"
+      "label": "Convert",
+      "requiresDraft": true
     },
     {
       "path": "index.html#sheet",
-      "label": "Worksheet"
+      "label": "Worksheet",
+      "requiresDraft": true
     },
     {
       "path": "index.html#teaching",
@@ -82,5 +85,6 @@
     "choose": "home",
     "customize": "weight",
     "finish": "sheet"
-  }
+  },
+  "draftStart": "#home"
 }

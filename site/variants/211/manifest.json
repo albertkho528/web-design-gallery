@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#retry",
-      "label": "Try again"
+      "label": "Try again",
+      "requiresDraft": true
     },
     {
       "path": "index.html#lessons",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

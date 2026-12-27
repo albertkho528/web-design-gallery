@@ -31,13 +31,13 @@ if(r==='home')return split(pop(art),h('Count it. Cover it. Explain it.')+big('At
 if(r==='pods')return h('Tutoring pods')+wrap('trio',list(['Equal groups','Fractions','Growing patterns'],(x,i)=>box('<h2>'+x+'</h2>'+p(['Fill rows and compare multiplication with repeated addition.','Split paper strips into halves and quarters to compare equal areas.','Add one step to a staircase and record the changing total.'][i])+small(['Tue 4 pm','Wed 5 pm','Fri 4 pm'][i]))))+part('Family preview',p('Each 45-minute session has a demonstration, a partner problem and a drawing to take home. No personal details are needed.')+go('array'))
 if(r==='array')return split(h('Make three rows')+big('Select all twelve spots. Use Space on a counter or fill a whole row at once.')+actions(...[0,1,2].map(i=>b('row-'+i,'Fill row '+(i+1))))+p(s.on.length+' counters in place')+b('check','Cover the last row'),mat())
 if(r==='cover')return s.on.length<12?h('Set up the mat')+go('array'):split(mat(),h('How many are visible?')+p('Four counters are behind the cover. Count only the rows you can see.')+actions(b('hide',s.hidden?'Show hidden row':'Hide last row'))+number('answer','Visible counters',0,12)+b('answer','Check total'))
-return h('Next exercise')+(!s.passed?go('array'):s.finished?pop('<h2>Two ways to count</h2>'+p('12 − 4 = 8. Two groups of four also make eight.')+link('pods')):split(box(s.miss?'● ● ● ●  +  ● ● ● ●':'● ● ●  /  ● ● ●  /  ● ● ●'),p(s.miss?'Try again as addition. How many dots are in two groups of four?':'Stretch task. Three groups of three make how many dots?')+number('total','Total dots',1,20)+b('next','Show explanation')))
+return h('Next exercise')+(!s.passed?go('array'):s.finished?pop('<h2>Two ways to count</h2>'+p(s.miss?'12 − 4 = 8. Two groups of four also make eight.':'3 + 3 + 3 = 9. Three groups of three make nine.')+link('pods')):split(box(s.miss?'● ● ● ●  +  ● ● ● ●':'● ● ●  /  ● ● ●  /  ● ● ●'),p(s.miss?'Try again as addition. How many dots are in two groups of four?':'Stretch task. Three groups of three make how many dots?')+number('total','Total dots',1,20)+b('next','Show explanation')))
 }
 function act(c,i,j,k){
 if(c==='dot'||c==='row'){s.on=c==='dot'?toggle(s.on,i):[...new Set([...s.on,...[0,1,2,3].map(v=>4*i+v)])];s.hidden=false;s.passed=false;s.finished=false;draw(k)}
 if(c==='check'){if(s.on.length!==12)return tell('Fill all three rows first.');s.hidden=true;jump('cover')}
 if(c==='hide'){s.hidden=!s.hidden;draw(k)}
-if(c==='answer'){if(!s.hidden)return tell('Hide the last row first.');if(read('answer')!==8){s.miss++;return tell('Count two rows of four. Try again.')}s.passed=true;s.finished=false;jump('coach')}
+if(c==='answer'){if(!s.hidden)return tell('Hide the last row first.');if(read('answer')!==8){s.passed=false;s.finished=false;s.miss++;save();return tell('Count two rows of four. Try again.')}s.passed=true;s.finished=false;jump('coach')}
 if(c==='next'){if(read('total')!==(s.miss?8:9))return tell('Count each dot once.');s.finished=true;draw();tell(s.miss?'Eight is correct.':'Nine is correct.')}
 }
 $('header').innerHTML=demo+logo+nav('array','pods')

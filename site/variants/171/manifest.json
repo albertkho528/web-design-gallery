@@ -4,20 +4,24 @@
   "sector": "Professional services",
   "subsector": "Research consultancy",
   "audience": "Service designers",
-  "style": "Footnoted field journal",
+  "style": "Indigo field lab",
   "goal": "Compare observations",
-  "strengths": "Traceable source labels",
-  "tradeoffs": "One fictional session",
-  "rationale": "A reader builds an interpretation by selecting separate observations from the return counter archive.",
+  "strengths": "Draft survives changes to the evidence",
+  "tradeoffs": "Four fictional observations",
+  "rationale": "Two accounts can point in different directions. Separate what happened from what a reviewer thinks it means.",
   "intent": "Compare observations",
-  "visual": "Footnoted field journal",
-  "layout": "Research archive and paired citations",
-  "interaction": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+  "visual": "Indigo field lab",
+  "layout": "Kiosk action map with paired evidence lanes",
+  "interaction": "Classify two indexed kiosk observations and file a qualified interpretation",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
       "takeaway": "Separate observed behavior from interpretation during synthesis."
+    },
+    {
+      "url": "https://docs.dovetail.com/help/channels/evidence",
+      "takeaway": "Keep the underlying data points accessible when reviewing an interpretation."
     }
   ],
   "routes": [
@@ -56,22 +60,23 @@
   "scope": "Full website",
   "collection": "Business collections",
   "purpose": "Create",
-  "visualLanguage": "Footnoted field journal",
+  "visualLanguage": "Indigo field lab",
   "density": "Medium",
-  "desktopNotes": "Research archive and paired citations · Traceable source labels",
-  "mobileNotes": "Try Comparison notebook and check the result at phone width.",
-  "accessibility": "Use Tab and Enter to move between actions. A fresh link opens without previous choices.",
+  "desktopNotes": "Kiosk action map with paired evidence lanes · Draft survives changes to the evidence",
+  "mobileNotes": "Controls reflow for touch. All four views remain available in the task.",
+  "accessibility": "Keyboard focus, explicit labels, text equivalents and reduced motion. Session work clears on reload.",
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "references": [
-    "https://www.gov.uk/service-manual/user-research/analyse-a-research-session"
+    "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+    "https://docs.dovetail.com/help/channels/evidence"
   ],
   "mobile": "mobile.png",
   "interior": "inside-desktop.png",
   "interiorRoute": 2,
-  "task": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+  "task": "Classify two indexed kiosk observations and file a qualified interpretation",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

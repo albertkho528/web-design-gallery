@@ -31,7 +31,8 @@
     },
     {
       "path": "index.html#outcomes",
-      "label": "Compare runs"
+      "label": "Compare runs",
+      "requiresDraft": true
     },
     {
       "path": "index.html#assumptions",
@@ -63,5 +64,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

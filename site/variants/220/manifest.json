@@ -31,15 +31,18 @@
     },
     {
       "path": "index.html#audit",
-      "label": "Audit entries"
+      "label": "Audit entries",
+      "requiresDraft": true
     },
     {
       "path": "index.html#allocate",
-      "label": "Fill the gap"
+      "label": "Fill the gap",
+      "requiresDraft": true
     },
     {
       "path": "index.html#summary",
-      "label": "Learning record"
+      "label": "Learning record",
+      "requiresDraft": true
     },
     {
       "path": "index.html#rules",
@@ -71,5 +74,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

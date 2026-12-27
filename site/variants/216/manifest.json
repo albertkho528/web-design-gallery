@@ -31,11 +31,13 @@
     },
     {
       "path": "index.html#inventory",
-      "label": "Supply check"
+      "label": "Supply check",
+      "requiresDraft": true
     },
     {
       "path": "index.html#walk",
-      "label": "Host walkthrough"
+      "label": "Host walkthrough",
+      "requiresDraft": true
     },
     {
       "path": "index.html#kits",
@@ -67,5 +69,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

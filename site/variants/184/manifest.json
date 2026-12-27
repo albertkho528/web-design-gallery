@@ -45,7 +45,8 @@
     },
     {
       "path": "index.html#note",
-      "label": "My room note"
+      "label": "My room note",
+      "requiresDraft": true
     },
     {
       "path": "index.html#participation",
@@ -82,5 +83,6 @@
     "choose": "reading",
     "customize": "note",
     "finish": "note"
-  }
+  },
+  "draftStart": "#home"
 }

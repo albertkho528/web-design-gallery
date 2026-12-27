@@ -37,11 +37,13 @@
     },
     {
       "path": "index.html#priority",
-      "label": "Priority desk"
+      "label": "Priority desk",
+      "requiresDraft": true
     },
     {
       "path": "index.html#printout",
-      "label": "Handout"
+      "label": "Handout",
+      "requiresDraft": true
     },
     {
       "path": "index.html#policy",
@@ -78,5 +80,6 @@
     "choose": "library",
     "customize": "priority",
     "finish": "printout"
-  }
+  },
+  "draftStart": "#home"
 }

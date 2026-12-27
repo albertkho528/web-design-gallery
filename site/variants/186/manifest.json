@@ -41,7 +41,8 @@
     },
     {
       "path": "index.html#compare",
-      "label": "Side by side"
+      "label": "Side by side",
+      "requiresDraft": true
     },
     {
       "path": "index.html#terms",
@@ -78,5 +79,6 @@
     "choose": "plot",
     "customize": "budget",
     "finish": "compare"
-  }
+  },
+  "draftStart": "#home"
 }

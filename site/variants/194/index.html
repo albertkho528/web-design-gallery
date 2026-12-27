@@ -58,7 +58,11 @@ document.addEventListener('click',e=>{
  let res=act(k,+k.split('-').at(-1))
  if(res!==false)draw()
 })
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.field&&field(t.dataset.field,+t.value,t)!==false)draw()})
+document.addEventListener('change',e=>{const t=e.target;if(!t.dataset.field||field(t.dataset.field,+t.value,t)===false)return
+ if(t.type!=='number')return draw()
+ $('#alert').textContent=''
+ $('.paper .pair span').textContent=total()+' of '+limit+' min'
+ })
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.field)live(t.dataset.field,+t.value,t)})
 $('.skip').onclick=e=>{e.preventDefault();M.focus();M.scrollIntoView()}
 window.onhashchange=()=>draw(true);draw()

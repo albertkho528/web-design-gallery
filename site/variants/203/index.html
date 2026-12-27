@@ -39,7 +39,7 @@ function tagTime(){return s.timed&&s.start?'<strong id="watch">'+clock()+' secon
 function act(c,i,j,k){
 if(c==='open'){s.at=i;s.start=Date.now();jump('paper')}
 if(c==='clock'){s.timed=!s.timed;draw(k)}
-if(c==='flag'){s.flags=toggle(s.flags,i);draw(k)}
+if(c==='flag'){s.flags=toggle(s.flags,i);save();document.querySelector('[data-action='+k+']').setAttribute('aria-pressed',s.flags.includes(i))}
 if(c==='mark'){let a=read('num');if(a===null)return tell('Enter a whole number from 0 to 999.');i=s.at;let ok=a===qs[i][2];s.attempts.push({i,a,ok,time:s.timed&&s.start?clock():null});s.start=Date.now();if(ok)jump('pace');else tell('Revisit your answer. '+qs[i][3])}
 }
 $('header').innerHTML=logo+nav('queue','pace','methods')+demo

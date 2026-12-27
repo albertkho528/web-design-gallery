@@ -37,7 +37,8 @@
     },
     {
       "path": "index.html#week",
-      "label": "Seven-day board"
+      "label": "Seven-day board",
+      "requiresDraft": true
     },
     {
       "path": "index.html#desks",
@@ -78,5 +79,6 @@
     "choose": "overlap",
     "customize": "overlap",
     "finish": "week"
-  }
+  },
+  "draftStart": "#home"
 }

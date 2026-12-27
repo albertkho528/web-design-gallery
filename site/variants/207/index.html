@@ -37,7 +37,7 @@ return h('Seminar reading list')+(s.chosen.length<2?go('marks','Choose two sourc
 function act(c,i,j,k){
 if(c==='read'){s.pair=i||1;return jump('reader')}
 if(c==='pair')s.pair=i
-if(c==='annotate'){s.marks[i]=val('mark'+i)}
+if(c==='annotate'){s.marks[i]=val('mark'+i);save();return tell('Margin saved.')}
 if(c==='keep')s.chosen=toggle(s.chosen,i)
 if(c==='first')s.chosen.unshift(...s.chosen.splice(i,1))
 if(c==='build'){if(s.chosen.length<2)return tell('Select at least two annotated records.');return jump('syllabus')}

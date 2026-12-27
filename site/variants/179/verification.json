@@ -6,7 +6,7 @@
     "Ownership",
     "Open actions"
   ],
-  "flow": "Inspect a quarter, separate version issues from coverage gaps and assign a follow-up",
+  "flow": "Compare date evidence, reconcile versions and assign only unresolved questions",
   "views": [
     {
       "path": "index.html#home",
@@ -50,6 +50,26 @@
     },
     {
       "path": "index.html#home",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#gap",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#assign",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#queue",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
@@ -79,6 +99,10 @@
       "pass": true
     },
     {
+      "width": 820,
+      "pass": true
+    },
+    {
       "width": 1440,
       "pass": true
     }
@@ -93,5 +117,10 @@
     1440
   ],
   "galleryWorkflow": 1440,
-  "axeScreensAt320": 4
+  "axeScreensAt320": 4,
+  "runtime": "Chromium 156 / loopback HTTP",
+  "galleryWorkflowWidths": [
+    390,
+    1440
+  ]
 }

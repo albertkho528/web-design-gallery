@@ -41,11 +41,13 @@
     },
     {
       "path": "index.html#visitor",
-      "label": "Visitor side"
+      "label": "Visitor side",
+      "requiresDraft": true
     },
     {
       "path": "index.html#staff",
-      "label": "Desk side"
+      "label": "Desk side",
+      "requiresDraft": true
     },
     {
       "path": "index.html#about",
@@ -82,5 +84,6 @@
     "choose": "phrases",
     "customize": "display",
     "finish": "visitor"
-  }
+  },
+  "draftStart": "#home"
 }

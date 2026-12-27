@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#notebook",
-      "label": "Field notebook"
+      "label": "Field notebook",
+      "requiresDraft": true
     },
     {
       "path": "index.html#camp",
@@ -67,5 +68,6 @@
     "interior": "thumb-interior.webp"
   },
   "mobile": "mobile.png",
-  "interior": "interior.png"
+  "interior": "interior.png",
+  "draftStart": "#home"
 }

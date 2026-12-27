@@ -41,7 +41,8 @@
     },
     {
       "path": "index.html#reminder",
-      "label": "Reminder cards"
+      "label": "Reminder cards",
+      "requiresDraft": true
     },
     {
       "path": "index.html#club",
@@ -78,5 +79,6 @@
     "choose": "cover",
     "customize": "helpers",
     "finish": "reminder"
-  }
+  },
+  "draftStart": "#home"
 }

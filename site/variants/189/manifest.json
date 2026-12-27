@@ -45,7 +45,8 @@
     },
     {
       "path": "index.html#handoff",
-      "label": "Handover"
+      "label": "Handover",
+      "requiresDraft": true
     },
     {
       "path": "index.html#help",
@@ -82,5 +83,6 @@
     "choose": "checkin",
     "customize": "waiting",
     "finish": "handoff"
-  }
+  },
+  "draftStart": "#home"
 }

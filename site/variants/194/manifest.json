@@ -37,11 +37,13 @@
     },
     {
       "path": "index.html#host",
-      "label": "Facilitator"
+      "label": "Facilitator",
+      "requiresDraft": true
     },
     {
       "path": "index.html#handout",
-      "label": "Participant sheet"
+      "label": "Participant sheet",
+      "requiresDraft": true
     },
     {
       "path": "index.html#rules",
@@ -78,5 +80,6 @@
     "choose": "agenda",
     "customize": "host",
     "finish": "handout"
-  }
+  },
+  "draftStart": "#home"
 }

@@ -2,28 +2,32 @@
   "id": "151",
   "title": "Minute Register",
   "audience": "Mechanical watch collectors",
-  "style": "Museum archive in oxblood ink",
+  "style": "Museum register and engraved technical plates",
   "goal": "Compare numbered editions",
   "strengths": "Provenance separate from condition",
   "tradeoffs": "No valuation",
-  "rationale": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records.",
+  "rationale": "Separate documented provenance from visible evidence. A case mark cannot establish service history or value.",
   "sector": "Retail and e-commerce",
   "subsector": "Watch collectibles",
   "intent": "Compare numbered editions",
-  "visual": "Museum archive in oxblood ink",
-  "layout": "Stepped chronology and illustrated accession sheets",
-  "interaction": "Record condition observations tied to a specific fictional watch",
+  "visual": "Museum register and engraved technical plates",
+  "layout": "Stepped chronology with an exploded instrument study",
+  "interaction": "Compare two editions and pin visible dial, case and crown observations with uncertainty.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
       "takeaway": "A condition report records the state of a specific lot. Observations stay attached to the inspected edition when switching records."
+    },
+    {
+      "url": "https://www.hodinkee.com/articles/seven-questions-to-ask-before-buying-a-vintage-watch",
+      "takeaway": "Separate documented provenance from visible evidence. A case mark cannot establish service history or value."
     }
   ],
   "desktop": "desktop.png",
-  "visualLanguage": "Museum archive in oxblood ink",
+  "visualLanguage": "Museum register and engraved technical plates",
   "scope": "Full website",
-  "task": "Record condition observations tied to a specific fictional watch",
+  "task": "Compare two editions and pin visible dial, case and crown observations with uncertainty.",
   "industry": "Watch collectibles",
   "mobile": "mobile.png",
   "interior": "detail.png",
@@ -39,38 +43,44 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Edition chronology"
+      "label": "Chronology"
     },
     {
       "path": "index.html#folio",
-      "label": "Provenance file"
+      "label": "Provenance"
     },
     {
       "path": "index.html#lens",
-      "label": "Condition lens"
+      "label": "Inspection"
     },
     {
       "path": "index.html#record",
-      "label": "Annotated extract",
+      "label": "Archive extract",
       "requiresDraft": true
     }
   ],
   "features": [
-    "Edition chronology",
-    "Provenance file",
-    "Condition lens",
-    "Annotated extract"
+    "Chronology",
+    "Provenance",
+    "Inspection",
+    "Archive extract"
   ],
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "references": [
-    "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports"
+    "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
+    "https://www.hodinkee.com/articles/seven-questions-to-ask-before-buying-a-vintage-watch"
   ],
   "density": "Medium",
-  "desktopNotes": "Stepped chronology and illustrated accession sheets",
-  "mobileNotes": "Use the condition lens view at phone width. Choices clear on reload.",
+  "desktopNotes": "Stepped chronology with an exploded instrument study",
+  "mobileNotes": "Stacked controls with in-flow actions. Local choices reset on reload.",
   "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
-  "draftStart": "#home"
+  "draftStart": "#home",
+  "description": "Compare two editions and pin visible dial, case and crown observations with uncertainty.",
+  "researchRefs": [
+    "https://www.christies.com/en/help/auction-help-library/what-are-condition-reports",
+    "https://www.hodinkee.com/articles/seven-questions-to-ask-before-buying-a-vintage-watch"
+  ]
 }

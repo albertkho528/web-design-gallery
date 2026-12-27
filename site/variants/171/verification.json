@@ -6,7 +6,7 @@
     "Comparison notebook",
     "Study memo"
   ],
-  "flow": "Open archived evidence, cite two observations and file a hypothesis with visible source references",
+  "flow": "Classify two indexed kiosk observations and file a qualified interpretation",
   "views": [
     {
       "path": "index.html#home",
@@ -50,6 +50,26 @@
     },
     {
       "path": "index.html#home",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#memo",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
       "width": 1440,
       "pass": true
     },
@@ -79,6 +99,10 @@
       "pass": true
     },
     {
+      "width": 820,
+      "pass": true
+    },
+    {
       "width": 1440,
       "pass": true
     }
@@ -93,5 +117,10 @@
     1440
   ],
   "galleryWorkflow": 1440,
-  "axeScreensAt320": 4
+  "axeScreensAt320": 4,
+  "runtime": "Chromium 156 / loopback HTTP",
+  "galleryWorkflowWidths": [
+    390,
+    1440
+  ]
 }

@@ -23,12 +23,12 @@ const stops=['checkin','waiting','exit'],tasks=['Find the welcome sign','Point o
 const switcher=()=>row(B('guardian','Guardian',!role)+B('desk','Desk',!!role))
 const station=i=>wrap(sm('Station '+(i+1))+H(A(stops[i]))+all(roles,(x,k)=>pair(x,done.includes(2*i+k)?'Done':'Open')),'label')
 topbar=()=>brand+demo+switcher()
-foot=nav('home','help')
+foot=nav('home','help').replace('<nav>','<nav aria-label="Support">')
 display=()=>{
  let i=stops.indexOf(r)
  if(r==='home')return wrap(titlepage(),'center')+grid(each(([a],j)=>wrap(img(j)+B('pet-'+j,a,pet===j))))+row(go('checkin','Begin · '+R[pet][0])+A('help'))+faq()
  if(r==='help')return head(L[r])+notes()+go('home')
- if(r==='handoff')return head('Handover · '+(6-done.length)+' open',R[pet][0]+' · Practice receipt')+grid(all(stops,(x,j)=>station(j)))+all(tasks,(x,j)=>done.includes(j)?'':pair(roles[j%2]+' · '+L[stops[Math.floor(j/2)]],x))+row(print+reset)
+ if(r==='handoff')return head('Handover · '+(6-done.length)+' open',R[pet][0]+' · Practice receipt')+grid(all(stops,(x,j)=>station(j)))+all(tasks,(x,j)=>done.includes(j)?'':pair(roles[j%2]+' · '+L[stops[Math.floor(j/2)]],x))+row((done.length?print:go(stops[0]))+reset)
  let k=i*2+role
  return row(nav(...stops))+split(img(pet),head(L[r],R[pet][4],roles[role]+' view')+wrap(H(tasks[k])+B('mark-'+k,done.includes(k)?'Reopen step':'Mark complete',done.includes(k)),'paper')+P(['Collect a blank route card at the arrival window.','The seats face the courtyard. The quieter corner is through the side hall.','The collection counter is under the green sign. No animal is released here.'][i])+row((i<2?go(stops[i+1]):'')+B('receipt','Review handover')))+grid(all(stops,(x,j)=>station(j)))
 }

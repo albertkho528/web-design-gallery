@@ -1,81 +1,105 @@
 {
   "id": "150",
   "features": [
-    "Display case",
-    "Second hoop",
+    "Left placement",
+    "Right comparison",
     "Pairing tray",
     "Presentation"
   ],
-  "flow": "Build asymmetric left and right hoops with separate diameters and metals",
+  "flow": "Measure and place two hoops independently, compare projected drops, then swap or mirror the finished pair.",
   "views": [
     {
+      "width": 390,
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 390,
       "path": "index.html#right",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 390,
       "path": "index.html#bench",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 390,
       "path": "index.html#box",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#right",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#bench",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#box",
-      "width": 390,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#home",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#right",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#bench",
-      "width": 1440,
       "pass": true
     },
     {
+      "width": 820,
       "path": "index.html#box",
+      "pass": true
+    },
+    {
       "width": 1440,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#right",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#bench",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#box",
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 390,
+      "pass": true
+    },
+    {
       "width": 320,
       "pass": true
     },
     {
-      "width": 390,
+      "width": 820,
       "pass": true
     },
     {
@@ -84,14 +108,13 @@
     }
   ],
   "keyboard": true,
-  "reducedMotion": true,
   "offline": true,
+  "reducedMotion": true,
   "consoleClean": true,
   "localOnly": true,
-  "galleryRoutes": [
+  "runtime": "156.0.8078.79",
+  "galleryWorkflowWidths": [
     390,
     1440
-  ],
-  "galleryWorkflow": 1440,
-  "axeScreensAt320": 4
+  ]
 }

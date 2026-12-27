@@ -36,7 +36,7 @@ if(r==='fold')return split(picture(s.step),small('Step '+(s.step+1)+' / 3')+h(ti
 return h('Our paper street')+(s.finish?split(picture(2),box('<h2>Made with</h2>'+steps(materials,(t,i)=>s.have.includes(i)?t:subs[i])+p('Which house would you visit first? Tell a story about the view from its window.')+link('club'))):go('fold','Finish the guide'))
 }
 function act(c,i,j,k){
-if(c==='have'||c==='sub'){s[c]=toggle(s[c],i);let other=c==='have'?'sub':'have';s[other]=s[other].filter(x=>x!==i);s.finish=false;return draw(k)}
+if(c==='have'||c==='sub'){s[c]=toggle(s[c],i);let other=c==='have'?'sub':'have';s[other]=s[other].filter(x=>x!==i);s.step=0;s.finish=false;return draw(k)}
 if(c==='begin'){if(!ready())return tell('Choose one supply or substitute for each row.');s.step=0;return jump('fold')}
 if(c==='next'&&s.step===2){s.finish=true;return jump('display')}
 s.step+=c==='prev'?-1:1;render()}
