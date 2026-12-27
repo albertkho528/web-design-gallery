@@ -1,4 +1,7 @@
 'use strict';
+if(typeof catalog!=='undefined' && Array.isArray(catalog) && catalog.length &&
+   catalog.every(x=>x && Array.isArray(x.routes) && x.routes.length && x.thumbs?.desktop)){
+
 const byId=id=>document.getElementById(id);
 const all=selector=>[...document.querySelectorAll(selector)];
 const lookup=new Map(catalog.map(x=>[x.id,x]));
@@ -67,7 +70,7 @@ function render(){
   press(favorites,only);
   text('status',matches.length?matches.length+' of '+catalog.length+' designs':'No matches. Reset to see all designs.');
   text('page',page+' / '+pages);byId('prev').disabled=page===1;byId('next').disabled=page===pages;
-  grid.replaceChildren();
+  const fragment=document.createDocumentFragment();
   for(const x of matches.slice((page-1)*limit,page*limit)){
     const card=byId('card').content.firstElementChild.cloneNode(true);
     const q=sel=>card.querySelector(sel);
@@ -86,8 +89,9 @@ function render(){
     }
     q('.save').onclick=()=>save(x);
     q('.pick').onclick=()=>pair(x);
-    grid.append(card);
+    fragment.append(card);
   }
+  grid.replaceChildren(fragment);
   thumbnails();sync();
 }
 function fillNotes(dl,x){
@@ -259,4 +263,9 @@ on('favorites',()=>{only=!only;refresh()});
 on('openBrief',briefOpen);on('compare',compare);on('closeCompare',()=>box.close());
 on('saveCurrent',()=>save(current));query.oninput=refresh;
 window.addEventListener('hashchange',route);
-render();route();
+Object.assign(window,{size,downloadBrief,viewer,brief:byId("brief")});
+render();
+byId('directory')?.remove();
+document.documentElement.classList.add('interactive');
+route();
+}

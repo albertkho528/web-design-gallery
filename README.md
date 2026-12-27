@@ -25,3 +25,5 @@ The original portfolio occupies 01–20. IDs 21–40 explore commercial tasks, 4
 These examples use shared components and some shared task structures. For example, the visual studies introduce an interactive object, provide a guide and turn choices into an exportable record. Compare the subject, layout and result before choosing a direction. Distinct sites do not imply unique software engines.
 
 Most demo data resets on reload. Portfolio journeys can use tab storage, and the habit tracker saves local checkmarks and routine labels. Use fictional details. A link opens a view, not a copy of a personal session. Finish any required selections before opening a confirmation screen. To clear saved data, use the browser’s site-data controls.
+
+Edit the gallery homepage in `gallery.template.html`. Regenerate with `node catalog.mjs --write` after changing manifests, the template, CSS or gallery JavaScript. This refreshes the static directory and versions the three assets together.

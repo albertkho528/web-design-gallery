@@ -75,3 +75,17 @@ const source='const catalog = '+JSON.stringify(items,null,2)+';\n';
 if(process.argv.includes('--write'))writeFileSync('site/catalog.js',source);
 else assert(readFileSync('site/catalog.js','utf8')===source,'Run node catalog.mjs --write');
 console.log('Checked '+items.length+' unique entries and local assets.');
+
+// Pre-render the first page and direct links to every entry. The interactive
+// controls only replace them after the application successfully renders.
+const template=readFileSync('gallery.template.html','utf8');
+const version=createHash('sha256').update(template).update(source)
+  .update(readFileSync('site/gallery.js')).update(readFileSync('site/gallery.css'))
+  .digest('hex').slice(0,16);
+const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const cards=items.slice(0,12).map(x=>`<article><a class="cover" href="variants/${x.id}/index.html"><img loading="lazy" width="780" height="500" src="variants/${x.id}/${x.thumbs.desktop}" alt="${escapeText(x.title)}"></a><div class="info"><small>${x.id} / ${escapeText(x.industry)}</small><h2><a href="variants/${x.id}/index.html">${escapeText(x.title)}</a></h2><p>${escapeText(x.rationale)}</p></div></article>`).join('\n');
+const links=items.map(x=>`<li><a href="variants/${x.id}/index.html">${x.id} · ${escapeText(x.title)}</a></li>`).join('\n');
+const home=template.replaceAll('@VERSION@',version).replaceAll('@COUNT@',String(items.length))
+  .replace('@CARDS@',()=>cards).replace('@LINKS@',()=>links);
+if(process.argv.includes('--write'))writeFileSync('site/index.html',home);
+else assert(readFileSync('site/index.html','utf8')===home,'Rebuild the homepage with node catalog.mjs --write');
