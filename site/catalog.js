@@ -2932,13 +2932,13 @@ const catalog = [
     "audience": "Applicants",
     "style": "Collegiate",
     "goal": "Plan admission",
-    "strengths": "Separates entry routes",
+    "strengths": "Entry and degree files with separate visit annotations",
     "tradeoffs": "One route visible at a time",
-    "rationale": "Applicant categories become a switch that replaces the preparation checklist.",
+    "rationale": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk.",
     "industry": "Higher education",
-    "layout": "Illustrated split guide",
-    "visualLanguage": "Warm campus lithograph",
-    "interaction": "Route selector",
+    "layout": "Campus frontispiece and deadline ledger",
+    "visualLanguage": "Ivory collegiate prospectus",
+    "interaction": "Entry and degree files with separate visit annotations",
     "intent": "Prepare",
     "complexity": "Multi-view · 5 routes",
     "id": "41",
@@ -2947,6 +2947,10 @@ const catalog = [
       {
         "url": "https://mitadmissions.org/apply/",
         "interpretation": "Applicant categories become a switch that replaces the preparation checklist."
+      },
+      {
+        "url": "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/",
+        "interpretation": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk."
       }
     ],
     "routes": [
@@ -2972,12 +2976,14 @@ const catalog = [
       }
     ],
     "flow": [
-      "[data-choice]:nth-child(2)",
-      "#home a:first-of-type",
-      "input:nth-of-type(1)",
-      "!1",
-      "!2",
-      "#prepare a",
+      "[data-do='a:1']",
+      "main a[href='#study']",
+      "[data-do='d:1']",
+      "[data-do='check:0']",
+      "[data-do='check:1']",
+      "[data-do='check:2']",
+      "[data-do='check:3']",
+      "[data-do='finish']",
       "=Preparation complete"
     ],
     "schemaVersion": 2,
@@ -2993,13 +2999,14 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
-      "https://mitadmissions.org/apply/"
+      "https://mitadmissions.org/apply/",
+      "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/"
     ],
     "density": "Medium",
-    "desktopNotes": "Illustrated split guide · Route selector",
-    "mobileNotes": "Check the checklist view and the admissions controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. One route visible at a time.",
-    "task": "Route selector → Degrees → Checklist → My plan → Visit",
+    "desktopNotes": "Campus frontispiece and deadline ledger",
+    "mobileNotes": "Stacked reading order and fully labelled controls",
+    "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+    "task": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -3172,13 +3179,13 @@ const catalog = [
     "audience": "Local readers",
     "style": "Broadsheet",
     "goal": "Read local stories",
-    "strengths": "Strong priority cues",
+    "strengths": "Pair two dated reports in a local digest",
     "tradeoffs": "Dense on smaller screens",
-    "rationale": "Section labels distinguish the lead from shorter dispatches and opinion.",
+    "rationale": "Open a district report from a dated edition. Compare it with a previous issue and save both dates together.",
     "industry": "News",
-    "layout": "Masthead with three columns",
-    "visualLanguage": "Ink rules and maritime print",
-    "interaction": "Open story",
+    "layout": "Date columns by neighborhood",
+    "visualLanguage": "Harbor diagram and broadsheet rules",
+    "interaction": "Pair two dated reports in a local digest",
     "intent": "Read",
     "complexity": "Multi-view · 5 routes",
     "id": "44",
@@ -3187,6 +3194,10 @@ const catalog = [
       {
         "url": "https://www.theguardian.com/international",
         "interpretation": "Section labels distinguish the lead from shorter dispatches and opinion."
+      },
+      {
+        "url": "https://www.theguardian.com/theguardian",
+        "interpretation": "Open a district report from a dated edition. Compare it with a previous issue and save both dates together."
       }
     ],
     "routes": [
@@ -3212,9 +3223,10 @@ const catalog = [
       }
     ],
     "flow": [
-      "#home a",
-      "#clip",
-      "=Saved ·"
+      "[data-do='story:2']",
+      "main a[href='#archive']",
+      "[data-do='file']",
+      "=Local digest"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -3229,13 +3241,14 @@ const catalog = [
     ],
     "purpose": "Read & discover",
     "references": [
-      "https://www.theguardian.com/international"
+      "https://www.theguardian.com/international",
+      "https://www.theguardian.com/theguardian"
     ],
     "density": "High",
-    "desktopNotes": "Masthead with three columns · Open story",
-    "mobileNotes": "Check the waterfront view and the front page controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Dense on smaller screens.",
-    "task": "Open story → Waterfront → Archive → Opinion → Clippings",
+    "desktopNotes": "Date columns by neighborhood",
+    "mobileNotes": "Stacked reading order and fully labelled controls",
+    "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+    "task": "Open a district report from a dated edition. Compare it with a previous issue and save both dates together.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -3485,13 +3498,13 @@ const catalog = [
     "audience": "Residents",
     "style": "Civic",
     "goal": "Check service fit",
-    "strengths": "No personal details needed",
+    "strengths": "Check answers and review site requirements",
     "tradeoffs": "Simplified eligibility rules",
-    "rationale": "A service suitability check branches before any paperwork is introduced.",
+    "rationale": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers.",
     "industry": "Public services",
-    "layout": "Single question with result",
-    "visualLanguage": "Solid bands and plain type",
-    "interaction": "Branch by event type",
+    "layout": "Service questions and entrance guidance",
+    "visualLanguage": "Teal service strip with high contrast fieldsets",
+    "interaction": "Check answers and review site requirements",
     "intent": "Decide",
     "complexity": "Multi-view · 5 routes",
     "id": "48",
@@ -3500,6 +3513,10 @@ const catalog = [
       {
         "url": "https://design-system.service.gov.uk/patterns/",
         "interpretation": "A service suitability check branches before any paperwork is introduced."
+      },
+      {
+        "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+        "interpretation": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers."
       }
     ],
     "routes": [
@@ -3525,11 +3542,15 @@ const catalog = [
       }
     ],
     "flow": [
-      "[data-choice]:nth-child(2)",
-      "#home a",
-      "input[value=large]",
-      "#space a",
-      "=Larger group"
+      "[data-do='event:1']",
+      "main a[href='#space']",
+      "[data-do='size:1']",
+      "main a[href='#result']",
+      "[data-do='tick:0']",
+      "[data-do='tick:1']",
+      "[data-do='tick:2']",
+      "[data-do='review']",
+      "=Preparation reviewed"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -3544,13 +3565,14 @@ const catalog = [
     ],
     "purpose": "Book a visit",
     "references": [
-      "https://design-system.service.gov.uk/patterns/"
+      "https://design-system.service.gov.uk/patterns/",
+      "https://design-system.service.gov.uk/patterns/check-answers/"
     ],
     "density": "Low",
-    "desktopNotes": "Single question with result · Branch by event type",
-    "mobileNotes": "Check the space finder view and the service guide controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Simplified eligibility rules.",
-    "task": "Branch by event type → Space finder → My guidance → Access → Questions",
+    "desktopNotes": "Service questions and entrance guidance",
+    "mobileNotes": "Stacked reading order and fully labelled controls",
+    "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+    "task": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -3564,13 +3586,13 @@ const catalog = [
     "audience": "Volunteers",
     "style": "Friendly",
     "goal": "Find a volunteer role",
-    "strengths": "Time commitment comes first",
+    "strengths": "Pin trials and resolve time conflicts",
     "tradeoffs": "Sample roles only",
-    "rationale": "Volunteer opportunities are matched to a time budget before showing what a shift involves.",
+    "rationale": "Find an open role by day, inspect its requirements and resolve overlapping shifts or changes in availability.",
     "industry": "Nonprofit",
-    "layout": "Illustrated role matcher",
-    "visualLanguage": "Cut-paper flower and rounded panels",
-    "interaction": "Match time to role",
+    "layout": "Garden roster by weekday",
+    "visualLanguage": "Seed packets and illustrated garden tools",
+    "interaction": "Pin trials and resolve time conflicts",
     "intent": "Participate",
     "complexity": "Multi-view · 5 routes",
     "id": "49",
@@ -3579,6 +3601,10 @@ const catalog = [
       {
         "url": "https://www.redcross.org/volunteer/volunteer-opportunities.html",
         "interpretation": "Volunteer opportunities are matched to a time budget before showing what a shift involves."
+      },
+      {
+        "url": "https://www.nps.gov/getinvolved/volunteer.htm",
+        "interpretation": "Find an open role by day, inspect its requirements and resolve overlapping shifts or changes in availability."
       }
     ],
     "routes": [
@@ -3604,11 +3630,10 @@ const catalog = [
       }
     ],
     "flow": [
-      "[data-choice]:nth-child(2)",
-      "#home a",
-      "#role a",
-      "[data-day]",
-      "=Watering partner"
+      "[data-do='pick:4']",
+      "main a[href='#day']",
+      "[data-do='pin:4']",
+      "=My garden week"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -3623,13 +3648,14 @@ const catalog = [
     ],
     "purpose": "Plan a visit",
     "references": [
-      "https://www.redcross.org/volunteer/volunteer-opportunities.html"
+      "https://www.redcross.org/volunteer/volunteer-opportunities.html",
+      "https://www.nps.gov/getinvolved/volunteer.htm"
     ],
     "density": "Medium",
-    "desktopNotes": "Illustrated role matcher · Match time to role",
-    "mobileNotes": "Check the role guide view and the volunteer controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Sample roles only.",
-    "task": "Match time to role → Role guide → Shift planner → My shift → First visit",
+    "desktopNotes": "Garden roster by weekday",
+    "mobileNotes": "Stacked reading order and fully labelled controls",
+    "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+    "task": "Find an open role by day, inspect its requirements and resolve overlapping shifts or changes in availability.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -3643,13 +3669,13 @@ const catalog = [
     "audience": "Supporters",
     "style": "Narrative",
     "goal": "Show community impact",
-    "strengths": "Concrete change without metrics",
+    "strengths": "Light windows and pair questions from visited houses",
     "tradeoffs": "Illustrative story only",
-    "rationale": "An impact story unfolds through objects and scenes instead of a fundraising counter.",
+    "rationale": "Read two house stories and use their consequences to create a discussion brief linked to both scenes.",
     "industry": "Charity",
-    "layout": "Chaptered full-width scene",
-    "visualLanguage": "Twilight silhouettes",
-    "interaction": "Advance story",
+    "layout": "Interactive illustrated street and paired quotations",
+    "visualLanguage": "Twilight street and lamplit paper",
+    "interaction": "Light windows and pair questions from visited houses",
     "intent": "Understand",
     "complexity": "Multi-view · 5 routes",
     "id": "50",
@@ -3658,6 +3684,10 @@ const catalog = [
       {
         "url": "https://www.charitywater.org/stories",
         "interpretation": "An impact story unfolds through objects and scenes instead of a fundraising counter."
+      },
+      {
+        "url": "https://pudding.cool/",
+        "interpretation": "Read two house stories and use their consequences to create a discussion brief linked to both scenes."
       }
     ],
     "routes": [
@@ -3683,11 +3713,13 @@ const catalog = [
       }
     ],
     "flow": [
-      "#home a",
-      "#project a",
-      "#review a",
-      "#topics button",
-      "=Mark the final bus"
+      "ol [data-do='read:0']",
+      "[data-do='read:1']",
+      "nav a[href='#prompt']",
+      "[data-do='choose:0']",
+      "[data-do='choose:1']",
+      "[data-do='build']",
+      "=Discussion brief"
     ],
     "schemaVersion": 2,
     "scope": "Full website",
@@ -3702,13 +3734,14 @@ const catalog = [
     ],
     "purpose": "Plan a project",
     "references": [
-      "https://www.charitywater.org/stories"
+      "https://www.charitywater.org/stories",
+      "https://pudding.cool/"
     ],
     "density": "Low",
-    "desktopNotes": "Chaptered full-width scene · Advance story",
-    "mobileNotes": "Check the impact view and the story controls at phone width.",
-    "accessibility": "Use the page selector for direct navigation. Illustrative story only.",
-    "task": "Advance story → Project → Impact → Discussion → My brief",
+    "desktopNotes": "Interactive illustrated street and paired quotations",
+    "mobileNotes": "Stacked reading order and fully labelled controls",
+    "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+    "task": "Read two house stories and use their consequences to create a discussion brief linked to both scenes.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",

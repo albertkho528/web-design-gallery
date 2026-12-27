@@ -1,32 +1,44 @@
 {
   "id": "41",
   "features": [
-    "Route selector",
-    "Degrees",
-    "Checklist",
-    "My plan",
-    "Visit"
+    "Entry and degree files with separate visit annotations",
+    "Campus frontispiece and deadline ledger"
   ],
-  "flow": "Route selector → Degrees → Checklist → My plan → Visit",
+  "flow": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk.",
   "views": [
     {
       "path": "index.html#home",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#study",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#prepare",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#visit",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#study",
       "width": 390,
       "pass": true
     },
     {
       "path": "index.html#study",
-      "width": 1440,
+      "width": 390,
       "pass": true
     },
     {
@@ -35,23 +47,83 @@
       "pass": true
     },
     {
-      "path": "index.html#prepare",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#plan",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#visit",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#study",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#prepare",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#visit",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#study",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#prepare",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#visit",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#study",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#prepare",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
       "pass": true
     },
     {
@@ -62,12 +134,49 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
       "width": 390,
-      "pass": true
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
+      "width": 820,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
     },
     {
       "width": 1440,
-      "pass": true
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
     }
   ],
   "keyboard": true,
@@ -76,12 +185,46 @@
   "consoleClean": true,
   "localOnly": true,
   "steps": [
-    "[data-choice]:nth-child(2)",
-    "#home a:first-of-type",
-    "input:nth-of-type(1)",
-    "!1",
-    "!2",
-    "#prepare a",
-    "=Preparation complete"
+    "#reset",
+    "#reset",
+    "#yes",
+    "nav a:nth-child(2)",
+    "#reset",
+    "#reset",
+    "#yes",
+    "[data-do=\"a:1\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"d:1\"]",
+    "[data-do=\"check:0\"]",
+    "[data-do=\"finish\"]",
+    "nav a:nth-child(1)",
+    "[data-do=\"a:0\"]",
+    "nav a:nth-child(3)",
+    "nav a:nth-child(1)",
+    "[data-do=\"a:1\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"d:2\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"d:1\"]",
+    "[data-do=\"check:1\"]",
+    "[data-do=\"check:2\"]",
+    "[data-do=\"check:3\"]",
+    "[data-do=\"finish\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"mark\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"check:0\"]",
+    "nav a:nth-child(4)",
+    "#reset",
+    "#reset",
+    "#yes",
+    "[data-do='a:1']",
+    "main a[href='#study']",
+    "[data-do='d:1']",
+    "[data-do='check:0']",
+    "[data-do='check:1']",
+    "[data-do='check:2']",
+    "[data-do='check:3']",
+    "[data-do='finish']"
   ]
 }

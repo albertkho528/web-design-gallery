@@ -3,13 +3,13 @@
   "audience": "Volunteers",
   "style": "Friendly",
   "goal": "Find a volunteer role",
-  "strengths": "Time commitment comes first",
+  "strengths": "Pin trials and resolve time conflicts",
   "tradeoffs": "Sample roles only",
-  "rationale": "Volunteer opportunities are matched to a time budget before showing what a shift involves.",
+  "rationale": "Find an open role by day, inspect its requirements and resolve overlapping shifts or changes in availability.",
   "industry": "Nonprofit",
-  "layout": "Illustrated role matcher",
-  "visualLanguage": "Cut-paper flower and rounded panels",
-  "interaction": "Match time to role",
+  "layout": "Garden roster by weekday",
+  "visualLanguage": "Seed packets and illustrated garden tools",
+  "interaction": "Pin trials and resolve time conflicts",
   "intent": "Participate",
   "complexity": "Multi-view · 5 routes",
   "id": "49",
@@ -18,6 +18,10 @@
     {
       "url": "https://www.redcross.org/volunteer/volunteer-opportunities.html",
       "interpretation": "Volunteer opportunities are matched to a time budget before showing what a shift involves."
+    },
+    {
+      "url": "https://www.nps.gov/getinvolved/volunteer.htm",
+      "interpretation": "Find an open role by day, inspect its requirements and resolve overlapping shifts or changes in availability."
     }
   ],
   "routes": [
@@ -43,11 +47,10 @@
     }
   ],
   "flow": [
-    "[data-choice]:nth-child(2)",
-    "#home a",
-    "#role a",
-    "[data-day]",
-    "=Watering partner"
+    "[data-do='pick:4']",
+    "main a[href='#day']",
+    "[data-do='pin:4']",
+    "=My garden week"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -62,13 +65,14 @@
   ],
   "purpose": "Plan a visit",
   "references": [
-    "https://www.redcross.org/volunteer/volunteer-opportunities.html"
+    "https://www.redcross.org/volunteer/volunteer-opportunities.html",
+    "https://www.nps.gov/getinvolved/volunteer.htm"
   ],
   "density": "Medium",
-  "desktopNotes": "Illustrated role matcher · Match time to role",
-  "mobileNotes": "Check the role guide view and the volunteer controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Sample roles only.",
-  "task": "Match time to role → Role guide → Shift planner → My shift → First visit",
+  "desktopNotes": "Garden roster by weekday",
+  "mobileNotes": "Stacked reading order and fully labelled controls",
+  "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+  "task": "Find an open role by day, inspect its requirements and resolve overlapping shifts or changes in availability.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

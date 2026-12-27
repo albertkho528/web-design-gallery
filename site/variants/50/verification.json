@@ -1,32 +1,44 @@
 {
   "id": "50",
   "features": [
-    "Advance story",
-    "Project",
-    "Impact",
-    "Discussion",
-    "My brief"
+    "Light windows and pair questions from visited houses",
+    "Interactive illustrated street and paired quotations"
   ],
-  "flow": "Advance story → Project → Impact → Discussion → My brief",
+  "flow": "Read two house stories and use their consequences to create a discussion brief linked to both scenes.",
   "views": [
     {
       "path": "index.html#home",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#project",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#prompt",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#project",
       "width": 390,
       "pass": true
     },
     {
       "path": "index.html#project",
-      "width": 1440,
+      "width": 390,
       "pass": true
     },
     {
@@ -35,23 +47,83 @@
       "pass": true
     },
     {
-      "path": "index.html#review",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#prompt",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#prompt",
-      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#brief",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#project",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#prompt",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#project",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#prompt",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#project",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#prompt",
+      "width": 1440,
       "pass": true
     },
     {
@@ -62,12 +134,49 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
       "width": 390,
-      "pass": true
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
+      "width": 820,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
     },
     {
       "width": 1440,
-      "pass": true
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
     }
   ],
   "keyboard": true,
@@ -76,10 +185,36 @@
   "consoleClean": true,
   "localOnly": true,
   "steps": [
-    "#home a",
-    "#project a",
-    "#review a",
-    "#topics button",
-    "=Mark the final bus"
+    "#reset",
+    "#reset",
+    "#yes",
+    "nav a:nth-child(2)",
+    "#reset",
+    "#reset",
+    "#yes",
+    "[data-do=\"read:0\"]",
+    "nav a:nth-child(4)",
+    "[data-do=\"choose:0\"]",
+    "[data-do=\"build\"]",
+    "nav a:nth-child(1)",
+    "ol [data-do=\"read:3\"]",
+    "nav a:nth-child(3)",
+    "nav a:nth-child(4)",
+    "[data-do=\"choose:3\"]",
+    "[data-do=\"build\"]",
+    "[data-do=\"read:3\"]",
+    "nav a:nth-child(5)",
+    "nav a:nth-child(4)",
+    "[data-do=\"choose:0\"]",
+    "nav a:nth-child(5)",
+    "#reset",
+    "#reset",
+    "#yes",
+    "ol [data-do='read:0']",
+    "[data-do='read:1']",
+    "nav a[href='#prompt']",
+    "[data-do='choose:0']",
+    "[data-do='choose:1']",
+    "[data-do='build']"
   ]
 }

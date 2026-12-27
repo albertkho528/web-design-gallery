@@ -3,13 +3,13 @@
   "audience": "Supporters",
   "style": "Narrative",
   "goal": "Show community impact",
-  "strengths": "Concrete change without metrics",
+  "strengths": "Light windows and pair questions from visited houses",
   "tradeoffs": "Illustrative story only",
-  "rationale": "An impact story unfolds through objects and scenes instead of a fundraising counter.",
+  "rationale": "Read two house stories and use their consequences to create a discussion brief linked to both scenes.",
   "industry": "Charity",
-  "layout": "Chaptered full-width scene",
-  "visualLanguage": "Twilight silhouettes",
-  "interaction": "Advance story",
+  "layout": "Interactive illustrated street and paired quotations",
+  "visualLanguage": "Twilight street and lamplit paper",
+  "interaction": "Light windows and pair questions from visited houses",
   "intent": "Understand",
   "complexity": "Multi-view · 5 routes",
   "id": "50",
@@ -18,6 +18,10 @@
     {
       "url": "https://www.charitywater.org/stories",
       "interpretation": "An impact story unfolds through objects and scenes instead of a fundraising counter."
+    },
+    {
+      "url": "https://pudding.cool/",
+      "interpretation": "Read two house stories and use their consequences to create a discussion brief linked to both scenes."
     }
   ],
   "routes": [
@@ -43,11 +47,13 @@
     }
   ],
   "flow": [
-    "#home a",
-    "#project a",
-    "#review a",
-    "#topics button",
-    "=Mark the final bus"
+    "ol [data-do='read:0']",
+    "[data-do='read:1']",
+    "nav a[href='#prompt']",
+    "[data-do='choose:0']",
+    "[data-do='choose:1']",
+    "[data-do='build']",
+    "=Discussion brief"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -62,13 +68,14 @@
   ],
   "purpose": "Plan a project",
   "references": [
-    "https://www.charitywater.org/stories"
+    "https://www.charitywater.org/stories",
+    "https://pudding.cool/"
   ],
   "density": "Low",
-  "desktopNotes": "Chaptered full-width scene · Advance story",
-  "mobileNotes": "Check the impact view and the story controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Illustrative story only.",
-  "task": "Advance story → Project → Impact → Discussion → My brief",
+  "desktopNotes": "Interactive illustrated street and paired quotations",
+  "mobileNotes": "Stacked reading order and fully labelled controls",
+  "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+  "task": "Read two house stories and use their consequences to create a discussion brief linked to both scenes.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

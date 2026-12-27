@@ -1,32 +1,44 @@
 {
   "id": "48",
   "features": [
-    "Branch by event type",
-    "Space finder",
-    "My guidance",
-    "Access",
-    "Questions"
+    "Check answers and review site requirements",
+    "Service questions and entrance guidance"
   ],
-  "flow": "Branch by event type → Space finder → My guidance → Access → Questions",
+  "flow": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers.",
   "views": [
     {
       "path": "index.html#home",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#space",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#space",
       "width": 390,
       "pass": true
     },
     {
       "path": "index.html#space",
-      "width": 1440,
+      "width": 390,
       "pass": true
     },
     {
@@ -35,23 +47,83 @@
       "pass": true
     },
     {
-      "path": "index.html#result",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#access",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#access",
-      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#help",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#space",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#space",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 820,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#space",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#access",
+      "width": 1440,
       "pass": true
     },
     {
@@ -62,12 +134,49 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
       "width": 390,
-      "pass": true
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
+    },
+    {
+      "width": 820,
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
     },
     {
       "width": 1440,
-      "pass": true
+      "pass": true,
+      "reload": true,
+      "offline": true,
+      "deniedStorage": true,
+      "keyboard": true,
+      "invalidRetry": true
     }
   ],
   "keyboard": true,
@@ -76,10 +185,96 @@
   "consoleClean": true,
   "localOnly": true,
   "steps": [
-    "[data-choice]:nth-child(2)",
-    "#home a",
-    "input[value=large]",
-    "#space a",
-    "=Larger group"
+    "#reset",
+    "#reset",
+    "#yes",
+    "nav a:nth-child(2)",
+    "#reset",
+    "#reset",
+    "#yes",
+    "[data-do=\"event:1\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"size:1\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"review\"]",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"restart\"]",
+    "nav a:nth-child(3)",
+    "nav a:nth-child(2)",
+    "[data-do=\"event:0\"]",
+    "[data-do=\"size:0\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"restart\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"event:0\"]",
+    "[data-do=\"size:1\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"restart\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"event:1\"]",
+    "[data-do=\"size:0\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"restart\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"event:1\"]",
+    "[data-do=\"size:1\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"restart\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"event:2\"]",
+    "[data-do=\"size:0\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(5)",
+    "[data-do=\"restart\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"event:2\"]",
+    "[data-do=\"size:1\"]",
+    "nav a:nth-child(3)",
+    "[data-do=\"tick:0\"]",
+    "[data-do=\"tick:1\"]",
+    "[data-do=\"tick:2\"]",
+    "[data-do=\"review\"]",
+    "nav a:nth-child(2)",
+    "[data-do=\"size:0\"]",
+    "nav a:nth-child(3)",
+    "#reset",
+    "#reset",
+    "#yes",
+    "[data-do='event:1']",
+    "main a[href='#space']",
+    "[data-do='size:1']",
+    "main a[href='#result']",
+    "[data-do='tick:0']",
+    "[data-do='tick:1']",
+    "[data-do='tick:2']",
+    "[data-do='review']"
   ]
 }

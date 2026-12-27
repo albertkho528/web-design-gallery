@@ -3,13 +3,13 @@
   "audience": "Residents",
   "style": "Civic",
   "goal": "Check service fit",
-  "strengths": "No personal details needed",
+  "strengths": "Check answers and review site requirements",
   "tradeoffs": "Simplified eligibility rules",
-  "rationale": "A service suitability check branches before any paperwork is introduced.",
+  "rationale": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers.",
   "industry": "Public services",
-  "layout": "Single question with result",
-  "visualLanguage": "Solid bands and plain type",
-  "interaction": "Branch by event type",
+  "layout": "Service questions and entrance guidance",
+  "visualLanguage": "Teal service strip with high contrast fieldsets",
+  "interaction": "Check answers and review site requirements",
   "intent": "Decide",
   "complexity": "Multi-view · 5 routes",
   "id": "48",
@@ -18,6 +18,10 @@
     {
       "url": "https://design-system.service.gov.uk/patterns/",
       "interpretation": "A service suitability check branches before any paperwork is introduced."
+    },
+    {
+      "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+      "interpretation": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers."
     }
   ],
   "routes": [
@@ -43,11 +47,15 @@
     }
   ],
   "flow": [
-    "[data-choice]:nth-child(2)",
-    "#home a",
-    "input[value=large]",
-    "#space a",
-    "=Larger group"
+    "[data-do='event:1']",
+    "main a[href='#space']",
+    "[data-do='size:1']",
+    "main a[href='#result']",
+    "[data-do='tick:0']",
+    "[data-do='tick:1']",
+    "[data-do='tick:2']",
+    "[data-do='review']",
+    "=Preparation reviewed"
   ],
   "schemaVersion": 2,
   "scope": "Full website",
@@ -62,13 +70,14 @@
   ],
   "purpose": "Book a visit",
   "references": [
-    "https://design-system.service.gov.uk/patterns/"
+    "https://design-system.service.gov.uk/patterns/",
+    "https://design-system.service.gov.uk/patterns/check-answers/"
   ],
   "density": "Low",
-  "desktopNotes": "Single question with result · Branch by event type",
-  "mobileNotes": "Check the space finder view and the service guide controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. Simplified eligibility rules.",
-  "task": "Branch by event type → Space finder → My guidance → Access → Questions",
+  "desktopNotes": "Service questions and entrance guidance",
+  "mobileNotes": "Stacked reading order and fully labelled controls",
+  "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+  "task": "Review event and attendance answers together. Prepare for one entrance and restart with a clean set of answers.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

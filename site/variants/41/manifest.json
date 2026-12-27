@@ -3,13 +3,13 @@
   "audience": "Applicants",
   "style": "Collegiate",
   "goal": "Plan admission",
-  "strengths": "Separates entry routes",
+  "strengths": "Entry and degree files with separate visit annotations",
   "tradeoffs": "One route visible at a time",
-  "rationale": "Applicant categories become a switch that replaces the preparation checklist.",
+  "rationale": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk.",
   "industry": "Higher education",
-  "layout": "Illustrated split guide",
-  "visualLanguage": "Warm campus lithograph",
-  "interaction": "Route selector",
+  "layout": "Campus frontispiece and deadline ledger",
+  "visualLanguage": "Ivory collegiate prospectus",
+  "interaction": "Entry and degree files with separate visit annotations",
   "intent": "Prepare",
   "complexity": "Multi-view · 5 routes",
   "id": "41",
@@ -18,6 +18,10 @@
     {
       "url": "https://mitadmissions.org/apply/",
       "interpretation": "Applicant categories become a switch that replaces the preparation checklist."
+    },
+    {
+      "url": "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/",
+      "interpretation": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk."
     }
   ],
   "routes": [
@@ -43,12 +47,14 @@
     }
   ],
   "flow": [
-    "[data-choice]:nth-child(2)",
-    "#home a:first-of-type",
-    "input:nth-of-type(1)",
-    "!1",
-    "!2",
-    "#prepare a",
+    "[data-do='a:1']",
+    "main a[href='#study']",
+    "[data-do='d:1']",
+    "[data-do='check:0']",
+    "[data-do='check:1']",
+    "[data-do='check:2']",
+    "[data-do='check:3']",
+    "[data-do='finish']",
     "=Preparation complete"
   ],
   "schemaVersion": 2,
@@ -64,13 +70,14 @@
   ],
   "purpose": "Plan a visit",
   "references": [
-    "https://mitadmissions.org/apply/"
+    "https://mitadmissions.org/apply/",
+    "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/"
   ],
   "density": "Medium",
-  "desktopNotes": "Illustrated split guide · Route selector",
-  "mobileNotes": "Check the checklist view and the admissions controls at phone width.",
-  "accessibility": "Use the page selector for direct navigation. One route visible at a time.",
-  "task": "Route selector → Degrees → Checklist → My plan → Visit",
+  "desktopNotes": "Campus frontispiece and deadline ledger",
+  "mobileNotes": "Stacked reading order and fully labelled controls",
+  "accessibility": "Keyboard navigation, named regions, visible feedback and motion-free pages",
+  "task": "Group evidence by deadline within each entry route and studio brief. Close a file independently of the campus walk.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
