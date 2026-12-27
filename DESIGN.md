@@ -17,3 +17,5 @@ With Python Playwright and Chromium installed, run `python review.py 01 02` for 
 Separately follow each primary task from its entry point to its local result at both widths, including an invalid or empty state where applicable. Test the Back button, visible focus, error recovery, mobile navigation, reduced motion and a direct link to an interior. Record observations in the site ledger only after the task works. Original concepts remain labeled until they pass the complete review.
 
 For a session-dependent summary set `requiresDraft` on the route. Reach the screen from its planner during the task test. The general browser sweep skips routes marked this way. A fresh URL must return to the planner or explain how to start.
+
+Preserve the gallery's `_headers` file on Cloudflare Pages. The gallery asks proxies to pass through its HTML unchanged so that browsers only load the local application scripts. See [Cloudflare’s Web Analytics FAQ](https://developers.cloudflare.com/web-analytics/faq/). Check the response headers and console on the public hostname after publishing.
