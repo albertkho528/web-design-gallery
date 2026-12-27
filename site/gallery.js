@@ -82,7 +82,7 @@ function render(){
     fillNotes(q('dl'),x);
     if(x.routes.length>1){
       const links=element('div',q('details'));links.className='options';
-      x.routes.forEach((r,i)=>{element('button',links,r.label).onclick=()=>preview(x,true,i)});
+      x.routes.forEach((r,i)=>{if(!r.requiresDraft)element('button',links,r.label).onclick=()=>preview(x,true,i)});
     }
     q('.save').onclick=()=>save(x);
     q('.pick').onclick=()=>pair(x);
@@ -152,7 +152,9 @@ function displayRoute(i,link=true,state=""){
   byId('full').href=path(x)+item.path+(state?'#'+state:'');
   const hash=routeHash(x,i)+(state?'/'+state:'');
   byId('permalink').href=hash;
-  text('linkStatus','');
+  byId('permalink').hidden=Boolean(item.requiresDraft);
+  byId('full').hidden=Boolean(item.requiresDraft);
+  text('linkStatus',item.requiresDraft?'Session view':'');
   if(link)updateHash(hash);
 }
 function jump(i,link=true,state=""){
@@ -189,7 +191,11 @@ function preview(x,link=true,i=0,state=""){
   current=x;
   text('heading',x.title);frame.title='Interactive preview of '+x.title;
   byId('routeBar').hidden=x.routes.length<2;
-  byId('route').replaceChildren(...x.routes.map((r,n)=>new Option(r.label+(r.requiresDraft?' · finish plan first':''),String(n))));
+  byId('route').replaceChildren(...x.routes.map((r,n)=>{
+    const option=new Option(r.label+(r.requiresDraft?' · finish plan first':''),String(n));
+    option.disabled=Boolean(r.requiresDraft);
+    return option;
+  }));
   jump(i,link,numericState(x,i,state));
   mark(byId('saveCurrent'),x);
   if(!viewer.open)viewer.showModal();
@@ -203,7 +209,9 @@ function updateHash(hash){
 function route(){
   const [id,num,state]=location.hash.replace(/^#design-/,'').split('/');
   const x=lookup.get(id);
-  if(x)preview(x,false,x.routes[Number(num)-1]?Number(num)-1:0,state);
+  const wanted=x?.routes[Number(num)-1];
+  if(wanted?.requiresDraft)preview(x,true,x.routes.findIndex(r=>r.path.endsWith('#plan')));
+  else if(x)preview(x,false,wanted?Number(num)-1:0,state);
   else if(viewer.open)viewer.close();
 }
 viewer.onclose=()=>{

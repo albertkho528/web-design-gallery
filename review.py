@@ -48,6 +48,8 @@ def test_routes(browser, origin, manifests):
             page.set_viewport_size({"width": width, "height": 880})
             seen = set()
             for i, view in enumerate(m["routes"]):
+                if view.get("requiresDraft"):
+                    continue  # Reached through the task instead of a standalone link.
                 target = view["path"]
                 page.goto(folder + target)
                 page.wait_for_timeout(100)
@@ -74,6 +76,8 @@ def test_routes(browser, origin, manifests):
             page.wait_for_selector("#viewer[open]")
             page.locator("#mobile" if width == 390 else "#desktop").click()
             for i, view in enumerate(m["routes"]):
+                if view.get("requiresDraft"):
+                    continue  # Reached through the task instead of a standalone link.
                 if i:
                     page.select_option("#route", value=str(i))
                 wanted = folder + view["path"]

@@ -62,6 +62,10 @@ const items=ids.map(id=>{
   hashes.add(hash);
   for(const [,path] of html.matchAll(/\b(?:src|href)=["']([^"']+)["']/gi)){
     if(path.startsWith('#')||path.startsWith('data:'))continue;
+    if(path==='./${i}.svg'){
+      for(const i of [0,1,2])assert(existsSync(dir+id+'/'+i+'.svg'),id+' missing illustration');
+      continue;
+    }
     assert(!path.includes('..')&&existsSync(dir+id+'/'+path),id+' '+path);
   }
   return x;
