@@ -9,10 +9,13 @@ button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weig
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+.journey{display:grid;grid-template-columns:1fr .62fr 1fr;gap:18px;max-width:1050px;margin:24px auto;text-align:left;align-items:center}.journey section,.arrival{background:#f6d3a8;padding:24px;border-radius:28px}.journey section:last-child{background:#b7ddaf}.journey button{width:100%;margin:5px 0;background:#fffde7}.journey button[aria-pressed=true]{background:#133e2d;color:white}.cycle{text-align:center}.cycle svg{max-height:134px}.ledger,.balances{max-width:760px;margin:24px auto;padding:22px;background:white;border-radius:28px}.balances article{font-weight:bold}.feedback{font:17px Arial}.arrival{margin:20px auto;max-width:920px}body[data-route=balance] h2{margin-top:32px}body:not([data-route=home]) h1{font-size:clamp(40px,5vw,70px)}article{flex-wrap:wrap;gap:10px}
+@media(max-width:780px){.journey{grid-template-columns:1fr}.cycle svg{height:54px}.journey section{padding:16px}}
+
 </style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>Dock Bloom</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
-<main tabindex="-1"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Dock Bloom</h1><p>Rebalance three docks one bicycle at a time</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main><div class="sr" role="status" id="status"></div>
+<main tabindex="-1"><noscript><h1>Dock Bloom</h1><p>Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.</p><p>Enable JavaScript to run this fictional exercise.</p><a href="../../index.html">Return to the design gallery</a></noscript></main><div class="sr" role="status" id="status"></div>
 <footer><small>Dock Bloom</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
@@ -31,42 +34,55 @@ const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
 const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
 let r=0,s
 
+
 const init=()=>({b:[5,2,2],hand:-1,msg:'',log:[]}),places=['Birch','Elm','Maple']
 function act(a,i){
+ if(a==='undo'){
+  if(s.hand!==-1){s.b[s.hand]++;s.hand=-1;return s.msg='Pickup cancelled. Bike returned to its starting dock.'}
+  if(!s.log.length)return s.msg='There are no rides left to undo.'
+  let [from,to]=s.log.pop();s.b[to]--;s.b[from]++;return s.msg='Undid '+places[from]+' → '+places[to]+'.'
+ }
  if(a[0]==='p'){
  if(s.hand!==-1||!s.b[i])return s.msg='Cannot take a second bike or pick from an empty dock.'
- s.hand=i;s.b[i]--;s.msg='Riding from '+places[i]
+ s.hand=i;s.b[i]--;return s.msg='Riding from '+places[i]
  }else{
  if(s.hand===-1||s.b[i]===6)return s.msg='Pick up first and choose a free dock.'
- s.log.push(places[s.hand]+' → '+places[i]);s.b[i]++;s.hand=-1;s.msg='Docked at '+places[i]
+ s.log.push([s.hand,i]);s.b[i]++;s.hand=-1;return s.msg='Docked at '+places[i]
  }
 }
 function render(){
- let flowers=rep(3,i=>`<figure>${svg(rep(6,j=>`<ellipse cx="150" cy="82" rx="45" ry="72" transform="rotate(${j*60} 150 150)" stroke="#164732" stroke-width="2" fill="${j<s.b[i]?['#ed9474','#72ba9f','#e9bf3c'][i]:'#fffde7'}"/>`)+C(150,150,51,'#143629')+T(150,166,s.b[i],50,'white'),300,300)}<b>${places[i]}</b><br><small>${s.b[i]} bikes · ${6-s.b[i]} free</small><br>${r===1?B('p'+i,'Take at '+places[i]):r===2?B('d'+i,'Dock at '+places[i]):''}</figure>`)
- return `<h1>${['A ride in bloom','Borrow one','Find a space','Even roots'][r]}</h1><p>${['Leave three bikes at each station. Each coloured petal represents a bike, each pale one a free space.','Start at a station with more than three bikes. Carry one bike at a time.','The bike remains with you until it is returned. Choose a dock short of three.','Nine bikes belong on this square. Check the final counts and your rides.'][r]}</p><div class="garden">${flowers}</div><p>${s.msg||'Nine bikes · Eighteen docks'}</p>`+(r===3?(s.b.every(x=>x===3)?'<h2>All gardens balanced</h2>':bad('Balance incomplete.',s.hand<0?1:2))+s.log.map((a,i)=>`<article>Ride ${i+1}<b>${a}</b></article>`).join(''):A(s.hand>=0?2:r===2?3:1,s.hand>=0?'Return your bike':r===2?'Check the square':'Pick up a bike'))
+ let flowers=rep(3,i=>`<figure>${svg(rep(6,j=>`<ellipse cx="150" cy="82" rx="45" ry="72" transform="rotate(${j*60} 150 150)" stroke="#164732" stroke-width="2" fill="${j<s.b[i]?['#ed9474','#72ba9f','#e9bf3c'][i]:'#fffde7'}"/>`)+C(150,150,51,'#143629')+T(150,166,s.b[i],50,'white'),300,300)}<b>${places[i]}</b><br><small>${s.b[i]} ${s.b[i]===1?'bike':'bikes'} · ${6-s.b[i]} free</small><br></figure>`)
+ const gap=i=>s.b[i]===3?'At target':s.b[i]>3?(s.b[i]-3)+' spare':(3-s.b[i])+' needed'
+ const rides=()=>s.log.map(([a,b],i)=>'<article><span>Ride '+(i+1)+'</span><b>'+places[a]+' → '+places[b]+'</b></article>').join('')||'<p>No trips yet. Start at a dock with spare bikes.</p>'
+ let note='<p class="feedback">'+(s.msg||'Nine bikes · Eighteen docks')+'</p>'
+ let undo=s.log.length||s.hand>=0?B('undo',s.hand>=0?'Cancel pickup':'Undo last ride'):''
+ let arrivals=()=>rep(3,i=>B('d'+i,'Dock at '+places[i]+' · '+(6-s.b[i])+' free'))
+ if(!r)return '<h1>A ride in bloom</h1><p>Leave three bikes at each garden. Each coloured petal holds a bike, each pale petal is a free space.</p><div class="garden">'+flowers+'</div>'+note+A(1,'Plan a ride →')
+ if(r===1)return '<h1>One bike across town</h1><p>Carry one bike at a time from a surplus to a shortage. You can finish the whole ride here.</p><div class="journey"><section><h2>01 · Pick up</h2>'+rep(3,i=>B('p'+i,'Take at '+places[i]+' · '+gap(i),s.hand===i))+'</section><div class="cycle">'+svg(P('M45 80L78 36L130 80H45L88 80L70 27H52M125 81L107 15H125','none','#133e2d',5)+rep(2,i=>'<circle cx="'+(45+i*85)+'" cy="80" r="32" fill="none" stroke="#133e2d" stroke-width="5"/>'),175,120)+'<b>'+(s.hand<0?'No bike in hand':places[s.hand]+' → ?')+'</b></div><section><h2>02 · Return</h2>'+arrivals()+'</section></div>'+note+undo+' '+A(2,'View ride list')+' · '+A(3,'Check balance')
+ if(r===2)return '<h1>Ride list</h1><div class="ledger">'+rides()+'</div>'+note+(s.hand!==-1?'<section class="arrival"><h2>In transit from '+places[s.hand]+'</h2>'+arrivals()+'</section>':'')+undo+' '+A(1,'Plan another ride')+' · '+A(3,'Check the square')
+ return '<h1>Even roots</h1>'+(s.b.every(x=>x===3)?'<h2>All gardens balanced</h2>':bad('Balance incomplete.',s.hand<0?1:2))+'<div class="balances">'+rep(3,i=>'<article><b>'+places[i]+'</b><span>'+s.b[i]+' / 3 · '+gap(i)+'</span></article>')+'</div>'+note+undo+' '+A(1,'Adjust a ride')+'<h2>Completed rides</h2>'+rides()
 }
-
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);const next=b||$('main [data-act=undo]')||$('main a')||root;next.focus({preventScroll:true});const box=next.getBoundingClientRect();if(box.top<0||box.bottom>innerHeight)next.scrollIntoView({block:'nearest'})}
 }
-function route(){
+function route(initial){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)
  document.title=labels[r]+' · Dock Bloom · Design demo'
  document.body.dataset.route=ids[r]
  all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
- draw();root.focus({preventScroll:true});scrollTo(0,0)
+ draw();if(initial!==true)root.focus({preventScroll:true});scrollTo(0,0)
 }
 document.addEventListener('click',e=>{
  let b=e.target.closest('[data-act]')
  if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
  let a=b.dataset.act
- if(a==='skip'){root.focus();return}
+ if(a==='skip'){root.focus();root.scrollIntoView();return}
  if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
  if(a==='print'){window.print();return}
  let m=act(a,Number(a.slice(1)))
  draw(a);$('#status').textContent=m||b.innerText+' updated'
 })
-window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route(true)
 </script></body></html>

@@ -1,101 +1,168 @@
 {
   "id": "304",
+  "browser": "156.0.8078.79",
+  "flows": [
+    "@1 p0 p1 ?Cannot_take @2 d1 @3 ?Balance_incomplete",
+    "@1 p0 @2 d2 @3 ?All_gardens_balanced ?Birch_→_Elm ?Birch_→_Maple",
+    "@1 p1 @3 ?Balance_incomplete undo ?All_gardens_balanced undo ?Balance_incomplete @1 p0 d2 @3 ?All_gardens_balanced undo"
+  ],
+  "widths": {
+    "1440": {
+      "routes": [
+        "home",
+        "pickup",
+        "return",
+        "balance"
+      ],
+      "axe": [
+        "home",
+        "pickup",
+        "return",
+        "balance",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": false,
+      "reducedMotion": true
+    },
+    "320": {
+      "routes": [
+        "home",
+        "pickup",
+        "return",
+        "balance"
+      ],
+      "axe": [
+        "home",
+        "pickup",
+        "return",
+        "balance",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": false,
+      "reducedMotion": true
+    },
+    "768": {
+      "routes": [
+        "home",
+        "pickup",
+        "return",
+        "balance"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": false,
+      "reducedMotion": true
+    },
+    "390": {
+      "routes": [
+        "home",
+        "pickup",
+        "return",
+        "balance"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": false,
+      "reducedMotion": true
+    }
+  },
   "features": [
-    "Rebalance three docks one bicycle at a time",
     "Square",
     "Pickup",
     "Return",
     "Balance"
   ],
-  "flow": "Rebalance three docks one bicycle at a time",
+  "flow": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
   "views": [
     {
-      "path": "index.html#home",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#pickup",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#return",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#balance",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#pickup",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#return",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#balance",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#pickup",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#return",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#balance",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#pickup",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#return",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#balance",
+      "pass": true
+    },
+    {
       "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#pickup",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#return",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#balance",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#pickup",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#return",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#balance",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
-      "pass": true
-    },
-    {
       "width": 1440,
       "pass": true
     },
@@ -105,6 +172,10 @@
     },
     {
       "width": 768,
+      "pass": true
+    },
+    {
+      "width": 390,
       "pass": true
     }
   ],

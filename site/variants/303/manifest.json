@@ -6,15 +6,15 @@
   "audience": "Step-free travellers",
   "style": "Ink and apricot cutaway",
   "visualLanguage": "Ink and apricot cutaway",
-  "layout": "Lift shaft and floor index",
-  "interaction": "Find a continuous step-free chain to a level boarding zone",
-  "task": "Find a continuous step-free chain to a level boarding zone",
+  "layout": "Oak station cutaway, measured platform plan and numbered step-free itinerary",
+  "interaction": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
+  "task": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
   "goal": "Lifts",
-  "intent": "Find a continuous step-free chain to a level boarding zone",
+  "intent": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
   "purpose": "Move people and goods",
-  "strengths": "Find a continuous step-free chain to a level boarding zone",
+  "strengths": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
   "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-  "rationale": "Distinguish access to a platform from access to the vehicle. Find a continuous step-free chain to a level boarding zone.",
+  "rationale": "Distinguish access to a platform from access to the vehicle. Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
   "motion": "Static",
   "references": [
     "https://tfl.gov.uk/api/document/stepfreetubeguidemap1.pdf"
@@ -61,7 +61,7 @@
     }
   ],
   "density": "Medium",
-  "desktopNotes": "Lift shaft and floor index",
-  "mobileNotes": "Follow Lifts and Platform using the compact navigation. Stairs or a gap break the chain.",
+  "desktopNotes": "Oak station cutaway, measured platform plan and numbered step-free itinerary",
+  "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
   "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
 }

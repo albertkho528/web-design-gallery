@@ -1,17 +1,47 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meter Fold</title><link rel="icon" href="data:,"><style>:root{--bg:#f7c743;--ink:#202524;--accent:#202524;--paper:#ffffff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
-
-body{font-family:monospace}header{border:none}header nav{border-bottom:2px solid}.ticket,.history article{background:#fffdf3;padding:32px;max-width:700px;margin:auto;border-bottom:7px dashed #202524;box-shadow:7px 7px #a47c18}.ticket h1{font-size:40px}.pair{align-items:center}.ticket .row{border-top:1px dashed;padding:14px 0}.actions{display:grid}.history{margin:auto}.ticket button{text-align:left}.history article{margin:22px 0}.brand{font-size:30px}</style></head><body>
-<a class="skip" href="#content">Skip to content</a><header><div class="brand">Meter Fold</div><nav aria-label="Site"><a href="#home">Statement</a><a href="#readings">Readings</a><a href="#adjustment">Adjustment</a><a href="#receipts">Receipts</a></nav><small>Fictional demo · 330</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Meter Fold</h1><p>Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
+:where(main,article,aside,section,nav,footer,header,div,fieldset,figure)>*{min-width:0}
+button,.go{white-space:normal;overflow-wrap:anywhere}
+:where(a,button,input,summary,#alert):focus-visible{position:relative;z-index:3;outline:3px solid #111!important;outline-offset:3px;box-shadow:0 0 0 8px white!important}
+.skip:focus-visible{position:absolute}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:left}
+caption{text-align:left;margin-bottom:1em;font-weight:bold}td,th{padding:.6em .35em;border-bottom:1px solid}
+fieldset{min-width:0}legend{font-weight:bold}
+figure{margin:0}figcaption{margin:.7em 0}button:disabled{opacity:.72;cursor:default}
+@media(max-width:530px){table{font-size:.88rem;table-layout:fixed}.actions button{max-width:100%}.history article p{font-size:1rem}}
+:root{--bg:#edecea;--ink:#152346;--accent:#1d389a;--paper:#fff}body{font:17px/1.48 Arial,sans-serif}header{background:#1d389a;color:white}.brand{font:900 1.8em Arial;letter-spacing:-.08em}main{max-width:1380px}h1{letter-spacing:-.07em}.folders{display:flex;flex-wrap:wrap;gap:.35em}.folders button{border-radius:14px 14px 0 0;margin:0;border-width:2px}.drawer{border-top:8px solid #1d389a;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:3em;padding:4vw;background:white}.tape{background:#152346;color:#fff;padding:1.25em;margin-bottom:1.25em;border-block:6px dotted #edecea}.tape .row{margin:1em 0}.tape i{font:600 clamp(1.4rem,2vw,2.3rem) monospace;padding:.1em .2em;background:#fff;color:#152346;margin-right:2px;display:inline-block}.tape i:last-child{background:#ffb388}.tape p{margin:0}aside,.history article{background:white;padding:1.2em}.history{max-width:1050px;margin:auto}.history table{margin-bottom:1.5em}table tr:last-child{background:#cfd9ff;font-weight:bold}button[aria-pressed=true]{border-color:#1d389a}.three{gap:.85em}
+@media(max-width:800px){.drawer{grid-template-columns:auto;gap:.8em}.folders button{font-size:.82rem;padding:.5em;border-radius:.6em}.tape{padding:.9em}.three{gap:0}.tape .row{margin:.6em 0}.three .tape{margin-bottom:.5em}}
+</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Meter Fold</div><nav aria-label="Site"><a href="#home">Statement</a><a href="#readings">Readings</a><a href="#adjustment">Adjustment</a><a href="#receipts">Receipts</a></nav><small>Fictional demo · 330</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Meter Fold</h1><p>Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
 <footer><a href="#home">↑ Statement</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
 <dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Meter Fold in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
 <script>'use strict';
 const meta={"brand": "Meter Fold", "id": 330, "paths": ["home", "readings", "adjustment", "receipts"], "labels": ["Statement", "Readings", "Adjustment", "Receipts"], "end": "Receipts retain only the fictional corrected ledger. This exercise does not dispute or pay any bill."};
-const start={delta:-1,line:-1},entries=['A / Standing fee · 5','B / 12 units · 12','B / Repeat · 12'],values=[5,12,12];
-function bill(){return `<section class="ticket"><small>Briar lane / sample period 08</small><h2>Usage statement</h2>${entries.map(v=>'<div class="row">'+v+'</div>').join('')}<div class="row"><b>Amount listed</b>29 credits</div></section>`}
-function render(r){return !r?`<div class="pair">${bill()}<section><h1>Count it once.</h1><p>Two lines share the same reference. Rebuild the expected total using the meters, then remove the repeat.</p>${link(1,'Inspect readings')}<p class="rule">Example rate · 1 credit per unit plus 5 credits per statement.</p></section></div>`:r===1?`<section class="ticket"><h1>Reading tape</h1><div class="row">Start <b>00384</b></div><div class="row">End <b>00396</b></div><h2>How much was used?</h2><p>Subtract the opening reading from the closing reading. The fee does not count as consumption.</p>${picks('delta',['24 units','12 units','17 units'],s.delta)}${link(2,'Reconcile lines')}</section>`:`<section class="ticket"><h1>Strike one line</h1><p>Usage selected · ${[24,12,17][s.delta]??'Pending'}. Keep the earliest occurrence of each reference.</p>${picks('line',entries,s.line)}<div class="row">Adjusted total <b>${29-(values[s.line]||0)} credits</b></div>${link(1,'Meter tape') }${commit('Verify statement')}</section>`}
-function act(a,k){s[a]=k}
-function finish(){if(s.delta!==1)return fail('Check the difference between 396 and 384 first.');if(s.line!==2)return fail('Preserve the fee and original B line. Strike the later B entry.');done('17 credits','Usage B · 12 × 1 credit. Standing fee A · 5 credits. Repeated B removed, reducing the sample statement by 12 credits.')}
+// EMPTY Select the disputed period, compare the meter readings and link both charge references before saving an amendment.
+const start={delta:-1,line:-1,period:1,pair:[]},entries=['Standing fee','Usage','Repeat'],ids=['A','B','B'],dates=['01 Aug','30 Aug','31 Aug'],amount=[5,12,12]
+const upgrade=(v,old)=>({...start,pair:old?[1,2]:[],...v}),domain=t=>int(t.period,0,2)&&int(t.line,-1,2)&&int(t.delta,-1,2)&&arrOK(t.pair,2)&&t.pair.length<=2
+const folders=['July','August','September'],reads=[374,384,396,405]
+function tape(k){let a=reads[k],z=reads[k+1];return `<div class=tape><small>${folders[k]} / Briar lane • sample</small>${[a,z].map((v,i)=>'<div class=row><b>'+['Opening','Closing'][i]+'</b><span>'+String(v).padStart(5,'0').split('').map(c=>'<i>'+c+'</i>').join('')+'</span></div>').join('')}<p>1 credit per unit · fixed fee 5</p></div>`}
+const folder=()=>'<div class=folders>'+folders.map((v,i)=>b('period'+i,v+(i===1?' · check':' · settled'),s.period===i)).join('')+'</div>'
+function invoice(k){return `<div class=rule><h2>Period 0${7+k}</h2><p>${k===1?'Two lines share a reference. Link the pair to keep the first posting.':'Settled control period. The next reading continues from this tape.'}</p><b>${[15,29,14][k]} credits listed</b></div>`}
+function table(t){return `<table><caption>Credits by posting</caption><thead><tr><th>Reference</th><th>Listed</th><th>Amended</th></tr></thead><tbody>${entries.map((x,i)=>`<tr><th scope=row>${ids[i]} · ${x}</th><td>${amount[i]}</td><td>${t.line===i?0:amount[i]}</td></tr>`).join('')}<tr><th>Total</th><td>29</td><td>${29-(amount[t.line]||0)}</td></tr></tbody></table>`}
+function render(r){
+ if(!r)return `<small>Reconciliation desk / Q3</small><h1>Invoice drawer</h1>${folder()}<div class=drawer><section>${invoice(s.period)}${s.period===1?link(1,'Check August tape'):b('period1','Return to August')}</section>${tape(s.period)}</div><p class=space>Meter continuity runs from July through September. Only August has a repeated posting. These fictional credits have no cash value.</p>`
+ if(r===1)return `<h1>Meter tape</h1><div class=three>${list(3,tape)}</div><section class=rule><h2>August usage</h2><p>Subtract the opening digits from the closing digits. Do not count the monthly fee as consumption.</p>${picks('delta',['24 units','12 units','17 units'],s.delta)}${link(2,'Match posting references')}</section>`
+ let pair=s.pair,matched=pair.includes(1)&&pair.includes(2)
+ return `<h1>Reference register</h1><div class=pair><section><h2>1 / Link two postings</h2><p>August tape · ${[24,12,17][s.delta]??'Pending'} units. Match reference, amount and period.</p>${entries.map((x,i)=>`<div class="row rule">${b('pair'+i,dates[i]+' / '+ids[i]+' · '+x,pair.includes(i))}<b>${amount[i]} credits</b></div>`).join('')}<p role=status>${pair.length<2?pair.length+' of 2 linked':matched?'B ↔ B · same amount, later repeat':'References differ. Undo the last link.'}</p>${pair.length?b('undo','Undo last link'):''} ${link(1,'Meter tape')}</section><aside><h2>2 / Reverse a posting</h2>${picks('line',entries.map((x,i)=>dates[i]+' · '+x),s.line)}${table(s)}${commit('Save amended statement')}</aside></div>`
+}
+function act(a,k){
+ if(a==='pair'){if(s.pair.includes(k))toggle(s.pair,k);else if(s.pair.length===2){fail('Undo a link before adding another posting.');return false}else s.pair.push(k);s.line=-1}
+ else if(a==='undo'){s.pair.pop();s.line=-1}
+ else s[a]=k
+}
+function finish(){if(s.delta!==1)return fail('Check the difference between 396 and 384 first.');if(s.line!==2)return fail('Preserve the fee and original B line. Strike the later B entry.');if(!s.pair.includes(1)||!s.pair.includes(2))return fail('Link both August B postings before reversing the later charge.');s.period=1;done('17 credits','August · Standing fee A · 5 credits. Usage B · 12 credits. Reversing the 31 August repeat reduces the statement by 12 credits.')}
+function receipt(t){return table(t)+'<p>B / 30 Aug retained ↔ B / 31 Aug reversed. Meter interval 00384–00396.</p>'}
+
+function named(id,label,context,on=null){return b(id,label,on).replace('<button','<button aria-label="'+label+' · '+context+'"')}
+const int=(v,a,z)=>Number.isInteger(v)&&v>=a&&v<=z,arrOK=(v,max)=>Array.isArray(v)&&v.every(i=>int(i,0,max))&&new Set(v).size===v.length
+const group=(label,items)=>'<div role="group" aria-label="'+label+'" class="actions">'+items+'</div>'
 
 const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
 let s=structuredClone(start),records=[],page=0;
@@ -20,7 +50,7 @@ const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
 const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
 function validDraft(value){
  if(!value || typeof value!=='object' || Array.isArray(value))return false;
- if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ if(!domain(value))return false; if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
  return Object.entries(value).every(([k,v])=>{
   if(k==='message'||k==='note')return plainText(v);
   if(k==='chapter')return choice(v);
@@ -32,6 +62,10 @@ function validDraft(value){
 }
 try{
  const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && Array.isArray(previous.records)){
+  if(previous.s)previous.s=upgrade(previous.s,false)
+  for(let r of previous.records)if(r&&r.model)r.model=upgrade(r.model,true)
+ }
  if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
   s=previous.s;
   records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
@@ -49,7 +83,7 @@ function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
 function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
 function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
 function archive(){
-return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Select the disputed period, compare the meter readings and link both charge references before saving an amendment.</p>'}<div class="actions">${records.length?b('fresh','Start another'):link(1,'Open '+meta.labels[1]) }${link(0,'Return to '+meta.labels[0])}</div></section>`}
 function draw(focus){
  q('main').innerHTML=page===3?archive():render(page);
  if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}

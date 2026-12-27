@@ -9,10 +9,13 @@ button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weig
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+.depart,.calendar,.ticket{max-width:910px;margin:4vh auto;padding:22px}.depart h1,.calendar h1,.ticket h1{margin-top:14px}.departure{display:grid;width:100%;align-items:center;grid-template-columns:1fr 1fr 1.4fr;gap:12px;margin:12px 0;text-align:left;background:#fff5e5;border:0;padding:24px}.departure b{font-size:34px}.dates{display:grid;grid-template-columns:1fr 1fr;background:#fff5e5;border-radius:20px;overflow:hidden}.dates section{padding:18px 12px}.dates section+section{border-left:3px dashed #29194d;background:#ebdef8}.dates h2{font-size:clamp(20px,2vw,32px)}.dates button{font-size:16px;white-space:nowrap}.band{padding:12px;background:#29194d;color:#fff5e5;border-radius:12px}fieldset{border:0;margin:5px;padding:4px}legend{font-weight:bold}.ticket{background:#fff5e5;border:2px solid;box-shadow:6px 6px #29194d;max-width:720px}.ticket dl{display:grid;grid-template-columns:1fr 1fr;text-align:left}.ticket dt,.ticket dd{margin:0;padding:16px;border-bottom:1px solid}.ticket dd{font-weight:bold}
+@media(max-width:700px){.departure{grid-template-columns:1fr 1fr;padding:16px;margin:10px 0}.departure span:last-child{grid-column:1/3}.dates button{font-size:14px;padding:7px 5px;margin:3px 0}.calendar,.depart{padding:13px;margin:0 auto}.dates section{padding:14px 4px}.ticket{margin:14px}.ticket dl{display:block}.ticket dt{border:none;padding-bottom:0}.ticket dd{padding-top:2px}}
+
 </style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>Elsewhen</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
-<main tabindex="-1"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Elsewhen</h1><p>Resolve an eastbound date change and mark the correct local arrival day and hour</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main><div class="sr" role="status" id="status"></div>
+<main tabindex="-1"><noscript><h1>Elsewhen</h1><p>Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.</p><p>Enable JavaScript to run this fictional exercise.</p><a href="../../index.html">Return to the design gallery</a></noscript></main><div class="sr" role="status" id="status"></div>
 <footer><small>Elsewhen</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
@@ -31,41 +34,44 @@ const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
 const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
 let r=0,s
 
-const init=()=>({t:0,d:-1,h:-1})
-function act(a,i){s[a[0]]=i;if(a[0]==='t')s.h=s.d=-1}
+
+const init=()=>({t:0,d:-1,h:-1,step:0})
+function act(a,i){
+ if(a[0]==='x'){s.step=i;return 'Hour '+i+' of 9'}
+ s[a[0]]=i;if(a[0]==='t'){s.h=s.d=-1;s.step=0}
+}
 function render(){
  let hr=[7,15,22][s.t],end=hr+9-22,day=Number(end>=0),hour=(end+24)%24
  let clock=(t,k)=>svg(C(140,140,130,k?'#493879':'#ffb349')+rep(12,i=>`<g transform="rotate(${30*i},140,140)">${R(138,16,4,12,'currentColor')}</g>`)+(k?C(90,104,27,'#ffe4a3')+C(100,95,24,'#493879'):C(90,104,28,'#e76f40'))+`<g transform="rotate(${30*t},140,140)">${R(135,64,10,83,'currentColor',5)}</g>`+R(137,37,6,106,'currentColor',4)+C(140,140,9,'currentColor'),280,280)
  let days=['Monday','Tuesday'],hours=[2,9,18,22]
  let ans=(days[s.d]||'Date?')+' · '+(s.h<0?'Time?':fmt(hours[s.h]*60))
- return `<h1>${['Across the date line','Leave on Tuesday','Mark the landing','One day away'][r]}</h1><div class="dial"><section><h2>East Bay +12</h2>${clock(hr,0)}<p>Tue · ${fmt(hr*60)}</p></section><section><h2>West Isle −10</h2>${clock((hr+2)%24,1)}<p>At takeoff · ${hr===22?'Tue':'Mon'} ${fmt((hr+2)*60)}</p></section></div><div class="ribbon">`+[
- `<p>These clocks show one instant, 22 hours apart. Fly east for nine hours. Will you land before you left on the calendar?</p>${A(1,'Find a departure')}`,
- `${group([7,15,22].map(x=>fmt(60*x)),'t',s.t)}<p>All three flights take nine hours. Choosing a departure clears any previous prediction.</p>${A(2)}`,
- `<p>Count nine hours from the West Isle clock above. Advance a date at midnight.</p>${group(days,'d',s.d)}<br>${group(hours.map(x=>fmt(60*x)),'h',s.h)}<p>${ans}</p>${A(3,'Check my postcard')}`,
- s.d!==day||hours[s.h]!==hour?bad(ans+' — Recheck '+(s.d!==day?'the arrival day':'the local hour')+'.',2):`<h2>Arrived ${ans}</h2><p>Tuesday ${fmt(hr*60)} + 9 hours airborne − 22 hours of clock adjustment. Your arrival is 13 hours earlier by the local calendar.</p>${B('print','Print postcard')}`][r]+'</div>'
+ const base=hr-22,local=n=>fmt(((base+n+24)%24)*60),date=n=>base+n<0?'Monday':'Tuesday',stamp=n=>date(n)+' '+(date(n)==='Monday'?'02':'03')+' Feb'
+ if(!r)return '<h1>Across the date line</h1><div class="dial"><section><h2>East Bay +12</h2>'+clock(hr,0)+'<p>Tue · '+fmt(hr*60)+'</p></section><section><h2>West Isle −10</h2>'+clock((hr+2)%24,1)+'<p>At takeoff · '+date(0)+' '+local(0)+'</p></section></div><div class="ribbon"><p>These clocks show one instant, 22 hours apart. Fly east for nine hours. Will you land before you left on the calendar?</p>'+A(1,'Find a departure')+'</div>'
+ if(r===1)return '<div class="depart"><small>Tuesday, 03 February 2026 · Fictional schedule</small><h1>Leave on Tuesday</h1><p>East Bay to West Isle · 9 hours in flight. The second time shows the destination clock at takeoff. A new flight clears the old prediction.</p>'+[7,15,22].map((h,i)=>B('t'+i,'<span>Bay 0'+(i+1)+'</span><b>'+fmt(h*60)+'</b><span>West Isle · '+(h===22?'Tue':'Mon')+' '+fmt((h+2)%24*60)+'</span>',s.t===i,'departure')).join('')+A(2,'Trace the flight →')+'</div>'
+ if(r===2)return '<div class="calendar"><small>West Isle · local time</small><h1>Mark the landing</h1><p>Trace elapsed time from takeoff. The date changes at midnight.</p><div class="dates">'+days.map((d,i)=>'<section><h2>'+d+' · 0'+(2+i)+'</h2>'+rep(10,k=>date(k)===d?B('x'+k,(k?'+'+k+' h':'Start')+' · '+local(k),s.step===k):'')+(!rep(10,k=>date(k)===d?'y':'')?'<p>No flight hours.</p>':'')+'</section>').join('')+'</div><p class="band">Hour '+s.step+' / 9 · '+stamp(s.step)+' · '+local(s.step)+'</p><fieldset><legend>Your local arrival day</legend>'+group(days,'d',s.d)+'</fieldset><fieldset><legend>Local hour</legend>'+group(hours.map(x=>fmt(60*x)),'h',s.h)+'</fieldset><p>'+ans+'</p>'+A(3,'Check my postcard')+'</div>'
+ return '<div class="ticket"><small>East Bay → West Isle · 2026</small><h1>One day away</h1>'+(s.d!==day||hours[s.h]!==hour?bad(ans+' — Recheck '+(s.d!==day?'the arrival day':'the local hour')+'. Pick a departure and trace nine hours on the destination calendar.',2):'<h2>Arrived '+ans+'</h2><dl><dt>Depart · East Bay</dt><dd>Tuesday 03 Feb · '+fmt(hr*60)+'</dd><dt>Subtract 22 hours</dt><dd>'+stamp(0)+' · '+local(0)+'</dd><dt>Add 9 hours in flight</dt><dd>'+stamp(9)+' · '+local(9)+'</dd></dl><p>9 − 22 = −13 hours on the local calendar. Elapsed flight time stays nine hours.</p><small>Illustrative itinerary · no travel rights</small><br>'+B('print','Print postcard'))+A(1,'Change departure')+'</div>'
 }
-
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);const next=b||$('main [data-act=undo]')||$('main a')||root;next.focus({preventScroll:true});const box=next.getBoundingClientRect();if(box.top<0||box.bottom>innerHeight)next.scrollIntoView({block:'nearest'})}
 }
-function route(){
+function route(initial){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)
  document.title=labels[r]+' · Elsewhen · Design demo'
  document.body.dataset.route=ids[r]
  all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
- draw();root.focus({preventScroll:true});scrollTo(0,0)
+ draw();if(initial!==true)root.focus({preventScroll:true});scrollTo(0,0)
 }
 document.addEventListener('click',e=>{
  let b=e.target.closest('[data-act]')
  if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
  let a=b.dataset.act
- if(a==='skip'){root.focus();return}
+ if(a==='skip'){root.focus();root.scrollIntoView();return}
  if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
  if(a==='print'){window.print();return}
  let m=act(a,Number(a.slice(1)))
  draw(a);$('#status').textContent=m||b.innerText+' updated'
 })
-window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route(true)
 </script></body></html>

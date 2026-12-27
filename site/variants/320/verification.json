@@ -1,101 +1,168 @@
 {
   "id": "320",
+  "browser": "156.0.8078.79",
+  "flows": [
+    "p2 v2 ?Moon_lake @2 m0 m3 m4 @3 ?Uphill_only ! @2 d1 @3 ?Check_Moon_lake ! @2 m5 m2 m1 @3 ?Viewing_sides_correct ?order_incomplete !",
+    "@2 u2 u2 u1 @3 ?All_three_in_view ?Summit_→_Valley ?1._Moon_lake ?3._Larch_viaduct",
+    "@2 d0 @3 ?Uphill_only ! @2 d1 m0 @3 ?Check_Larch_viaduct ! @2 m1 l2 @3 ?order_incomplete !"
+  ],
+  "widths": {
+    "1440": {
+      "routes": [
+        "home",
+        "landmarks",
+        "direction",
+        "album"
+      ],
+      "axe": [
+        "home",
+        "landmarks",
+        "direction",
+        "album",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "320": {
+      "routes": [
+        "home",
+        "landmarks",
+        "direction",
+        "album"
+      ],
+      "axe": [
+        "home",
+        "landmarks",
+        "direction",
+        "album",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "768": {
+      "routes": [
+        "home",
+        "landmarks",
+        "direction",
+        "album"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "390": {
+      "routes": [
+        "home",
+        "landmarks",
+        "direction",
+        "album"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    }
+  },
   "features": [
-    "Choose a side for each scenic section and restore the correct sequence on reversal",
     "Windows",
     "Landmarks",
     "Direction",
     "Album"
   ],
-  "flow": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "flow": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
   "views": [
     {
-      "path": "index.html#home",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#landmarks",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#direction",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#album",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#landmarks",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#direction",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#album",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#landmarks",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#direction",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#album",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#landmarks",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#direction",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#album",
+      "pass": true
+    },
+    {
       "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#landmarks",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#direction",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#album",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#landmarks",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#direction",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#album",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
-      "pass": true
-    },
-    {
       "width": 1440,
       "pass": true
     },
@@ -105,6 +172,10 @@
     },
     {
       "width": 768,
+      "pass": true
+    },
+    {
+      "width": 390,
       "pass": true
     }
   ],

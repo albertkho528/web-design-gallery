@@ -5,25 +5,30 @@
   "subsector": "Produce inspection",
   "industry": "Produce inspection",
   "audience": "Trainees",
-  "style": "High contrast blue optical bench",
-  "visualLanguage": "High contrast blue optical bench",
-  "layout": "Sample tray / inspection / lot decision / tags",
+  "style": "Blue inspection grid and coral marks",
+  "visualLanguage": "Blue inspection grid and coral marks",
+  "layout": "Review stations, magnified specimen and linked exception tags",
   "goal": "Inspect each sample, mark exceptions and justify an invented appearance grade",
   "intent": "Inspection",
-  "interaction": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
-  "task": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
-  "strengths": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "interaction": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
+  "task": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
+  "strengths": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Separate grade descriptions from the act of classifying a lot. Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+  "rationale": "Associate each classification with an identifiable subject and show examples of a decision boundary. Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.ams.usda.gov/grades-standards",
       "takeaway": "Separate grade descriptions from the act of classifying a lot."
+    },
+    {
+      "url": "https://help.zooniverse.org/getting-started/example/",
+      "takeaway": "Associate each classification with an identifiable subject and show examples of a decision boundary."
     }
   ],
   "references": [
-    "https://www.ams.usda.gov/grades-standards"
+    "https://www.ams.usda.gov/grades-standards",
+    "https://help.zooniverse.org/getting-started/example/"
   ],
   "routes": [
     {
@@ -54,7 +59,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "High contrast blue optical bench / Sample tray / inspection / lot decision / tags",
+  "desktopNotes": "Review stations, magnified specimen and linked exception tags",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

@@ -9,10 +9,12 @@ button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weig
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+body[data-route=platform] main,body[data-route=access-note] main{display:block}.platform,.itinerary{max-width:1000px;margin:auto}.platform>svg{max-height:36vh;margin-bottom:26px}.platform h1,.itinerary h1{margin-top:12px}.choices{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}.choices button{display:grid;text-align:left;gap:6px;justify-content:start;padding:16px}.choices b{font-size:22px}.itinerary{max-width:800px}.itinerary ol{padding-left:36px;border-left:7px solid #146c60;line-height:1.45}.itinerary li{padding:14px 6px;border-bottom:1px solid}.itinerary li p{margin:4px 0}.itinerary h2{color:#146259}.itinerary button{margin-left:20px}@media(max-width:710px){.choices{grid-template-columns:1fr}.platform svg{max-height:none}.itinerary button{margin-left:0}}
+
 </style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>Level by Level</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
-<main tabindex="-1"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Level by Level</h1><p>Find a continuous step-free chain to a level boarding zone</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main><div class="sr" role="status" id="status"></div>
+<main tabindex="-1"><noscript><h1>Level by Level</h1><p>Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.</p><p>Enable JavaScript to run this fictional exercise.</p><a href="../../index.html">Return to the design gallery</a></noscript></main><div class="sr" role="status" id="status"></div>
 <footer><small>Level by Level</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
@@ -31,39 +33,43 @@ const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
 const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
 let r=0,s
 
+
 const init=()=>({a:0,b:0,j:0})
 function act(a,i){s[a[0]]=i}
 function render(){
  let art=svg(rep(3,j=>R(15,20+157*j,570,128,'#ffdbb9')+R(15,148+157*j,570,10,'#132f44')+T(114,92+157*j,['Street','Concourse','Rail'][j],28))+rep(2,i=>R(i?400:230,60+i*157,114,187,[s.a,s.b][i]?'#146c60':'#153249',5)+T(i?457:287,137+i*157,i?'B':'A',43,'white')+T(i?457:287,175+i*157,[s.a,s.b][i]?'LIFT':'STAIRS',19,'white'))+P('M340 208H397M349 196l-11 12 11 12','none','#132f44',5),600,480,'Cross-section of Oak station. Street above concourse above train.')
  const opts=['Stairs','Lift'],zones=['1 · Step','2 · Level','3 · Gap'],legs=[opts[s.a]+' A / Street to concourse',opts[s.b]+' B / Concourse to rail','Zone '+zones[s.j]]
+ const desc=['Step up to the train','Same height and joined surface','Open space at the threshold'],dist=[12,38,64]
+ if(r===2){
+  let plan=svg(R(0,0,700,255,'#ffdbb9')+R(0,25,700,64,'#132f44')+rep(3,k=>R(113+k*210,34,114,46,'#fff5ed',7)+R(85+k*210,101,170,92,k===s.j?'#146c60':'#fff5ed',6)+T(170+k*210,138,'Zone '+(k+1),25,k===s.j?'white':'#132f44')+T(170+k*210,171,dist[k]+' m',22,k===s.j?'white':'#132f44'))+P('M38 88V220H'+(170+210*s.j)+'V193','none','#132f44',5)+T(54,244,'Lift B',18),700,255,'Platform plan. Walk right from Lift B past zones 1, 2 and 3. Distances are listed below.')
+  return '<div class="platform"><small>Oak / Eastbound · fictional plan</small><h1>Boarding line</h1>'+plan+'<h2>From the lift exit</h2><div class="choices">'+rep(3,k=>B('j'+k,'<b>Zone '+zones[k]+'</b><span>'+dist[k]+' m · '+desc[k]+'</span>',s.j===k))+'</div><p>Platform access and train access are separate. Only one doorway is level.</p>'+A(3,'Review access note →')+'</div>'
+ }
+ if(r===3)return '<div class="itinerary"><small>Fictional station · Practice itinerary</small><h1>Access note</h1>'+(!s.a||!s.b?bad('Stairs remain at '+(!s.a?'A':'B')+'.',1):s.j!==1?bad('Boarding is not level.',2):'<h2>Continuous step-free chain</h2>')+'<ol>'+legs.map((l,i)=>'<li><b>'+l+'</b><p>'+[s.a?'Street entrance · take Lift A down to the concourse.':'Street entrance · steps at A interrupt access.',s.b?'Concourse · follow the signs 24 m east and take Lift B to rail level.':'Concourse · steps at B interrupt access.', 'From Lift B walk '+dist[s.j]+' m right. '+desc[s.j]+'.'][i]+'</p></li>').join('')+'</ol><p>Practice diagram only. No live accessibility information. Walking distance excluding lift travel · '+(24+dist[s.j])+' m.</p>'+A(2,'Change boarding zone')+(s.a&&s.b&&s.j===1?B('print','Print note'):'')+'</div>'
  return art+'<section>'+[
  `<h1>Oak station</h1><p>Find a continuous step-free route from the entrance to a train. Start on the street and check both vertical links.</p>${legs.map(l=>`<article>${l}</article>`).join('')}${A(1,'Choose connections')}`,
- `<h1>Two changes of level</h1><article><h2>A · Down one</h2>${group(opts.map(x=>x+' A'),'a',s.a)}</article><article><h2>B · Down two</h2>${group(opts.map(x=>x+' B'),'b',s.b)}</article><p>Both lifts are operating in this fictional station. Each replaces one set of steps.</p>${A(2)}`,
- `<h1>Boarding line</h1><aside>${group(zones,'j',s.j)}</aside><p class="level">${['Step up to the train','Same height and joined surface','Open space at the threshold'][s.j]}</p><p>Reaching the platform is only part of this exercise. Choose the level zone.</p>${A(3)}`,
- `<h1>Access note</h1><ol>${legs.map(l=>`<li>${l}</li>`).join('')}</ol>`+(!s.a||!s.b?bad('Stairs remain at '+(!s.a?'A':'B')+'.',1):s.j!==1?bad('Boarding is not level.',2):'<p class="level">Continuous step-free chain</p><p>Practice diagram only. No live accessibility information.</p>'+B('print','Print note'))][r]+'</section>'
+ `<h1>Two changes of level</h1><article><h2>A · Down one</h2>${group(opts.map(x=>x+' A'),'a',s.a)}</article><article><h2>B · Down two</h2>${group(opts.map(x=>x+' B'),'b',s.b)}</article><p>Both lifts are operating in this fictional station. Each replaces one set of steps.</p>${A(2)}`][r]+'</section>'
 }
-
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);const next=b||$('main [data-act=undo]')||$('main a')||root;next.focus({preventScroll:true});const box=next.getBoundingClientRect();if(box.top<0||box.bottom>innerHeight)next.scrollIntoView({block:'nearest'})}
 }
-function route(){
+function route(initial){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)
  document.title=labels[r]+' · Level by Level · Design demo'
  document.body.dataset.route=ids[r]
  all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
- draw();root.focus({preventScroll:true});scrollTo(0,0)
+ draw();if(initial!==true)root.focus({preventScroll:true});scrollTo(0,0)
 }
 document.addEventListener('click',e=>{
  let b=e.target.closest('[data-act]')
  if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
  let a=b.dataset.act
- if(a==='skip'){root.focus();return}
+ if(a==='skip'){root.focus();root.scrollIntoView();return}
  if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
  if(a==='print'){window.print();return}
  let m=act(a,Number(a.slice(1)))
  draw(a);$('#status').textContent=m||b.innerText+' updated'
 })
-window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route(true)
 </script></body></html>

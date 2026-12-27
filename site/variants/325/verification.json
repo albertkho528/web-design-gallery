@@ -1,151 +1,275 @@
 {
   "id": "325",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Parcel plan",
+    "Trace",
+    "Permissions",
+    "Crossings"
+  ],
+  "flow": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#trace",
+      "stage": "editor",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 5,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#permissions",
+      "stage": "invalid",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#crossings",
+      "stage": "result",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#trace",
+      "stage": "restored",
+      "tabStops": 8,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#permissions",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#crossings",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#trace",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#permissions",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#crossings",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#trace",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#permissions",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#crossings",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#trace",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#permissions",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#trace",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#permissions",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#crossings",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#trace",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#permissions",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#trace",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#permissions",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#crossings",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#trace",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#permissions",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 undo undo step2 step3 @2 commit",
+      "revised": "undo @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 undo undo step2 step3 @2 commit",
+      "revised": "undo @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@1 undo undo step2 step3 @2 commit",
+      "revised": "undo @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 undo undo step2 step3 @2 commit",
+      "revised": "undo @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
-    "Parcel plan",
-    "Trace",
-    "Permissions",
-    "Crossings"
-  ],
-  "flow": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
-  "steps": [
-    ">trace",
-    "step1",
-    "step3",
-    ">permissions",
-    "!",
-    "@1",
-    "undo",
-    "undo",
-    "step2",
-    "step3",
-    "@2",
-    "commit",
-    "=Meadow"
+  "branches": [
+    [
+      "@1 step1 step1 @2 commit",
+      false
+    ],
+    [
+      "@1 step1 step2 @2 commit",
+      false
+    ],
+    [
+      "@1 step1 step3 @2 commit",
+      false
+    ],
+    [
+      "@1 step2 step1 @2 commit",
+      false
+    ],
+    [
+      "@1 step2 step2 @2 commit",
+      false
+    ],
+    [
+      "@1 step2 step3 @2 commit",
+      true
+    ],
+    [
+      "@1 step3 step1 @2 commit",
+      false
+    ],
+    [
+      "@1 step3 step2 @2 commit",
+      false
+    ],
+    [
+      "@1 step3 step3 @2 commit",
+      false
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "d453e2d9fd0be4be79acd7b312c39f6d2ba10810e1854a633cfc7e7761594d60"
 }

@@ -6,15 +6,15 @@
   "audience": "Neighbourhood riders",
   "style": "Botanical wheel clusters",
   "visualLanguage": "Botanical wheel clusters",
-  "layout": "Capacity rosettes and a carried bike",
-  "interaction": "Rebalance three docks one bicycle at a time",
-  "task": "Rebalance three docks one bicycle at a time",
+  "layout": "Petal inventory, one-bike journey planner, ride log and reversible gap check",
+  "interaction": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
+  "task": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
   "goal": "Pickup",
-  "intent": "Rebalance three docks one bicycle at a time",
+  "intent": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
   "purpose": "Move people and goods",
-  "strengths": "Rebalance three docks one bicycle at a time",
+  "strengths": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
   "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-  "rationale": "Represent surplus and shortage as visible inventory. Rebalance three docks one bicycle at a time.",
+  "rationale": "Represent surplus and shortage as visible inventory. Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
   "motion": "Static",
   "references": [
     "https://help.citibikenyc.com/hc/en-us/articles/50459504843149-Bike-Angels"
@@ -61,7 +61,7 @@
     }
   ],
   "density": "Medium",
-  "desktopNotes": "Capacity rosettes and a carried bike",
-  "mobileNotes": "Follow Pickup and Return using the compact navigation. Prevent empty pickups and full returns.",
+  "desktopNotes": "Petal inventory, one-bike journey planner, ride log and reversible gap check",
+  "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
   "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
 }

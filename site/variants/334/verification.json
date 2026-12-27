@@ -1,147 +1,207 @@
 {
   "id": "334",
-  "views": [
-    {
-      "width": 320,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#sky",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#hillside",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#travel-diary",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#sky",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#hillside",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#travel-diary",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#sky",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#hillside",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#travel-diary",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#sky",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#hillside",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#travel-diary",
-      "pass": true
-    }
-  ],
-  "tasks": [
-    {
-      "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    }
-  ],
+  "flow": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections",
   "features": [
-    "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
     "Sea",
     "Sky",
     "Hillside",
     "Travel diary"
   ],
-  "flow": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
-  "steps": [
-    "evap",
-    ">sky",
-    "cool",
-    ">hillside",
-    "fall1",
-    "!",
-    "fall0",
-    "commit",
-    "=Rainfall"
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sky",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#hillside",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel-diary",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sky",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#hillside",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel-diary",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#sky",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#hillside",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel-diary",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sky",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#hillside",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel-diary",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "axe": [
+    {
+      "width": 320,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "changed",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "changed",
+      "violations": []
+    }
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
-  "localOnly": true,
-  "offline": true
+  "localOnly": true
 }

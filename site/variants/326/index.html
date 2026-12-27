@@ -1,19 +1,43 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offpeak Theatre</title><link rel="icon" href="data:,"><style>:root{--bg:#161729;--ink:#fdf7f5;--accent:#f8e783;--paper:#191529}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
 
-header{border-bottom:0}.brand{font:italic 30px Georgia}.stage{display:flex;gap:15px;align-items:end;background:linear-gradient(#27274a,#303058);padding:24px 6%;border-radius:50% 50% 0 0;border-bottom:8px double #e4cc72;min-height:320px}.bar{flex:1;text-align:center;font-size:16px}.bar div{background:repeating-linear-gradient(0deg,#b0baff 0 20px,transparent 20px 23px);margin:5px auto;width:80%}.hot div{background:repeating-linear-gradient(0deg,#fb967d 0 20px,transparent 20px 23px)}h1{font:italic clamp(44px,6vw,110px)/1 Georgia}.history{margin:auto;text-align:center}.history article{border:5px double #f8e783;padding:24px}button{border-radius:25px}</style></head><body>
-<a class="skip" href="#content">Skip to content</a><header><div class="brand">Offpeak Theatre</div><nav aria-label="Site"><a href="#home">Load skyline</a><a href="#rehearsal">Rehearsal</a><a href="#performance">Performance</a><a href="#playbills">Playbills</a></nav><small>Fictional demo · 326</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Offpeak Theatre</h1><p>Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
+header{border-bottom:0}.brand{font:italic 30px Georgia}.stage{display:flex;gap:15px;align-items:end;background:linear-gradient(#27274a,#303058);padding:24px 6%;border-radius:50% 50% 0 0;border-bottom:8px double #e4cc72;min-height:320px}.bar{flex:1;text-align:center;font-size:16px}.bar div{background:repeating-linear-gradient(0deg,#b0baff 0 20px,transparent 20px 23px);margin:5px auto;width:80%}.hot div{background:repeating-linear-gradient(0deg,#fb967d 0 20px,transparent 20px 23px)}h1{font:italic clamp(44px,6vw,110px)/1 Georgia}.history{margin:auto;text-align:center}.history article{border:5px double #f8e783;padding:24px}button{border-radius:25px}:where(main,article,aside,section,nav,footer,header,div,fieldset,figure)>*{min-width:0}
+button,.go{white-space:normal;overflow-wrap:anywhere}
+:where(a,button,input,summary,#alert):focus-visible{position:relative;z-index:3;outline:3px solid #111!important;outline-offset:3px;box-shadow:0 0 0 8px white!important}
+.skip:focus-visible{position:absolute}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:left}
+caption{text-align:left;margin-bottom:1em;font-weight:bold}td,th{padding:.6em .35em;border-bottom:1px solid}
+fieldset{min-width:0}legend{font-weight:bold}
+figure{margin:0}figcaption{margin:.7em 0}button:disabled{opacity:.72;cursor:default}
+@media(max-width:530px){table{font-size:.88rem;table-layout:fixed}.actions button{max-width:100%}.history article p{font-size:1rem}}
+.run{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw}.order{padding:0;list-style:none;text-align:left}.order li{border-left:4px solid #f8e783;background:#262748;padding:1em;margin:.5em 0}.order h2{font:italic 1.5em Georgia;margin:.25em 0}.marks{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:.5em 0}.marks span{height:14px;border:1px solid #a7a8c7}.marks .used{background:#a7baff}.marks .excess{background:#ff917d}.run button{font-size:.95em}
+@media(max-width:780px){.run{grid-template-columns:auto}}
+</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Offpeak Theatre</div><nav aria-label="Site"><a href="#home">Load skyline</a><a href="#rehearsal">Rehearsal</a><a href="#performance">Performance</a><a href="#playbills">Playbills</a></nav><small>Fictional demo · 326</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Offpeak Theatre</h1><p>Move each stage cue between acts and keep the peak within five fictional tokens while preserving the show total.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
 <footer><a href="#home">↑ Load skyline</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
 <dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Offpeak Theatre in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
 <script>'use strict';
 const meta={"brand": "Offpeak Theatre", "id": 326, "paths": ["home", "rehearsal", "performance", "playbills"], "labels": ["Load skyline", "Rehearsal", "Performance", "Playbills"], "end": "Each playbill records a balanced performance. The units are invented load tokens, not electrical guidance."};
-const start={haze:1,film:1},acts=['Act I','Act II','Act III'];
+// EMPTY Set the rehearsal cues and save a balanced program. This tab keeps one playbill per running order.
+const start={haze:1,film:1},acts=['Act I','Act II','Act III'],scenes=['Ensemble','Solo','Curtain']
+const domain=v=>int(v.haze,0,2)&&int(v.film,0,2),upgrade=v=>v
 const values=()=>[3,4,2].map((x,i)=>x+2*(s.haze===i)+2*(s.film===i));
 function stage(){return '<div class="stage">'+values().map((x,i)=>`<div class="bar ${x>5?'hot':''}"><b>${x}/5</b><div style="height:${x*23}px"></div>${acts[i]}</div>`).join('')+'</div>'}
-function render(r){return !r?`<h1>Move the peak.</h1><div class="pair">${stage()}<section><small>Repertory / Power puzzle</small><h2>Three acts, five tokens each.</h2><p>The base show needs 3, 4 and 2 tokens. Two optional cues each need another two. Both are scheduled in the middle act.</p>${link(1,'Change cue times')}<p class="rule">A taller column means a busier act. Moving a cue leaves the evening total unchanged.</p></section></div>`:r===1?`<h1>Cue rehearsal</h1><div class="pair"><section><h2>Haze · 2 tokens</h2><div role="group" aria-label="Haze">${picks('haze',acts,s.haze)}</div><h2>Film · 2 tokens</h2><div role="group" aria-label="Film">${picks('film',acts,s.film)}</div>${link(2,'Run the show')}</section>${stage()}</div>`:`<h1>Performance check</h1>${values().map((v,i)=>`<div class="rule row"><strong>${acts[i]}</strong><span>${['Ensemble','Solo','Curtain'][i]} ${s.haze===i?'+ Haze':''} ${s.film===i?'+ Film':''}</span><b>${v} tokens / ${v>5?'Over limit':'Within limit'}</b></div>`).join('')}${link(1,'Rehearse again') }${commit('Save local playbill')}`}
-function act(a,k){s[a]=k}
+function cues(t){return acts.map((v,i)=>[t.haze===i?'Haze':'',t.film===i?'Film':''].filter(Boolean).join(' + ')||'Base only')}
+function track(t){return '<ol class=order>'+acts.map((x,i)=>{let n=[3,4,2][i]+2*(t.haze===i)+2*(t.film===i);return `<li><small>${x} · ${scenes[i]}</small><h2>${cues(t)[i]}</h2><div class=marks>${list(8,k=>'<span class="'+(k<n?(k<5?'used':'excess'):'')+'"></span>')}</div><b>${n} tokens · ${n>5?'Over by '+(n-5):'Within limit'}</b></li>`}).join('')+'</ol>'}
+function cue(id,name){let v=s[id];return `<section class=rule><h2>${name} · 2 tokens</h2>${group(name+' placement',acts.map((x,i)=>named(id+i,x,name,v===i)).join(''))}<div class=actions>${v>0?b(id+'early','Move '+name+' earlier'):''}${v<2?b(id+'late','Move '+name+' later'):''}</div></section>`}
+function render(r){
+ if(!r)return `<h1>Move the peak.</h1><div class="pair">${stage()}<section><small>Repertory / Power puzzle</small><h2>Three acts, five tokens each.</h2><p>The base show needs 3, 4 and 2 tokens. Both movable cues begin in Act II and each takes two tokens.</p>${link(1,'Change cue times')}<p class="rule">A taller column means a busier act. Moving a cue leaves the evening total unchanged.</p></section></div>`
+ if(r===1)return `<small>Call sheet / Studio 13</small><h1>Cue rehearsal</h1><div class=run><div>${cue('haze','Haze')}${cue('film','Film')}</div><section aria-live=polite><h2>Running order</h2>${track(s)}<p>Peak ${Math.max(...values())} · 13 tokens across the evening. Only five fit in an act.</p>${link(2,'Run the show')}</section></div>`
+ return '<h1>Performance check</h1>'+values().map((v,i)=>`<div class="rule row"><strong>${acts[i]}</strong><span>${scenes[i]} / ${cues(s)[i]}</span><b>${v} tokens / ${v>5?'Over limit':'Within limit'}</b></div>`).join('')+link(1,'Rehearse again')+commit('Save local playbill')+'<p>One local copy per cue order. Saving the same order opens its existing entry.</p>'
+}
+function act(a,k){let key=a.startsWith('film')?'film':'haze';s[key]=a.endsWith('early')?s[key]-1:a.endsWith('late')?s[key]+1:k}
 function finish(){if(Math.max(...values())>5)return fail('An act is over five. Keep the middle act free and split the cues.');done('13 tokens · Peak '+Math.max(...values()),'Haze in '+acts[s.haze]+', film in '+acts[s.film]+'. Act totals · '+values().join(' / '))}
-function receipt(t){return "<p>"+[3,4,2].map((v,i)=>acts[i]+" · "+(v+2*(t.haze===i)+2*(t.film===i))).join(" / ")+"</p>"}
+function receipt(t){return track(t)}
+
+function named(id,label,context,on=null){return b(id,label,on).replace('<button','<button aria-label="'+label+' · '+context+'"')}
+const int=(v,a,z)=>Number.isInteger(v)&&v>=a&&v<=z,arrOK=(v,max)=>Array.isArray(v)&&v.every(i=>int(i,0,max))&&new Set(v).size===v.length
+const group=(label,items)=>'<div role="group" aria-label="'+label+'" class="actions">'+items+'</div>'
 
 const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
 let s=structuredClone(start),records=[],page=0;
@@ -22,7 +46,7 @@ const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
 const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
 function validDraft(value){
  if(!value || typeof value!=='object' || Array.isArray(value))return false;
- if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ if(!domain(value))return false; if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
  return Object.entries(value).every(([k,v])=>{
   if(k==='message'||k==='note')return plainText(v);
   if(k==='chapter')return choice(v);
@@ -34,6 +58,10 @@ function validDraft(value){
 }
 try{
  const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && Array.isArray(previous.records)){
+  if(previous.s)previous.s=upgrade(previous.s,false)
+  for(let r of previous.records)if(r&&r.model)r.model=upgrade(r.model,true)
+ }
  if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
   s=previous.s;
   records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
@@ -49,9 +77,9 @@ const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
 function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
 function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
 function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
-function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+function done(title,detail){if(records.some(r=>r.model.haze===s.haze&&r.model.film===s.film)){go(3);return}records.unshift({title,detail,model:structuredClone(s)});go(3)}
 function archive(){
-return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Set the rehearsal cues and save a balanced program. This tab keeps one playbill per running order.</p>'}<div class="actions">${records.length?b('fresh','Start another'):link(1,'Open '+meta.labels[1]) }${link(0,'Return to '+meta.labels[0])}</div></section>`}
 function draw(focus){
  q('main').innerHTML=page===3?archive():render(page);
  if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}

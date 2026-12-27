@@ -1,149 +1,299 @@
 {
   "id": "322",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Offer wall",
+    "Packing bench",
+    "Handover",
+    "Statement"
+  ],
+  "flow": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#packing-bench",
+      "stage": "editor",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#handover",
+      "stage": "invalid",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#statement",
+      "stage": "result",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#packing-bench",
+      "stage": "restored",
+      "tabStops": 7,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#handover",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#statement",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#packing-bench",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#handover",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#statement",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 8,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#packing-bench",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#handover",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#statement",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#packing-bench",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#handover",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#packing-bench",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#handover",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#statement",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#packing-bench",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#handover",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#packing-bench",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#handover",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#statement",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#packing-bench",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#handover",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 back0 take1 take1 take2 @2 commit",
+      "revised": "back1 @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 back0 take1 take1 take2 @2 commit",
+      "revised": "back1 @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@1 back0 take1 take1 take2 @2 commit",
+      "revised": "back1 @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 back0 take1 take1 take2 @2 commit",
+      "revised": "back1 @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
-    "Offer wall",
-    "Packing bench",
-    "Handover",
-    "Statement"
-  ],
-  "flow": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
-  "steps": [
-    ">packing-bench",
-    "take0",
-    "take1",
-    "@2",
-    "!",
-    "@1",
-    "take1",
-    "take2",
-    ">handover",
-    "commit",
-    "=4 crates"
+  "branches": [
+    [
+      "@1 take2 take2 take2 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take1 take2 take2 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take1 take1 take2 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take1 take1 take1 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take1 take1 take1 take1 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take2 take2 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take1 take2 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take1 take1 take2 @2 commit",
+      true
+    ],
+    [
+      "@1 take0 take1 take1 take1 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take0 take2 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take0 take1 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take0 take1 take1 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take0 take0 take2 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take0 take0 take1 @2 commit",
+      false
+    ],
+    [
+      "@1 take0 take0 take0 take0 @2 commit",
+      false
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "5c0d6ac652eefa47c4b64683424b580ec3322d5c86c36b64675c5cdee2fc256e"
 }

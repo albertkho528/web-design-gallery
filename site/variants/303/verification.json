@@ -1,101 +1,168 @@
 {
   "id": "303",
+  "browser": "156.0.8078.79",
+  "flows": [
+    "@1 a1 @2 j1 @3 ?Stairs_remain_at_B",
+    "@1 b1 @2 j1 @3 ?Continuous_step-free_chain ?Lift_A ?Lift_B ?Zone_2 ?62_m",
+    "@2 j2 @3 ?Boarding_is_not_level"
+  ],
+  "widths": {
+    "1440": {
+      "routes": [
+        "home",
+        "lifts",
+        "platform",
+        "access-note"
+      ],
+      "axe": [
+        "home",
+        "lifts",
+        "platform",
+        "access-note",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "320": {
+      "routes": [
+        "home",
+        "lifts",
+        "platform",
+        "access-note"
+      ],
+      "axe": [
+        "home",
+        "lifts",
+        "platform",
+        "access-note",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "768": {
+      "routes": [
+        "home",
+        "lifts",
+        "platform",
+        "access-note"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "390": {
+      "routes": [
+        "home",
+        "lifts",
+        "platform",
+        "access-note"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    }
+  },
   "features": [
-    "Find a continuous step-free chain to a level boarding zone",
     "Floors",
     "Lifts",
     "Platform",
     "Access note"
   ],
-  "flow": "Find a continuous step-free chain to a level boarding zone",
+  "flow": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
   "views": [
     {
-      "path": "index.html#home",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#lifts",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#platform",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#access-note",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#lifts",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#platform",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#access-note",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#lifts",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#platform",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#access-note",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#lifts",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#platform",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#access-note",
+      "pass": true
+    },
+    {
       "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#lifts",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#platform",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#access-note",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#lifts",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#platform",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#access-note",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
-      "pass": true
-    },
-    {
       "width": 1440,
       "pass": true
     },
@@ -105,6 +172,10 @@
     },
     {
       "width": 768,
+      "pass": true
+    },
+    {
+      "width": 390,
       "pass": true
     }
   ],

@@ -7,19 +7,19 @@
   "audience": "Students",
   "style": "Circular water vignettes and story chapters",
   "visualLanguage": "Circular water vignettes and story chapters",
-  "layout": "Sea / sky / hillside / travel diary",
+  "layout": "Illustrated sea, stacked air layers and branching hillside",
   "goal": "Follow a drop through evaporation, condensation and precipitation",
   "intent": "Sky",
-  "interaction": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
-  "task": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "interaction": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections",
+  "task": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections",
   "strengths": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Connect water stores through named transfers. Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+  "rationale": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.usgs.gov/water-science-school/water-cycle",
-      "takeaway": "Connect water stores through named transfers."
+      "takeaway": "Illustrated sea, stacked air layers and branching hillside"
     }
   ],
   "references": [
@@ -54,7 +54,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Circular water vignettes and story chapters / Sea / sky / hillside / travel diary",
+  "desktopNotes": "Illustrated sea, stacked air layers and branching hillside",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

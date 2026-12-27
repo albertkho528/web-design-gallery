@@ -1,79 +1,138 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pocket Basin</title><link rel="icon" href="data:,"><style>:root{--bg:#f4f2ee;--ink:#222d43;--accent:#1832aa;--paper:#ffffff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
 
-header{background:#1832aa;color:white}.brand{font-weight:900;text-transform:uppercase}main{background-image:linear-gradient(#d4d9e6 1px,transparent 1px),linear-gradient(90deg,#d4d9e6 1px,transparent 1px);background-size:32px 32px}h1{font-size:clamp(40px,6vw,92px)}.sketch{border:2px solid;background:#faf9f6;padding:22px}.sketch svg{max-height:360px}.actions button{background:white}.actions button[aria-pressed=true]{background:#1832aa}.history svg{max-width:580px}.history article{padding:25px;background:white}button{font-family:monospace}</style></head><body>
-<a class="skip" href="#content">Skip to content</a><header><div class="brand">Pocket Basin</div><nav aria-label="Site"><a href="#home">Street section</a><a href="#catchments">Catchments</a><a href="#rain-test">Rain test</a><a href="#sections">Sections</a></nav><small>Fictional demo · 335</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Pocket Basin</h1><p>Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
+header{background:#1832aa;color:white}.brand{font-weight:900;text-transform:uppercase}main{background-image:linear-gradient(#d4d9e6 1px,transparent 1px),linear-gradient(90deg,#d4d9e6 1px,transparent 1px);background-size:32px 32px}h1{font-size:clamp(40px,6vw,92px)}.sketch{border:2px solid;background:#faf9f6;padding:22px}.sketch svg{max-height:360px}.actions button{background:white}.actions button[aria-pressed=true]{background:#1832aa}.history svg{max-width:580px}.history article{padding:25px;background:white}button{font-family:monospace}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+fieldset{border:0;padding:0;margin:1em 0;min-width:0}legend{font-weight:bold;padding:0}fieldset .actions{margin:8px 0}button{line-height:1.3}button[aria-pressed=true]::before{content:'✓ ';font-family:Arial}#alert{margin:12px 0}#alert:focus{outline:3px solid #174ea0}#storage.warn{font-weight:bold;background:#ffe1d2;color:#681609;padding:7px}
+main>*{min-width:0}main>h1{margin-top:10px}.stack{display:grid;gap:12px}.stack>*{margin:0}article+article{margin-top:20px}.history{max-width:1120px}nav a[aria-current]{font-weight:bold}header .brand{color:inherit;text-decoration:none}footer button{color:inherit}button[disabled]{cursor:default}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,nav,dialog,button,.go,.skip,#alert{display:none!important}body{padding:0!important}article{break-inside:avoid}}
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:18px}.trial article{padding:20px;border:2px solid;background:#fff;margin:0}.drain{border-top:2px dotted #1832aa;padding:12px 0}.drain h3{font:700 18px monospace;margin:0}.drain ol{margin:6px 0}.drain li:last-child{color:#1832aa}main>p,legend{background:#faf9f6}main fieldset{padding:8px 0}.history article{border:2px solid}.trial article p{font-size:17px}
+@media(max-width:760px){.trial{grid-template-columns:1fr}.trial article{padding:14px}}
+</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Pocket Basin</div><nav aria-label="Site"><a href="#home">Street section</a><a href="#catchments">Catchments</a><a href="#rain-test">Rain test</a><a href="#sections">Sections</a></nav><small>Fictional demo · 335</small></header><div class="sr" role="status" id="live"></div><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Pocket Basin</h1><p>Compare two rain bed layouts in the same shower, then trace each branch to its outlet</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
 <footer><a href="#home">↑ Street section</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
 <dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Pocket Basin in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
 <script>'use strict';
 const meta={"brand": "Pocket Basin", "id": 335, "paths": ["home", "catchments", "rain-test", "sections"], "labels": ["Street section", "Catchments", "Rain test", "Sections"], "end": "Sections keep the two model branch loads, the selected beds and the remaining overflow. This is not a drainage design tool."};
-const start={beds:[]},plots=['A · West kerb','B · West yard','C · East lane','D · East yard'];
-function section(t){return svg(`<path d="M0 284H600V370H0Z" fill="#c29473"/><path d="M22 225V70H140V225M436 225V36H574V225" fill="#cdd3db" stroke="#213451" stroke-width="3"/>${list(4,i=>`<rect x="${39+120*(i%2)+Math.floor(i/2)*265}" y="252" width="83" height="46" fill="${t.beds.includes(i)?'#367857':'#eee6cd'}"/><text x="${81+120*(i%2)+Math.floor(i/2)*265}" y="330" font-size="24" text-anchor="middle">${'ABCD'[i]}</text>`)}<path d="M130 73V217L270 245V350M446 43V217L325 245V350" fill="none" stroke="#1832aa" stroke-width="11" stroke-dasharray="15 7"/><text x="211" y="99" font-size="25">W / E</text>`)}
-function render(r){let w=s.beds.filter(x=>x<2).length,e=s.beds.length-w;
-return !r?`<small>Urban water / Section A–A</small><h1>A place for rain</h1><div class="sketch">${section(s)}</div><div class="row space"><p>Two roofs each send three model units into separate drains. Each drain accepts one. Place a pair of beds to hold the excess upstream.</p>${link(1,'Place rain beds')}</div>`:r===1?`<h1>Catchment drawing</h1><div class="pair"><div class="sketch">${section(s)}</div><section><h2>Two beds available</h2><p>Each selected bed holds up to two units on its own side. Unused capacity cannot cross between branches.</p>${picks('bed',plots,s.beds)}<p>${w} west · ${e} east</p>${link(2,'Replay storm')}</section></div>`:`<h1>Storm replay</h1><div class="pair">${[w,e].map((x,i)=>`<section class="sketch"><small>${i?'East':'West'} / 3 units in</small><h2>${x?0:2} overflow</h2><p>${x} beds · ${Math.min(3,2*x)} captured · ${x>1?0:1} drained</p></section>`).join('')}</div><p class="space">Bare street · four overflow units. Target · none, with exactly two beds.</p>${link(1,'Revise sketch') }${commit('File section')}`}
-function act(a,k){toggle(s.beds,k)}
-function finish(){if(s.beds.length!==2)return fail('Use exactly two beds. Toggle a selected bed to remove it.');if(s.beds.every(i=>i<2)||s.beds.every(i=>i>=2))return fail('One branch still overflows. Move a bed across the street.');done('0 overflow units',s.beds.map(i=>plots[i]).join(' + ')+'. Each branch held two and drained one. Baseline overflow was four units.')}
-function receipt(t){return section(t)}
-
-const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
-let s=structuredClone(start),records=[],page=0;
-// Only restore this exercise's typed fields and plain-text history.
-const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
-const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
-function validDraft(value){
- if(!value || typeof value!=='object' || Array.isArray(value))return false;
- if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
- return Object.entries(value).every(([k,v])=>{
-  if(k==='message'||k==='note')return plainText(v);
-  if(k==='chapter')return choice(v);
-  if(!Object.hasOwn(start,k))return false;
-  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
-  if(typeof start[k]==='boolean')return typeof v==='boolean';
-  return choice(v);
- });
-}
-try{
- const previous=JSON.parse(sessionStorage.getItem(key));
- if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
-  s=previous.s;
-  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
- }
-}catch{}
-function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
+function section(t){return svg(`<path d="M0 284H600V370H0Z" fill="#c29473"/><path d="M22 225V70H140V225M436 225V36H574V225" fill="#cdd3db" stroke="#213451" stroke-width="3"/>${list(4,i=>`<rect x="${39+120*(i%2)+Math.floor(i/2)*265}" y="252" width="83" height="46" fill="${t.beds.includes(i)?'#367857':'#eee6cd'}"/><text x="${81+120*(i%2)+Math.floor(i/2)*265}" y="330" fill="#161611" font-size="24" text-anchor="middle">${'ABCD'[i]}</text>`)}<path d="M130 73V217L270 245V350M446 43V217L325 245V350" fill="none" stroke="#1832aa" stroke-width="11" stroke-dasharray="15 7"/><text x="211" y="99" font-size="25">W / E</text>`)}
 const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
 const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
 const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
-const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button>`;
 const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
 const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
 function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
-function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
-function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
-function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+const start={beds:[],other:[],rain:0,pick:-1},required=['beds'],plots=['A · West kerb','B · West yard','C · East lane','D · East yard'],rain=[[3,3],[2,3],[3,2]],showers=['Even · 3 + 3','East-heavy · 2 + 3','West-heavy · 3 + 2']
+const refine=t=>setOK(t.beds,3)&&setOK(t.other,3)&&valid(t.rain,2,0)&&valid(t.pick,1)
+function calc(beds,i,storm=s.rain){
+ const input=rain[storm][i],slots=beds.filter(k=>Math.floor(k/2)===i),held=Math.min(slots.length*2,input),out=Math.min(1,input-held)
+ return {input,held,out,loss:input-held-out,slots}
+}
+const names=['West','East'],label=xs=>xs.map(k=>plots[k]).join(' + ')||'Bare street'
+const total=(arr,j=s.rain)=>[0,1].reduce((a,k)=>a+calc(arr,k,j).loss,0)
+function ledger(arr,j){
+ return names.map((n,i)=>{
+  let {input,held,out,loss,slots}=calc(arr,i,j)
+  return '<section class="drain"><h3>'+n+' · '+input+' in</h3><ol><li>'+ (slots.map((v,k)=>'ABCD'[v]+' retains '+Math.max(0,Math.min(input-2*k,2))).join(', ')||'No beds')+'</li><li>'+held+' retained → '+(input-held)+' left</li><li>Drain takes '+out+'</li><li><b>'+loss+' overflow</b></li></ol></section>'
+ }).join('')
+}
+function plans(t){return [t.beds,t.other].map((a,i)=>'<article><h2>Layout '+(i?'II':'I')+' · '+total(a,t.rain)+' spill</h2>'+para(label(a))+ledger(a,t.rain)+'</article>').join('')}
+function render(r){
+ if(!r)return '<small>Urban water / Section A–A</small>'+title('A place for rain')+bar(section(s),'sketch')+bar(para('Two roofs feed separate drains. Each drain takes one unit. Place a pair of beds to hold the excess upstream, then test an alternative.')+link(1,'Place rain beds'),'row space')
+ if(r===1)return title('Draw two alternatives')+para('Use two beds per layout. A and B feed west. C and D feed east. Beds hold two units each and cannot share unused capacity across branches.')+bar([s.beds,s.other].map((xs,i)=>'<section class="sketch">'+section({beds:xs})+group('Layout '+(i?'II':'I')+' · '+xs.length+' / 2',i?'other':'bed',plots,xs)+para(label(xs))+'</section>').join(''),'pair')+link(2,'Replay storm')
+ return title('Rain test')+group('Synthetic shower · West + East','rain',showers,s.rain)+para('Without beds, '+total([])+' units spill. Follow each branch from roof to drain. Compare two different layouts under this same shower.')+bar(plans(s),'trial')+group('File a layout with no overflow','pick',['Layout I','Layout II'],s.pick)+link(1,'Revise beds')+commit('File section')
+}
+function act(a,k){
+ if(a==='pick'){s.pick=k;return}
+ if(a==='rain')s.rain=k
+ else {let xs=a==='bed'?s.beds:s.other;toggle(xs,k);xs.sort();message=label(xs)}
+ s.pick=-1
+}
+function finish(){
+ if(s.beds.length!==2||s.other.length!==2)return fail('Use exactly two beds in each layout.')
+ if([...s.beds].sort().join()===[...s.other].sort().join())return fail('Move a bed so the trials differ.')
+ if(s.pick<0)return fail('Choose which layout to file.')
+ const xs=s.pick?s.other:s.beds
+ if(total(xs))return fail('One branch still overflows. Move a bed across the street or choose a balanced layout.')
+ done('0 overflow units · Layout '+(s.pick?'II':'I'),showers[s.rain]+' · '+label(xs)+'. Bare street overflow was '+total([])+'. The alternate layout spilled '+total(s.pick?s.beds:s.other)+' units. Synthetic comparison only.')
+}
+function receipt(t){return t.pick<0?section(t):bar(plans(t),'trial')}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id
+const group=(legend,id,labels,val)=>'<fieldset><legend>'+legend+'</legend>'+picks(id,labels,val)+'</fieldset>'
+const para=t=>'<p>'+t+'</p>',title=t=>'<h1 tabindex="-1">'+t+'</h1>',bar=(v,c='actions')=>'<div class="'+c+'">'+v+'</div>'
+const clone=structuredClone,plain=v=>typeof v==='string'&&!/[<>]/.test(v)
+const valid=(n,max=8,min=-1)=>Number.isInteger(n)&&n>=min&&n<=max
+const setOK=(a,m)=>Array.isArray(a)&&a.every(n=>valid(n,m,0))&&new Set(a).size===a.length
+let s=clone(start),records=[],page=0,message='',warn=false
+function migrate(v){
+ if(!v||typeof v!=='object'||Array.isArray(v))return null
+ let obj=clone(start)
+ for(const k of Object.keys(start)){
+  if(!(k in v)){if(required.includes(k))return null;continue}
+  const x=v[k],base=start[k]
+  if(Array.isArray(base)?!Array.isArray(x)||!x.every(a=>valid(a,99)):typeof base==='boolean'?typeof x!=='boolean':typeof base==='string'?!plain(x):!valid(x,99999))return null
+  obj[k]=x
+ }
+ return refine(obj,v)?obj:null
+}
+function warning(t){q('#storage').className='warn';q('#storage').textContent=t}
+try{
+ const raw=JSON.parse(sessionStorage.getItem(key))
+ if(raw){
+  const draft=migrate(raw.s)
+  if(draft)s=draft;else warn=true
+  if(Array.isArray(raw.records))for(const x of raw.records){
+   const model=migrate(x?.model)
+   if(model&&plain(x.title)&&plain(x.detail))records.push({title:x.title,detail:x.detail,model});else warn=true
+  }else warn=true
+ }
+ if(warn)warning('Some invalid data could not be opened. Reset to resume saving. Until then, changes are temporary.')
+}catch(e){warn=e.name==='SyntaxError';warning(warn?'Unreadable demo. Reset to resume saving.':'Memory only. Reload clears work.')}
+function save(){
+ if(warn)return
+ try{sessionStorage.setItem(key,JSON.stringify({s,records}));q('#storage').className='';q('#storage').textContent='Local to this tab · Fictional exercise only'}
+ catch{warning('Memory only. Reload may restore older work.')}
+}
+function fail(t){const x=q('#alert');x.textContent=t;x.focus();return false}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i];return false}
+function done(t,d){records.unshift({title:t,detail:d,model:clone(s)});go(3)}
+const exportBtn=i=>b('export'+i,'Download entry '+(records.length-i)+' · JSON')
+const restart=()=>bar(b('fresh',meta.id===331?'New exercise':'Start another')+link(0,meta.labels[0]))
 function archive(){
-return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+ return '<section class="history">'+title(meta.labels[3])+para(meta.end)+(records.length?records.map((x,i)=>'<article><small>Entry '+(records.length-i)+' · Fictional</small><h2>'+x.title+'</h2>'+para(x.detail)+receipt(x.model,i)+bar(b('restore'+i,'Reopen entry '+(records.length-i))+exportBtn(i))+'</article>').join(''):para('No entries yet. Begin with '+meta.labels[0]+'.')+link(0,'Begin'))+restart()+'</section>'
+}
 function draw(focus){
- q('main').innerHTML=page===3?archive():render(page);
- if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+ const html=page===3?(typeof book==='function'?book():archive()):render(page)
+ q('main').innerHTML='<p id="alert" role="alert" tabindex="-1"></p>'+html
+ if(focus)(q('[data-do="'+focus+'"]')||q('h1')).focus()
+ q('#live').textContent=message||q('h1').textContent
 }
 function route(){
- page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
- all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
- document.title=meta.labels[page]+' · '+meta.brand;
- draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)))
+ all('header nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'))
+ document.title=meta.labels[page]+' · '+meta.brand
+ message='';draw();q('h1').focus({preventScroll:true});scrollTo(0,0)
 }
-history.scrollRestoration='manual';addEventListener('hashchange',route);
+history.scrollRestoration='manual';addEventListener('hashchange',route)
 document.addEventListener('click',e=>{
- let t=e.target.closest('[data-do]');if(!t)return;
- let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
- if(a==='reset')return q('dialog').showModal();
- if(a==='cancel')return q('dialog').close();
- if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
- if(a==='fresh'){s=structuredClone(start);go(0);return}
- if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
- if(a==='commit'){finish();return}
- if(act(a,k)!==false)draw(id);save()
-});
-q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+ const t=e.target.closest('[data-do]');if(!t)return
+ const id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'')
+ if(a==='reset')return q('dialog').showModal()
+ if(a==='cancel')return q('dialog').close()
+ if(a==='erase'){q('dialog').close();records=[];s=clone(start);warn=false;return go(0)}
+ if(a==='fresh'){s=clone(start);if(typeof newRound==='function')newRound();return go(0)}
+ if(a==='restore'){s=clone(records[k].model);return go(1)}
+ if(a==='export'){
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(new Blob([JSON.stringify({demo:meta.brand,fictional:true,...records[k]},null,2)],{type:'application/json'}))
+  link.download='practice-'+meta.id+'-'+(records.length-k)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);return
+ }
+ if(a==='commit'){finish();save();return}
+ message=''
+ if(act(a,k)!==false)draw(id)
+ save()
+})
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()}
 route()
 </script></body></html>

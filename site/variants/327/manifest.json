@@ -5,25 +5,30 @@
   "subsector": "Appliance comparison",
   "industry": "Appliance comparison",
   "audience": "Households",
-  "style": "Enamel labels with split watt readouts",
-  "visualLanguage": "Enamel labels with split watt readouts",
-  "layout": "Product strip / comparison / duty test / trials",
+  "style": "Ruled laundry diary",
+  "visualLanguage": "Ruled laundry diary",
+  "layout": "Household cycle diary, capacity groups and cumulative weekly comparisons",
   "goal": "Pair functionally equivalent appliances and model a usage scenario",
   "intent": "Comparison",
-  "interaction": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
-  "task": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
-  "strengths": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "interaction": "Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
+  "task": "Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
+  "strengths": "Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Use product class and capacity before comparing energy labels. Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+  "rationale": "Tie the calculation to a declared household cycle count. Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.energystar.gov/products",
       "takeaway": "Use product class and capacity before comparing energy labels."
+    },
+    {
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/house_simulation.pdf#page=55",
+      "takeaway": "Tie the calculation to a declared household cycle count."
     }
   ],
   "references": [
-    "https://www.energystar.gov/products"
+    "https://www.energystar.gov/products",
+    "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/house_simulation.pdf#page=55"
   ],
   "routes": [
     {
@@ -54,7 +59,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Enamel labels with split watt readouts / Product strip / comparison / duty test / trials",
+  "desktopNotes": "Household cycle diary, capacity groups and cumulative weekly comparisons",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

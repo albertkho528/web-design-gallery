@@ -1,149 +1,207 @@
 {
   "id": "335",
-  "views": [
-    {
-      "width": 320,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#catchments",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#rain-test",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#sections",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#catchments",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#rain-test",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#sections",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#catchments",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#rain-test",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#sections",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#catchments",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#rain-test",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#sections",
-      "pass": true
-    }
-  ],
-  "tasks": [
-    {
-      "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    }
-  ],
+  "flow": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet",
   "features": [
-    "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
     "Street section",
     "Catchments",
     "Rain test",
     "Sections"
   ],
-  "flow": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
-  "steps": [
-    ">catchments",
-    "bed0",
-    "bed1",
-    ">rain-test",
-    "!",
-    "@1",
-    "bed1",
-    "bed2",
-    "@2",
-    "commit",
-    "=0 overflow"
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#catchments",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain-test",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sections",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#catchments",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain-test",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sections",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#catchments",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain-test",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#sections",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#catchments",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain-test",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sections",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "axe": [
+    {
+      "width": 320,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "changed",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "changed",
+      "violations": []
+    }
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
-  "localOnly": true,
-  "offline": true
+  "localOnly": true
 }

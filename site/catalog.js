@@ -24465,15 +24465,15 @@ const catalog = [
     "audience": "Step-free travellers",
     "style": "Ink and apricot cutaway",
     "visualLanguage": "Ink and apricot cutaway",
-    "layout": "Lift shaft and floor index",
-    "interaction": "Find a continuous step-free chain to a level boarding zone",
-    "task": "Find a continuous step-free chain to a level boarding zone",
+    "layout": "Oak station cutaway, measured platform plan and numbered step-free itinerary",
+    "interaction": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
+    "task": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
     "goal": "Lifts",
-    "intent": "Find a continuous step-free chain to a level boarding zone",
+    "intent": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
     "purpose": "Move people and goods",
-    "strengths": "Find a continuous step-free chain to a level boarding zone",
+    "strengths": "Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
     "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-    "rationale": "Distinguish access to a platform from access to the vehicle. Find a continuous step-free chain to a level boarding zone.",
+    "rationale": "Distinguish access to a platform from access to the vehicle. Choose both lifts and verify the level boarding zone. Follow each fictional transfer with its distance.",
     "motion": "Static",
     "references": [
       "https://tfl.gov.uk/api/document/stepfreetubeguidemap1.pdf"
@@ -24520,8 +24520,8 @@ const catalog = [
       }
     ],
     "density": "Medium",
-    "desktopNotes": "Lift shaft and floor index",
-    "mobileNotes": "Follow Lifts and Platform using the compact navigation. Stairs or a gap break the chain.",
+    "desktopNotes": "Oak station cutaway, measured platform plan and numbered step-free itinerary",
+    "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
     "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
     "keywords": "transport travel logistics freight tourism delivery"
   },
@@ -24533,15 +24533,15 @@ const catalog = [
     "audience": "Neighbourhood riders",
     "style": "Botanical wheel clusters",
     "visualLanguage": "Botanical wheel clusters",
-    "layout": "Capacity rosettes and a carried bike",
-    "interaction": "Rebalance three docks one bicycle at a time",
-    "task": "Rebalance three docks one bicycle at a time",
+    "layout": "Petal inventory, one-bike journey planner, ride log and reversible gap check",
+    "interaction": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
+    "task": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
     "goal": "Pickup",
-    "intent": "Rebalance three docks one bicycle at a time",
+    "intent": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
     "purpose": "Move people and goods",
-    "strengths": "Rebalance three docks one bicycle at a time",
+    "strengths": "Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
     "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-    "rationale": "Represent surplus and shortage as visible inventory. Rebalance three docks one bicycle at a time.",
+    "rationale": "Represent surplus and shortage as visible inventory. Carry one bicycle at a time, revisit each ride and undo a transfer until three docks balance.",
     "motion": "Static",
     "references": [
       "https://help.citibikenyc.com/hc/en-us/articles/50459504843149-Bike-Angels"
@@ -24588,8 +24588,8 @@ const catalog = [
       }
     ],
     "density": "Medium",
-    "desktopNotes": "Capacity rosettes and a carried bike",
-    "mobileNotes": "Follow Pickup and Return using the compact navigation. Prevent empty pickups and full returns.",
+    "desktopNotes": "Petal inventory, one-bike journey planner, ride log and reversible gap check",
+    "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
     "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
     "keywords": "transport travel logistics freight tourism delivery"
   },
@@ -25281,15 +25281,15 @@ const catalog = [
     "audience": "Long-haul passengers",
     "style": "Sun and moon diptych",
     "visualLanguage": "Sun and moon diptych",
-    "layout": "Dual clocks and date ribbon",
-    "interaction": "Resolve an eastbound date change and mark the correct local arrival day and hour",
-    "task": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "layout": "Paired clocks, departure strips, two-day midnight trace and dated itinerary",
+    "interaction": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
+    "task": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
     "goal": "Flight",
-    "intent": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "intent": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
     "purpose": "Move people and goods",
-    "strengths": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+    "strengths": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
     "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-    "rationale": "Distinguish elapsed travel from local clock labels. Resolve an eastbound date change and mark the correct local arrival day and hour.",
+    "rationale": "Distinguish elapsed travel from local clock labels. Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
     "motion": "Static",
     "references": [
       "https://www.timeanddate.com/time/dateline.html"
@@ -25336,8 +25336,8 @@ const catalog = [
       }
     ],
     "density": "Medium",
-    "desktopNotes": "Dual clocks and date ribbon",
-    "mobileNotes": "Follow Flight and Calendar using the compact navigation. An incorrect local date or hour must be revised.",
+    "desktopNotes": "Paired clocks, departure strips, two-day midnight trace and dated itinerary",
+    "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
     "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
     "keywords": "transport travel logistics freight tourism delivery"
   },
@@ -25485,15 +25485,15 @@ const catalog = [
     "audience": "Museum learners",
     "style": "Layered blue section drawing",
     "visualLanguage": "Layered blue section drawing",
-    "layout": "Hydraulic chamber and sequence log",
-    "interaction": "Move a model boat through two water levels while maintaining equal levels at each open gate",
-    "task": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "layout": "Museum index, chamber section, ordered events and reversible replay",
+    "interaction": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
+    "task": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
     "goal": "Gates",
-    "intent": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "intent": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
     "purpose": "Move people and goods",
-    "strengths": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+    "strengths": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
     "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-    "rationale": "Use the chamber as the variable linking the two waterways. Move a model boat through two water levels while maintaining equal levels at each open gate.",
+    "rationale": "Use the chamber as the variable linking the two waterways. Move a fictional exhibit boat between model water levels and replay each gate and water event.",
     "motion": "Static",
     "references": [
       "https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work"
@@ -25540,8 +25540,8 @@ const catalog = [
       }
     ],
     "density": "Medium",
-    "desktopNotes": "Hydraulic chamber and sequence log",
-    "mobileNotes": "Follow Gates and Water using the compact navigation. Reject a gate opening across unequal water levels.",
+    "desktopNotes": "Museum index, chamber section, ordered events and reversible replay",
+    "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
     "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
     "keywords": "transport travel logistics freight tourism delivery"
   },
@@ -25621,23 +25621,33 @@ const catalog = [
     "audience": "Rail tourists",
     "style": "Alpine travel lithographs",
     "visualLanguage": "Alpine travel lithographs",
-    "layout": "Panorama windows and direction strip",
-    "interaction": "Choose a side for each scenic section and restore the correct sequence on reversal",
-    "task": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "layout": "Topographic station map, individual field observations and manually sequenced return spreads",
+    "interaction": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
+    "task": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
     "goal": "Landmarks",
-    "intent": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "intent": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
     "purpose": "Move people and goods",
-    "strengths": "Choose a side for each scenic section and restore the correct sequence on reversal",
+    "strengths": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
     "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-    "rationale": "Tell the rail journey through ordered landmarks. Choose a side for each scenic section and restore the correct sequence on reversal.",
+    "rationale": "Tell the rail journey through ordered landmarks. Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
     "motion": "Static",
     "references": [
-      "https://glacierexpress.ch/en/route"
+      "https://glacierexpress.ch/en/route",
+      "https://stamen.com/work/the-blue-greenway/",
+      "https://www.w3.org/WAI/tutorials/forms/grouping/"
     ],
     "research": [
       {
         "url": "https://glacierexpress.ch/en/route",
         "takeaway": "Tell the rail journey through ordered landmarks"
+      },
+      {
+        "url": "https://stamen.com/work/the-blue-greenway/",
+        "takeaway": "Pair an illustrated corridor with a list of named stops and individual observations."
+      },
+      {
+        "url": "https://www.w3.org/WAI/tutorials/forms/grouping/",
+        "takeaway": "Label the viewing choices by landmark and direction."
       }
     ],
     "collection": "Business collections",
@@ -25676,8 +25686,8 @@ const catalog = [
       }
     ],
     "density": "Medium",
-    "desktopNotes": "Panorama windows and direction strip",
-    "mobileNotes": "Follow Landmarks and Direction using the compact navigation. Wrong-side marks must be realigned.",
+    "desktopNotes": "Topographic station map, individual field observations and manually sequenced return spreads",
+    "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
     "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion.",
     "keywords": "transport travel logistics freight tourism delivery"
   },
@@ -25756,25 +25766,30 @@ const catalog = [
     "subsector": "Food cooperatives",
     "industry": "Food cooperatives",
     "audience": "Market stewards",
-    "style": "Bold tomato-red inventory tickets",
-    "visualLanguage": "Bold tomato-red inventory tickets",
-    "layout": "Offer wall / packing bench / handover / statement",
+    "style": "Tomato-red pickup tickets",
+    "visualLanguage": "Tomato-red pickup tickets",
+    "layout": "Timed offer board, individual kitchen stubs and editable load manifest",
     "goal": "Divide a finite surplus among stalls",
     "intent": "Packing bench",
-    "interaction": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
-    "task": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
-    "strengths": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+    "interaction": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
+    "task": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
+    "strengths": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Keep stall identity and location visible throughout allocation. Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+    "rationale": "Keep collection time and recipient context together on the handoff. Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
         "takeaway": "Keep stall identity and location visible throughout allocation."
+      },
+      {
+        "url": "https://support.foodrescue.us/hc/en-us/articles/7683827276563-FAQ",
+        "takeaway": "Keep collection time and recipient context together on the handoff."
       }
     ],
     "references": [
-      "https://www.ams.usda.gov/local-food-directories/farmersmarkets"
+      "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
+      "https://support.foodrescue.us/hc/en-us/articles/7683827276563-FAQ"
     ],
     "routes": [
       {
@@ -25805,7 +25820,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Bold tomato-red inventory tickets / Offer wall / packing bench / handover / statement",
+    "desktopNotes": "Timed offer board, individual kitchen stubs and editable load manifest",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -25824,25 +25839,30 @@ const catalog = [
     "subsector": "Agricultural archives",
     "industry": "Agricultural archives",
     "audience": "Archivists",
-    "style": "Engraved botanical specimen with marginalia",
-    "visualLanguage": "Engraved botanical specimen with marginalia",
-    "layout": "Plate drawer / fragments / attribution / accession",
+    "style": "Herbarium cabinet and two-colour marginalia",
+    "visualLanguage": "Herbarium cabinet and two-colour marginalia",
+    "layout": "Plate cabinet, optical comparator and provenance register",
     "goal": "Connect a separated fruit plate to a matching notebook using two independent marks",
     "intent": "Fragments",
-    "interaction": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
-    "task": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
-    "strengths": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+    "interaction": "Attach the plate’s marginal evidence to volume and leaf fields and rule out alternative notebooks by conflicting details.",
+    "task": "Attach the plate’s marginal evidence to volume and leaf fields and rule out alternative notebooks by conflicting details.",
+    "strengths": "Attach the plate’s marginal evidence to volume and leaf fields and rule out alternative notebooks by conflicting details.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Link a visual item to a catalogue record. Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
+    "rationale": "Distinguish an individual leaf from the larger archival unit it belongs to. Attach the plate’s marginal evidence to volume and leaf fields and rule out alternative notebooks by conflicting details.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.nal.usda.gov/",
         "takeaway": "Link a visual item to a catalogue record."
+      },
+      {
+        "url": "https://eap.bl.uk/sites/default/files/2022-07/Listing_guidelines_2019.pdf#page=5",
+        "takeaway": "Distinguish an individual leaf from the larger archival unit it belongs to."
       }
     ],
     "references": [
-      "https://www.nal.usda.gov/"
+      "https://www.nal.usda.gov/",
+      "https://eap.bl.uk/sites/default/files/2022-07/Listing_guidelines_2019.pdf#page=5"
     ],
     "routes": [
       {
@@ -25873,7 +25893,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Engraved botanical specimen with marginalia / Plate drawer / fragments / attribution / accession",
+    "desktopNotes": "Plate cabinet, optical comparator and provenance register",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -25892,25 +25912,30 @@ const catalog = [
     "subsector": "Produce inspection",
     "industry": "Produce inspection",
     "audience": "Trainees",
-    "style": "High contrast blue optical bench",
-    "visualLanguage": "High contrast blue optical bench",
-    "layout": "Sample tray / inspection / lot decision / tags",
+    "style": "Blue inspection grid and coral marks",
+    "visualLanguage": "Blue inspection grid and coral marks",
+    "layout": "Review stations, magnified specimen and linked exception tags",
     "goal": "Inspect each sample, mark exceptions and justify an invented appearance grade",
     "intent": "Inspection",
-    "interaction": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
-    "task": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
-    "strengths": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "interaction": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
+    "task": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
+    "strengths": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Separate grade descriptions from the act of classifying a lot. Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
+    "rationale": "Associate each classification with an identifiable subject and show examples of a decision boundary. Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.ams.usda.gov/grades-standards",
         "takeaway": "Separate grade descriptions from the act of classifying a lot."
+      },
+      {
+        "url": "https://help.zooniverse.org/getting-started/example/",
+        "takeaway": "Associate each classification with an identifiable subject and show examples of a decision boundary."
       }
     ],
     "references": [
-      "https://www.ams.usda.gov/grades-standards"
+      "https://www.ams.usda.gov/grades-standards",
+      "https://help.zooniverse.org/getting-started/example/"
     ],
     "routes": [
       {
@@ -25941,7 +25966,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "High contrast blue optical bench / Sample tray / inspection / lot decision / tags",
+    "desktopNotes": "Review stations, magnified specimen and linked exception tags",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -25960,25 +25985,30 @@ const catalog = [
     "subsector": "Farm access",
     "industry": "Farm access",
     "audience": "Land stewards",
-    "style": "Survey linen with dashed boundary lines",
-    "visualLanguage": "Survey linen with dashed boundary lines",
-    "layout": "Parcel plan / trace / permissions / crossings",
+    "style": "Dotted land register with parcel insets",
+    "visualLanguage": "Dotted land register with parcel insets",
+    "layout": "Dated permissions, route trace and leg evidence",
     "goal": "Trace connected farm access from gate to barn",
     "intent": "Trace",
-    "interaction": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
-    "task": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
-    "strengths": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+    "interaction": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
+    "task": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
+    "strengths": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Surface land records alongside a planning decision. Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+    "rationale": "Treat restrictions as dated conditions with a stated reason. Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.fsa.usda.gov/",
         "takeaway": "Surface land records alongside a planning decision."
+      },
+      {
+        "url": "https://www.eastsussex.gov.uk/leisure-tourism/discover-east-sussex/rights-of-way/east-sussex/temporary-path-closure/apply-temporary-path-closure",
+        "takeaway": "Treat restrictions as dated conditions with a stated reason."
       }
     ],
     "references": [
-      "https://www.fsa.usda.gov/"
+      "https://www.fsa.usda.gov/",
+      "https://www.eastsussex.gov.uk/leisure-tourism/discover-east-sussex/rights-of-way/east-sussex/temporary-path-closure/apply-temporary-path-closure"
     ],
     "routes": [
       {
@@ -26009,7 +26039,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Survey linen with dashed boundary lines / Parcel plan / trace / permissions / crossings",
+    "desktopNotes": "Dated permissions, route trace and leg evidence",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26028,25 +26058,30 @@ const catalog = [
     "subsector": "Energy literacy",
     "industry": "Energy literacy",
     "audience": "Community groups",
-    "style": "Indigo stage lights and vertical bars",
-    "visualLanguage": "Indigo stage lights and vertical bars",
-    "layout": "Load skyline / rehearsal / performance / playbills",
+    "style": "Indigo proscenium and cue strips",
+    "visualLanguage": "Indigo proscenium and cue strips",
+    "layout": "Cue list, running order and replayable local playbills",
     "goal": "Move two stage loads across three acts without exceeding the fictional stage cap",
     "intent": "Rehearsal",
-    "interaction": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
-    "task": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
-    "strengths": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+    "interaction": "Move each stage cue between acts and keep the peak within five fictional tokens while preserving the show total.",
+    "task": "Move each stage cue between acts and keep the peak within five fictional tokens while preserving the show total.",
+    "strengths": "Move each stage cue between acts and keep the peak within five fictional tokens while preserving the show total.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Present electricity demand by period. Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
+    "rationale": "Connect named cues with their place in an ordered show. Move each stage cue between acts and keep the peak within five fictional tokens while preserving the show total.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.eia.gov/energyexplained/electricity/",
         "takeaway": "Present electricity demand by period."
+      },
+      {
+        "url": "https://qlab.app/docs/v1/basic-concepts/",
+        "takeaway": "Connect named cues with their place in an ordered show."
       }
     ],
     "references": [
-      "https://www.eia.gov/energyexplained/electricity/"
+      "https://www.eia.gov/energyexplained/electricity/",
+      "https://qlab.app/docs/v1/basic-concepts/"
     ],
     "routes": [
       {
@@ -26077,7 +26112,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Indigo stage lights and vertical bars / Load skyline / rehearsal / performance / playbills",
+    "desktopNotes": "Cue list, running order and replayable local playbills",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26096,25 +26131,30 @@ const catalog = [
     "subsector": "Appliance comparison",
     "industry": "Appliance comparison",
     "audience": "Households",
-    "style": "Enamel labels with split watt readouts",
-    "visualLanguage": "Enamel labels with split watt readouts",
-    "layout": "Product strip / comparison / duty test / trials",
+    "style": "Ruled laundry diary",
+    "visualLanguage": "Ruled laundry diary",
+    "layout": "Household cycle diary, capacity groups and cumulative weekly comparisons",
     "goal": "Pair functionally equivalent appliances and model a usage scenario",
     "intent": "Comparison",
-    "interaction": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
-    "task": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
-    "strengths": "Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "interaction": "Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
+    "task": "Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
+    "strengths": "Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Use product class and capacity before comparing energy labels. Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.",
+    "rationale": "Tie the calculation to a declared household cycle count. Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.energystar.gov/products",
         "takeaway": "Use product class and capacity before comparing energy labels."
+      },
+      {
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/house_simulation.pdf#page=55",
+        "takeaway": "Tie the calculation to a declared household cycle count."
       }
     ],
     "references": [
-      "https://www.energystar.gov/products"
+      "https://www.energystar.gov/products",
+      "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/house_simulation.pdf#page=55"
     ],
     "routes": [
       {
@@ -26145,7 +26185,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Enamel labels with split watt readouts / Product strip / comparison / duty test / trials",
+    "desktopNotes": "Household cycle diary, capacity groups and cumulative weekly comparisons",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26164,25 +26204,30 @@ const catalog = [
     "subsector": "Outdoor lighting",
     "industry": "Outdoor lighting",
     "audience": "Design students",
-    "style": "Midnight architectural silhouette with amber cones",
-    "visualLanguage": "Midnight architectural silhouette with amber cones",
-    "layout": "Night scene / lamp optics / curfew / proofs",
+    "style": "Mint street survey with amber footprints",
+    "visualLanguage": "Mint street survey with amber footprints",
+    "layout": "Walking itinerary, sightline sections and illustrated field notes",
     "goal": "Shield two illustrated lamps and restrict one after-hours light",
     "intent": "Lamp optics",
-    "interaction": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
-    "task": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
-    "strengths": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "interaction": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
+    "task": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
+    "strengths": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Consider targeting and timing as separate constraints. Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+    "rationale": "Evaluate targeting and the timing of light separately. Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
     "motion": "Static",
     "research": [
       {
         "url": "https://darksky.org/resources/guides-and-how-tos/lighting-principles/",
         "takeaway": "Consider targeting and timing as separate constraints."
+      },
+      {
+        "url": "https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/",
+        "takeaway": "Evaluate targeting and the timing of light separately."
       }
     ],
     "references": [
-      "https://darksky.org/resources/guides-and-how-tos/lighting-principles/"
+      "https://darksky.org/resources/guides-and-how-tos/lighting-principles/",
+      "https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/"
     ],
     "routes": [
       {
@@ -26213,7 +26258,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Midnight architectural silhouette with amber cones / Night scene / lamp optics / curfew / proofs",
+    "desktopNotes": "Walking itinerary, sightline sections and illustrated field notes",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26300,25 +26345,30 @@ const catalog = [
     "subsector": "Utility education",
     "industry": "Utility education",
     "audience": "Residents",
-    "style": "Folded thermal bill with black ruled columns",
-    "visualLanguage": "Folded thermal bill with black ruled columns",
-    "layout": "Statement / readings / adjustment / receipts",
+    "style": "Cobalt invoice drawer and perforated meter tape",
+    "visualLanguage": "Cobalt invoice drawer and perforated meter tape",
+    "layout": "Period folders, linked transaction references and itemized adjustments",
     "goal": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge",
     "intent": "Readings",
-    "interaction": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
-    "task": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
-    "strengths": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "interaction": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
+    "task": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
+    "strengths": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Distinguish fixed and consumption-based charges. Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+    "rationale": "Show the actual start and end digits before asking for billed usage. Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
         "takeaway": "Distinguish fixed and consumption-based charges."
+      },
+      {
+        "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/your-energy-meter/how-to-read-your-energy-meter/",
+        "takeaway": "Show the actual start and end digits before asking for billed usage."
       }
     ],
     "references": [
-      "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+      "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
+      "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/your-energy-meter/how-to-read-your-energy-meter/"
     ],
     "routes": [
       {
@@ -26349,7 +26399,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Folded thermal bill with black ruled columns / Statement / readings / adjustment / receipts",
+    "desktopNotes": "Period folders, linked transaction references and itemized adjustments",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26370,22 +26420,23 @@ const catalog = [
     "audience": "Borrowers",
     "style": "Playful coral rental stamps",
     "visualLanguage": "Playful coral rental stamps",
-    "layout": "Shelves / return chute / repair table / circulation",
+    "layout": "Repair queue and numbered workshop tags",
     "goal": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf",
     "intent": "Return chute",
-    "interaction": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
-    "task": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "interaction": "Two independent returns, item-specific inspection and a custody trail",
+    "task": "Two independent returns, item-specific inspection and a custody trail",
     "strengths": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Let reuse precede disposal. Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+    "rationale": "Two independent returns, item-specific inspection and a custody trail.",
     "motion": "Static",
     "research": [
       {
-        "url": "https://www.epa.gov/recycle",
-        "takeaway": "Let reuse precede disposal."
+        "url": "https://www.ifixit.com/Guide",
+        "takeaway": "Repair queue and numbered workshop tags"
       }
     ],
     "references": [
+      "https://www.ifixit.com/Guide",
       "https://www.epa.gov/recycle"
     ],
     "routes": [
@@ -26417,7 +26468,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Playful coral rental stamps / Shelves / return chute / repair table / circulation",
+    "desktopNotes": "Repair queue and numbered workshop tags",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26506,22 +26557,23 @@ const catalog = [
     "audience": "Park visitors",
     "style": "Moss-green graphic score with patterned tracks",
     "visualLanguage": "Moss-green graphic score with patterned tracks",
-    "layout": "Sound score / listening booth / interval / postcards",
+    "layout": "Silent woodland map and minute reel",
     "goal": "Isolate visual sound layers and find two consecutive intervals without traffic or speech",
     "intent": "Listening booth",
-    "interaction": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
-    "task": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+    "interaction": "Annotate the bearing and distance of bird calls from two points, then frame a quiet field postcard",
+    "task": "Annotate the bearing and distance of bird calls from two points, then frame a quiet field postcard",
     "strengths": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Distinguish human-made and natural sound sources. Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
+    "rationale": "Annotate the bearing and distance of bird calls from two points, then frame a quiet field postcard.",
     "motion": "Static",
     "research": [
       {
-        "url": "https://www.nps.gov/subjects/sound/index.htm",
-        "takeaway": "Distinguish human-made and natural sound sources."
+        "url": "https://www.nps.gov/teachers/classrooms/sound-mapping.htm",
+        "takeaway": "Silent woodland map and minute reel"
       }
     ],
     "references": [
+      "https://www.nps.gov/teachers/classrooms/sound-mapping.htm",
       "https://www.nps.gov/subjects/sound/index.htm"
     ],
     "routes": [
@@ -26553,7 +26605,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Moss-green graphic score with patterned tracks / Sound score / listening booth / interval / postcards",
+    "desktopNotes": "Silent woodland map and minute reel",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26574,19 +26626,19 @@ const catalog = [
     "audience": "Students",
     "style": "Circular water vignettes and story chapters",
     "visualLanguage": "Circular water vignettes and story chapters",
-    "layout": "Sea / sky / hillside / travel diary",
+    "layout": "Illustrated sea, stacked air layers and branching hillside",
     "goal": "Follow a drop through evaporation, condensation and precipitation",
     "intent": "Sky",
-    "interaction": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
-    "task": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "interaction": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections",
+    "task": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections",
     "strengths": "Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Connect water stores through named transfers. Follow a drop through evaporation, condensation and precipitation. Recover from wrong turns and revisit a complete journey.",
+    "rationale": "Cool vapour at a chosen height and follow falling rain into soil or stream, recording corrections.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.usgs.gov/water-science-school/water-cycle",
-        "takeaway": "Connect water stores through named transfers."
+        "takeaway": "Illustrated sea, stacked air layers and branching hillside"
       }
     ],
     "references": [
@@ -26621,7 +26673,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Circular water vignettes and story chapters / Sea / sky / hillside / travel diary",
+    "desktopNotes": "Illustrated sea, stacked air layers and branching hillside",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26642,22 +26694,23 @@ const catalog = [
     "audience": "Urban planners",
     "style": "Architectural cutaway with cobalt water lines",
     "visualLanguage": "Architectural cutaway with cobalt water lines",
-    "layout": "Street section / catchments / rain test / sections",
+    "layout": "Street section with a comparative test bench",
     "goal": "Place two model rain beds on separate upstream branches",
     "intent": "Catchments",
-    "interaction": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
-    "task": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "interaction": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet",
+    "task": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet",
     "strengths": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Relate local landscape interventions to runoff. Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+    "rationale": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet.",
     "motion": "Static",
     "research": [
       {
-        "url": "https://www.epa.gov/green-infrastructure",
-        "takeaway": "Relate local landscape interventions to runoff."
+        "url": "https://www.epa.gov/green-infrastructure/about-green-infrastructure",
+        "takeaway": "Street section with a comparative test bench"
       }
     ],
     "references": [
+      "https://www.epa.gov/green-infrastructure/about-green-infrastructure",
       "https://www.epa.gov/green-infrastructure"
     ],
     "routes": [
@@ -26689,7 +26742,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Architectural cutaway with cobalt water lines / Street section / catchments / rain test / sections",
+    "desktopNotes": "Street section with a comparative test bench",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26710,19 +26763,19 @@ const catalog = [
     "audience": "Volunteer leads",
     "style": "Noticeboard with nautical flags",
     "visualLanguage": "Noticeboard with nautical flags",
-    "layout": "Duty board / exchanges / briefing / shifts",
+    "layout": "Request letter, reply desk and duty register",
     "goal": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews",
     "intent": "Exchanges",
-    "interaction": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
-    "task": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+    "interaction": "Negotiate a fictional duty change from both sides, explain a decision and compare the final crews",
+    "task": "Negotiate a fictional duty change from both sides, explain a decision and compare the final crews",
     "strengths": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Identify role requirements before offering a volunteer opportunity. Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+    "rationale": "Negotiate a fictional duty change from both sides, explain a decision and compare the final crews.",
     "motion": "Static",
     "research": [
       {
         "url": "https://www.nps.gov/subjects/volunteer/index.htm",
-        "takeaway": "Identify role requirements before offering a volunteer opportunity."
+        "takeaway": "Request letter, reply desk and duty register"
       }
     ],
     "references": [
@@ -26757,7 +26810,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Noticeboard with nautical flags / Duty board / exchanges / briefing / shifts",
+    "desktopNotes": "Request letter, reply desk and duty register",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",
@@ -26778,22 +26831,23 @@ const catalog = [
     "audience": "Observers",
     "style": "Macro leaf studies on black film",
     "visualLanguage": "Macro leaf studies on black film",
-    "layout": "Observation roll / contact print / records / ledger",
+    "layout": "Field-stop index and specimen magnifier",
     "goal": "Separate two subjects recorded as one and attach the correct views to each",
     "intent": "Contact print",
-    "interaction": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
-    "task": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+    "interaction": "Split a field observation, inspect an uncertain frame and attach place and time to separate records",
+    "task": "Split a field observation, inspect an uncertain frame and attach place and time to separate records",
     "strengths": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
     "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-    "rationale": "Associate multiple images with one observed subject. Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+    "rationale": "Split a field observation, inspect an uncertain frame and attach place and time to separate records.",
     "motion": "Static",
     "research": [
       {
-        "url": "https://www.inaturalist.org/",
-        "takeaway": "Associate multiple images with one observed subject."
+        "url": "https://help.zooniverse.org/best-practices/",
+        "takeaway": "Field-stop index and specimen magnifier"
       }
     ],
     "references": [
+      "https://help.zooniverse.org/best-practices/",
       "https://www.inaturalist.org/"
     ],
     "routes": [
@@ -26825,7 +26879,7 @@ const catalog = [
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Macro leaf studies on black film / Observation roll / contact print / records / ledger",
+    "desktopNotes": "Field-stop index and specimen magnifier",
     "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
     "accessibility": "Skip link, heading focus, text feedback, no motion.",
     "density": "Medium",

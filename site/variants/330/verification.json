@@ -1,148 +1,275 @@
 {
   "id": "330",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Statement",
+    "Readings",
+    "Adjustment",
+    "Receipts"
+  ],
+  "flow": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#readings",
+      "stage": "editor",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#adjustment",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#receipts",
+      "stage": "result",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#readings",
+      "stage": "restored",
+      "tabStops": 4,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#adjustment",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#receipts",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#readings",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#adjustment",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#receipts",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 9,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#readings",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#adjustment",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#receipts",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#readings",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#adjustment",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#readings",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#adjustment",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#receipts",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#readings",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#adjustment",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#readings",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#adjustment",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#receipts",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#readings",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#adjustment",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@2 pair1 pair2 line2 @2 commit",
+      "revised": "delta2 @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@2 pair1 pair2 line2 @2 commit",
+      "revised": "delta2 @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@2 pair1 pair2 line2 @2 commit",
+      "revised": "delta2 @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@2 pair1 pair2 line2 @2 commit",
+      "revised": "delta2 @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
-    "Statement",
-    "Readings",
-    "Adjustment",
-    "Receipts"
-  ],
-  "flow": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
-  "steps": [
-    ">readings",
-    "delta0",
-    ">adjustment",
-    "!",
-    "@1",
-    "delta1",
-    "@2",
-    "line2",
-    "commit",
-    "=17 credits"
+  "branches": [
+    [
+      "@1 delta0 @2 pair1 pair2 line0 commit",
+      false
+    ],
+    [
+      "@1 delta0 @2 pair1 pair2 line1 commit",
+      false
+    ],
+    [
+      "@1 delta0 @2 pair1 pair2 line2 commit",
+      false
+    ],
+    [
+      "@1 delta1 @2 pair1 pair2 line0 commit",
+      false
+    ],
+    [
+      "@1 delta1 @2 pair1 pair2 line1 commit",
+      false
+    ],
+    [
+      "@1 delta1 @2 pair1 pair2 line2 commit",
+      true
+    ],
+    [
+      "@1 delta2 @2 pair1 pair2 line0 commit",
+      false
+    ],
+    [
+      "@1 delta2 @2 pair1 pair2 line1 commit",
+      false
+    ],
+    [
+      "@1 delta2 @2 pair1 pair2 line2 commit",
+      false
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "0a68d8237cf60a806ba63b37997fbba40c6e1f518267eb9c601c357bf5366793"
 }

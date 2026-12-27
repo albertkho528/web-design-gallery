@@ -1,148 +1,271 @@
 {
   "id": "328",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Night scene",
+    "Lamp optics",
+    "Curfew",
+    "Proofs"
+  ],
+  "flow": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#lamp-optics",
+      "stage": "editor",
+      "tabStops": 8,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 6,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#curfew",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#proofs",
+      "stage": "result",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#lamp-optics",
+      "stage": "restored",
+      "tabStops": 8,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#curfew",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#proofs",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#lamp-optics",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#curfew",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#proofs",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 12,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#lamp-optics",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#curfew",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#proofs",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#lamp-optics",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#curfew",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#lamp-optics",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#curfew",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#proofs",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#lamp-optics",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#curfew",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#lamp-optics",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#curfew",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#proofs",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#lamp-optics",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#curfew",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 hood1 @2 why1 commit",
+      "revised": "@2 timer0 @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 hood1 @2 why1 commit",
+      "revised": "@2 timer0 @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@1 hood1 @2 why1 commit",
+      "revised": "@2 timer0 @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 hood1 @2 why1 commit",
+      "revised": "@2 timer0 @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
-    "Night scene",
-    "Lamp optics",
-    "Curfew",
-    "Proofs"
-  ],
-  "flow": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
-  "steps": [
-    ">lamp-optics",
-    "hood0",
-    ">curfew",
-    "!",
-    "@1",
-    "hood1",
-    "@2",
-    "timer1",
-    "commit",
-    "=Path only"
+  "branches": [
+    [
+      "@1 @2 timer0 why1 commit",
+      false
+    ],
+    [
+      "@1 @2 timer1 why1 commit",
+      false
+    ],
+    [
+      "@1 hood0 @2 timer0 why1 commit",
+      false
+    ],
+    [
+      "@1 hood0 @2 timer1 why1 commit",
+      false
+    ],
+    [
+      "@1 hood1 @2 timer0 why1 commit",
+      false
+    ],
+    [
+      "@1 hood1 @2 timer1 why1 commit",
+      false
+    ],
+    [
+      "@1 hood0 hood1 @2 timer0 why1 commit",
+      false
+    ],
+    [
+      "@1 hood0 hood1 @2 timer1 why1 commit",
+      true
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "5119c52314407196b223bdc1349e17ff4d6c5f1a6427055c64f3d6137ff9fd3a"
 }

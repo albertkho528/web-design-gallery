@@ -5,25 +5,30 @@
   "subsector": "Utility education",
   "industry": "Utility education",
   "audience": "Residents",
-  "style": "Folded thermal bill with black ruled columns",
-  "visualLanguage": "Folded thermal bill with black ruled columns",
-  "layout": "Statement / readings / adjustment / receipts",
+  "style": "Cobalt invoice drawer and perforated meter tape",
+  "visualLanguage": "Cobalt invoice drawer and perforated meter tape",
+  "layout": "Period folders, linked transaction references and itemized adjustments",
   "goal": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge",
   "intent": "Readings",
-  "interaction": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
-  "task": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
-  "strengths": "Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "interaction": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
+  "task": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
+  "strengths": "Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Distinguish fixed and consumption-based charges. Reconcile a synthetic meter ledger and remove a duplicate line without altering the standing charge. Produce an amended statement.",
+  "rationale": "Show the actual start and end digits before asking for billed usage. Reconcile the reading interval with the reference register, pair duplicate lines, undo mistakes and retain the standing fee.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
       "takeaway": "Distinguish fixed and consumption-based charges."
+    },
+    {
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/your-energy-meter/how-to-read-your-energy-meter/",
+      "takeaway": "Show the actual start and end digits before asking for billed usage."
     }
   ],
   "references": [
-    "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+    "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
+    "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/your-energy-meter/how-to-read-your-energy-meter/"
   ],
   "routes": [
     {
@@ -54,7 +59,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Folded thermal bill with black ruled columns / Statement / readings / adjustment / receipts",
+  "desktopNotes": "Period folders, linked transaction references and itemized adjustments",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

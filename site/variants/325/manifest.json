@@ -5,25 +5,30 @@
   "subsector": "Farm access",
   "industry": "Farm access",
   "audience": "Land stewards",
-  "style": "Survey linen with dashed boundary lines",
-  "visualLanguage": "Survey linen with dashed boundary lines",
-  "layout": "Parcel plan / trace / permissions / crossings",
+  "style": "Dotted land register with parcel insets",
+  "visualLanguage": "Dotted land register with parcel insets",
+  "layout": "Dated permissions, route trace and leg evidence",
   "goal": "Trace connected farm access from gate to barn",
   "intent": "Trace",
-  "interaction": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
-  "task": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
-  "strengths": "Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+  "interaction": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
+  "task": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
+  "strengths": "Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Surface land records alongside a planning decision. Trace connected farm access from gate to barn. Reject restricted or broken crossings and document the path.",
+  "rationale": "Treat restrictions as dated conditions with a stated reason. Check the active notice on each parcel and record a permitted two-leg crossing in either access period.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.fsa.usda.gov/",
       "takeaway": "Surface land records alongside a planning decision."
+    },
+    {
+      "url": "https://www.eastsussex.gov.uk/leisure-tourism/discover-east-sussex/rights-of-way/east-sussex/temporary-path-closure/apply-temporary-path-closure",
+      "takeaway": "Treat restrictions as dated conditions with a stated reason."
     }
   ],
   "references": [
-    "https://www.fsa.usda.gov/"
+    "https://www.fsa.usda.gov/",
+    "https://www.eastsussex.gov.uk/leisure-tourism/discover-east-sussex/rights-of-way/east-sussex/temporary-path-closure/apply-temporary-path-closure"
   ],
   "routes": [
     {
@@ -54,7 +59,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Survey linen with dashed boundary lines / Parcel plan / trace / permissions / crossings",
+  "desktopNotes": "Dated permissions, route trace and leg evidence",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

@@ -7,19 +7,19 @@
   "audience": "Volunteer leads",
   "style": "Noticeboard with nautical flags",
   "visualLanguage": "Noticeboard with nautical flags",
-  "layout": "Duty board / exchanges / briefing / shifts",
+  "layout": "Request letter, reply desk and duty register",
   "goal": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews",
   "intent": "Exchanges",
-  "interaction": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
-  "task": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+  "interaction": "Negotiate a fictional duty change from both sides, explain a decision and compare the final crews",
+  "task": "Negotiate a fictional duty change from both sides, explain a decision and compare the final crews",
   "strengths": "Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Identify role requirements before offering a volunteer opportunity. Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.",
+  "rationale": "Negotiate a fictional duty change from both sides, explain a decision and compare the final crews.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.nps.gov/subjects/volunteer/index.htm",
-      "takeaway": "Identify role requirements before offering a volunteer opportunity."
+      "takeaway": "Request letter, reply desk and duty register"
     }
   ],
   "references": [
@@ -54,7 +54,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Noticeboard with nautical flags / Duty board / exchanges / briefing / shifts",
+  "desktopNotes": "Request letter, reply desk and duty register",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

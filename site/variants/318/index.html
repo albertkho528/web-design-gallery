@@ -9,10 +9,13 @@ button{margin:3px}svg{max-height:64vh}.go{display:block;padding:12px 0;font-weig
 :focus-visible{outline:3px solid #1352dc!important;outline-offset:2px;box-shadow:0 0 0 6px white!important}main:focus{outline:none!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,button,nav,a,.skip{display:none!important}*{print-color-adjust:exact}body{margin:0}main{padding:0}}
+main{padding:3vw 5%}.index,.exhibit,.pair{display:grid;grid-template-columns:1.1fr 1fr;align-items:start;gap:5vw}.index{align-items:center}.index h1{font-size:clamp(50px,7vw,125px)}h1{font-size:clamp(40px,5vw,86px);line-height:1.08;margin:12px 0}.indexrow{border-top:1px solid;padding:10px 0;font:24px Georgia}.index svg,.exhibit svg{max-height:60vh;background:none}.events{columns:1;border-left:3px solid #16769d;padding-left:40px}.events li{margin-bottom:14px;break-inside:avoid}.events small{display:block}.state{background:#112e48;color:#fff;padding:14px}.cutaway{max-width:900px;margin:auto}.pair section{padding:16px;border:3px solid transparent}.pair .active{border-color:#112e48;background:white}.pair .active h2:after{content:' · current level';font-size:16px}.pair svg{height:230px;background:none}.pair h2{font-size:25px;margin:10px 0}.print{display:none}button{background:white}.exhibit h2{font-size:28px}
+@media(max-width:730px){.index,.exhibit{grid-template-columns:1fr}.pair{gap:4px}.pair section{padding:6px}.pair h2{font-size:20px}.pair svg{height:130px}.index svg,.exhibit svg{height:32vh}.exhibit{gap:8px}main{padding:18px 5%}}@media print{.print{display:block;font-weight:bold}.exhibit{display:block}.exhibit svg{height:130px}.events{columns:2}.events small{font-size:12px}.events li{display:flex;flex-direction:column-reverse}h1{font-size:28px}}
+
 </style><body>
 <button class="skip" data-act="skip">Skip to content</button>
 <header><div class="brand"><strong>Water Stair</strong><small>Fictional demo</small></div><nav aria-label="Main"></nav></header>
-<main tabindex="-1"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Water Stair</h1><p>Move a model boat through two water levels while maintaining equal levels at each open gate</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main><div class="sr" role="status" id="status"></div>
+<main tabindex="-1"><noscript><h1>Water Stair</h1><p>Move a fictional exhibit boat between model water levels and replay each gate and water event.</p><p>Enable JavaScript to run this fictional exercise.</p><a href="../../index.html">Return to the design gallery</a></noscript></main><div class="sr" role="status" id="status"></div>
 <footer><small>Water Stair</small><span>Illustrative data · Local only · Reload to start over</span><button data-act="reset">Reset demo</button></footer>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)], root=$('main')
@@ -31,8 +34,10 @@ const C=(x,y,z,f)=>`<circle cx="${x}" cy="${y}" r="${z}" fill="${f}"/>`
 const R=(x,y,w,h,f,z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${z}"/>`
 let r=0,s
 
-const init=()=>({b:0,h:0,g:0,log:[],err:''})
+
+const init=()=>({b:0,h:0,g:0,log:[],err:'',states:[[0,0,0]],frame:0})
 function act(a,i){
+ if(a[0]==='x'){s.frame=i;return 'Replay '+i+' of '+s.log.length}
  s.err=''
  if(a==='boat'){
  if(s.b===2)s.err='Boat already through.'
@@ -44,41 +49,45 @@ function act(a,i){
  }else if(s.g===i){s.g=0;s.log.push('Shut gate '+i)}
  else if(s.h!==i-1)s.err='Unequal levels. Match water on both sides.'
  else{s.g=i;s.log.push('Opened gate '+i)}
+ if(!s.err){s.states.push([s.b,s.h,s.g]);s.frame=s.log.length}
  return s.err
 }
-function render(){
- let y=s.h?105:200,x=[34,366,700][s.b],w=[200,y,105][s.b]
- let water=(x,h,width)=>R(x,h,width,340-h,'#1685aa')+rep(5,i=>R(x,h+6+18*i,width,3,'#56cbe1'))
- let model=svg(C(152,70,46,'#fff2ac')+P('M0 183L138 129L260 167L465 57L610 94L817 25L900 47V332H0Z','#80b7c9')+water(0,200,278)+water(278,y,344)+water(622,105,278)+R(0,292,900,48,'#245678')+rep(2,j=>R(265+344*j,s.g===j+1?285:74,26,220,'#112e48')+C(278+344*j,44,22,'#112e48')+T(278+344*j,52,j+1,26,'white'))+R(x+30,w-48,88,30,'#fff4cb')+R(x+80,w-41,29,17,'#193d55')+P(`M${x} ${w-19}h166l-24 33H18Z`.replace('H18Z',`H${x+18}Z`),'#d4492f')+rep(3,i=>T(139+310*i,323,['LOW','LOCK','HIGH'][i],24,'white')),900,340)
- let status=`Boat: ${['lower canal','chamber','upper canal'][s.b]} · Water: ${s.h?'high':'low'} · ${s.g?'Gate '+s.g+' open':'Gates closed'}`
- return model+`<article><div><h1>${['Upstream','Gate house','Reservoir','Passage log'][r]}</h1><p>${status}</p>${s.err?`<p role="alert" class="error">${s.err}</p>`:''}</div><section>`+[
- `<p>A museum model of a water stair. Take the red boat from low to high, then close both gates. This simplified puzzle is for exhibition only.</p>${A(1,'Operate the model →')}`,
- `<p>Open a gate at matching levels. Move the boat, then shut the gate behind it.</p>${rep(2,j=>B('g'+(j+1),(s.g===j+1?'Close':'Open')+' gate '+(j+1)))}${B('boat','Move boat →')}<p>${A(2)} / ${A(3)}</p>`,
- `<p>The boat floats with the chamber. Seal both ends before changing the level. Gate 1 meets low water, gate 2 meets high.</p>${B('water',s.h?'Drain chamber':'Fill chamber')} ${A(1,'Return to gates')}`,
- (s.b===2&&!s.g?'<h2>Passage complete</h2>'+B('print','Print sequence'):bad('Move through both gates and leave them closed.',1))+`<ol>${s.log.map(x=>`<li>${x}</li>`).join('')}</ol>`][r]+'</section></article>'
+function description([b,h,g]){return 'Boat in '+['lower canal','chamber','upper canal'][b]+' · '+(h?'High':'Low')+' water · '+(g?'Gate '+g+' open':'Gates closed')}
+function section([b,h,g]){
+ const y=h?124:291,x=[23,166,319][b],base=[291,y,124][b]
+ const water=(left,top,w)=>R(left,top,w,425-top,'#16769d')+rep(4,i=>R(left,top+i*18,w,3,'#63d5ec'))
+ return svg(R(0,0,450,465,'#cce6ec')+C(80,64,31,'#fff3bb')+P('M0 267L120 129L210 221L337 46L450 100V411H0Z','#8db7c4')+water(0,291,134)+water(135,y,180)+water(315,124,135)+rep(2,j=>R(126+180*j,g===j+1?372:92,18,g===j+1?53:333,'#102f4c')+C(135+j*180,64,21,'#102f4c')+T(135+j*180,72,j+1,23,'white'))+R(x+11,base-32,62,24,'#ffefcb')+R(x+25,base-26,22,11,'#153349')+P('M'+x+' '+(base-12)+'h105l-22 26h-65Z','#a43327')+R(0,425,450,40,'#112e48')+rep(3,j=>T([65,225,385][j],452,['LOW','CHAMBER','HIGH'][j],19,'white')),450,465,description([b,h,g]))
 }
-
+function render(){
+ const now=[s.b,s.h,s.g],status='<p class="state">'+description(now)+'</p>'+(s.err?'<p class="error" role="alert">'+s.err+'</p>':'')
+ const events='<ol class="events">'+s.log.map((x,j)=>'<li>'+x+'<small>'+description(s.states[j+1])+'</small></li>').join('')+'</ol>'
+ if(!r)return '<div class="index"><section><small>Canal museum / Gallery 04</small><h1>Water Stair</h1><p>A fictional tabletop exhibit. Follow a model boat between two pools. Explore why the levels change inside the central chamber.</p>'+['Matching the gates','How a boat rises','Replay the passage'].map((x,j)=>'<div class="indexrow">'+A(j+1,'0'+(j+1)+' / '+x+' →')+'</div>').join('')+'<p>Illustrative model only. No equipment connection.</p></section>'+section(now)+'</div>'
+ if(r===1)return '<div class="exhibit"><section>'+section(now)+status+'</section><section><small>Exhibit 01 · model only</small><h1>Gate house</h1><p>The model lets the boat cross at matching levels. Close the gate behind it.</p>'+rep(2,j=>B('g'+(j+1),(s.g===j+1?'Close':'Open')+' gate '+(j+1)))+B('boat','Move boat →')+'<p>'+A(2,'Explore water levels')+' / '+A(3,'Review passage')+'</p><h2>Event rail</h2>'+(s.log.length?events:'<p>The boat begins on the lower canal. No moves yet.</p>')+'</section></div>'
+ if(r===2)return '<div class="cutaway"><small>Exhibit 02 · fictional cutaway</small><h1>Inside the chamber</h1>'+status+'<div class="pair">'+[0,1].map(i=>'<section class="'+(s.h===i?'active':'')+'">'+section([1,i,0])+'<h2>'+(i?'High · gate 2':'Low · gate 1')+'</h2><p>'+(i?'The floating boat rises with the chamber until it matches the upper pool.':'The lower pool and chamber share the same surface height.')+'</p></section>').join('')+'</div><p>These two diagrams show example positions. Both model gates must be closed to change the water.</p>'+B('water',s.h?'Drain chamber':'Fill chamber')+' '+A(1,'Return to gates')+'</div>'
+ let n=s.frame
+ return '<div class="exhibit"><section>'+section(s.states[n])+'<p>Replay '+n+' / '+s.log.length+' · '+(s.log[n-1]||'Start')+'</p><p>'+description(s.states[n])+'</p></section><section><small>Exhibit 03 · replay only</small><h1>Passage log</h1>'+(s.b===2&&!s.g?'<h2>Passage complete</h2>'+B('print','Print sequence'):bad('Move through both gates and leave them closed.',1))+'<p>Choose an event to revisit its model state. The exercise stays where you left it.</p>'+B('x0','Start',n===0)+'<ol class="events">'+s.log.map((x,j)=>'<li>'+B('x'+(j+1),x,n===j+1)+'<small>'+description(s.states[j+1])+'</small><span class="print">'+x+'</span></li>').join('')+'</ol>'+A(1,'Resume exhibit')+'</section></div>'
+}
 
 function draw(focus){
  root.innerHTML=render()
- if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);(b||root).focus({preventScroll:true})}
+ if(focus){let b=all('main [data-act]').find(x=>x.dataset.act===focus);const next=b||$('main [data-act=undo]')||$('main a')||root;next.focus({preventScroll:true});const box=next.getBoundingClientRect();if(box.top<0||box.bottom>innerHeight)next.scrollIntoView({block:'nearest'})}
 }
-function route(){
+function route(initial){
  r=Math.max(ids.indexOf(location.hash.slice(1)),0)
  document.title=labels[r]+' · Water Stair · Design demo'
  document.body.dataset.route=ids[r]
  all('nav[aria-label]').forEach(nav=>nav.innerHTML=labels.map((t,i)=>`<a href="#${ids[i]}" ${i===r?'aria-current="page"':''}>${t}</a>`).join(''))
- draw();root.focus({preventScroll:true});scrollTo(0,0)
+ draw();if(initial!==true)root.focus({preventScroll:true});scrollTo(0,0)
 }
 document.addEventListener('click',e=>{
  let b=e.target.closest('[data-act]')
  if(!b){if(e.target.closest('nav a')?.hash===location.hash){e.preventDefault();route()}return}
  let a=b.dataset.act
- if(a==='skip'){root.focus();return}
+ if(a==='skip'){root.focus();root.scrollIntoView();return}
  if(a==='reset'){s=init();if(r||!location.hash)location.hash='home';route();$('#status').textContent='Demo reset';return}
  if(a==='print'){window.print();return}
  let m=act(a,Number(a.slice(1)))
  draw(a);$('#status').textContent=m||b.innerText+' updated'
 })
-window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route()
+window.addEventListener('hashchange',route);history.scrollRestoration='manual';s=init();route(true)
 </script></body></html>

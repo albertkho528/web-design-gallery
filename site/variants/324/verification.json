@@ -1,148 +1,499 @@
 {
   "id": "324",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Sample tray",
+    "Inspection",
+    "Lot decision",
+    "Tags"
+  ],
+  "flow": "Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#inspection",
+      "stage": "editor",
+      "tabStops": 16,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 7,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#lot-decision",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#tags",
+      "stage": "result",
+      "tabStops": 5,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#inspection",
+      "stage": "restored",
+      "tabStops": 16,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#lot-decision",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#tags",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#inspection",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#lot-decision",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#tags",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 9,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#inspection",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#lot-decision",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#tags",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#inspection",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#lot-decision",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#inspection",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#lot-decision",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#tags",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#inspection",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#lot-decision",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#inspection",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#lot-decision",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#tags",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#inspection",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#lot-decision",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit4 @2 tag1 @2 commit",
+      "revised": "@2 tag0 @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit4 @2 tag1 @2 commit",
+      "revised": "@2 tag0 @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit4 @2 tag1 @2 commit",
+      "revised": "@2 tag0 @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit4 @2 tag1 @2 commit",
+      "revised": "@2 tag0 @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
-    "Sample tray",
-    "Inspection",
-    "Lot decision",
-    "Tags"
-  ],
-  "flow": "Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.",
-  "steps": [
-    ">inspection",
-    "fruit1",
-    ">lot-decision",
-    "!",
-    "@1",
-    "fruit4",
-    "@2",
-    "tag1",
-    "commit",
-    "=2 exceptions"
+  "branches": [
+    [
+      "@1 review0 review1 review2 review3 review4 review5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit3 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit4 @2 tag0 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit4 @2 tag1 commit",
+      true
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit3 fruit4 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit3 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit2 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit2 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit1 fruit2 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ],
+    [
+      "@1 review0 review1 review2 review3 review4 review5 fruit0 fruit1 fruit2 fruit3 fruit4 fruit5 @2 tag1 commit",
+      false
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "67cf72a614977fc7b12b3087af369a88e1860fadb2795b186230396860aa684d"
 }

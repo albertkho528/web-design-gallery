@@ -1,149 +1,287 @@
 {
   "id": "323",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Plate drawer",
+    "Fragments",
+    "Attribution",
+    "Accession"
+  ],
+  "flow": "Attach the plate’s marginal evidence to volume and leaf fields and rule out alternative notebooks by conflicting details.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#fragments",
+      "stage": "editor",
+      "tabStops": 12,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 4,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#attribution",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#accession",
+      "stage": "result",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#fragments",
+      "stage": "restored",
+      "tabStops": 12,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#attribution",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#accession",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#fragments",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#attribution",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#accession",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 7,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#fragments",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#attribution",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#accession",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#fragments",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#attribution",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#fragments",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#attribution",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#accession",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#fragments",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#attribution",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#fragments",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#attribution",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#accession",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#fragments",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#attribution",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 mark1 @2 book1 @2 why1 commit",
+      "revised": "@2 book2 @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 mark1 @2 book1 @2 why1 commit",
+      "revised": "@2 book2 @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@1 mark1 @2 book1 @2 why1 commit",
+      "revised": "@2 book2 @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 mark1 @2 book1 @2 why1 commit",
+      "revised": "@2 book2 @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
-    "Plate drawer",
-    "Fragments",
-    "Attribution",
-    "Accession"
-  ],
-  "flow": "Connect a separated fruit plate to a matching notebook using two independent marks. Record provenance.",
-  "steps": [
-    ">fragments",
-    "mark0",
-    ">attribution",
-    "book0",
-    "!",
-    "@1",
-    "mark1",
-    "@2",
-    "book1",
-    "commit",
-    "=Bower"
+  "branches": [
+    [
+      "@1 @2 book0 why1 commit",
+      false
+    ],
+    [
+      "@1 @2 book1 why1 commit",
+      false
+    ],
+    [
+      "@1 @2 book2 why1 commit",
+      false
+    ],
+    [
+      "@1 mark0 @2 book0 why1 commit",
+      false
+    ],
+    [
+      "@1 mark0 @2 book1 why1 commit",
+      false
+    ],
+    [
+      "@1 mark0 @2 book2 why1 commit",
+      false
+    ],
+    [
+      "@1 mark1 @2 book0 why1 commit",
+      false
+    ],
+    [
+      "@1 mark1 @2 book1 why1 commit",
+      false
+    ],
+    [
+      "@1 mark1 @2 book2 why1 commit",
+      false
+    ],
+    [
+      "@1 mark0 mark1 @2 book0 why1 commit",
+      false
+    ],
+    [
+      "@1 mark0 mark1 @2 book1 why1 commit",
+      true
+    ],
+    [
+      "@1 mark0 mark1 @2 book2 why1 commit",
+      false
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "88527ea0cdf10b5a573aee7131b05e6cbebbc49c71942b3a8f0fe312b87c44af"
 }

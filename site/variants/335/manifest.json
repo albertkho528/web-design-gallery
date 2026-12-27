@@ -7,22 +7,23 @@
   "audience": "Urban planners",
   "style": "Architectural cutaway with cobalt water lines",
   "visualLanguage": "Architectural cutaway with cobalt water lines",
-  "layout": "Street section / catchments / rain test / sections",
+  "layout": "Street section with a comparative test bench",
   "goal": "Place two model rain beds on separate upstream branches",
   "intent": "Catchments",
-  "interaction": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
-  "task": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "interaction": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet",
+  "task": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet",
   "strengths": "Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Relate local landscape interventions to runoff. Place two model rain beds on separate upstream branches. Replay a storm and compare downstream overflow.",
+  "rationale": "Compare two rain bed layouts in the same shower, then trace each branch to its outlet.",
   "motion": "Static",
   "research": [
     {
-      "url": "https://www.epa.gov/green-infrastructure",
-      "takeaway": "Relate local landscape interventions to runoff."
+      "url": "https://www.epa.gov/green-infrastructure/about-green-infrastructure",
+      "takeaway": "Street section with a comparative test bench"
     }
   ],
   "references": [
+    "https://www.epa.gov/green-infrastructure/about-green-infrastructure",
     "https://www.epa.gov/green-infrastructure"
   ],
   "routes": [
@@ -54,7 +55,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Architectural cutaway with cobalt water lines / Street section / catchments / rain test / sections",
+  "desktopNotes": "Street section with a comparative test bench",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

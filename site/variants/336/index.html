@@ -1,79 +1,138 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cover the Coast</title><link rel="icon" href="data:,"><style>:root{--bg:#fff7e9;--ink:#132f4a;--accent:#9c3022;--paper:#ffffff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
 
-header{border-top:14px solid #163653}.brand{font:800 26px Georgia}.board{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#decdb0;padding:25px}.shift{background:white;padding:25px;box-shadow:4px 4px #8c765a;transform:rotate(-1deg)}.shift:nth-child(2){transform:rotate(1deg)}.flag{width:92px;height:54px;background:linear-gradient(45deg,#d64134 50%,#ffe6ad 50%);margin-bottom:24px}.shift:nth-child(2) .flag{background:linear-gradient(90deg,#214d85 33%,#fff 33% 66%,#214d85 66%)}.shift strong{display:block;border-top:1px dotted;padding:16px 0}.history article{background:#fff;border:2px solid;padding:24px}h1{font-family:Georgia,serif}@media(max-width:740px){.board{grid-template-columns:1fr;padding:14px}.shift{transform:none!important}}</style></head><body>
-<a class="skip" href="#content">Skip to content</a><header><div class="brand">Cover the Coast</div><nav aria-label="Site"><a href="#home">Duty board</a><a href="#exchanges">Exchanges</a><a href="#briefing">Briefing</a><a href="#shifts">Shifts</a></nav><small>Fictional demo · 336</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Cover the Coast</h1><p>Find a pair of volunteers willing to exchange shifts while retaining a trained observer in both crews. Produce handover notes.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
+header{border-top:14px solid #163653}.brand{font:800 26px Georgia}.board{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#decdb0;padding:25px}.shift{background:white;padding:25px;box-shadow:4px 4px #8c765a;transform:rotate(-1deg)}.shift:nth-child(2){transform:rotate(1deg)}.flag{width:92px;height:54px;background:linear-gradient(45deg,#d64134 50%,#ffe6ad 50%);margin-bottom:24px}.shift:nth-child(2) .flag{background:linear-gradient(90deg,#214d85 33%,#fff 33% 66%,#214d85 66%)}.shift strong{display:block;border-top:1px dotted;padding:16px 0}.history article{background:#fff;border:2px solid;padding:24px}h1{font-family:Georgia,serif}@media(max-width:740px){.board{grid-template-columns:1fr;padding:14px}.shift{transform:none!important}}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+fieldset{border:0;padding:0;margin:1em 0;min-width:0}legend{font-weight:bold;padding:0}fieldset .actions{margin:8px 0}button{line-height:1.3}button[aria-pressed=true]::before{content:'✓ ';font-family:Arial}#alert{margin:12px 0}#alert:focus{outline:3px solid #174ea0}#storage.warn{font-weight:bold;background:#ffe1d2;color:#681609;padding:7px}
+main>*{min-width:0}main>h1{margin-top:10px}.stack{display:grid;gap:12px}.stack>*{margin:0}article+article{margin-top:20px}.history{max-width:1120px}nav a[aria-current]{font-weight:bold}header .brand{color:inherit;text-decoration:none}footer button{color:inherit}button[disabled]{cursor:default}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,nav,dialog,button,.go,.skip,#alert{display:none!important}body{padding:0!important}article{break-inside:avoid}}
+.notice{display:grid;grid-template-columns:1fr 1.35fr;gap:5%;background:#132f4a;color:#fff7e9;padding:5%;margin:0 0 42px}.notice h1{font-size:clamp(40px,4.5vw,80px);margin-top:20px}.notice .go{background:#ffe6ad;color:#132f4a}.letter,.sheet{background:#ffefd2;color:#132f4a;padding:clamp(22px,4vw,64px);border-top:10px double #9c3022}.letter{font:1.24em/1.5 Georgia,serif}.letter h2{font-style:italic;margin:1em 0}.line{display:grid;grid-template-columns:1fr 1.5fr 1.5fr;gap:20px;border-top:2px solid;padding:16px 0}.line small{color:#9c3022}.history{max-width:100%}.history article{border-left:12px solid #9c3022}.rule b{display:inline-block;min-width:13em}
+@media(max-width:780px){.notice,.line{display:block}.letter{margin:1em 0;font-size:1.1em}.rule b{display:block}.history article{padding:14px}}
+</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Cover the Coast</div><nav aria-label="Site"><a href="#home">Duty board</a><a href="#exchanges">Exchanges</a><a href="#briefing">Briefing</a><a href="#shifts">Shifts</a></nav><small>Fictional demo · 336</small></header><div class="sr" role="status" id="live"></div><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Cover the Coast</h1><p>Negotiate a fictional duty change from both sides, explain a decision and compare the final crews</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
 <footer><a href="#home">↑ Duty board</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
 <dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Cover the Coast in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
 <script>'use strict';
 const meta={"brand": "Cover the Coast", "id": 336, "paths": ["home", "exchanges", "briefing", "shifts"], "labels": ["Duty board", "Exchanges", "Briefing", "Shifts"], "end": "Handover notes compare the original and exchanged shifts. These volunteers are fictional and no one is contacted."};
-const start={am:-1,pm:-1},names=['Pip','Jo','Em','Sol'],role=['Observer','Recorder','Observer','Recorder'];
-function crews(t){let a=[[0,1],[2,3]];if(t.am>=0&&t.pm>=0){a[0][t.am]=2+t.pm;a[1][t.pm]=t.am}return a}
-function board(t){return '<div class="board">'+crews(t).map((v,j)=>`<article class="shift"><div class="flag"></div><h2>${j?'Afternoon / 14:00':'Morning / 09:00'}</h2>${v.map(i=>'<strong>'+names[i]+' · '+role[i]+'</strong>').join('')}</article>`).join('')+'</div>'}
-function render(r){return !r?`<div class="row"><h1>Shore watch</h1><small>Saturday / original rota</small></div>${board(start)}<div class="row space"><p>Pip has asked to move to the afternoon. Choose one person from each team and keep an observer in both shifts.</p>${link(1,'Arrange exchange')}</div>`:r===1?`<h1>Exchange desk</h1><div class="pair"><section><h2>From the morning</h2><p>Pip requested the change. Jo can only work mornings.</p>${picks('am',['Pip · Observer','Jo · Recorder'],s.am)}</section><section><h2>From the afternoon</h2><p>Both afternoon volunteers can work either shift. Check the roles before confirming.</p>${picks('pm',['Em · Observer','Sol · Recorder'],s.pm)}</section></div><div class="row space"><h2>Provisional crews</h2>${link(2,'Preview handover')}</div>${board(s)}`:`<h1>Proposed rota</h1>${board(s)}<p class="space">${s.am<0||s.pm<0?'No complete exchange selected.':crews(s).map((x,i)=>(i?'Afternoon':'Morning')+' · '+x.filter(k=>role[k]==='Observer').length+' observer(s)').join(' / ')}</p>${link(1,'Revise swap') }${commit('File handover')}`}
-function act(a,k){s[a]=k}
-function finish(){if(s.am!==0||s.pm<0)return fail('Select Pip and one afternoon volunteer. Jo is unavailable in the afternoon.');if(s.pm!==0)return fail('The morning crew needs an observer. Match Pip with Em.');done('Both crews covered','Pip and Em swap places. Jo and Sol stay on their original shifts. Each crew keeps one observer and one recorder.')}
-function receipt(t){return board(t)}
 
-const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
-let s=structuredClone(start),records=[],page=0;
-// Only restore this exercise's typed fields and plain-text history.
-const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
-const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
-function validDraft(value){
- if(!value || typeof value!=='object' || Array.isArray(value))return false;
- if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
- return Object.entries(value).every(([k,v])=>{
-  if(k==='message'||k==='note')return plainText(v);
-  if(k==='chapter')return choice(v);
-  if(!Object.hasOwn(start,k))return false;
-  if(Array.isArray(start[k]))return Array.isArray(v) && v.every(choice) && (!['v','days'].includes(k)||v.length===3);
-  if(typeof start[k]==='boolean')return typeof v==='boolean';
-  return choice(v);
- });
-}
-try{
- const previous=JSON.parse(sessionStorage.getItem(key));
- if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
-  s=previous.s;
-  records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
- }
-}catch{}
-function save(){try{sessionStorage.setItem(key,JSON.stringify({s,records}))}catch{q('#storage').textContent='Memory only. Reload clears work.'}}
 const b=(id,v,on=null)=>`<button data-do="${id}" ${on===null?'':'aria-pressed="'+on+'"'}>${v}</button>`;
 const picks=(id,a,k)=>'<div class="actions">'+a.map((v,i)=>b(id+i,v,Array.isArray(k)?k.includes(i):i===k)).join('')+'</div>';
 const link=(i,v)=>`<a class="go" href="#${meta.paths[i]}">${v||meta.labels[i]} →</a>`;
-const commit=v=>`<button class="commit" data-do="commit">${v}</button><p id="alert" role="alert"></p>`;
+const commit=v=>`<button class="commit" data-do="commit">${v}</button>`;
 const svg=(s,bg='none',view='0 0 600 370')=>`<svg aria-hidden="true" viewBox="${view}" style="background:${bg}">${s}</svg>`;
 const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
 function toggle(a,k){if(a.includes(k))a.splice(a.indexOf(k),1);else a.push(k)}
-function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
-function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
-function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
+const start={am:-1,pm:-1,why:-1,reply:-1,reason:-1,proposed:false},required=['am','pm']
+const names=['Pip','Jo','Em','Sol'],roles=['Observer','Recorder','Observer','Recorder'],reasons=['Both shifts keep a trained observer','Morning would lose its observer','I need to keep my original duty']
+const refine=t=>valid(t.am,1)&&valid(t.pm,1)&&valid(t.why,1)&&valid(t.reply,1)&&valid(t.reason,2)
+function crew(i,pm,swap){
+ const people=swap?(i?(pm?[2,0]:[0,3]):[pm+2,1]):i?[2,3]:[0,1]
+ return people.map(j=>names[j]+' ('+roles[j]+')').join(' / ')
+}
+const times=['09:00 · Cove','14:00 · Pier']
+function schedule(t,swap){
+ return times.map((v,i)=>'<section class="line"><h3>'+v+'</h3><div><small>Before</small>'+para(crew(i,t.pm,false))+'</div><div><small>After</small>'+para(crew(i,t.pm,swap))+'</div></section>').join('')
+}
+function render(r){
+ if(!r)return '<div class="notice"><aside><div class="flag"></div><small>Saturday / coastal count</small>'+title('One change requested')+link(1,'Read as outgoing crew')+'</aside><section class="letter"><small>From Pip · 09:00 Cove</small><h2>Could I take the later watch?</h2>'+para('I can only get here after lunch. I am trained to observe, so someone with the same qualification needs to take the morning count.')+para('Jo can record in the morning only. Em and Sol can attend either session.')+'<b>— Pip</b></section></div><h2>Original duty book</h2>'+times.map((x,j)=>bar('<b>'+x+'</b>'+crew(j,0,false),'rule')).join('')+para('Fictional practice. You play both sides. No message or request leaves this page.')
+ if(r===1)return '<small>01 / Outgoing · Morning</small>'+title('Write the request')+bar('<section>'+group('Who is leaving the Cove?','am',['Pip · Observer','Jo · Recorder'],s.am)+group('Reason for the change','why',['Morning travel conflict','Both recorders absent'],s.why)+'</section><section class="sheet">'+para('The 09:00 watch needs one observer and one recorder. Jo cannot move. Pip can cover the Pier from 14:00.')+group('Invite one afternoon volunteer','pm',['Em · Observer','Sol · Recorder'],s.pm)+para(s.pm===0?'Em counts birds and can lead the morning survey.':s.pm===1?'Sol records sightings but has no observer training.':'Both can travel to the Cove.')+'</section>','pair')+b('propose','Pass to incoming crew')+link(0,'Read Pip’s request')
+ if(!s.proposed)return title('No request to review')+para('Prepare a proposal as the outgoing volunteer. Your reply will stay in this exercise.')+link(1,'Prepare request')
+ return '<small>02 / Incoming · '+names[s.pm+2]+'</small>'+title('Reply as '+names[2+s.pm])+para('Pip asks to exchange the Cove watch for your Pier shift because of a morning travel conflict. Check the resulting teams before replying.')+'<h2>Proposed change</h2>'+schedule(s,true)+para(s.pm?'Two recorders at the Cove. No trained observer.':'An observer and a recorder at each post.')+group('Your decision','reply',['Accept coverage','Decline request'],s.reply)+group('Document a reason','reason',reasons,s.reason)+link(1,'Revise offer')+commit('File local reply')
+}
+function act(a,k){
+ if(a==='propose'){
+  if(s.am===1)return fail('Jo is unavailable in the afternoon. Review Pip’s request.')
+  if(s.am!==0||s.pm<0)return fail('Choose the requester and one afternoon volunteer.')
+  if(s.why!==0)return fail('Use the travel conflict described in the request.')
+  s.proposed=true;return go(2)
+ }
+ s[a]=k
+ if(['am','pm','why'].includes(a)){s.proposed=false;s.reply=s.reason=-1}
+}
+function finish(){
+ if(!s.proposed||s.am!==0||s.pm<0||s.why!==0)return fail('Prepare a valid request first.')
+ if(s.reply<0||s.reason<0)return fail('Choose a decision and record a reason.')
+ if(!s.reply&&s.pm)return fail('The morning crew needs a trained observer. Decline or revise this proposal.')
+ if(!s.reply&&s.reason!==0||s.reply===1&&(s.reason===0||s.reason===1&&!s.pm))return fail('Match your explanation to the decision and the proposed roles.')
+ done(s.reply?'Declined · Duties unchanged':'Both crews covered',names[s.pm+2]+' replies to Pip · '+reasons[s.reason]+'. '+(s.reply?'Original shifts remain. Pip still needs cover.':'Pip and Em exchange duties. Jo and Sol keep their posts.'))
+}
+function receipt(t){return schedule(t,t.reply===0||t.reply===-1&&t.pm===0)}
+
+const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id
+const group=(legend,id,labels,val)=>'<fieldset><legend>'+legend+'</legend>'+picks(id,labels,val)+'</fieldset>'
+const para=t=>'<p>'+t+'</p>',title=t=>'<h1 tabindex="-1">'+t+'</h1>',bar=(v,c='actions')=>'<div class="'+c+'">'+v+'</div>'
+const clone=structuredClone,plain=v=>typeof v==='string'&&!/[<>]/.test(v)
+const valid=(n,max=8,min=-1)=>Number.isInteger(n)&&n>=min&&n<=max
+const setOK=(a,m)=>Array.isArray(a)&&a.every(n=>valid(n,m,0))&&new Set(a).size===a.length
+let s=clone(start),records=[],page=0,message='',warn=false
+function migrate(v){
+ if(!v||typeof v!=='object'||Array.isArray(v))return null
+ let obj=clone(start)
+ for(const k of Object.keys(start)){
+  if(!(k in v)){if(required.includes(k))return null;continue}
+  const x=v[k],base=start[k]
+  if(Array.isArray(base)?!Array.isArray(x)||!x.every(a=>valid(a,99)):typeof base==='boolean'?typeof x!=='boolean':typeof base==='string'?!plain(x):!valid(x,99999))return null
+  obj[k]=x
+ }
+ return refine(obj,v)?obj:null
+}
+function warning(t){q('#storage').className='warn';q('#storage').textContent=t}
+try{
+ const raw=JSON.parse(sessionStorage.getItem(key))
+ if(raw){
+  const draft=migrate(raw.s)
+  if(draft)s=draft;else warn=true
+  if(Array.isArray(raw.records))for(const x of raw.records){
+   const model=migrate(x?.model)
+   if(model&&plain(x.title)&&plain(x.detail))records.push({title:x.title,detail:x.detail,model});else warn=true
+  }else warn=true
+ }
+ if(warn)warning('Some invalid data could not be opened. Reset to resume saving. Until then, changes are temporary.')
+}catch(e){warn=e.name==='SyntaxError';warning(warn?'Unreadable demo. Reset to resume saving.':'Memory only. Reload clears work.')}
+function save(){
+ if(warn)return
+ try{sessionStorage.setItem(key,JSON.stringify({s,records}));q('#storage').className='';q('#storage').textContent='Local to this tab · Fictional exercise only'}
+ catch{warning('Memory only. Reload may restore older work.')}
+}
+function fail(t){const x=q('#alert');x.textContent=t;x.focus();return false}
+function go(i){save();if(i===page)route();else location.hash=meta.paths[i];return false}
+function done(t,d){records.unshift({title:t,detail:d,model:clone(s)});go(3)}
+const exportBtn=i=>b('export'+i,'Download entry '+(records.length-i)+' · JSON')
+const restart=()=>bar(b('fresh',meta.id===331?'New exercise':'Start another')+link(0,meta.labels[0]))
 function archive(){
-return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+ return '<section class="history">'+title(meta.labels[3])+para(meta.end)+(records.length?records.map((x,i)=>'<article><small>Entry '+(records.length-i)+' · Fictional</small><h2>'+x.title+'</h2>'+para(x.detail)+receipt(x.model,i)+bar(b('restore'+i,'Reopen entry '+(records.length-i))+exportBtn(i))+'</article>').join(''):para('No entries yet. Begin with '+meta.labels[0]+'.')+link(0,'Begin'))+restart()+'</section>'
+}
 function draw(focus){
- q('main').innerHTML=page===3?archive():render(page);
- if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}
+ const html=page===3?(typeof book==='function'?book():archive()):render(page)
+ q('main').innerHTML='<p id="alert" role="alert" tabindex="-1"></p>'+html
+ if(focus)(q('[data-do="'+focus+'"]')||q('h1')).focus()
+ q('#live').textContent=message||q('h1').textContent
 }
 function route(){
- page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)));
- all('nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
- document.title=meta.labels[page]+' · '+meta.brand;
- draw();q('h1').tabIndex=-1;q('h1').focus({preventScroll:true});scrollTo(0,0)
+ page=Math.max(0,meta.paths.indexOf(location.hash.slice(1)))
+ all('header nav a').forEach((e,i)=>i===page?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'))
+ document.title=meta.labels[page]+' · '+meta.brand
+ message='';draw();q('h1').focus({preventScroll:true});scrollTo(0,0)
 }
-history.scrollRestoration='manual';addEventListener('hashchange',route);
+history.scrollRestoration='manual';addEventListener('hashchange',route)
 document.addEventListener('click',e=>{
- let t=e.target.closest('[data-do]');if(!t)return;
- let id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'');
- if(a==='reset')return q('dialog').showModal();
- if(a==='cancel')return q('dialog').close();
- if(a==='erase'){q('dialog').close();records=[];s=structuredClone(start);go(0);return}
- if(a==='fresh'){s=structuredClone(start);go(0);return}
- if(a==='restore'){s=structuredClone(records[k].model);go(1);return}
- if(a==='commit'){finish();return}
- if(act(a,k)!==false)draw(id);save()
-});
-q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()};
+ const t=e.target.closest('[data-do]');if(!t)return
+ const id=t.dataset.do,k=Number(id.replace(/\D/g,'')),a=id.replace(/\d/g,'')
+ if(a==='reset')return q('dialog').showModal()
+ if(a==='cancel')return q('dialog').close()
+ if(a==='erase'){q('dialog').close();records=[];s=clone(start);warn=false;return go(0)}
+ if(a==='fresh'){s=clone(start);if(typeof newRound==='function')newRound();return go(0)}
+ if(a==='restore'){s=clone(records[k].model);return go(1)}
+ if(a==='export'){
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(new Blob([JSON.stringify({demo:meta.brand,fictional:true,...records[k]},null,2)],{type:'application/json'}))
+  link.download='practice-'+meta.id+'-'+(records.length-k)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);return
+ }
+ if(a==='commit'){finish();save();return}
+ message=''
+ if(act(a,k)!==false)draw(id)
+ save()
+})
+q('.skip').onclick=e=>{e.preventDefault();q('h1').focus();q('h1').scrollIntoView()}
 route()
 </script></body></html>

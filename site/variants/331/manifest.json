@@ -7,22 +7,23 @@
   "audience": "Borrowers",
   "style": "Playful coral rental stamps",
   "visualLanguage": "Playful coral rental stamps",
-  "layout": "Shelves / return chute / repair table / circulation",
+  "layout": "Repair queue and numbered workshop tags",
   "goal": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf",
   "intent": "Return chute",
-  "interaction": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
-  "task": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+  "interaction": "Two independent returns, item-specific inspection and a custody trail",
+  "task": "Two independent returns, item-specific inspection and a custody trail",
   "strengths": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Let reuse precede disposal. Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
+  "rationale": "Two independent returns, item-specific inspection and a custody trail.",
   "motion": "Static",
   "research": [
     {
-      "url": "https://www.epa.gov/recycle",
-      "takeaway": "Let reuse precede disposal."
+      "url": "https://www.ifixit.com/Guide",
+      "takeaway": "Repair queue and numbered workshop tags"
     }
   ],
   "references": [
+    "https://www.ifixit.com/Guide",
     "https://www.epa.gov/recycle"
   ],
   "routes": [
@@ -54,7 +55,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Playful coral rental stamps / Shelves / return chute / repair table / circulation",
+  "desktopNotes": "Repair queue and numbered workshop tags",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

@@ -1,146 +1,207 @@
 {
   "id": "333",
-  "views": [
-    {
-      "width": 320,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#listening-booth",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#interval",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#postcards",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#listening-booth",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#interval",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#postcards",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#listening-booth",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#interval",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#postcards",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#listening-booth",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#interval",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#postcards",
-      "pass": true
-    }
-  ],
-  "tasks": [
-    {
-      "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    }
-  ],
+  "flow": "Annotate the bearing and distance of bird calls from two points, then frame a quiet field postcard",
   "features": [
-    "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
     "Sound score",
     "Listening booth",
     "Interval",
     "Postcards"
   ],
-  "flow": "Isolate visual sound layers and find two consecutive intervals without traffic or speech. Keep natural sounds in the postcard.",
-  "steps": [
-    ">listening-booth",
-    "solo2",
-    ">interval",
-    "minute0",
-    "!",
-    "minute2",
-    "commit",
-    "=02\u201304"
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#listening-booth",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#interval",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcards",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#listening-booth",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#interval",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcards",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#listening-booth",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#interval",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcards",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#listening-booth",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#interval",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#postcards",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "axe": [
+    {
+      "width": 320,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "changed",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "changed",
+      "violations": []
+    }
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
-  "localOnly": true,
-  "offline": true
+  "localOnly": true
 }

@@ -1,18 +1,49 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grade Lane</title><link rel="icon" href="data:,"><style>:root{--bg:#09224a;--ink:#eaf5ff;--accent:#85f6ce;--paper:#062542}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
 
-body{font-family:monospace;background-image:linear-gradient(#153360 1px,transparent 1px),linear-gradient(90deg,#153360 1px,transparent 1px);background-size:36px 36px}.tray{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tray button{background:#113a71;color:white;padding:10px}.tray button[aria-pressed=true]{border:4px solid #85f6ce;background:#19445b}.tray svg{max-height:180px}.pair{align-items:center}.brand{border:2px solid;padding:6px}.history article{border:1px dashed;padding:20px}h1{font-family:Arial,sans-serif}@media(max-width:540px){.tray{grid-template-columns:1fr 1fr}}header{background:#113875}.history article{border-top:12px solid #85f6ce}.history .actions b{padding:18px;background:#214979}.history .actions b.flag{background:#ff958d;color:#172341}</style></head><body>
-<a class="skip" href="#content">Skip to content</a><header><div class="brand">Grade Lane</div><nav aria-label="Site"><a href="#home">Sample tray</a><a href="#inspection">Inspection</a><a href="#lot-decision">Lot decision</a><a href="#tags">Tags</a></nav><small>Fictional demo · 324</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Grade Lane</h1><p>Inspect each sample, mark exceptions and justify an invented appearance grade. Reject incomplete inspections.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
+body{font-family:monospace;background-image:linear-gradient(#153360 1px,transparent 1px),linear-gradient(90deg,#153360 1px,transparent 1px);background-size:36px 36px}.tray{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tray button{background:#113a71;color:white;padding:10px}.tray button[aria-pressed=true]{border:4px solid #85f6ce;background:#19445b}.tray svg{max-height:180px}.pair{align-items:center}.brand{border:2px solid;padding:6px}.history article{border:1px dashed;padding:20px}h1{font-family:Arial,sans-serif}@media(max-width:540px){.tray{grid-template-columns:1fr 1fr}}header{background:#113875}.history article{border-top:12px solid #85f6ce}.history .actions b{padding:18px;background:#214979}.history .actions b.flag{background:#ff958d;color:#172341}:where(main,article,aside,section,nav,footer,header,div,fieldset,figure)>*{min-width:0}
+button,.go{white-space:normal;overflow-wrap:anywhere}
+:where(a,button,input,summary,#alert):focus-visible{position:relative;z-index:3;outline:3px solid #111!important;outline-offset:3px;box-shadow:0 0 0 8px white!important}
+.skip:focus-visible{position:absolute}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:left}
+caption{text-align:left;margin-bottom:1em;font-weight:bold}td,th{padding:.6em .35em;border-bottom:1px solid}
+fieldset{min-width:0}legend{font-weight:bold}
+figure{margin:0}figcaption{margin:.7em 0}button:disabled{opacity:.72;cursor:default}
+@media(max-width:530px){table{font-size:.88rem;table-layout:fixed}.actions button{max-width:100%}.history article p{font-size:1rem}}
+.lens{background:#103965;border:1px solid;padding:1em;text-align:center}.lens svg{max-height:38vh}.stations>div{display:flex;gap:.4em;margin:.48em 0}.stations button:first-child{flex:1;text-align:left}.stations button{font-size:.92em}
+</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Grade Lane</div><nav aria-label="Site"><a href="#home">Sample tray</a><a href="#inspection">Inspection</a><a href="#lot-decision">Lot decision</a><a href="#tags">Tags</a></nav><small>Fictional demo · 324</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Grade Lane</h1><p>Inspect six illustrations, classify a disputed ring and apply the exception threshold to an itemized grade.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
 <footer><a href="#home">↑ Sample tray</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
 <dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Grade Lane in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
 <script>'use strict';
 const meta={"brand": "Grade Lane", "id": 324, "paths": ["home", "inspection", "lot-decision", "tags"], "labels": ["Sample tray", "Inspection", "Lot decision", "Tags"], "end": "These training tags apply only to the invented circle standard. They say nothing about food safety or commercial grades."};
-const start={flags:[],tag:-1},rings=[1,2,1,1,2,1];
-function tray(){return '<div class="tray">'+rings.map((x,i)=>b('fruit'+i,svg(`<path d="M100 60Q90 35 130 8" stroke="#a7d4a9" fill="none" stroke-width="8"/><circle cx="100" cy="103" r="62" fill="#ff8072"/>${list(x,k=>`<circle cx="${82+38*k}" cy="94" r="12" fill="none" stroke="#4d1322" stroke-width="6"/>`)}`,'none','0 0 200 180')+'#0'+(i+1)+' / '+x+(x===1?' ring':' rings'),s.flags.includes(i))).join('')+'</div>'}
-function render(r){return !r?`<div class="line"></div><div class="pair"><section><small>Appearance exercise / 06 specimens</small><h1>Spot the second ring.</h1><p>The studio scores illustrated fruit by ring count. A second circle changes the visual class. Select exceptions on the tray or open the inspection guide.</p>${link(1,'Inspection guide')}</section>${tray()}</div><div class="rule space">Lot 08 · Fictional marks only. No produce assessment.</div>`:r===1?`<h1>Mark each exception</h1><div class="pair">${tray()}<aside class="box"><small>${s.flags.length} marked / 6</small><h2>One ring is standard</h2><p>Toggle a sample to flag two rings. Review the entire tray before classifying this lot.</p>${link(2,'Read lot rule')}</aside></div>`:`<h1>Lot 08</h1><p>Flagged samples · ${s.flags.map(i=>'#0'+(i+1)).join(' · ')||'None'}</p><div class="box"><h2>Training rule</h2><p>Zero or one exception qualifies as Uniform. Two or more require the Mixed appearance label.</p>${picks('tag',['Uniform','Mixed'],s.tag)}</div>${link(1,'Review marks') }${commit('Stamp lot')}`}
-function act(a,k){if(a==='fruit')toggle(s.flags,k);else s.tag=k}
-function finish(){if(rings.some((v,i)=>(v===2)!==s.flags.includes(i)))return fail('Flag every two-ring sample and leave single rings unmarked.');if(s.tag!==1)return fail('Two exceptions meet the Mixed threshold.');done('Mixed / 2 exceptions','Lot 08 · #02 and #05 have two rings. Four standard illustrations remain.')}
-function receipt(t){return '<div class="actions">'+rings.map((v,i)=>'<b class="'+(t.flags.includes(i)?'flag':'')+'">#0'+(i+1)+' '+(v===2?'×':'✓')+'</b>').join('')+'</div>'}
+// EMPTY Inspect the six fruit illustrations and apply the lot rule. The stamped tag will appear here.
+const start={flags:[],tag:-1,seen:[],focus:0,open:0}
+const upgrade=(v,old)=>({...start,seen:old?[0,1,2,3,4,5]:[],...v}),domain=v=>arrOK(v.flags,5)&&arrOK(v.seen,5)&&int(v.focus,0,5)&&int(v.open,0,1)&&int(v.tag,-1,1)
+const rings=(i,t=s)=>i===1||i===4&&!t.open?2:1
+function detail(i){return svg(`<path d="M100 60Q90 35 130 8" stroke="#a7d4a9" fill="none" stroke-width="8"/><circle cx="100" cy="103" r="62" fill="#ff8072"/><circle cx="82" cy="94" r="12" fill="none" stroke="#4d1322" stroke-width="6"/>${i===1||i===4?'<circle cx="120" cy="94" r="12" fill="none" stroke="#4d1322" stroke-width="6" '+(s.open&&i===4?'stroke-dasharray="54 30"':'')+'/>':''}`,'none','0 0 200 180')}
+const code=i=>'#0'+(i+1),label=i=>code(i)+' · '+(rings(i)===2?'2 rings':i===4&&s.open?'1 ring + open arc':'1 ring')
+const inspect=i=>b('look'+i,code(i)+' · '+(s.seen.includes(i)?'Reviewed':'Inspect'),s.focus===i)
+function render(r){
+ let f=s.focus
+ if(!r)return `<div class=line></div><div class=pair><section><small>Appearance exercise / 06 specimens</small><h1>Spot the second ring.</h1><p>Open each fruit under the lens. A complete second circle changes its visual class. An open arc does not count.</p>${link(1,'Inspect the lot')}</section><section class=tray>${list(6,i=>b('look'+i,detail(i)+code(i)+' · Inspect'))}</section></div><p class="rule space">Lot 08 · Fictional illustrations only. No produce assessment.</p>`
+ if(r===1)return `<h1>Inspection lens</h1><div class=pair><figure class=lens>${detail(f)}<figcaption>${label(f)} · ${s.flags.includes(f)?'Exception marked':'Unmarked'}</figcaption>${b('review'+f,'Confirm review '+code(f))}</figure><section><h2>${s.seen.length} / 6 reviewed</h2><p>Open each image and confirm your review. Flag only complete pairs.</p><div class=stations>${list(6,i=>'<div>'+inspect(i)+b('fruit'+i,'Flag '+code(i),s.flags.includes(i))+'</div>')}</div>${link(2,'Apply lot rule')}</section></div><div class="rule space"><h2>Borderline study · #05</h2><p>Change the sample to compare a closed ring with a broken one. Reinspect #05 after a change.</p>${picks('open',['Closed ring','Open arc'],s.open)}</div>`
+ return `<h1>Lot 08</h1><div class=pair><section><h2>Review trail</h2>${list(6,i=>'<div class="row rule">'+b('look'+i,label(i))+'<b>'+(s.seen.includes(i)?s.flags.includes(i)?'Exception':'Standard':'Pending')+'</b></div>')}</section><aside class=box><h2>${s.flags.length} marked</h2><p>Zero or one exception qualifies as Uniform. Two or more require Mixed. Count closed rings only.</p>${picks('tag',['Uniform','Mixed'],s.tag)}${commit('Stamp lot')}</aside></div>`
+}
+function act(a,k){
+ if(a==='trace'){s=structuredClone(records[Math.floor(k/10)].model);s.focus=k%10;go(1);return false}
+ if(a==='look'){s.focus=k;if(page!==1){go(1);return false}}
+ if(a==='review'){if(!s.seen.includes(k))s.seen.push(k);let next=[0,1,2,3,4,5].find(i=>!s.seen.includes(i));if(next!==undefined)s.focus=next}
+ if(a==='fruit'){s.focus=k;toggle(s.flags,k)}
+ if(a==='open'&&s.open!==k){s.open=k;s.focus=4;s.seen=s.seen.filter(i=>i!==4);s.flags=s.flags.filter(i=>i!==4);s.tag=-1}
+ if(a==='tag')s.tag=k
+}
+function finish(){if([0,1,2,3,4,5].some(i=>(rings(i)===2)!==s.flags.includes(i)))return fail('Flag every two-ring sample and leave single rings unmarked.');if(s.seen.length!==6)return fail('Review every specimen. Pending '+[0,1,2,3,4,5].filter(i=>!s.seen.includes(i)).map(code).join(', '));if(s.tag!==1-s.open)return fail(s.open?'One exception qualifies as Uniform.':'Two exceptions meet the Mixed threshold.');done(s.open?'Uniform / 1 exception':'Mixed / 2 exceptions',s.open?'#02 has two rings. The open arc on #05 was excluded.':'Lot 08 · #02 and #05 have two rings. Four standard illustrations remain.')}
+function receipt(t){return '<div class=actions>'+t.flags.map(i=>b('trace'+(records.findIndex(r=>r.model===t)*10+i),'Review '+code(i)+' · two rings')).join('')+'</div>'}
+
+function named(id,label,context,on=null){return b(id,label,on).replace('<button','<button aria-label="'+label+' · '+context+'"')}
+const int=(v,a,z)=>Number.isInteger(v)&&v>=a&&v<=z,arrOK=(v,max)=>Array.isArray(v)&&v.every(i=>int(i,0,max))&&new Set(v).size===v.length
+const group=(label,items)=>'<div role="group" aria-label="'+label+'" class="actions">'+items+'</div>'
 
 const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
 let s=structuredClone(start),records=[],page=0;
@@ -21,7 +52,7 @@ const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
 const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
 function validDraft(value){
  if(!value || typeof value!=='object' || Array.isArray(value))return false;
- if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ if(!domain(value))return false; if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
  return Object.entries(value).every(([k,v])=>{
   if(k==='message'||k==='note')return plainText(v);
   if(k==='chapter')return choice(v);
@@ -33,6 +64,10 @@ function validDraft(value){
 }
 try{
  const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && Array.isArray(previous.records)){
+  if(previous.s)previous.s=upgrade(previous.s,false)
+  for(let r of previous.records)if(r&&r.model)r.model=upgrade(r.model,true)
+ }
  if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
   s=previous.s;
   records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
@@ -50,7 +85,7 @@ function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
 function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
 function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
 function archive(){
-return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Inspect the six fruit illustrations and apply the lot rule. The stamped tag will appear here.</p>'}<div class="actions">${records.length?b('fresh','Start another'):link(1,'Open '+meta.labels[1]) }${link(0,'Return to '+meta.labels[0])}</div></section>`}
 function draw(focus){
  q('main').innerHTML=page===3?archive():render(page);
  if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}

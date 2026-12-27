@@ -1,18 +1,44 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pairwise Power</title><link rel="icon" href="data:,"><style>:root{--bg:#edf3f0;--ink:#182f3d;--accent:#093f5d;--paper:#ffffff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Arial,sans-serif;overflow-wrap:anywhere}header,footer,.row,nav,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.row,header,footer{justify-content:space-between}header,footer,main{padding:24px 5vw}main{min-height:72vh;max-width:1750px;margin:auto}header{border-bottom:1px solid}footer{margin-top:28px;border-top:1px solid;font-size:14px}nav{gap:5px 22px}a,button{color:inherit;cursor:pointer;font:inherit}nav a{text-decoration:none;font-size:16px;padding:10px 0}a[aria-current],a:hover,button:hover{text-decoration:underline;text-underline-offset:6px}button,.go{display:inline-block;border:1px solid;background:transparent;padding:11px 16px;font-weight:600;max-width:100%;min-height:44px}.go,button[aria-pressed=true],.commit{background:var(--accent);color:var(--paper);border-color:var(--accent);text-decoration:none}.go,.commit{margin:12px 10px 12px 0}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.06;letter-spacing:-.04em}h1{font-size:clamp(42px,5vw,94px)}h2{font-size:clamp(25px,2.5vw,48px)}p{max-width:64ch}.pair,.three,.four{display:grid;gap:2.3vw;align-items:start}.pair{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(4,1fr)}section,article,aside,div{min-width:0}small,.tag{font:700 13px/1.5 monospace;letter-spacing:.075em;text-transform:uppercase}.brand{font-size:23px;font-weight:bold;letter-spacing:-.04em}.box{padding:24px;border:1px solid}.rule{padding:20px 0;border-top:1px solid}.space{margin:26px 0}.actions{margin:14px 0 22px}svg{display:block;width:100%;height:auto}details{border-top:1px solid;padding:12px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}dialog{color:#191919;background:white;max-width:min(410px,90vw)}dialog::backdrop{background:#1118}.skip{position:absolute;top:-100px;left:10px;z-index:10;background:white;color:black;padding:10px}.skip:focus{top:6px}:focus-visible{outline:3px solid #1254ed;outline-offset:3px;box-shadow:0 0 0 6px white}h1:focus{outline:none;box-shadow:none}#alert{background:#ffe1d2;color:#681609;padding:16px}#alert:empty{display:none}.history article{border-top:2px solid;padding:20px 0}.history article p{font-size:21px}.history{max-width:960px}.history button{font-size:16px}.note{font-size:15px}.figure{margin:0 0 20px} @media(max-width:800px){header,footer,main{padding:18px 5vw}body{font-size:16px}.pair,.three,.four{grid-template-columns:1fr;gap:18px}nav{gap:0 16px}nav a{font-size:15px}button,.go{padding:10px 12px}.box{padding:18px}header{gap:8px}.actions{gap:8px}h1{font-size:clamp(36px,9vw,54px)}}
 
-.brand{background:#093f5d;color:#fff;padding:8px 14px;border-radius:6px}.appliance{background:white;border:2px solid;padding:18px;border-radius:18px;box-shadow:0 8px #bdd1ca}.appliance h2{font-size:35px}.dial{margin:15px auto;width:155px;height:155px;border-radius:50%;background:radial-gradient(circle at 65% 65%,#6695b2,#113b56 65%);border:14px double #d8e4ea;display:grid;place-items:center;color:white;font-size:28px}.three{margin:28px 0}button{border-radius:8px}main{max-width:1300px}.history article{background:white;border-top:5px solid;padding:25px}</style></head><body>
-<a class="skip" href="#content">Skip to content</a><header><div class="brand">Pairwise Power</div><nav aria-label="Site"><a href="#home">Product strip</a><a href="#comparison">Comparison</a><a href="#duty-test">Duty test</a><a href="#trials">Trials</a></nav><small>Fictional demo · 327</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Pairwise Power</h1><p>Pair functionally equivalent appliances and model a usage scenario. Refuse mismatched capacity and report the energy difference.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
+.brand{background:#093f5d;color:#fff;padding:8px 14px;border-radius:6px}.appliance{background:white;border:2px solid;padding:18px;border-radius:18px;box-shadow:0 8px #bdd1ca}.appliance h2{font-size:35px}.dial{margin:15px auto;width:155px;height:155px;border-radius:50%;background:radial-gradient(circle at 65% 65%,#6695b2,#113b56 65%);border:14px double #d8e4ea;display:grid;place-items:center;color:white;font-size:28px}.three{margin:28px 0}button{border-radius:8px}main{max-width:1300px}.history article{background:white;border-top:5px solid;padding:25px}:where(main,article,aside,section,nav,footer,header,div,fieldset,figure)>*{min-width:0}
+button,.go{white-space:normal;overflow-wrap:anywhere}
+:where(a,button,input,summary,#alert):focus-visible{position:relative;z-index:3;outline:3px solid #111!important;outline-offset:3px;box-shadow:0 0 0 8px white!important}
+.skip:focus-visible{position:absolute}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:left}
+caption{text-align:left;margin-bottom:1em;font-weight:bold}td,th{padding:.6em .35em;border-bottom:1px solid}
+fieldset{min-width:0}legend{font-weight:bold}
+figure{margin:0}figcaption{margin:.7em 0}button:disabled{opacity:.72;cursor:default}
+@media(max-width:530px){table{font-size:.88rem;table-layout:fixed}.actions button{max-width:100%}.history article p{font-size:1rem}}
+.diary{display:grid;grid-template-columns:repeat(4,1fr);background:white;border-top:9px solid #093f5d;box-shadow:0 7px #c3dad2}.diary>div{padding:1.4em;border-right:1px dashed}.diary strong{display:block;font-size:3em}.beads{display:grid;grid-template-columns:repeat(5,1fr);gap:.5em;margin-top:1em}.beads span{aspect-ratio:1;border:3px solid #15557a;border-radius:50%;background:#c2e2e1;max-width:28px}.bind{display:grid;grid-template-columns:1fr 2fr;gap:4vw}.bind aside{background:#d3e7e3;padding:1em;align-self:start}.bind button{font-size:.89em}.bind .actions{margin:0}.history table{margin-bottom:1.5em}
+@media(max-width:740px){.diary{grid-template-columns:1fr 1fr}.diary>div{padding:.6em}.beads{gap:.2em}.bind{grid-template-columns:auto}}
+</style></head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="brand">Pairwise Power</div><nav aria-label="Site"><a href="#home">Product strip</a><a href="#comparison">Comparison</a><a href="#duty-test">Duty test</a><a href="#trials">Trials</a></nav><small>Fictional demo · 327</small></header><main id="content"><noscript><section style="grid-column:1/-1;overflow-wrap:anywhere"><h1>Pairwise Power</h1><p>Attach comparable models to a four-week usage diary and compare their cumulative consumption as the scenario changes.</p><p>Enable JavaScript to use this fictional exercise. Your work stays in this browser.</p><a href="../../index.html">Back to all designs</a></section></noscript></main>
 <footer><a href="#home">↑ Product strip</a><span id="storage">Local to this tab · No real operations or submissions</span><button data-do="reset">Reset demo</button></footer>
 <dialog aria-labelledby="ask"><h2 id="ask">Clear this demo?</h2><p>This removes the current work and all entries for Pairwise Power in this tab.</p><button data-do="cancel" autofocus>Cancel</button> <button data-do="erase">Clear demo</button></dialog>
 <script>'use strict';
 const meta={"brand": "Pairwise Power", "id": 327, "paths": ["home", "comparison", "duty-test", "trials"], "labels": ["Product strip", "Comparison", "Duty test", "Trials"], "end": "Energy differences use modelled cycles only. Saved trials keep the two labels and usage scenario together."};
-const start={left:0,right:2,runs:0},names=['Blue 6','Fern 6','Clay 9'],power=[80,60,95],runs=[30,60,120];
-function card(i){return `<section class="appliance"><small>Wash series · ${i===2?9:6} kg</small><h2>${names[i]}</h2><div class="dial">${power[i]/100} kWh</div><p>Per standard cycle</p><div class="actions">${b('left'+i,'A · '+names[i],s.left===i)}${b('right'+i,'B · '+names[i],s.right===i)}</div></section>`}
-function render(r){let x=s.left,y=s.right,n=runs[s.runs];return !r?`<h1>Read the cycle label</h1><p>Build a fair pair. The sample machines all report energy per wash, but their drum sizes differ.</p><div class="three">${names.map((_,i)=>card(i)).join('')}</div>${link(1,'Compare A and B')}`:r===1?`<h1>Like for like?</h1><div class="pair">${[x,y].map((v,j)=>`<section><h2>Machine ${'AB'[j]}</h2><div role="group" aria-label="Machine ${'AB'[j]}">${picks(j?'right':'left',names,v)}</div><article class="box">${names[v]} · ${v===2?9:6} kg / ${power[v]/100} kWh per cycle</article></section>`).join('')}</div><p class="space">Use two different machines with equal capacity. The last digit in each model name gives the drum size.</p>${link(2,'Set cycle count')}`:`<h1>Usage trial</h1><small>Cycles in the sample period</small>${picks('runs',runs.map(v=>v+' washes'),s.runs)}${[x,y].map(k=>`<div class="row rule"><h2>${names[k]}</h2><span>${n} × ${power[k]/100} kWh</span><b>${n*power[k]/100} kWh</b></div>`).join('')}${link(1,'Change pair') }${commit('Record difference')}`}
+// EMPTY Set a four-week diary and compare a compatible pair. Trials are saved in this tab.
+const start={left:0,right:2,runs:0},names=['Blue 6','Fern 6','Clay 9'],power=[80,60,95],runs=[30,60,120]
+const upgrade=t=>t,domain=v=>[v.left,v.right,v.runs].every(x=>int(x,0,2))
+const weeks=t=>list(4,i=>'<tr><th scope=row>W'+(i+1)+'</th><td>'+Math.floor((i+1)*runs[t.runs]/4)+'</td>'+[t.left,t.right].map(k=>'<td>'+Math.floor((i+1)*runs[t.runs]/4)*power[k]/100+'</td>').join('')+'</tr>')
+const totals=t=>`<table><caption>Running totals · kWh</caption><thead><tr><th>Week</th><th>Cycles</th><th>A<br>${names[t.left]}</th><th>B<br>${names[t.right]}</th></tr></thead><tbody>${weeks(t)}</tbody></table>`
+const choose=()=>group('Four-week usage',runs.map((n,i)=>b('runs'+i,n+' washes',s.runs===i)).join(''))
+const validPair=()=>s.left+s.right===1
+function diary(){return '<div class=diary>'+list(4,i=>{let n=Math.floor((i+1)*runs[s.runs]/4)-Math.floor(i*runs[s.runs]/4);return '<div><small>Week 0'+(i+1)+'</small><strong>'+n+'</strong> cycles<div class=beads>'+list(n,()=>'<span></span>')+'</div></div>'})+'</div>'}
+function row(i){return `<div class="rule row"><div><strong>${names[i]}</strong> · ${power[i]/100} kWh per cycle</div>${group('Assign '+names[i],['left','right'].map((k,j)=>b(k+i,'Machine '+'AB'[j]+' · '+names[i],s[k]===i)).join(''))}</div>`}
+function render(r){
+ if(!r)return `<small>Household diary / wash loads</small><h1>Four weeks of laundry</h1>${choose()}${diary()}<div class="pair space"><section><h2>${runs[s.runs]} washes</h2><p>Each dot stands for a completed cycle. The diary spreads whole cycles across four weeks.</p>${link(1,'Attach two machines')}</section><section><h2>Household constraint</h2><p>Both labels must describe 6 kg models. Check drum capacity before comparing the energy figures.</p></section></div>`
+ if(r===1)return `<h1>Attach to diary</h1><div class=bind><aside><small>${runs[s.runs]} cycles</small><h2>A / ${names[s.left]}<br>B / ${names[s.right]}</h2><p>${validPair()?'Compatible 6 kg pair.':'Choose two distinct models at 6 kg.'}</p>${link(2,'Inspect duty test')}</aside><div><h2>6 kg · household match</h2>${row(0)}${row(1)}<h2>9 kg · outside brief</h2>${row(2)}</div></div>`
+ return `<h1>Weekly comparison</h1>${choose()}<div class=pair>${totals(s)}<aside class=box><h2>${validPair()?runs[s.runs]/5+' kWh apart':'Pair needs review'}</h2><p>The same number of cycles is applied to each model. The table accumulates whole washes through each week.</p>${link(1,'Change pair')}${commit('Record difference')}</aside></div>`
+}
 function act(a,k){s[a]=k}
 function finish(){let {left:x,right:y}=s,n=runs[s.runs];if(x===y||[x,y].includes(2))return fail('Choose two different 6 kg machines so both perform the same task.');done(n/5+' kWh difference','Fern 6 used '+n*.6+' kWh across '+n+' cycles. Blue 6 used '+n*.8+' kWh. These are fictional labels, not a recommendation.')}
-function receipt(t){return "<small>Trial · "+runs[t.runs]+" cycles</small><hr>"}
+function receipt(t){return totals(t)}
+
+function named(id,label,context,on=null){return b(id,label,on).replace('<button','<button aria-label="'+label+' · '+context+'"')}
+const int=(v,a,z)=>Number.isInteger(v)&&v>=a&&v<=z,arrOK=(v,max)=>Array.isArray(v)&&v.every(i=>int(i,0,max))&&new Set(v).size===v.length
+const group=(label,items)=>'<div role="group" aria-label="'+label+'" class="actions">'+items+'</div>'
 
 const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)],key='earth.v1.'+meta.id;
 let s=structuredClone(start),records=[],page=0;
@@ -21,7 +47,7 @@ const plainText = value => typeof value === 'string' && !/[<>]/.test(value);
 const choice = value => Number.isInteger(value) && value >= -1 && value <= 8;
 function validDraft(value){
  if(!value || typeof value!=='object' || Array.isArray(value))return false;
- if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
+ if(!domain(value))return false; if(!Object.keys(start).every(k=>Object.hasOwn(value,k)))return false;
  return Object.entries(value).every(([k,v])=>{
   if(k==='message'||k==='note')return plainText(v);
   if(k==='chapter')return choice(v);
@@ -33,6 +59,10 @@ function validDraft(value){
 }
 try{
  const previous=JSON.parse(sessionStorage.getItem(key));
+ if(previous && Array.isArray(previous.records)){
+  if(previous.s)previous.s=upgrade(previous.s,false)
+  for(let r of previous.records)if(r&&r.model)r.model=upgrade(r.model,true)
+ }
  if(previous && validDraft(previous.s) && Array.isArray(previous.records)){
   s=previous.s;
   records=previous.records.filter(entry=>entry && plainText(entry.title) && plainText(entry.detail) && validDraft(entry.model));
@@ -50,7 +80,7 @@ function fail(v){let t=q('#alert');t.textContent=v;t.tabIndex=-1;t.focus()}
 function go(i){save();if(i===page)route();else location.hash=meta.paths[i]}
 function done(title,detail){records.unshift({title,detail,model:structuredClone(s)});go(3)}
 function archive(){
-return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Complete the exercise to create a local record.</p>'}<div class="actions">${b('fresh','Start another') }${link(0,'Return to '+meta.labels[0])}</div></section>`}
+return `<section class="history"><small>${meta.brand} / Local records</small><h1>${meta.labels[3]}</h1><p>${meta.end}</p>${records.map((r,i)=>`<article>${typeof receipt==="function"?receipt(r.model):""}<small>Entry ${records.length-i}</small><h2>${r.title}</h2><p>${r.detail}</p>${b('restore'+i,'Reopen entry '+(records.length-i))}</article>`).join('')||'<p>No entries yet. Set a four-week diary and compare a compatible pair. Trials are saved in this tab.</p>'}<div class="actions">${records.length?b('fresh','Start another'):link(1,'Open '+meta.labels[1]) }${link(0,'Return to '+meta.labels[0])}</div></section>`}
 function draw(focus){
  q('main').innerHTML=page===3?archive():render(page);
  if(focus){let e=q('[data-do="'+focus+'"]')||q('h1');if(e.tagName==='H1')e.tabIndex=-1;e.focus()}

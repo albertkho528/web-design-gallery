@@ -5,25 +5,30 @@
   "subsector": "Outdoor lighting",
   "industry": "Outdoor lighting",
   "audience": "Design students",
-  "style": "Midnight architectural silhouette with amber cones",
-  "visualLanguage": "Midnight architectural silhouette with amber cones",
-  "layout": "Night scene / lamp optics / curfew / proofs",
+  "style": "Mint street survey with amber footprints",
+  "visualLanguage": "Mint street survey with amber footprints",
+  "layout": "Walking itinerary, sightline sections and illustrated field notes",
   "goal": "Shield two illustrated lamps and restrict one after-hours light",
   "intent": "Lamp optics",
-  "interaction": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
-  "task": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
-  "strengths": "Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "interaction": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
+  "task": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
+  "strengths": "Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Consider targeting and timing as separate constraints. Shield two illustrated lamps and restrict one after-hours light. Verify both target and spill in two scenes.",
+  "rationale": "Evaluate targeting and the timing of light separately. Trace spill at three viewpoints and justify a treatment that retains the path after the kiosk closes.",
   "motion": "Static",
   "research": [
     {
       "url": "https://darksky.org/resources/guides-and-how-tos/lighting-principles/",
       "takeaway": "Consider targeting and timing as separate constraints."
+    },
+    {
+      "url": "https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/",
+      "takeaway": "Evaluate targeting and the timing of light separately."
     }
   ],
   "references": [
-    "https://darksky.org/resources/guides-and-how-tos/lighting-principles/"
+    "https://darksky.org/resources/guides-and-how-tos/lighting-principles/",
+    "https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/"
   ],
   "routes": [
     {
@@ -54,7 +59,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Midnight architectural silhouette with amber cones / Night scene / lamp optics / curfew / proofs",
+  "desktopNotes": "Walking itinerary, sightline sections and illustrated field notes",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

@@ -6,15 +6,15 @@
   "audience": "Museum learners",
   "style": "Layered blue section drawing",
   "visualLanguage": "Layered blue section drawing",
-  "layout": "Hydraulic chamber and sequence log",
-  "interaction": "Move a model boat through two water levels while maintaining equal levels at each open gate",
-  "task": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "layout": "Museum index, chamber section, ordered events and reversible replay",
+  "interaction": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
+  "task": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
   "goal": "Gates",
-  "intent": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "intent": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
   "purpose": "Move people and goods",
-  "strengths": "Move a model boat through two water levels while maintaining equal levels at each open gate",
+  "strengths": "Move a fictional exhibit boat between model water levels and replay each gate and water event.",
   "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-  "rationale": "Use the chamber as the variable linking the two waterways. Move a model boat through two water levels while maintaining equal levels at each open gate.",
+  "rationale": "Use the chamber as the variable linking the two waterways. Move a fictional exhibit boat between model water levels and replay each gate and water event.",
   "motion": "Static",
   "references": [
     "https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work"
@@ -61,7 +61,7 @@
     }
   ],
   "density": "Medium",
-  "desktopNotes": "Hydraulic chamber and sequence log",
-  "mobileNotes": "Follow Gates and Water using the compact navigation. Reject a gate opening across unequal water levels.",
+  "desktopNotes": "Museum index, chamber section, ordered events and reversible replay",
+  "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
   "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
 }

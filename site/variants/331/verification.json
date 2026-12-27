@@ -1,150 +1,217 @@
 {
   "id": "331",
-  "views": [
-    {
-      "width": 320,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#return-chute",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#repair-table",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#circulation",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#return-chute",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#repair-table",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#circulation",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#return-chute",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#repair-table",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#circulation",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#return-chute",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#repair-table",
-      "pass": true
-    },
-    {
-      "width": 390,
-      "path": "index.html#circulation",
-      "pass": true
-    }
-  ],
-  "tasks": [
-    {
-      "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
-    }
-  ],
+  "flow": "Two independent returns, item-specific inspection and a custody trail",
   "features": [
-    "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
     "Shelves",
     "Return chute",
     "Repair table",
     "Circulation"
   ],
-  "flow": "Return reusable objects by token, isolate a damaged item and restore it to the lending shelf. Preserve custody counts.",
-  "steps": [
-    ">return-chute",
-    "token0",
-    ">repair-table",
-    "!",
-    "@1",
-    "token1",
-    "scan",
-    "@2",
-    "repair1",
-    "check",
-    "commit",
-    "=3 of 3"
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#return-chute",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#repair-table",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#circulation",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#return-chute",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#repair-table",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#circulation",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#return-chute",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#repair-table",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#circulation",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#return-chute",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#repair-table",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#circulation",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "axe": [
+    {
+      "width": 320,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "rechecked",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "view": "changed",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 0,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 1,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 2,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": 3,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "invalid",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "decision",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "work",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "result",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "rechecked",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "view": "changed",
+      "violations": []
+    }
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
-  "localOnly": true,
-  "offline": true
+  "localOnly": true
 }

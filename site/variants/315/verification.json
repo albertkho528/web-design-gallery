@@ -1,101 +1,168 @@
 {
   "id": "315",
+  "browser": "156.0.8078.79",
+  "flows": [
+    "@1 t1 @2 x6 x7 ?Tuesday_03_Feb d0 h0 @3 ?Recheck_the_arrival_day",
+    "@2 x9 d1 h0 @3 ?Arrived_Tuesday_·_02:00 ?15:00",
+    "@1 t2 @3 ?Date?"
+  ],
+  "widths": {
+    "1440": {
+      "routes": [
+        "home",
+        "flight",
+        "calendar",
+        "postcard"
+      ],
+      "axe": [
+        "home",
+        "flight",
+        "calendar",
+        "postcard",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "320": {
+      "routes": [
+        "home",
+        "flight",
+        "calendar",
+        "postcard"
+      ],
+      "axe": [
+        "home",
+        "flight",
+        "calendar",
+        "postcard",
+        "invalid",
+        "success",
+        "changed"
+      ],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "768": {
+      "routes": [
+        "home",
+        "flight",
+        "calendar",
+        "postcard"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    },
+    "390": {
+      "routes": [
+        "home",
+        "flight",
+        "calendar",
+        "postcard"
+      ],
+      "axe": [],
+      "errors": [],
+      "printIntercept": true,
+      "reducedMotion": true
+    }
+  },
   "features": [
-    "Resolve an eastbound date change and mark the correct local arrival day and hour",
     "Clocks",
     "Flight",
     "Calendar",
     "Postcard"
   ],
-  "flow": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "flow": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
   "views": [
     {
-      "path": "index.html#home",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#flight",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#calendar",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#postcard",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#home",
       "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#flight",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#calendar",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#postcard",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#home",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#flight",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#calendar",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 1440,
       "path": "index.html#postcard",
-      "width": 320,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#home",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#flight",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#calendar",
-      "width": 768,
       "pass": true
     },
     {
+      "width": 320,
       "path": "index.html#postcard",
+      "pass": true
+    },
+    {
       "width": 768,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#flight",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#calendar",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#postcard",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#flight",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#calendar",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#postcard",
       "pass": true
     }
   ],
   "tasks": [
     {
-      "width": 390,
-      "pass": true
-    },
-    {
       "width": 1440,
       "pass": true
     },
@@ -105,6 +172,10 @@
     },
     {
       "width": 768,
+      "pass": true
+    },
+    {
+      "width": 390,
       "pass": true
     }
   ],

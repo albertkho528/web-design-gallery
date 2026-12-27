@@ -6,23 +6,33 @@
   "audience": "Rail tourists",
   "style": "Alpine travel lithographs",
   "visualLanguage": "Alpine travel lithographs",
-  "layout": "Panorama windows and direction strip",
-  "interaction": "Choose a side for each scenic section and restore the correct sequence on reversal",
-  "task": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "layout": "Topographic station map, individual field observations and manually sequenced return spreads",
+  "interaction": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
+  "task": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
   "goal": "Landmarks",
-  "intent": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "intent": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
   "purpose": "Move people and goods",
-  "strengths": "Choose a side for each scenic section and restore the correct sequence on reversal",
+  "strengths": "Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
   "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-  "rationale": "Tell the rail journey through ordered landmarks. Choose a side for each scenic section and restore the correct sequence on reversal.",
+  "rationale": "Tell the rail journey through ordered landmarks. Record uphill sightings and assemble the return album by ordering all three stops and correcting each downhill viewing side.",
   "motion": "Static",
   "references": [
-    "https://glacierexpress.ch/en/route"
+    "https://glacierexpress.ch/en/route",
+    "https://stamen.com/work/the-blue-greenway/",
+    "https://www.w3.org/WAI/tutorials/forms/grouping/"
   ],
   "research": [
     {
       "url": "https://glacierexpress.ch/en/route",
       "takeaway": "Tell the rail journey through ordered landmarks"
+    },
+    {
+      "url": "https://stamen.com/work/the-blue-greenway/",
+      "takeaway": "Pair an illustrated corridor with a list of named stops and individual observations."
+    },
+    {
+      "url": "https://www.w3.org/WAI/tutorials/forms/grouping/",
+      "takeaway": "Label the viewing choices by landmark and direction."
     }
   ],
   "collection": "Business collections",
@@ -61,7 +71,7 @@
     }
   ],
   "density": "Medium",
-  "desktopNotes": "Panorama windows and direction strip",
-  "mobileNotes": "Follow Landmarks and Direction using the compact navigation. Wrong-side marks must be realigned.",
+  "desktopNotes": "Topographic station map, individual field observations and manually sequenced return spreads",
+  "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
   "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
 }

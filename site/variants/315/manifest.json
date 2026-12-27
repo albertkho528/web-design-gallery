@@ -6,15 +6,15 @@
   "audience": "Long-haul passengers",
   "style": "Sun and moon diptych",
   "visualLanguage": "Sun and moon diptych",
-  "layout": "Dual clocks and date ribbon",
-  "interaction": "Resolve an eastbound date change and mark the correct local arrival day and hour",
-  "task": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "layout": "Paired clocks, departure strips, two-day midnight trace and dated itinerary",
+  "interaction": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
+  "task": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
   "goal": "Flight",
-  "intent": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "intent": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
   "purpose": "Move people and goods",
-  "strengths": "Resolve an eastbound date change and mark the correct local arrival day and hour",
+  "strengths": "Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
   "tradeoffs": "Fixed sample data and local state only. Reloading starts a new exercise.",
-  "rationale": "Distinguish elapsed travel from local clock labels. Resolve an eastbound date change and mark the correct local arrival day and hour.",
+  "rationale": "Distinguish elapsed travel from local clock labels. Trace nine elapsed hours across a destination calendar and resolve the local landing date and hour.",
   "motion": "Static",
   "references": [
     "https://www.timeanddate.com/time/dateline.html"
@@ -61,7 +61,7 @@
     }
   ],
   "density": "Medium",
-  "desktopNotes": "Dual clocks and date ribbon",
-  "mobileNotes": "Follow Flight and Calendar using the compact navigation. An incorrect local date or hour must be revised.",
+  "desktopNotes": "Paired clocks, departure strips, two-day midnight trace and dated itinerary",
+  "mobileNotes": "Stacked itinerary and labelled touch controls. All decisions have text equivalents.",
   "accessibility": "Keyboard controls, visible focus, text alongside illustrations and no required motion."
 }

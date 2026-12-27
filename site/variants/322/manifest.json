@@ -5,25 +5,30 @@
   "subsector": "Food cooperatives",
   "industry": "Food cooperatives",
   "audience": "Market stewards",
-  "style": "Bold tomato-red inventory tickets",
-  "visualLanguage": "Bold tomato-red inventory tickets",
-  "layout": "Offer wall / packing bench / handover / statement",
+  "style": "Tomato-red pickup tickets",
+  "visualLanguage": "Tomato-red pickup tickets",
+  "layout": "Timed offer board, individual kitchen stubs and editable load manifest",
   "goal": "Divide a finite surplus among stalls",
   "intent": "Packing bench",
-  "interaction": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
-  "task": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
-  "strengths": "Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+  "interaction": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
+  "task": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
+  "strengths": "Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Keep stall identity and location visible throughout allocation. Divide a finite surplus among stalls. Catch shortages and surplus before closing a handover.",
+  "rationale": "Keep collection time and recipient context together on the handoff. Balance four crates across three pickup windows and reconcile the quantities collected by each recipient.",
   "motion": "Static",
   "research": [
     {
       "url": "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
       "takeaway": "Keep stall identity and location visible throughout allocation."
+    },
+    {
+      "url": "https://support.foodrescue.us/hc/en-us/articles/7683827276563-FAQ",
+      "takeaway": "Keep collection time and recipient context together on the handoff."
     }
   ],
   "references": [
-    "https://www.ams.usda.gov/local-food-directories/farmersmarkets"
+    "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
+    "https://support.foodrescue.us/hc/en-us/articles/7683827276563-FAQ"
   ],
   "routes": [
     {
@@ -54,7 +59,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Bold tomato-red inventory tickets / Offer wall / packing bench / handover / statement",
+  "desktopNotes": "Timed offer board, individual kitchen stubs and editable load manifest",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

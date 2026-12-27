@@ -7,22 +7,23 @@
   "audience": "Observers",
   "style": "Macro leaf studies on black film",
   "visualLanguage": "Macro leaf studies on black film",
-  "layout": "Observation roll / contact print / records / ledger",
+  "layout": "Field-stop index and specimen magnifier",
   "goal": "Separate two subjects recorded as one and attach the correct views to each",
   "intent": "Contact print",
-  "interaction": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
-  "task": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+  "interaction": "Split a field observation, inspect an uncertain frame and attach place and time to separate records",
+  "task": "Split a field observation, inspect an uncertain frame and attach place and time to separate records",
   "strengths": "Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
   "tradeoffs": "Illustrative scenarios only. No live data or external submissions.",
-  "rationale": "Associate multiple images with one observed subject. Separate two subjects recorded as one and attach the correct views to each. Keep observation time and location together.",
+  "rationale": "Split a field observation, inspect an uncertain frame and attach place and time to separate records.",
   "motion": "Static",
   "research": [
     {
-      "url": "https://www.inaturalist.org/",
-      "takeaway": "Associate multiple images with one observed subject."
+      "url": "https://help.zooniverse.org/best-practices/",
+      "takeaway": "Field-stop index and specimen magnifier"
     }
   ],
   "references": [
+    "https://help.zooniverse.org/best-practices/",
     "https://www.inaturalist.org/"
   ],
   "routes": [
@@ -54,7 +55,7 @@
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Macro leaf studies on black film / Observation roll / contact print / records / ledger",
+  "desktopNotes": "Field-stop index and specimen magnifier",
   "mobileNotes": "Controls follow the reading order with wrapping and keyboard access.",
   "accessibility": "Skip link, heading focus, text feedback, no motion.",
   "density": "Medium",

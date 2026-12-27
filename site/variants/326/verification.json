@@ -1,147 +1,275 @@
 {
   "id": "326",
+  "engine": "156.0.8078.79",
+  "features": [
+    "Load skyline",
+    "Rehearsal",
+    "Performance",
+    "Playbills"
+  ],
+  "flow": "Move each stage cue between acts and keep the peak within five fictional tokens while preserving the show total.",
   "views": [
     {
       "width": 320,
+      "path": "index.html#rehearsal",
+      "stage": "editor",
+      "tabStops": 11,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#performance",
+      "stage": "invalid",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#playbills",
+      "stage": "result",
+      "tabStops": 3,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#rehearsal",
+      "stage": "restored",
+      "tabStops": 9,
+      "axe": [],
       "pass": true
     },
     {
       "width": 320,
       "path": "index.html#performance",
-      "pass": true
-    },
-    {
-      "width": 320,
-      "path": "index.html#playbills",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#home",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#rehearsal",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#performance",
-      "pass": true
-    },
-    {
-      "width": 1440,
-      "path": "index.html#playbills",
-      "pass": true
-    },
-    {
-      "width": 768,
-      "path": "index.html#home",
+      "stage": "review",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#rehearsal",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#performance",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 768,
       "path": "index.html#playbills",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
-      "width": 390,
+      "width": 768,
+      "path": "index.html#rehearsal",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#performance",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#rehearsal",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
       "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#performance",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#playbills",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#rehearsal",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#performance",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#rehearsal",
+      "stage": "editor",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#performance",
+      "stage": "invalid",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     },
     {
       "width": 390,
       "path": "index.html#playbills",
+      "stage": "result",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#rehearsal",
+      "stage": "restored",
+      "tabStops": 0,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#performance",
+      "stage": "review",
+      "tabStops": 0,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
       "width": 320,
-      "pass": true,
-      "input": "touch",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
-    },
-    {
-      "width": 1440,
-      "pass": true,
-      "input": "keyboard",
-      "axe": true,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 haze0 film2 @2 commit",
+      "revised": "film0 @2 commit",
+      "pass": true
     },
     {
       "width": 768,
-      "pass": true,
-      "input": "keyboard",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 haze0 film2 @2 commit",
+      "revised": "film0 @2 commit",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "accepted": "@1 haze0 film2 @2 commit",
+      "revised": "film0 @2 commit",
+      "pass": true
     },
     {
       "width": 390,
-      "pass": true,
-      "input": "touch",
-      "axe": false,
-      "back": true,
-      "history": true,
-      "reset": true
+      "accepted": "@1 haze0 film2 @2 commit",
+      "revised": "film0 @2 commit",
+      "pass": true
     }
   ],
-  "features": [
-    "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
-    "Load skyline",
-    "Rehearsal",
-    "Performance",
-    "Playbills"
-  ],
-  "flow": "Move two stage loads across three acts without exceeding the fictional stage cap. Preserve total demand units.",
-  "steps": [
-    ">rehearsal",
-    ">performance",
-    "!",
-    "@1",
-    "haze0",
-    "film2",
-    "@2",
-    "commit",
-    "=13 tokens"
+  "branches": [
+    [
+      "@1 haze0 film0 @2 commit",
+      false
+    ],
+    [
+      "@1 haze0 film1 @2 commit",
+      false
+    ],
+    [
+      "@1 haze0 film2 @2 commit",
+      true
+    ],
+    [
+      "@1 haze1 film0 @2 commit",
+      false
+    ],
+    [
+      "@1 haze1 film1 @2 commit",
+      false
+    ],
+    [
+      "@1 haze1 film2 @2 commit",
+      false
+    ],
+    [
+      "@1 haze2 film0 @2 commit",
+      true
+    ],
+    [
+      "@1 haze2 film1 @2 commit",
+      false
+    ],
+    [
+      "@1 haze2 film2 @2 commit",
+      false
+    ]
   ],
   "keyboard": true,
   "reducedMotion": true,
+  "offline": true,
   "consoleClean": true,
   "localOnly": true,
-  "offline": true
+  "sha256": "f488a13211efb6d19e17548f9d17cdc4de580aee4a8d3bbd0564daca41510a4e"
 }
