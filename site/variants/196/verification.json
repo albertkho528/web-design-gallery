@@ -1,0 +1,107 @@
+{
+  "id": "196",
+  "features": [
+    "Object cabinet",
+    "Curator wall",
+    "Exhibition",
+    "Large-print guide",
+    "Label archive"
+  ],
+  "flow": "Build a collection, arrange labels and switch between exhibition and large-print guide.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#exhibit",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#labels",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#exhibit",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#labels",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#wall",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#exhibit",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#labels",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

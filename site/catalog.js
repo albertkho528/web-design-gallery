@@ -14418,5 +14418,1735 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "keywords": "consultancy services advisers accounting legal agencies"
+  },
+  {
+    "id": "181",
+    "title": "Pepper Pear Dental",
+    "audience": "First-time visitors",
+    "style": "Friendly illustrated practice",
+    "goal": "Prepare a first visit",
+    "strengths": "Shows the practice before arrival",
+    "tradeoffs": "No treatment descriptions",
+    "rationale": "A room tour makes the first conversation less abstract.",
+    "sector": "Healthcare & wellness",
+    "subsector": "General dental practice",
+    "intent": "Prepare a first visit",
+    "visual": "Friendly illustrated practice / fff8ec 183d41 126460 ffffff d7ece2",
+    "layout": "Foyer floor plan with numbered room links",
+    "interaction": "Walk between rooms, pin questions and print their visit sequence.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.hellotend.com/site/studios/fenway",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "General dental practice",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Foyer"
+      },
+      {
+        "path": "index.html#welcome",
+        "label": "Welcome desk"
+      },
+      {
+        "path": "index.html#chair",
+        "label": "Dental room"
+      },
+      {
+        "path": "index.html#table",
+        "label": "Review table"
+      },
+      {
+        "path": "index.html#questions",
+        "label": "Pinned questions"
+      },
+      {
+        "path": "index.html#sequence",
+        "label": "Visit sequence"
+      },
+      {
+        "path": "index.html#answers",
+        "label": "Front desk FAQ"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.hellotend.com/site/studios/fenway",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Friendly illustrated practice",
+    "density": "Medium",
+    "desktopNotes": "Foyer floor plan with numbered room links",
+    "mobileNotes": "Use the dental room view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Walk between rooms, pin questions and print their visit sequence.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "answers",
+      "entry-1": "welcome",
+      "entry-2": "chair",
+      "entry-3": "table",
+      "choose": "welcome",
+      "customize": "questions",
+      "finish": "sequence"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "182",
+    "title": "Oculine",
+    "audience": "Visitors to an optical studio",
+    "style": "Optical specimen catalog",
+    "goal": "Compare frame measurements",
+    "strengths": "Shows the three frame dimensions together",
+    "tradeoffs": "No prescription or fitting assessment",
+    "rationale": "Frame measurements give a concrete way to browse a studio before visiting.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Optometry",
+    "intent": "Compare frame measurements",
+    "visual": "Optical specimen catalog / f2f5fc 112a4e 133fad ffffff dee8ff",
+    "layout": "Sticky two-frame tray under a product grid",
+    "interaction": "Send frames to slot A or B, rescale an overlay, toggle dimensions and swap frames in place.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.warbyparker.com/help/prescriptions-and-fir/B8MrlaLkRuilVP2kfoAR7w",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Optometry",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Collection"
+      },
+      {
+        "path": "index.html#overlay",
+        "label": "Overlay lab"
+      },
+      {
+        "path": "index.html#codes",
+        "label": "Measurement key"
+      },
+      {
+        "path": "index.html#pico",
+        "label": "Pico"
+      },
+      {
+        "path": "index.html#atlas",
+        "label": "Atlas"
+      },
+      {
+        "path": "index.html#aster",
+        "label": "Aster"
+      },
+      {
+        "path": "index.html#difference",
+        "label": "Difference report"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Compare options",
+    "references": [
+      "https://www.warbyparker.com/help/prescriptions-and-fir/B8MrlaLkRuilVP2kfoAR7w",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Optical specimen catalog",
+    "density": "Medium",
+    "desktopNotes": "Sticky two-frame tray under a product grid",
+    "mobileNotes": "Use the overlay lab view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Send frames to slot A or B, rescale an overlay, toggle dimensions and swap frames in place.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "codes",
+      "entry-1": "pico",
+      "entry-2": "atlas",
+      "entry-3": "aster",
+      "choose": "overlay",
+      "customize": "overlay",
+      "finish": "difference"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "183",
+    "title": "Motion Yard",
+    "audience": "People exploring a practice",
+    "style": "Athletic wayfinding",
+    "goal": "Map a practice orientation",
+    "strengths": "Clear movement between spaces",
+    "tradeoffs": "Covers logistics only",
+    "rationale": "A route through the building shows the distinction between conversation spaces and shared areas.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Physiotherapy",
+    "intent": "Map a practice orientation",
+    "visual": "Athletic wayfinding / 102d35 eff9ec c2f25b 122821 20434b",
+    "layout": "Wayfinding rail and live floor route",
+    "interaction": "Order stops with move buttons and recalculate each leg plus welcome time.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.athletico.com/patients/what-to-expect/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Physiotherapy",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Open house"
+      },
+      {
+        "path": "index.html#route",
+        "label": "Route editor"
+      },
+      {
+        "path": "index.html#travel",
+        "label": "Travel matrix"
+      },
+      {
+        "path": "index.html#suite",
+        "label": "Suite"
+      },
+      {
+        "path": "index.html#hall",
+        "label": "Hall"
+      },
+      {
+        "path": "index.html#counter",
+        "label": "Counter"
+      },
+      {
+        "path": "index.html#walk",
+        "label": "Walk sheet"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.athletico.com/patients/what-to-expect/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Athletic wayfinding",
+    "density": "Medium",
+    "desktopNotes": "Wayfinding rail and live floor route",
+    "mobileNotes": "Use the route editor view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Order stops with move buttons and recalculate each leg plus welcome time.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "route",
+      "guide": "travel",
+      "entry-1": "suite",
+      "entry-2": "hall",
+      "entry-3": "counter",
+      "choose": "route",
+      "customize": "route",
+      "finish": "walk"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "184",
+    "title": "Kindred Window",
+    "audience": "Community visitors",
+    "style": "Quiet cut-paper scenes",
+    "goal": "Explore nonclinical community spaces",
+    "strengths": "No personal story needed",
+    "tradeoffs": "Not a crisis or counseling channel",
+    "rationale": "A neutral activity-first index lets people explore without explaining why they are there.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Mental wellness center",
+    "intent": "Explore nonclinical community spaces",
+    "visual": "Quiet cut-paper scenes / f6f0f6 392b49 59376e ffffff e5dbf0",
+    "layout": "Quiet walkthrough with optional low-stimulation mode",
+    "interaction": "Collect individual sensory details while moving between rooms.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.mind.org.uk/information-support/local-minds/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Mental wellness center",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Threshold"
+      },
+      {
+        "path": "index.html#reading",
+        "label": "Reading nook"
+      },
+      {
+        "path": "index.html#paper",
+        "label": "Paper table"
+      },
+      {
+        "path": "index.html#salon",
+        "label": "Salon"
+      },
+      {
+        "path": "index.html#note",
+        "label": "My room note"
+      },
+      {
+        "path": "index.html#participation",
+        "label": "Participation"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.mind.org.uk/information-support/local-minds/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Quiet cut-paper scenes",
+    "density": "Medium",
+    "desktopNotes": "Quiet walkthrough with optional low-stimulation mode",
+    "mobileNotes": "Use the paper table view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Collect individual sensory details while moving between rooms.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "reading",
+      "guide": "participation",
+      "entry-1": "reading",
+      "entry-2": "paper",
+      "entry-3": "salon",
+      "choose": "reading",
+      "customize": "note",
+      "finish": "note"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "185",
+    "title": "Sunfold Hall",
+    "audience": "Studio class browsers",
+    "style": "Terracotta sun prints",
+    "goal": "Arrange a sample studio week",
+    "strengths": "Shows time commitments across classes",
+    "tradeoffs": "No live availability",
+    "rationale": "A week view keeps room, class length and day together before visitors build a personal sample timetable.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Yoga studio",
+    "intent": "Arrange a sample studio week",
+    "visual": "Terracotta sun prints / fff3df 602b21 903b23 fff8eb f8d6b6",
+    "layout": "Weekly calendar with same-day overlaps",
+    "interaction": "Add classes from day sheets and resolve conflicting arrival windows before printing.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.corepoweryoga.com/yoga-studios/ca/san-diego/clairemont-mesa",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Yoga studio",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 4,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Week"
+      },
+      {
+        "path": "index.html#mon",
+        "label": "Monday"
+      },
+      {
+        "path": "index.html#wed",
+        "label": "Wednesday"
+      },
+      {
+        "path": "index.html#sat",
+        "label": "Saturday"
+      },
+      {
+        "path": "index.html#diary",
+        "label": "My timetable"
+      },
+      {
+        "path": "index.html#agenda",
+        "label": "Agenda"
+      },
+      {
+        "path": "index.html#house",
+        "label": "Studio"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.corepoweryoga.com/yoga-studios/ca/san-diego/clairemont-mesa",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Terracotta sun prints",
+    "density": "Medium",
+    "desktopNotes": "Weekly calendar with same-day overlaps",
+    "mobileNotes": "Use the my timetable view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Add classes from day sheets and resolve conflicting arrival windows before printing.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "house",
+      "entry-1": "mon",
+      "entry-2": "wed",
+      "entry-3": "sat",
+      "choose": "diary",
+      "customize": "diary",
+      "finish": "agenda"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "186",
+    "title": "Gridshift Club",
+    "audience": "People comparing gym access",
+    "style": "Bold membership placards",
+    "goal": "Estimate sample membership costs",
+    "strengths": "Shows cost by visit count",
+    "tradeoffs": "Excludes real contract terms",
+    "rationale": "A pass calculator lets a club shopper compare irregular use against monthly access.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Fitness gym",
+    "intent": "Estimate sample membership costs",
+    "visual": "Bold membership placards / 171821 fdf7ea ff734e 171821 292a35",
+    "layout": "Price posters and visit-count graph",
+    "interaction": "Find pass crossover points and compare three all-in costs against a chosen ceiling.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.planetfitness.com/gyms/richmond-ca/offers",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Fitness gym",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Rates"
+      },
+      {
+        "path": "index.html#plot",
+        "label": "Crossovers"
+      },
+      {
+        "path": "index.html#budget",
+        "label": "Budget bench"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Side by side"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Pass terms"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Compare options",
+    "references": [
+      "https://www.planetfitness.com/gyms/richmond-ca/offers",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Bold membership placards",
+    "density": "Medium",
+    "desktopNotes": "Price posters and visit-count graph",
+    "mobileNotes": "Use the crossovers view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Find pass crossover points and compare three all-in costs against a chosen ceiling.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "terms",
+      "entry-1": "terms",
+      "entry-2": "terms",
+      "entry-3": "terms",
+      "choose": "plot",
+      "customize": "budget",
+      "finish": "compare"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "187",
+    "title": "Table Type",
+    "audience": "Educators and workshop hosts",
+    "style": "Cut-paper classroom workbook",
+    "goal": "Assemble a food-label workshop",
+    "strengths": "Separate arithmetic from food choices",
+    "tradeoffs": "No personalized nutrition guidance",
+    "rationale": "A short workshop sequence gives teachers examples they can read aloud without recording eating habits.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Nutrition education",
+    "intent": "Assemble a food-label workshop",
+    "visual": "Cut-paper classroom workbook / fff8dc 302d20 973c23 ffffff f3e4ac",
+    "layout": "Annotated cereal carton and sequential arithmetic labs",
+    "interaction": "Check a calculation, receive targeted feedback and collect solved activities into a worksheet.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.fda.gov/food/nutrition-facts-label/using-nutrition-facts-label-and-myplate-make-healthier-choices",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Nutrition education",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Label"
+      },
+      {
+        "path": "index.html#count",
+        "label": "Portions"
+      },
+      {
+        "path": "index.html#weight",
+        "label": "Weight"
+      },
+      {
+        "path": "index.html#match",
+        "label": "Convert"
+      },
+      {
+        "path": "index.html#sheet",
+        "label": "Worksheet"
+      },
+      {
+        "path": "index.html#teaching",
+        "label": "Teacher notes"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Learn",
+    "references": [
+      "https://www.fda.gov/food/nutrition-facts-label/using-nutrition-facts-label-and-myplate-make-healthier-choices",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Cut-paper classroom workbook",
+    "density": "Medium",
+    "desktopNotes": "Annotated cereal carton and sequential arithmetic labs",
+    "mobileNotes": "Use the weight view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Check a calculation, receive targeted feedback and collect solved activities into a worksheet.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "teaching",
+      "entry-1": "count",
+      "entry-2": "weight",
+      "entry-3": "match",
+      "choose": "home",
+      "customize": "weight",
+      "finish": "sheet"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "188",
+    "title": "Glaze Studio",
+    "audience": "Visitors comparing branches",
+    "style": "Soft architectural lookbook",
+    "goal": "Shortlist clinic spaces",
+    "strengths": "Practical branch comparison",
+    "tradeoffs": "No services or results advertised",
+    "rationale": "A space-first gallery lets visitors compare arrival arrangements without disclosing a reason for visiting.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Skincare clinic",
+    "intent": "Shortlist clinic spaces",
+    "visual": "Soft architectural lookbook / fff5f2 57253a 803354 ffffff f2d8df",
+    "layout": "Illustrated neighborhood map and matching branch list",
+    "interaction": "Filter by district, compare entrances and trace an approach from one of two transit stops.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.skinlaundry.com/clinic-locator",
+      "https://service-manual.nhs.uk/design-system/patterns",
+      "https://www.accessable.co.uk/"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Skincare clinic",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 4,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "District map"
+      },
+      {
+        "path": "index.html#rose",
+        "label": "Arcade"
+      },
+      {
+        "path": "index.html#lake",
+        "label": "Lake"
+      },
+      {
+        "path": "index.html#linen",
+        "label": "Linen"
+      },
+      {
+        "path": "index.html#entrances",
+        "label": "Entrance comparison"
+      },
+      {
+        "path": "index.html#directions",
+        "label": "Approach"
+      },
+      {
+        "path": "index.html#reception",
+        "label": "Reception"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.skinlaundry.com/clinic-locator",
+      "https://service-manual.nhs.uk/design-system/patterns",
+      "https://www.accessable.co.uk/"
+    ],
+    "visualLanguage": "Soft architectural lookbook",
+    "density": "Medium",
+    "desktopNotes": "Illustrated neighborhood map and matching branch list",
+    "mobileNotes": "Use the entrance comparison view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Filter by district, compare entrances and trace an approach from one of two transit stops.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "reception",
+      "entry-1": "rose",
+      "entry-2": "lake",
+      "entry-3": "linen",
+      "choose": "entrances",
+      "customize": "directions",
+      "finish": "directions"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "189",
+    "title": "Paw Post",
+    "audience": "Pet owners and companions",
+    "style": "Playful animal postcards",
+    "goal": "Rehearse a first visit",
+    "strengths": "Makes handoff roles clear",
+    "tradeoffs": "No clinical triage or advice",
+    "rationale": "Distinct arrival cards explain the route through a practice without asking for pet details.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Veterinary service",
+    "intent": "Rehearse a first visit",
+    "visual": "Playful animal postcards / fffaee 293557 193b75 ffffff dceafa",
+    "layout": "Role-switching station checklist",
+    "interaction": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+    "motion": "Subtle",
+    "research": [
+      "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Veterinary service",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Pet arrivals"
+      },
+      {
+        "path": "index.html#checkin",
+        "label": "Reception"
+      },
+      {
+        "path": "index.html#waiting",
+        "label": "Waiting bay"
+      },
+      {
+        "path": "index.html#exit",
+        "label": "Garden exit"
+      },
+      {
+        "path": "index.html#handoff",
+        "label": "Handover"
+      },
+      {
+        "path": "index.html#help",
+        "label": "Questions"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Playful animal postcards",
+    "density": "Medium",
+    "desktopNotes": "Role-switching station checklist",
+    "mobileNotes": "Use the waiting bay view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "help",
+      "entry-1": "checkin",
+      "entry-2": "waiting",
+      "entry-3": "exit",
+      "choose": "checkin",
+      "customize": "waiting",
+      "finish": "handoff"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "190",
+    "title": "Corner Ledger",
+    "audience": "Neighborhood visitors",
+    "style": "Public information board",
+    "goal": "Check public counter hours",
+    "strengths": "Separates staffed hours from building access",
+    "tradeoffs": "Cannot confirm live opening",
+    "rationale": "A day-based lookup helps visitors distinguish general information counters without offering medicines.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Community pharmacy information",
+    "intent": "Check public counter hours",
+    "visual": "Public information board / f3faf6 13382f 145744 ffffff d8ebe2",
+    "layout": "Public desk timetables with an intersection grid",
+    "interaction": "Calculate the shared weekly window for any set of public counters.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.boots.com/contact-us/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Community pharmacy information",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Counter hours"
+      },
+      {
+        "path": "index.html#overlap",
+        "label": "Find common hours"
+      },
+      {
+        "path": "index.html#week",
+        "label": "Seven-day board"
+      },
+      {
+        "path": "index.html#desks",
+        "label": "Desk directory"
+      },
+      {
+        "path": "index.html#notices",
+        "label": "Notices"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.boots.com/contact-us/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Public information board",
+    "density": "Medium",
+    "desktopNotes": "Public desk timetables with an intersection grid",
+    "mobileNotes": "Use the find common hours view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Calculate the shared weekly window for any set of public counters.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "desks",
+      "guide": "notices",
+      "entry-1": "desks",
+      "entry-2": "desks",
+      "entry-3": "desks",
+      "choose": "overlap",
+      "customize": "overlap",
+      "finish": "week"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "191",
+    "title": "Wave Caption",
+    "audience": "Visitors planning accessible communication",
+    "style": "Large-type caption board",
+    "goal": "Compose an access card",
+    "strengths": "Readable message previews",
+    "tradeoffs": "No interpreting or live captions",
+    "rationale": "A large text card lets a visitor rehearse practical questions without entering medical information.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Hearing clinic",
+    "intent": "Compose an access card",
+    "visual": "Large-type caption board / fffdf5 142751 034e9a ffffff dcf0fc",
+    "layout": "Two-sided communication display",
+    "interaction": "Order preset questions, adjust readability live and turn to the staff response side.",
+    "motion": "Subtle",
+    "research": [
+      "https://rnid.org.uk/employers-and-professionals/healthcare-professionals/accessible-communication/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Hearing clinic",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Message board"
+      },
+      {
+        "path": "index.html#phrases",
+        "label": "Phrase bank"
+      },
+      {
+        "path": "index.html#display",
+        "label": "Display settings"
+      },
+      {
+        "path": "index.html#visitor",
+        "label": "Visitor side"
+      },
+      {
+        "path": "index.html#staff",
+        "label": "Desk side"
+      },
+      {
+        "path": "index.html#about",
+        "label": "Communication notes"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Create",
+    "references": [
+      "https://rnid.org.uk/employers-and-professionals/healthcare-professionals/accessible-communication/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Large-type caption board",
+    "density": "Medium",
+    "desktopNotes": "Two-sided communication display",
+    "mobileNotes": "Use the phrase bank view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Order preset questions, adjust readability live and turn to the staff response side.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "phrases",
+      "guide": "about",
+      "entry-1": "phrases",
+      "entry-2": "phrases",
+      "entry-3": "phrases",
+      "choose": "phrases",
+      "customize": "display",
+      "finish": "visitor"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "192",
+    "title": "Harbor Path Campus",
+    "audience": "Friends and family visiting a campus",
+    "style": "Civic visitor map",
+    "goal": "Plan a visitor circuit",
+    "strengths": "Separates public and restricted spaces",
+    "tradeoffs": "No individual ward information",
+    "rationale": "A wayfinding map keeps family amenities separate from private care areas.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Rehabilitation center",
+    "intent": "Plan a visitor circuit",
+    "visual": "Civic visitor map / f3f2e9 203a38 33584d ffffff dae5df",
+    "layout": "Landmark pins with a closure-aware directions panel",
+    "interaction": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.sralab.org/visitor",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Rehabilitation center",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Campus map"
+      },
+      {
+        "path": "index.html#landmarks",
+        "label": "Landmarks"
+      },
+      {
+        "path": "index.html#path",
+        "label": "Wayfinding"
+      },
+      {
+        "path": "index.html#return",
+        "label": "Reverse directions"
+      },
+      {
+        "path": "index.html#visitors",
+        "label": "Visitor information"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.sralab.org/visitor",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Civic visitor map",
+    "density": "Medium",
+    "desktopNotes": "Landmark pins with a closure-aware directions panel",
+    "mobileNotes": "Use the wayfinding view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "landmarks",
+      "guide": "visitors",
+      "entry-1": "landmarks",
+      "entry-2": "landmarks",
+      "entry-3": "landmarks",
+      "choose": "path",
+      "customize": "path",
+      "finish": "return"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "193",
+    "title": "Sidecourt Union",
+    "audience": "Community sports groups",
+    "style": "Community match poster",
+    "goal": "Build a club open-day roster",
+    "strengths": "Shows how groups divide into rounds",
+    "tradeoffs": "No team registration",
+    "rationale": "A simple capacity tool explains how a social event can welcome a group without collecting a roster.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Sports wellness",
+    "intent": "Build a club open-day roster",
+    "visual": "Community match poster / fff9ef 301d2f a12c31 ffffff f6d498",
+    "layout": "Court dashboard with movable team groups",
+    "interaction": "Move sample teams off an overloaded court, balance occupancy and inspect rest rotations.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.ymca.org/what-we-do/healthy-living/sports-recreation",
+      "https://service-manual.nhs.uk/design-system/patterns",
+      "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Sports wellness",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Fixture board"
+      },
+      {
+        "path": "index.html#assign",
+        "label": "Rotation desk"
+      },
+      {
+        "path": "index.html#courts",
+        "label": "Occupancy"
+      },
+      {
+        "path": "index.html#rounds",
+        "label": "Round cards"
+      },
+      {
+        "path": "index.html#code",
+        "label": "Club code"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Manage work",
+    "references": [
+      "https://www.ymca.org/what-we-do/healthy-living/sports-recreation",
+      "https://service-manual.nhs.uk/design-system/patterns",
+      "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    ],
+    "visualLanguage": "Community match poster",
+    "density": "Medium",
+    "desktopNotes": "Court dashboard with movable team groups",
+    "mobileNotes": "Use the rotation desk view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Move sample teams off an overloaded court, balance occupancy and inspect rest rotations.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "courts",
+      "guide": "code",
+      "entry-1": "courts",
+      "entry-2": "courts",
+      "entry-3": "courts",
+      "choose": "assign",
+      "customize": "courts",
+      "finish": "rounds"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "194",
+    "title": "First Pages Circle",
+    "audience": "Families and support people",
+    "style": "Warm chapter book",
+    "goal": "Assemble an education agenda",
+    "strengths": "Encourages participation without disclosure",
+    "tradeoffs": "Excludes medical instruction",
+    "rationale": "A chapter index gives companions a way to join an education session without entering a personal story.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Maternity education",
+    "intent": "Assemble an education agenda",
+    "visual": "Warm chapter book / fff6ed 533130 8a3c37 ffffff f7dbd1",
+    "layout": "Chapter reader and facilitator’s run sheet",
+    "interaction": "Budget group prompts and speaking turns, lead the room, then print a participant-only page.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.nct.org.uk/courses-workshops/locations/london-antenatal-classes",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Maternity education",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Chapter reader"
+      },
+      {
+        "path": "index.html#agenda",
+        "label": "Run of show"
+      },
+      {
+        "path": "index.html#host",
+        "label": "Facilitator"
+      },
+      {
+        "path": "index.html#handout",
+        "label": "Participant sheet"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "Group agreements"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Learn",
+    "references": [
+      "https://www.nct.org.uk/courses-workshops/locations/london-antenatal-classes",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Warm chapter book",
+    "density": "Medium",
+    "desktopNotes": "Chapter reader and facilitator’s run sheet",
+    "mobileNotes": "Use the run of show view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Budget group prompts and speaking turns, lead the room, then print a participant-only page.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "rules",
+      "entry-1": "home",
+      "entry-2": "home",
+      "entry-3": "home",
+      "choose": "agenda",
+      "customize": "host",
+      "finish": "handout"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "195",
+    "title": "Night Index",
+    "audience": "Visitors researching a sleep facility",
+    "style": "Constellation field guide",
+    "goal": "Browse a center after hours",
+    "strengths": "Separates hours from research questions",
+    "tradeoffs": "No assessment or sleep tracking",
+    "rationale": "An evening clock focuses on visitor services without asking about sleep patterns.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Sleep center information",
+    "intent": "Browse a center after hours",
+    "visual": "Constellation field guide / 101633 f8f3e5 b8b9ff 171b33 252d53",
+    "layout": "Evening clock with a synchronized text alternative",
+    "interaction": "Scrub through half-hour transitions, select desks and compare the next available interval including tomorrow.",
+    "motion": "Subtle",
+    "research": [
+      "https://sleepeducation.org/sleep-center/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Sleep center information",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Evening clock"
+      },
+      {
+        "path": "index.html#intervals",
+        "label": "Next openings"
+      },
+      {
+        "path": "index.html#equivalent",
+        "label": "Text timetable"
+      },
+      {
+        "path": "index.html#library",
+        "label": "Library"
+      },
+      {
+        "path": "index.html#reception",
+        "label": "Reception"
+      },
+      {
+        "path": "index.html#travel",
+        "label": "Travel"
+      },
+      {
+        "path": "index.html#help",
+        "label": "Reading times"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://sleepeducation.org/sleep-center/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Constellation field guide",
+    "density": "Medium",
+    "desktopNotes": "Evening clock with a synchronized text alternative",
+    "mobileNotes": "Use the text timetable view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Scrub through half-hour transitions, select desks and compare the next available interval including tomorrow.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "equivalent",
+      "guide": "help",
+      "entry-1": "library",
+      "entry-2": "reception",
+      "entry-3": "travel",
+      "choose": "home",
+      "customize": "intervals",
+      "finish": "intervals"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "196",
+    "title": "Everyday Objects",
+    "audience": "Open-house visitors",
+    "style": "Object museum",
+    "goal": "Curate an activity exhibit",
+    "strengths": "Introduces everyday settings without clinical questions",
+    "tradeoffs": "Sample exhibition only",
+    "rationale": "An object-led tour keeps the practice introduction grounded in a familiar setting.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Occupational therapy",
+    "intent": "Curate an activity exhibit",
+    "visual": "Object museum / fff5dc 31283d 513b76 ffffff e7d8ef",
+    "layout": "Cabinet tiles and a reorderable exhibition wall",
+    "interaction": "Build a collection, arrange labels and switch between exhibition and large-print guide.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.aota.org/practice/domain-and-process/occupations-everyday-activities/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Occupational therapy",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Object cabinet"
+      },
+      {
+        "path": "index.html#wall",
+        "label": "Curator wall"
+      },
+      {
+        "path": "index.html#exhibit",
+        "label": "Exhibition"
+      },
+      {
+        "path": "index.html#reader",
+        "label": "Large-print guide"
+      },
+      {
+        "path": "index.html#labels",
+        "label": "Label archive"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Create",
+    "references": [
+      "https://www.aota.org/practice/domain-and-process/occupations-everyday-activities/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Object museum",
+    "density": "Medium",
+    "desktopNotes": "Cabinet tiles and a reorderable exhibition wall",
+    "mobileNotes": "Use the curator wall view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Build a collection, arrange labels and switch between exhibition and large-print guide.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "labels",
+      "guide": "labels",
+      "entry-1": "labels",
+      "entry-2": "labels",
+      "entry-3": "labels",
+      "choose": "wall",
+      "customize": "exhibit",
+      "finish": "reader"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "197",
+    "title": "Clear Margin",
+    "audience": "Readers preparing general questions",
+    "style": "Typographic public journal",
+    "goal": "Compile a question sheet",
+    "strengths": "Keeps administrative questions separate from medical concerns",
+    "tradeoffs": "No clinical advice or photo upload",
+    "rationale": "A compact public reference helps readers identify which desk can explain a process.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Dermatology information",
+    "intent": "Compile a question sheet",
+    "visual": "Typographic public journal / fffef9 232824 1a5340 ffffff e8eee7",
+    "layout": "Role accordion and editorial handout",
+    "interaction": "Merge shared questions from different desks, remove duplicates and rank one to ask first.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.aad.org/public/fad/digital-health/telemedicine/prepare-appointment",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Dermatology information",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Office index"
+      },
+      {
+        "path": "index.html#library",
+        "label": "Question library"
+      },
+      {
+        "path": "index.html#priority",
+        "label": "Priority desk"
+      },
+      {
+        "path": "index.html#printout",
+        "label": "Handout"
+      },
+      {
+        "path": "index.html#policy",
+        "label": "Editorial policy"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Create",
+    "references": [
+      "https://www.aad.org/public/fad/digital-health/telemedicine/prepare-appointment",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Typographic public journal",
+    "density": "Medium",
+    "desktopNotes": "Role accordion and editorial handout",
+    "mobileNotes": "Use the question library view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Merge shared questions from different desks, remove duplicates and rank one to ask first.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "library",
+      "guide": "policy",
+      "entry-1": "library",
+      "entry-2": "library",
+      "entry-3": "library",
+      "choose": "library",
+      "customize": "priority",
+      "finish": "printout"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "198",
+    "title": "Stone & Steam",
+    "audience": "Studio visitors",
+    "style": "Tonal stone garden",
+    "goal": "Compare studio time blocks",
+    "strengths": "Distinguishes studio time from session time",
+    "tradeoffs": "No technique guidance or availability",
+    "rationale": "Separate rows for arrival, room time and departure help visitors compare calendar blocks.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Massage studio",
+    "intent": "Compare studio time blocks",
+    "visual": "Tonal stone garden / eee9dc 2f3530 374c42 fffcf1 d6dbce",
+    "layout": "Panoramic garden with room timeline",
+    "interaction": "Move a studio block across a sample working day and resolve calendar collisions.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.massageenvy.com/memberships",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Massage studio",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Studio day"
+      },
+      {
+        "path": "index.html#timeline",
+        "label": "Room timeline"
+      },
+      {
+        "path": "index.html#blocks",
+        "label": "Duration library"
+      },
+      {
+        "path": "index.html#card",
+        "label": "Time card"
+      },
+      {
+        "path": "index.html#notes",
+        "label": "Studio notes"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.massageenvy.com/memberships",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Tonal stone garden",
+    "density": "Medium",
+    "desktopNotes": "Panoramic garden with room timeline",
+    "mobileNotes": "Use the room timeline view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Move a studio block across a sample working day and resolve calendar collisions.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "blocks",
+      "guide": "notes",
+      "entry-1": "blocks",
+      "entry-2": "blocks",
+      "entry-3": "blocks",
+      "choose": "timeline",
+      "customize": "timeline",
+      "finish": "card"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "199",
+    "title": "Porch Circle",
+    "audience": "Older adults and community organizers",
+    "style": "Community noticeboard",
+    "goal": "Plan a social activity",
+    "strengths": "Explains what participation feels like",
+    "tradeoffs": "No matching or real calls",
+    "rationale": "Public social activities let visitors learn the format without personal information or assessment.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Elder support",
+    "intent": "Plan a social activity",
+    "visual": "Community noticeboard / fffaf0 2b3d37 265042 ffffff f4dfb8",
+    "layout": "Weekly community board with fictional helper shifts",
+    "interaction": "Find the uncovered visit, check helper availability and assign cover before printing reminders.",
+    "motion": "Subtle",
+    "research": [
+      "https://www.ageuk.org.uk/services/befriending-services/sign-up-for-telephone-befriending/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Elder support",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 2,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Week board"
+      },
+      {
+        "path": "index.html#helpers",
+        "label": "Helper cards"
+      },
+      {
+        "path": "index.html#cover",
+        "label": "Assign cover"
+      },
+      {
+        "path": "index.html#reminder",
+        "label": "Reminder cards"
+      },
+      {
+        "path": "index.html#club",
+        "label": "Social program"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://www.ageuk.org.uk/services/befriending-services/sign-up-for-telephone-befriending/",
+      "https://service-manual.nhs.uk/design-system/patterns"
+    ],
+    "visualLanguage": "Community noticeboard",
+    "density": "Medium",
+    "desktopNotes": "Weekly community board with fictional helper shifts",
+    "mobileNotes": "Use the assign cover view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Find the uncovered visit, check helper availability and assign cover before printing reminders.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "club",
+      "entry-1": "club",
+      "entry-2": "club",
+      "entry-3": "club",
+      "choose": "cover",
+      "customize": "helpers",
+      "finish": "reminder"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "200",
+    "title": "Access Atlas",
+    "audience": "People comparing public facilities",
+    "style": "High-contrast public directory",
+    "goal": "Check venue features",
+    "strengths": "Shows missing information explicitly",
+    "tradeoffs": "Fictional examples are not verified facilities",
+    "rationale": "A feature-led directory makes it possible to compare public entrances and information formats without disclosing a condition.",
+    "sector": "Healthcare & wellness",
+    "subsector": "Accessible health service directory",
+    "intent": "Check venue features",
+    "visual": "High-contrast public directory / ffffff 101f36 003e96 ffffff e5eefc",
+    "layout": "Row-by-feature evidence matrix and text-only report",
+    "interaction": "Define must-haves, control treatment of unknowns, inspect source notes and switch to a reading list.",
+    "motion": "Subtle",
+    "research": [
+      "https://willowshealthcare.nhs.uk/accessibility-and-facilities",
+      "https://service-manual.nhs.uk/design-system/patterns",
+      "https://www.accessable.co.uk/"
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "scope": "Full website",
+    "collection": "Business collections",
+    "industry": "Accessible health service directory",
+    "mobile": "mobile.png",
+    "interior": "detail.png",
+    "interiorRoute": 1,
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Feature matrix"
+      },
+      {
+        "path": "index.html#evidence",
+        "label": "Source notes"
+      },
+      {
+        "path": "index.html#requirements",
+        "label": "Required features"
+      },
+      {
+        "path": "index.html#text",
+        "label": "Text comparison"
+      },
+      {
+        "path": "index.html#method",
+        "label": "Status key"
+      }
+    ],
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "purpose": "Plan a visit",
+    "references": [
+      "https://willowshealthcare.nhs.uk/accessibility-and-facilities",
+      "https://service-manual.nhs.uk/design-system/patterns",
+      "https://www.accessable.co.uk/"
+    ],
+    "visualLanguage": "High-contrast public directory",
+    "density": "Medium",
+    "desktopNotes": "Row-by-feature evidence matrix and text-only report",
+    "mobileNotes": "Use the source notes view and follow the task at phone width.",
+    "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+    "task": "Define must-haves, control treatment of unknowns, inspect source notes and switch to a reading list.",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "legacyAliases": {
+      "home": "home",
+      "explore": "home",
+      "guide": "method",
+      "entry-1": "evidence",
+      "entry-2": "evidence",
+      "entry-3": "evidence",
+      "choose": "requirements",
+      "customize": "requirements",
+      "finish": "text"
+    },
+    "keywords": "healthcare wellness clinics fitness wellbeing"
   }
 ];

@@ -1,0 +1,90 @@
+{
+  "id": "183",
+  "title": "Motion Yard",
+  "audience": "People exploring a practice",
+  "style": "Athletic wayfinding",
+  "goal": "Map a practice orientation",
+  "strengths": "Clear movement between spaces",
+  "tradeoffs": "Covers logistics only",
+  "rationale": "A route through the building shows the distinction between conversation spaces and shared areas.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Physiotherapy",
+  "intent": "Map a practice orientation",
+  "visual": "Athletic wayfinding / 102d35 eff9ec c2f25b 122821 20434b",
+  "layout": "Wayfinding rail and live floor route",
+  "interaction": "Order stops with move buttons and recalculate each leg plus welcome time.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.athletico.com/patients/what-to-expect/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Physiotherapy",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Open house"
+    },
+    {
+      "path": "index.html#route",
+      "label": "Route editor"
+    },
+    {
+      "path": "index.html#travel",
+      "label": "Travel matrix"
+    },
+    {
+      "path": "index.html#suite",
+      "label": "Suite"
+    },
+    {
+      "path": "index.html#hall",
+      "label": "Hall"
+    },
+    {
+      "path": "index.html#counter",
+      "label": "Counter"
+    },
+    {
+      "path": "index.html#walk",
+      "label": "Walk sheet"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.athletico.com/patients/what-to-expect/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Athletic wayfinding",
+  "density": "Medium",
+  "desktopNotes": "Wayfinding rail and live floor route",
+  "mobileNotes": "Use the route editor view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Order stops with move buttons and recalculate each leg plus welcome time.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "route",
+    "guide": "travel",
+    "entry-1": "suite",
+    "entry-2": "hall",
+    "entry-3": "counter",
+    "choose": "route",
+    "customize": "route",
+    "finish": "walk"
+  }
+}

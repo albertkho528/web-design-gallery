@@ -1,0 +1,82 @@
+{
+  "id": "198",
+  "title": "Stone & Steam",
+  "audience": "Studio visitors",
+  "style": "Tonal stone garden",
+  "goal": "Compare studio time blocks",
+  "strengths": "Distinguishes studio time from session time",
+  "tradeoffs": "No technique guidance or availability",
+  "rationale": "Separate rows for arrival, room time and departure help visitors compare calendar blocks.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Massage studio",
+  "intent": "Compare studio time blocks",
+  "visual": "Tonal stone garden / eee9dc 2f3530 374c42 fffcf1 d6dbce",
+  "layout": "Panoramic garden with room timeline",
+  "interaction": "Move a studio block across a sample working day and resolve calendar collisions.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.massageenvy.com/memberships",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Massage studio",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Studio day"
+    },
+    {
+      "path": "index.html#timeline",
+      "label": "Room timeline"
+    },
+    {
+      "path": "index.html#blocks",
+      "label": "Duration library"
+    },
+    {
+      "path": "index.html#card",
+      "label": "Time card"
+    },
+    {
+      "path": "index.html#notes",
+      "label": "Studio notes"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.massageenvy.com/memberships",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Tonal stone garden",
+  "density": "Medium",
+  "desktopNotes": "Panoramic garden with room timeline",
+  "mobileNotes": "Use the room timeline view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Move a studio block across a sample working day and resolve calendar collisions.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "blocks",
+    "guide": "notes",
+    "entry-1": "blocks",
+    "entry-2": "blocks",
+    "entry-3": "blocks",
+    "choose": "timeline",
+    "customize": "timeline",
+    "finish": "card"
+  }
+}

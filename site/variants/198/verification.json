@@ -1,0 +1,107 @@
+{
+  "id": "198",
+  "features": [
+    "Studio day",
+    "Room timeline",
+    "Duration library",
+    "Time card",
+    "Studio notes"
+  ],
+  "flow": "Move a studio block across a sample working day and resolve calendar collisions.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#timeline",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#blocks",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#card",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#timeline",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#blocks",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#card",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#timeline",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#blocks",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#card",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

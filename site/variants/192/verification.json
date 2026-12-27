@@ -1,0 +1,107 @@
+{
+  "id": "192",
+  "features": [
+    "Campus map",
+    "Landmarks",
+    "Wayfinding",
+    "Reverse directions",
+    "Visitor information"
+  ],
+  "flow": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#landmarks",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#return",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#visitors",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#landmarks",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#return",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#visitors",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#landmarks",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#return",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#visitors",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

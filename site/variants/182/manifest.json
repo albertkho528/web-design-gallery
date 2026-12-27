@@ -1,0 +1,90 @@
+{
+  "id": "182",
+  "title": "Oculine",
+  "audience": "Visitors to an optical studio",
+  "style": "Optical specimen catalog",
+  "goal": "Compare frame measurements",
+  "strengths": "Shows the three frame dimensions together",
+  "tradeoffs": "No prescription or fitting assessment",
+  "rationale": "Frame measurements give a concrete way to browse a studio before visiting.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Optometry",
+  "intent": "Compare frame measurements",
+  "visual": "Optical specimen catalog / f2f5fc 112a4e 133fad ffffff dee8ff",
+  "layout": "Sticky two-frame tray under a product grid",
+  "interaction": "Send frames to slot A or B, rescale an overlay, toggle dimensions and swap frames in place.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.warbyparker.com/help/prescriptions-and-fir/B8MrlaLkRuilVP2kfoAR7w",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Optometry",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Collection"
+    },
+    {
+      "path": "index.html#overlay",
+      "label": "Overlay lab"
+    },
+    {
+      "path": "index.html#codes",
+      "label": "Measurement key"
+    },
+    {
+      "path": "index.html#pico",
+      "label": "Pico"
+    },
+    {
+      "path": "index.html#atlas",
+      "label": "Atlas"
+    },
+    {
+      "path": "index.html#aster",
+      "label": "Aster"
+    },
+    {
+      "path": "index.html#difference",
+      "label": "Difference report"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Compare options",
+  "references": [
+    "https://www.warbyparker.com/help/prescriptions-and-fir/B8MrlaLkRuilVP2kfoAR7w",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Optical specimen catalog",
+  "density": "Medium",
+  "desktopNotes": "Sticky two-frame tray under a product grid",
+  "mobileNotes": "Use the overlay lab view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Send frames to slot A or B, rescale an overlay, toggle dimensions and swap frames in place.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "codes",
+    "entry-1": "pico",
+    "entry-2": "atlas",
+    "entry-3": "aster",
+    "choose": "overlay",
+    "customize": "overlay",
+    "finish": "difference"
+  }
+}

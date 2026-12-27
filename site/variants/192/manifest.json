@@ -1,0 +1,82 @@
+{
+  "id": "192",
+  "title": "Harbor Path Campus",
+  "audience": "Friends and family visiting a campus",
+  "style": "Civic visitor map",
+  "goal": "Plan a visitor circuit",
+  "strengths": "Separates public and restricted spaces",
+  "tradeoffs": "No individual ward information",
+  "rationale": "A wayfinding map keeps family amenities separate from private care areas.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Rehabilitation center",
+  "intent": "Plan a visitor circuit",
+  "visual": "Civic visitor map / f3f2e9 203a38 33584d ffffff dae5df",
+  "layout": "Landmark pins with a closure-aware directions panel",
+  "interaction": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.sralab.org/visitor",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Rehabilitation center",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Campus map"
+    },
+    {
+      "path": "index.html#landmarks",
+      "label": "Landmarks"
+    },
+    {
+      "path": "index.html#path",
+      "label": "Wayfinding"
+    },
+    {
+      "path": "index.html#return",
+      "label": "Reverse directions"
+    },
+    {
+      "path": "index.html#visitors",
+      "label": "Visitor information"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.sralab.org/visitor",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Civic visitor map",
+  "density": "Medium",
+  "desktopNotes": "Landmark pins with a closure-aware directions panel",
+  "mobileNotes": "Use the wayfinding view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Choose an origin and destination, simulate a closed path and reverse a step-free route.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "landmarks",
+    "guide": "visitors",
+    "entry-1": "landmarks",
+    "entry-2": "landmarks",
+    "entry-3": "landmarks",
+    "choose": "path",
+    "customize": "path",
+    "finish": "return"
+  }
+}

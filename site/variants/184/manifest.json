@@ -1,0 +1,86 @@
+{
+  "id": "184",
+  "title": "Kindred Window",
+  "audience": "Community visitors",
+  "style": "Quiet cut-paper scenes",
+  "goal": "Explore nonclinical community spaces",
+  "strengths": "No personal story needed",
+  "tradeoffs": "Not a crisis or counseling channel",
+  "rationale": "A neutral activity-first index lets people explore without explaining why they are there.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Mental wellness center",
+  "intent": "Explore nonclinical community spaces",
+  "visual": "Quiet cut-paper scenes / f6f0f6 392b49 59376e ffffff e5dbf0",
+  "layout": "Quiet walkthrough with optional low-stimulation mode",
+  "interaction": "Collect individual sensory details while moving between rooms.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.mind.org.uk/information-support/local-minds/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Mental wellness center",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Threshold"
+    },
+    {
+      "path": "index.html#reading",
+      "label": "Reading nook"
+    },
+    {
+      "path": "index.html#paper",
+      "label": "Paper table"
+    },
+    {
+      "path": "index.html#salon",
+      "label": "Salon"
+    },
+    {
+      "path": "index.html#note",
+      "label": "My room note"
+    },
+    {
+      "path": "index.html#participation",
+      "label": "Participation"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.mind.org.uk/information-support/local-minds/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Quiet cut-paper scenes",
+  "density": "Medium",
+  "desktopNotes": "Quiet walkthrough with optional low-stimulation mode",
+  "mobileNotes": "Use the paper table view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Collect individual sensory details while moving between rooms.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "reading",
+    "guide": "participation",
+    "entry-1": "reading",
+    "entry-2": "paper",
+    "entry-3": "salon",
+    "choose": "reading",
+    "customize": "note",
+    "finish": "note"
+  }
+}

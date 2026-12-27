@@ -1,0 +1,86 @@
+{
+  "id": "187",
+  "title": "Table Type",
+  "audience": "Educators and workshop hosts",
+  "style": "Cut-paper classroom workbook",
+  "goal": "Assemble a food-label workshop",
+  "strengths": "Separate arithmetic from food choices",
+  "tradeoffs": "No personalized nutrition guidance",
+  "rationale": "A short workshop sequence gives teachers examples they can read aloud without recording eating habits.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Nutrition education",
+  "intent": "Assemble a food-label workshop",
+  "visual": "Cut-paper classroom workbook / fff8dc 302d20 973c23 ffffff f3e4ac",
+  "layout": "Annotated cereal carton and sequential arithmetic labs",
+  "interaction": "Check a calculation, receive targeted feedback and collect solved activities into a worksheet.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.fda.gov/food/nutrition-facts-label/using-nutrition-facts-label-and-myplate-make-healthier-choices",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Nutrition education",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Label"
+    },
+    {
+      "path": "index.html#count",
+      "label": "Portions"
+    },
+    {
+      "path": "index.html#weight",
+      "label": "Weight"
+    },
+    {
+      "path": "index.html#match",
+      "label": "Convert"
+    },
+    {
+      "path": "index.html#sheet",
+      "label": "Worksheet"
+    },
+    {
+      "path": "index.html#teaching",
+      "label": "Teacher notes"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://www.fda.gov/food/nutrition-facts-label/using-nutrition-facts-label-and-myplate-make-healthier-choices",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Cut-paper classroom workbook",
+  "density": "Medium",
+  "desktopNotes": "Annotated cereal carton and sequential arithmetic labs",
+  "mobileNotes": "Use the weight view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Check a calculation, receive targeted feedback and collect solved activities into a worksheet.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "teaching",
+    "entry-1": "count",
+    "entry-2": "weight",
+    "entry-3": "match",
+    "choose": "home",
+    "customize": "weight",
+    "finish": "sheet"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "196",
+  "title": "Everyday Objects",
+  "audience": "Open-house visitors",
+  "style": "Object museum",
+  "goal": "Curate an activity exhibit",
+  "strengths": "Introduces everyday settings without clinical questions",
+  "tradeoffs": "Sample exhibition only",
+  "rationale": "An object-led tour keeps the practice introduction grounded in a familiar setting.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Occupational therapy",
+  "intent": "Curate an activity exhibit",
+  "visual": "Object museum / fff5dc 31283d 513b76 ffffff e7d8ef",
+  "layout": "Cabinet tiles and a reorderable exhibition wall",
+  "interaction": "Build a collection, arrange labels and switch between exhibition and large-print guide.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.aota.org/practice/domain-and-process/occupations-everyday-activities/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Occupational therapy",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Object cabinet"
+    },
+    {
+      "path": "index.html#wall",
+      "label": "Curator wall"
+    },
+    {
+      "path": "index.html#exhibit",
+      "label": "Exhibition"
+    },
+    {
+      "path": "index.html#reader",
+      "label": "Large-print guide"
+    },
+    {
+      "path": "index.html#labels",
+      "label": "Label archive"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://www.aota.org/practice/domain-and-process/occupations-everyday-activities/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Object museum",
+  "density": "Medium",
+  "desktopNotes": "Cabinet tiles and a reorderable exhibition wall",
+  "mobileNotes": "Use the curator wall view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Build a collection, arrange labels and switch between exhibition and large-print guide.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "labels",
+    "guide": "labels",
+    "entry-1": "labels",
+    "entry-2": "labels",
+    "entry-3": "labels",
+    "choose": "wall",
+    "customize": "exhibit",
+    "finish": "reader"
+  }
+}

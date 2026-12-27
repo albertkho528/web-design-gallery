@@ -1,0 +1,92 @@
+{
+  "id": "188",
+  "title": "Glaze Studio",
+  "audience": "Visitors comparing branches",
+  "style": "Soft architectural lookbook",
+  "goal": "Shortlist clinic spaces",
+  "strengths": "Practical branch comparison",
+  "tradeoffs": "No services or results advertised",
+  "rationale": "A space-first gallery lets visitors compare arrival arrangements without disclosing a reason for visiting.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Skincare clinic",
+  "intent": "Shortlist clinic spaces",
+  "visual": "Soft architectural lookbook / fff5f2 57253a 803354 ffffff f2d8df",
+  "layout": "Illustrated neighborhood map and matching branch list",
+  "interaction": "Filter by district, compare entrances and trace an approach from one of two transit stops.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.skinlaundry.com/clinic-locator",
+    "https://service-manual.nhs.uk/design-system/patterns",
+    "https://www.accessable.co.uk/"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Skincare clinic",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 4,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "District map"
+    },
+    {
+      "path": "index.html#rose",
+      "label": "Arcade"
+    },
+    {
+      "path": "index.html#lake",
+      "label": "Lake"
+    },
+    {
+      "path": "index.html#linen",
+      "label": "Linen"
+    },
+    {
+      "path": "index.html#entrances",
+      "label": "Entrance comparison"
+    },
+    {
+      "path": "index.html#directions",
+      "label": "Approach"
+    },
+    {
+      "path": "index.html#reception",
+      "label": "Reception"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.skinlaundry.com/clinic-locator",
+    "https://service-manual.nhs.uk/design-system/patterns",
+    "https://www.accessable.co.uk/"
+  ],
+  "visualLanguage": "Soft architectural lookbook",
+  "density": "Medium",
+  "desktopNotes": "Illustrated neighborhood map and matching branch list",
+  "mobileNotes": "Use the entrance comparison view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Filter by district, compare entrances and trace an approach from one of two transit stops.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "reception",
+    "entry-1": "rose",
+    "entry-2": "lake",
+    "entry-3": "linen",
+    "choose": "entrances",
+    "customize": "directions",
+    "finish": "directions"
+  }
+}

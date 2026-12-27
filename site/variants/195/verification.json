@@ -1,0 +1,139 @@
+{
+  "id": "195",
+  "features": [
+    "Evening clock",
+    "Next openings",
+    "Text timetable",
+    "Library",
+    "Reception",
+    "Travel",
+    "Reading times"
+  ],
+  "flow": "Scrub through half-hour transitions, select desks and compare the next available interval including tomorrow.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#equivalent",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#library",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reception",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#equivalent",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#library",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reception",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#intervals",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#equivalent",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#library",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reception",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#travel",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#help",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

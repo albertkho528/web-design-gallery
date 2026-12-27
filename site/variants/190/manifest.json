@@ -1,0 +1,82 @@
+{
+  "id": "190",
+  "title": "Corner Ledger",
+  "audience": "Neighborhood visitors",
+  "style": "Public information board",
+  "goal": "Check public counter hours",
+  "strengths": "Separates staffed hours from building access",
+  "tradeoffs": "Cannot confirm live opening",
+  "rationale": "A day-based lookup helps visitors distinguish general information counters without offering medicines.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Community pharmacy information",
+  "intent": "Check public counter hours",
+  "visual": "Public information board / f3faf6 13382f 145744 ffffff d8ebe2",
+  "layout": "Public desk timetables with an intersection grid",
+  "interaction": "Calculate the shared weekly window for any set of public counters.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.boots.com/contact-us/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Community pharmacy information",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Counter hours"
+    },
+    {
+      "path": "index.html#overlap",
+      "label": "Find common hours"
+    },
+    {
+      "path": "index.html#week",
+      "label": "Seven-day board"
+    },
+    {
+      "path": "index.html#desks",
+      "label": "Desk directory"
+    },
+    {
+      "path": "index.html#notices",
+      "label": "Notices"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.boots.com/contact-us/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Public information board",
+  "density": "Medium",
+  "desktopNotes": "Public desk timetables with an intersection grid",
+  "mobileNotes": "Use the find common hours view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Calculate the shared weekly window for any set of public counters.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "desks",
+    "guide": "notices",
+    "entry-1": "desks",
+    "entry-2": "desks",
+    "entry-3": "desks",
+    "choose": "overlap",
+    "customize": "overlap",
+    "finish": "week"
+  }
+}

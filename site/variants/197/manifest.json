@@ -1,0 +1,82 @@
+{
+  "id": "197",
+  "title": "Clear Margin",
+  "audience": "Readers preparing general questions",
+  "style": "Typographic public journal",
+  "goal": "Compile a question sheet",
+  "strengths": "Keeps administrative questions separate from medical concerns",
+  "tradeoffs": "No clinical advice or photo upload",
+  "rationale": "A compact public reference helps readers identify which desk can explain a process.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Dermatology information",
+  "intent": "Compile a question sheet",
+  "visual": "Typographic public journal / fffef9 232824 1a5340 ffffff e8eee7",
+  "layout": "Role accordion and editorial handout",
+  "interaction": "Merge shared questions from different desks, remove duplicates and rank one to ask first.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.aad.org/public/fad/digital-health/telemedicine/prepare-appointment",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Dermatology information",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Office index"
+    },
+    {
+      "path": "index.html#library",
+      "label": "Question library"
+    },
+    {
+      "path": "index.html#priority",
+      "label": "Priority desk"
+    },
+    {
+      "path": "index.html#printout",
+      "label": "Handout"
+    },
+    {
+      "path": "index.html#policy",
+      "label": "Editorial policy"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://www.aad.org/public/fad/digital-health/telemedicine/prepare-appointment",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Typographic public journal",
+  "density": "Medium",
+  "desktopNotes": "Role accordion and editorial handout",
+  "mobileNotes": "Use the question library view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Merge shared questions from different desks, remove duplicates and rank one to ask first.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "library",
+    "guide": "policy",
+    "entry-1": "library",
+    "entry-2": "library",
+    "entry-3": "library",
+    "choose": "library",
+    "customize": "priority",
+    "finish": "printout"
+  }
+}

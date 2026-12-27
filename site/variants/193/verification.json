@@ -1,0 +1,107 @@
+{
+  "id": "193",
+  "features": [
+    "Fixture board",
+    "Rotation desk",
+    "Occupancy",
+    "Round cards",
+    "Club code"
+  ],
+  "flow": "Move sample teams off an overloaded court, balance occupancy and inspect rest rotations.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#assign",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#courts",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rounds",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#code",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#assign",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#courts",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rounds",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#code",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#assign",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#courts",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rounds",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#code",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

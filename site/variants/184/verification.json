@@ -1,0 +1,123 @@
+{
+  "id": "184",
+  "features": [
+    "Threshold",
+    "Reading nook",
+    "Paper table",
+    "Salon",
+    "My room note",
+    "Participation"
+  ],
+  "flow": "Collect individual sensory details while moving between rooms.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#salon",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#participation",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#salon",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#participation",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reading",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#salon",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#participation",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

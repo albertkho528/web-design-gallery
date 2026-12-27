@@ -1,0 +1,107 @@
+{
+  "id": "199",
+  "features": [
+    "Week board",
+    "Helper cards",
+    "Assign cover",
+    "Reminder cards",
+    "Social program"
+  ],
+  "flow": "Find the uncovered visit, check helper availability and assign cover before printing reminders.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#helpers",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#cover",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reminder",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#helpers",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#cover",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reminder",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#helpers",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#cover",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reminder",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

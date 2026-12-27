@@ -1,0 +1,86 @@
+{
+  "id": "191",
+  "title": "Wave Caption",
+  "audience": "Visitors planning accessible communication",
+  "style": "Large-type caption board",
+  "goal": "Compose an access card",
+  "strengths": "Readable message previews",
+  "tradeoffs": "No interpreting or live captions",
+  "rationale": "A large text card lets a visitor rehearse practical questions without entering medical information.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Hearing clinic",
+  "intent": "Compose an access card",
+  "visual": "Large-type caption board / fffdf5 142751 034e9a ffffff dcf0fc",
+  "layout": "Two-sided communication display",
+  "interaction": "Order preset questions, adjust readability live and turn to the staff response side.",
+  "motion": "Subtle",
+  "research": [
+    "https://rnid.org.uk/employers-and-professionals/healthcare-professionals/accessible-communication/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Hearing clinic",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Message board"
+    },
+    {
+      "path": "index.html#phrases",
+      "label": "Phrase bank"
+    },
+    {
+      "path": "index.html#display",
+      "label": "Display settings"
+    },
+    {
+      "path": "index.html#visitor",
+      "label": "Visitor side"
+    },
+    {
+      "path": "index.html#staff",
+      "label": "Desk side"
+    },
+    {
+      "path": "index.html#about",
+      "label": "Communication notes"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Create",
+  "references": [
+    "https://rnid.org.uk/employers-and-professionals/healthcare-professionals/accessible-communication/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Large-type caption board",
+  "density": "Medium",
+  "desktopNotes": "Two-sided communication display",
+  "mobileNotes": "Use the phrase bank view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Order preset questions, adjust readability live and turn to the staff response side.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "phrases",
+    "guide": "about",
+    "entry-1": "phrases",
+    "entry-2": "phrases",
+    "entry-3": "phrases",
+    "choose": "phrases",
+    "customize": "display",
+    "finish": "visitor"
+  }
+}

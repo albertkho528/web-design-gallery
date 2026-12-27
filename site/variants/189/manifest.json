@@ -1,0 +1,86 @@
+{
+  "id": "189",
+  "title": "Paw Post",
+  "audience": "Pet owners and companions",
+  "style": "Playful animal postcards",
+  "goal": "Rehearse a first visit",
+  "strengths": "Makes handoff roles clear",
+  "tradeoffs": "No clinical triage or advice",
+  "rationale": "Distinct arrival cards explain the route through a practice without asking for pet details.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Veterinary service",
+  "intent": "Rehearse a first visit",
+  "visual": "Playful animal postcards / fffaee 293557 193b75 ffffff dceafa",
+  "layout": "Role-switching station checklist",
+  "interaction": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+  "motion": "Subtle",
+  "research": [
+    "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Veterinary service",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Pet arrivals"
+    },
+    {
+      "path": "index.html#checkin",
+      "label": "Reception"
+    },
+    {
+      "path": "index.html#waiting",
+      "label": "Waiting bay"
+    },
+    {
+      "path": "index.html#exit",
+      "label": "Garden exit"
+    },
+    {
+      "path": "index.html#handoff",
+      "label": "Handover"
+    },
+    {
+      "path": "index.html#help",
+      "label": "Questions"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://vcahospitals.com/know-your-pet/preparing-for-your-dogs-first-veterinary-visit",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Playful animal postcards",
+  "density": "Medium",
+  "desktopNotes": "Role-switching station checklist",
+  "mobileNotes": "Use the waiting bay view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Walk three stations as guardian and desk, carry item status forward and review outstanding duties.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "help",
+    "entry-1": "checkin",
+    "entry-2": "waiting",
+    "entry-3": "exit",
+    "choose": "checkin",
+    "customize": "waiting",
+    "finish": "handoff"
+  }
+}

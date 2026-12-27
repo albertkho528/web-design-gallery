@@ -1,0 +1,139 @@
+{
+  "id": "185",
+  "features": [
+    "Week",
+    "Monday",
+    "Wednesday",
+    "Saturday",
+    "My timetable",
+    "Agenda",
+    "Studio"
+  ],
+  "flow": "Add classes from day sheets and resolve conflicting arrival windows before printing.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#mon",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#wed",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sat",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#diary",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#house",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#mon",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#wed",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sat",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#diary",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#house",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#mon",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#wed",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sat",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#diary",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#house",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

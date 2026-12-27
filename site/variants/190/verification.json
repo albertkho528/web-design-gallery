@@ -1,0 +1,107 @@
+{
+  "id": "190",
+  "features": [
+    "Counter hours",
+    "Find common hours",
+    "Seven-day board",
+    "Desk directory",
+    "Notices"
+  ],
+  "flow": "Calculate the shared weekly window for any set of public counters.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#overlap",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#week",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#desks",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notices",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#overlap",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#week",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#desks",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notices",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#overlap",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#week",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#desks",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notices",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

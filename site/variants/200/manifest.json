@@ -1,0 +1,84 @@
+{
+  "id": "200",
+  "title": "Access Atlas",
+  "audience": "People comparing public facilities",
+  "style": "High-contrast public directory",
+  "goal": "Check venue features",
+  "strengths": "Shows missing information explicitly",
+  "tradeoffs": "Fictional examples are not verified facilities",
+  "rationale": "A feature-led directory makes it possible to compare public entrances and information formats without disclosing a condition.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Accessible health service directory",
+  "intent": "Check venue features",
+  "visual": "High-contrast public directory / ffffff 101f36 003e96 ffffff e5eefc",
+  "layout": "Row-by-feature evidence matrix and text-only report",
+  "interaction": "Define must-haves, control treatment of unknowns, inspect source notes and switch to a reading list.",
+  "motion": "Subtle",
+  "research": [
+    "https://willowshealthcare.nhs.uk/accessibility-and-facilities",
+    "https://service-manual.nhs.uk/design-system/patterns",
+    "https://www.accessable.co.uk/"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Accessible health service directory",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Feature matrix"
+    },
+    {
+      "path": "index.html#evidence",
+      "label": "Source notes"
+    },
+    {
+      "path": "index.html#requirements",
+      "label": "Required features"
+    },
+    {
+      "path": "index.html#text",
+      "label": "Text comparison"
+    },
+    {
+      "path": "index.html#method",
+      "label": "Status key"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://willowshealthcare.nhs.uk/accessibility-and-facilities",
+    "https://service-manual.nhs.uk/design-system/patterns",
+    "https://www.accessable.co.uk/"
+  ],
+  "visualLanguage": "High-contrast public directory",
+  "density": "Medium",
+  "desktopNotes": "Row-by-feature evidence matrix and text-only report",
+  "mobileNotes": "Use the source notes view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Define must-haves, control treatment of unknowns, inspect source notes and switch to a reading list.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "method",
+    "entry-1": "evidence",
+    "entry-2": "evidence",
+    "entry-3": "evidence",
+    "choose": "requirements",
+    "customize": "requirements",
+    "finish": "text"
+  }
+}

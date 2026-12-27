@@ -1,0 +1,90 @@
+{
+  "id": "195",
+  "title": "Night Index",
+  "audience": "Visitors researching a sleep facility",
+  "style": "Constellation field guide",
+  "goal": "Browse a center after hours",
+  "strengths": "Separates hours from research questions",
+  "tradeoffs": "No assessment or sleep tracking",
+  "rationale": "An evening clock focuses on visitor services without asking about sleep patterns.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Sleep center information",
+  "intent": "Browse a center after hours",
+  "visual": "Constellation field guide / 101633 f8f3e5 b8b9ff 171b33 252d53",
+  "layout": "Evening clock with a synchronized text alternative",
+  "interaction": "Scrub through half-hour transitions, select desks and compare the next available interval including tomorrow.",
+  "motion": "Subtle",
+  "research": [
+    "https://sleepeducation.org/sleep-center/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Sleep center information",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Evening clock"
+    },
+    {
+      "path": "index.html#intervals",
+      "label": "Next openings"
+    },
+    {
+      "path": "index.html#equivalent",
+      "label": "Text timetable"
+    },
+    {
+      "path": "index.html#library",
+      "label": "Library"
+    },
+    {
+      "path": "index.html#reception",
+      "label": "Reception"
+    },
+    {
+      "path": "index.html#travel",
+      "label": "Travel"
+    },
+    {
+      "path": "index.html#help",
+      "label": "Reading times"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://sleepeducation.org/sleep-center/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Constellation field guide",
+  "density": "Medium",
+  "desktopNotes": "Evening clock with a synchronized text alternative",
+  "mobileNotes": "Use the text timetable view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Scrub through half-hour transitions, select desks and compare the next available interval including tomorrow.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "equivalent",
+    "guide": "help",
+    "entry-1": "library",
+    "entry-2": "reception",
+    "entry-3": "travel",
+    "choose": "home",
+    "customize": "intervals",
+    "finish": "intervals"
+  }
+}

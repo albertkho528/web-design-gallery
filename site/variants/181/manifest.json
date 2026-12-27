@@ -1,0 +1,90 @@
+{
+  "id": "181",
+  "title": "Pepper Pear Dental",
+  "audience": "First-time visitors",
+  "style": "Friendly illustrated practice",
+  "goal": "Prepare a first visit",
+  "strengths": "Shows the practice before arrival",
+  "tradeoffs": "No treatment descriptions",
+  "rationale": "A room tour makes the first conversation less abstract.",
+  "sector": "Healthcare and wellness",
+  "subsector": "General dental practice",
+  "intent": "Prepare a first visit",
+  "visual": "Friendly illustrated practice / fff8ec 183d41 126460 ffffff d7ece2",
+  "layout": "Foyer floor plan with numbered room links",
+  "interaction": "Walk between rooms, pin questions and print their visit sequence.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.hellotend.com/site/studios/fenway",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "General dental practice",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Foyer"
+    },
+    {
+      "path": "index.html#welcome",
+      "label": "Welcome desk"
+    },
+    {
+      "path": "index.html#chair",
+      "label": "Dental room"
+    },
+    {
+      "path": "index.html#table",
+      "label": "Review table"
+    },
+    {
+      "path": "index.html#questions",
+      "label": "Pinned questions"
+    },
+    {
+      "path": "index.html#sequence",
+      "label": "Visit sequence"
+    },
+    {
+      "path": "index.html#answers",
+      "label": "Front desk FAQ"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.hellotend.com/site/studios/fenway",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Friendly illustrated practice",
+  "density": "Medium",
+  "desktopNotes": "Foyer floor plan with numbered room links",
+  "mobileNotes": "Use the dental room view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Walk between rooms, pin questions and print their visit sequence.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "answers",
+    "entry-1": "welcome",
+    "entry-2": "chair",
+    "entry-3": "table",
+    "choose": "welcome",
+    "customize": "questions",
+    "finish": "sequence"
+  }
+}

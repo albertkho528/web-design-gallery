@@ -1,0 +1,107 @@
+{
+  "id": "194",
+  "features": [
+    "Chapter reader",
+    "Run of show",
+    "Facilitator",
+    "Participant sheet",
+    "Group agreements"
+  ],
+  "flow": "Budget group prompts and speaking turns, lead the room, then print a participant-only page.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#host",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#handout",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#host",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#handout",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#host",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#handout",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

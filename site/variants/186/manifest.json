@@ -1,0 +1,82 @@
+{
+  "id": "186",
+  "title": "Gridshift Club",
+  "audience": "People comparing gym access",
+  "style": "Bold membership placards",
+  "goal": "Estimate sample membership costs",
+  "strengths": "Shows cost by visit count",
+  "tradeoffs": "Excludes real contract terms",
+  "rationale": "A pass calculator lets a club shopper compare irregular use against monthly access.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Fitness gym",
+  "intent": "Estimate sample membership costs",
+  "visual": "Bold membership placards / 171821 fdf7ea ff734e 171821 292a35",
+  "layout": "Price posters and visit-count graph",
+  "interaction": "Find pass crossover points and compare three all-in costs against a chosen ceiling.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.planetfitness.com/gyms/richmond-ca/offers",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Fitness gym",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Rates"
+    },
+    {
+      "path": "index.html#plot",
+      "label": "Crossovers"
+    },
+    {
+      "path": "index.html#budget",
+      "label": "Budget bench"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Side by side"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Pass terms"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Compare options",
+  "references": [
+    "https://www.planetfitness.com/gyms/richmond-ca/offers",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Bold membership placards",
+  "density": "Medium",
+  "desktopNotes": "Price posters and visit-count graph",
+  "mobileNotes": "Use the crossovers view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Find pass crossover points and compare three all-in costs against a chosen ceiling.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "terms",
+    "entry-1": "terms",
+    "entry-2": "terms",
+    "entry-3": "terms",
+    "choose": "plot",
+    "customize": "budget",
+    "finish": "compare"
+  }
+}

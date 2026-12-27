@@ -1,0 +1,82 @@
+{
+  "id": "199",
+  "title": "Porch Circle",
+  "audience": "Older adults and community organizers",
+  "style": "Community noticeboard",
+  "goal": "Plan a social activity",
+  "strengths": "Explains what participation feels like",
+  "tradeoffs": "No matching or real calls",
+  "rationale": "Public social activities let visitors learn the format without personal information or assessment.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Elder support",
+  "intent": "Plan a social activity",
+  "visual": "Community noticeboard / fffaf0 2b3d37 265042 ffffff f4dfb8",
+  "layout": "Weekly community board with fictional helper shifts",
+  "interaction": "Find the uncovered visit, check helper availability and assign cover before printing reminders.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.ageuk.org.uk/services/befriending-services/sign-up-for-telephone-befriending/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Elder support",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 2,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Week board"
+    },
+    {
+      "path": "index.html#helpers",
+      "label": "Helper cards"
+    },
+    {
+      "path": "index.html#cover",
+      "label": "Assign cover"
+    },
+    {
+      "path": "index.html#reminder",
+      "label": "Reminder cards"
+    },
+    {
+      "path": "index.html#club",
+      "label": "Social program"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.ageuk.org.uk/services/befriending-services/sign-up-for-telephone-befriending/",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Community noticeboard",
+  "density": "Medium",
+  "desktopNotes": "Weekly community board with fictional helper shifts",
+  "mobileNotes": "Use the assign cover view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Find the uncovered visit, check helper availability and assign cover before printing reminders.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "club",
+    "entry-1": "club",
+    "entry-2": "club",
+    "entry-3": "club",
+    "choose": "cover",
+    "customize": "helpers",
+    "finish": "reminder"
+  }
+}

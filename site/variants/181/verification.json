@@ -1,0 +1,139 @@
+{
+  "id": "181",
+  "features": [
+    "Foyer",
+    "Welcome desk",
+    "Dental room",
+    "Review table",
+    "Pinned questions",
+    "Visit sequence",
+    "Front desk FAQ"
+  ],
+  "flow": "Walk between rooms, pin questions and print their visit sequence.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#welcome",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#chair",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#table",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#questions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sequence",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#answers",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#welcome",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#chair",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#table",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#questions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sequence",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#answers",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#welcome",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#chair",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#table",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#questions",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sequence",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#answers",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

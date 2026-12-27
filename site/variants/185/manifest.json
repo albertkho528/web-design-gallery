@@ -1,0 +1,90 @@
+{
+  "id": "185",
+  "title": "Sunfold Hall",
+  "audience": "Studio class browsers",
+  "style": "Terracotta sun prints",
+  "goal": "Arrange a sample studio week",
+  "strengths": "Shows time commitments across classes",
+  "tradeoffs": "No live availability",
+  "rationale": "A week view keeps room, class length and day together before visitors build a personal sample timetable.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Yoga studio",
+  "intent": "Arrange a sample studio week",
+  "visual": "Terracotta sun prints / fff3df 602b21 903b23 fff8eb f8d6b6",
+  "layout": "Weekly calendar with same-day overlaps",
+  "interaction": "Add classes from day sheets and resolve conflicting arrival windows before printing.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.corepoweryoga.com/yoga-studios/ca/san-diego/clairemont-mesa",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Yoga studio",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 4,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Week"
+    },
+    {
+      "path": "index.html#mon",
+      "label": "Monday"
+    },
+    {
+      "path": "index.html#wed",
+      "label": "Wednesday"
+    },
+    {
+      "path": "index.html#sat",
+      "label": "Saturday"
+    },
+    {
+      "path": "index.html#diary",
+      "label": "My timetable"
+    },
+    {
+      "path": "index.html#agenda",
+      "label": "Agenda"
+    },
+    {
+      "path": "index.html#house",
+      "label": "Studio"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://www.corepoweryoga.com/yoga-studios/ca/san-diego/clairemont-mesa",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Terracotta sun prints",
+  "density": "Medium",
+  "desktopNotes": "Weekly calendar with same-day overlaps",
+  "mobileNotes": "Use the my timetable view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Add classes from day sheets and resolve conflicting arrival windows before printing.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "house",
+    "entry-1": "mon",
+    "entry-2": "wed",
+    "entry-3": "sat",
+    "choose": "diary",
+    "customize": "diary",
+    "finish": "agenda"
+  }
+}

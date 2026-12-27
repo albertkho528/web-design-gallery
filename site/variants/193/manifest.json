@@ -1,0 +1,84 @@
+{
+  "id": "193",
+  "title": "Sidecourt Union",
+  "audience": "Community sports groups",
+  "style": "Community match poster",
+  "goal": "Build a club open-day roster",
+  "strengths": "Shows how groups divide into rounds",
+  "tradeoffs": "No team registration",
+  "rationale": "A simple capacity tool explains how a social event can welcome a group without collecting a roster.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Sports wellness",
+  "intent": "Build a club open-day roster",
+  "visual": "Community match poster / fff9ef 301d2f a12c31 ffffff f6d498",
+  "layout": "Court dashboard with movable team groups",
+  "interaction": "Move sample teams off an overloaded court, balance occupancy and inspect rest rotations.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.ymca.org/what-we-do/healthy-living/sports-recreation",
+    "https://service-manual.nhs.uk/design-system/patterns",
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Sports wellness",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Fixture board"
+    },
+    {
+      "path": "index.html#assign",
+      "label": "Rotation desk"
+    },
+    {
+      "path": "index.html#courts",
+      "label": "Occupancy"
+    },
+    {
+      "path": "index.html#rounds",
+      "label": "Round cards"
+    },
+    {
+      "path": "index.html#code",
+      "label": "Club code"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://www.ymca.org/what-we-do/healthy-living/sports-recreation",
+    "https://service-manual.nhs.uk/design-system/patterns",
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  ],
+  "visualLanguage": "Community match poster",
+  "density": "Medium",
+  "desktopNotes": "Court dashboard with movable team groups",
+  "mobileNotes": "Use the rotation desk view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Move sample teams off an overloaded court, balance occupancy and inspect rest rotations.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "courts",
+    "guide": "code",
+    "entry-1": "courts",
+    "entry-2": "courts",
+    "entry-3": "courts",
+    "choose": "assign",
+    "customize": "courts",
+    "finish": "rounds"
+  }
+}

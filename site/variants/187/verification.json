@@ -1,0 +1,123 @@
+{
+  "id": "187",
+  "features": [
+    "Label",
+    "Portions",
+    "Weight",
+    "Convert",
+    "Worksheet",
+    "Teacher notes"
+  ],
+  "flow": "Check a calculation, receive targeted feedback and collect solved activities into a worksheet.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#count",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#weight",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sheet",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#teaching",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#count",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#weight",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sheet",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#teaching",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#count",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#weight",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sheet",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#teaching",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

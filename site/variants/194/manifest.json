@@ -1,0 +1,82 @@
+{
+  "id": "194",
+  "title": "First Pages Circle",
+  "audience": "Families and support people",
+  "style": "Warm chapter book",
+  "goal": "Assemble an education agenda",
+  "strengths": "Encourages participation without disclosure",
+  "tradeoffs": "Excludes medical instruction",
+  "rationale": "A chapter index gives companions a way to join an education session without entering a personal story.",
+  "sector": "Healthcare and wellness",
+  "subsector": "Maternity education",
+  "intent": "Assemble an education agenda",
+  "visual": "Warm chapter book / fff6ed 533130 8a3c37 ffffff f7dbd1",
+  "layout": "Chapter reader and facilitator’s run sheet",
+  "interaction": "Budget group prompts and speaking turns, lead the room, then print a participant-only page.",
+  "motion": "Subtle",
+  "research": [
+    "https://www.nct.org.uk/courses-workshops/locations/london-antenatal-classes",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Maternity education",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Chapter reader"
+    },
+    {
+      "path": "index.html#agenda",
+      "label": "Run of show"
+    },
+    {
+      "path": "index.html#host",
+      "label": "Facilitator"
+    },
+    {
+      "path": "index.html#handout",
+      "label": "Participant sheet"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "Group agreements"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Learn",
+  "references": [
+    "https://www.nct.org.uk/courses-workshops/locations/london-antenatal-classes",
+    "https://service-manual.nhs.uk/design-system/patterns"
+  ],
+  "visualLanguage": "Warm chapter book",
+  "density": "Medium",
+  "desktopNotes": "Chapter reader and facilitator’s run sheet",
+  "mobileNotes": "Use the run of show view and follow the task at phone width.",
+  "accessibility": "Keyboard controls and reduced motion. Local state clears on reload. The demo never accepts private information.",
+  "task": "Budget group prompts and speaking turns, lead the room, then print a participant-only page.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "legacyAliases": {
+    "home": "home",
+    "explore": "home",
+    "guide": "rules",
+    "entry-1": "home",
+    "entry-2": "home",
+    "entry-3": "home",
+    "choose": "agenda",
+    "customize": "host",
+    "finish": "handout"
+  }
+}

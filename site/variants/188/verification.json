@@ -1,0 +1,139 @@
+{
+  "id": "188",
+  "features": [
+    "District map",
+    "Arcade",
+    "Lake",
+    "Linen",
+    "Entrance comparison",
+    "Approach",
+    "Reception"
+  ],
+  "flow": "Filter by district, compare entrances and trace an approach from one of two transit stops.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rose",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lake",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#linen",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#entrances",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#directions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reception",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rose",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lake",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#linen",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#entrances",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#directions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reception",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rose",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lake",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#linen",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#entrances",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#directions",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reception",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}
