@@ -1,0 +1,100 @@
+{
+  "id": "121",
+  "title": "Loam Club",
+  "subsector": "Independent café",
+  "sector": "Hospitality, food and drink",
+  "audience": "Morning commuters",
+  "style": "Warm modernist",
+  "goal": "Build a coffee",
+  "intent": "Build a coffee",
+  "strengths": "Quick repeat pickup",
+  "tradeoffs": "Single recipe per ticket",
+  "rationale": "The gate schedule gives rail commuters a quick route from drink to collection.",
+  "visual": "Warm modernist • f7edda 213e31 d8552e e4b64b",
+  "layout": "Split poster",
+  "interaction": "Milk / Pickup window / cups → Drink ticket",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://bluebottlecoffee.com",
+      "takeaway": "Highlight café access beside the coffee range."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "A little time for coffee."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Drink list"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Garden gate"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Build a coffee"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Drink ticket",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Orchard flat white"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Jet iced latte"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Honey cortado"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Independent café",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://bluebottlecoffee.com"
+  ],
+  "visualLanguage": "Warm modernist",
+  "density": "Medium",
+  "desktopNotes": "Split poster · Milk / Pickup window / cups → Drink ticket",
+  "mobileNotes": "Check the drink list view and the a little time for coffee. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Milk / Pickup window / cups → Drink ticket",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

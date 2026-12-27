@@ -1,0 +1,100 @@
+{
+  "id": "124",
+  "title": "Flour Post",
+  "subsector": "Bakery",
+  "sector": "Hospitality, food and drink",
+  "audience": "Weekend bread buyers",
+  "style": "Country letterpress",
+  "goal": "Set aside bread",
+  "intent": "Set aside bread",
+  "strengths": "Bake timeline",
+  "tradeoffs": "One weekly service",
+  "rationale": "A dated bake sheet makes the small production cycle legible to regulars.",
+  "visual": "Country letterpress • fff8e8 492a29 8d4034 e3ba8e",
+  "layout": "Journal",
+  "interaction": "Finish / Sunday shelf / loaves → Shelf slip",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://tartinebakery.com",
+      "takeaway": "Give collection location a prominent place."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "The Sunday bake."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Bake sheet"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Oven diary"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Set aside bread"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Shelf slip",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Mill round"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Fig baton"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Sun tin"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Bakery",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://tartinebakery.com"
+  ],
+  "visualLanguage": "Country letterpress",
+  "density": "Medium",
+  "desktopNotes": "Journal · Finish / Sunday shelf / loaves → Shelf slip",
+  "mobileNotes": "Check the bake sheet view and the the sunday bake. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Finish / Sunday shelf / loaves → Shelf slip",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

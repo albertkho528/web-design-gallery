@@ -1,0 +1,100 @@
+{
+  "id": "125",
+  "title": "Tray Office",
+  "subsector": "Catering",
+  "sector": "Hospitality, food and drink",
+  "audience": "Team coordinators",
+  "style": "Swiss grid",
+  "goal": "Estimate lunch",
+  "intent": "Estimate lunch",
+  "strengths": "Transparent setup cost",
+  "tradeoffs": "One menu per group",
+  "rationale": "A live headcount estimate helps coordinators compare lunch formats before a meeting.",
+  "visual": "Swiss grid • edf2ef 142f47 244ac2 b9d8f6",
+  "layout": "Service desk",
+  "interaction": "Handoff / Delivery slot / people → Delivery estimate",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.ezcater.com",
+      "takeaway": "Start with workplace handoff logistics."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Lunch for the whole floor."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Lunch formats"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Delivery guide"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Estimate lunch"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Delivery estimate",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Workshop box"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Garden bowl"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Board spread"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Catering",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.ezcater.com"
+  ],
+  "visualLanguage": "Swiss grid",
+  "density": "Medium",
+  "desktopNotes": "Service desk · Handoff / Delivery slot / people → Delivery estimate",
+  "mobileNotes": "Check the lunch formats view and the lunch for the whole floor. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Handoff / Delivery slot / people → Delivery estimate",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

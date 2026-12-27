@@ -1,0 +1,100 @@
+{
+  "id": "122",
+  "title": "Vesper Salt",
+  "subsector": "Fine dining",
+  "sector": "Hospitality, food and drink",
+  "audience": "Anniversary diners",
+  "style": "Nocturnal etching",
+  "goal": "Find a sitting",
+  "intent": "Find a sitting",
+  "strengths": "Duration beside price",
+  "tradeoffs": "Limited group size",
+  "rationale": "Reading the progression before choosing a seat sets expectations for a long dinner.",
+  "visual": "Nocturnal etching • 112a30 f6dec0 f1ad76 24515a",
+  "layout": "Center stage",
+  "interaction": "Sitting / Counter section / diners → Table plan",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.thomaskeller.com/tfl",
+      "takeaway": "Separate tasting menus and reservation information."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "An evening on the tide."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Tastings"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "The evening"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Find a sitting"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Table plan",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Spring tide"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Dune garden"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Estuary"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Fine dining",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.thomaskeller.com/tfl"
+  ],
+  "visualLanguage": "Nocturnal etching",
+  "density": "Medium",
+  "desktopNotes": "Center stage · Sitting / Counter section / diners → Table plan",
+  "mobileNotes": "Check the tastings view and the an evening on the tide. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Sitting / Counter section / diners → Table plan",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
