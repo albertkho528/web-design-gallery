@@ -4,15 +4,15 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Studio week"
+      "label": "Order desk"
     },
     {
       "path": "index.html#move",
-      "label": "Move a bill"
+      "label": "Supplier slots"
     },
     {
       "path": "index.html#ledger",
-      "label": "Daily closes"
+      "label": "Cash ledger"
     },
     {
       "path": "index.html#terms",
@@ -29,17 +29,17 @@
   "subsector": "Cash planning",
   "industry": "Cash planning",
   "audience": "Freelance studios",
-  "style": "Apricot calendar",
-  "goal": "Move a bill",
-  "strengths": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+  "style": "Ink green dispatch board with printed stock swatches",
+  "goal": "Plan a supplier handoff",
+  "strengths": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Place obligations on a calendar alongside income dates.",
-  "intent": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
-  "visual": "Apricot calendar / fff7ef 4c241c 943413 ffffff ffd8bb Arial",
-  "layout": "A week strip opens a day editor and running balance ledger",
-  "interaction": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
-  "task": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
-  "motion": "Reduced-motion aware hover",
+  "rationale": "Place obligations on a calendar alongside income dates. Paired invoices, supplier cutoff console and event-by-event account.",
+  "intent": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
+  "visual": "Ink green dispatch board with printed stock swatches",
+  "layout": "Paired invoices, supplier cutoff console and event-by-event account",
+  "interaction": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
+  "task": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf",
@@ -49,9 +49,9 @@
   "references": [
     "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "A week strip opens a day editor and running balance ledger",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard skip, route focus, labelled inputs and persistent text errors",
+  "desktopNotes": "Paired invoices, supplier cutoff console and event-by-event account",
+  "mobileNotes": "Stacked sections with wrapping controls and numeric labels",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -69,6 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Apricot calendar",
+  "visualLanguage": "Ink green dispatch board with printed stock swatches",
   "draftStart": "#move"
 }

@@ -12,7 +12,7 @@
     },
     {
       "path": "index.html#proof",
-      "label": "Evidence"
+      "label": "Sort evidence"
     },
     {
       "path": "index.html#draft",
@@ -21,7 +21,7 @@
     },
     {
       "path": "index.html#guide",
-      "label": "Review guide"
+      "label": "Filing guide"
     }
   ],
   "schemaVersion": 2,
@@ -29,17 +29,17 @@
   "subsector": "Credit report literacy",
   "industry": "Credit report literacy",
   "audience": "Financial literacy tutors",
-  "style": "Red pencil casefile",
-  "goal": "Report",
-  "strengths": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+  "style": "Plum archive with indexed linen folders",
+  "goal": "Build an enclosure",
+  "strengths": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Tie a correction request to a particular report line and document.",
-  "intent": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
-  "visual": "Red pencil casefile / f8f7f2 252427 9d1e23 ffffff ede9dc Georgia",
-  "layout": "An annotated sample report opens an evidence drawer and correction draft",
-  "interaction": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
-  "task": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
-  "motion": "Reduced-motion aware hover",
+  "rationale": "Tie a correction request to a particular report line and document. Case rail, report selector, document sorting tray and annotated unsent letter.",
+  "intent": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
+  "visual": "Plum archive with indexed linen folders",
+  "layout": "Case rail, report selector, document sorting tray and annotated unsent letter",
+  "interaction": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
+  "task": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/",
@@ -49,9 +49,9 @@
   "references": [
     "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "An annotated sample report opens an evidence drawer and correction draft",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard skip, route focus, labelled inputs and persistent text errors",
+  "desktopNotes": "Case rail, report selector, document sorting tray and annotated unsent letter",
+  "mobileNotes": "Stacked sections with wrapping controls and numeric labels",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -69,6 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Red pencil casefile",
+  "visualLanguage": "Plum archive with indexed linen folders",
   "draftStart": "#file"
 }

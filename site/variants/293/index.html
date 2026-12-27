@@ -1,49 +1,113 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name=viewport content="width=device-width,initial-scale=1"><title>Block Letter Bureau</title><link rel=icon href="data:,"><style>
-*{box-sizing:border-box;min-width:0}body{--p:#eee8ff;--i:#301755;--a:#c8aafa;--line:color-mix(in srgb,var(--i) 28%,transparent);margin:auto;background:var(--p);color:var(--i);font:17px/1.5 Arial,sans-serif;overflow-wrap:anywhere;max-width:1720px;padding:0 5vw}
-header,nav,footer,.row{display:flex;align-items:center;gap:1em;flex-wrap:wrap}header,footer{justify-content:space-between;padding:1.5em 0;border-bottom:1px solid}footer{border-top:1px solid;margin-top:4em;font-size:.88rem}header>a{font-size:1.45em;font-weight:900;letter-spacing:-.055em}a{color:inherit;text-underline-offset:.3em}header a{text-decoration:none}nav a{padding:8px 0}nav a[aria-current],a:hover{text-decoration:underline}nav{font-size:.92rem}small,.ey{display:block;font: bold .78rem/1.6 monospace;letter-spacing:.08em;text-transform:uppercase}
-h1,h2,h3,p{margin:.45em 0}h1,h2{line-height:1;letter-spacing:-.055em;text-wrap:balance}h1{font-size:clamp(2.35rem,5.8vw,6.9rem)}h2{font-size:clamp(1.75rem,3vw,3.3rem)}p{max-width:58ch}main{padding-top:2.4em;min-height:62vh}main:focus{outline:0}button,.go,input,select{font:inherit;color:inherit;border:1px solid;border-radius:0;padding:.64em .95em;background:var(--p);max-width:100%;margin:.25em .25em .25em 0}button,.go{cursor:pointer;display:inline-block;text-decoration:none;font-weight:bold}.go,button[aria-pressed=true]{background:var(--i);color:var(--p);border-color:var(--i)}button:hover,.go:hover{box-shadow:0 0 0 2px var(--a)}:focus-visible{outline:3px solid var(--i);outline-offset:4px;box-shadow:0 0 0 4px var(--p)}label{display:inline-grid;margin:.6em .5em .6em 0;font-weight:bold;max-width:100%}input{width:8em}svg{display:block;width:100%;max-height:56vh}section,article,aside{padding:clamp(16px,2.6vw,46px)}.a{background:var(--a);color:#171519}.a button,.a input,.a select{background:#fff;color:#171519}.a button[aria-pressed=true]{background:#171519;color:white}.a .go{background:#171519;color:white}.a :focus-visible{outline-color:#111;box-shadow:0 0 0 4px white}.line{border-top:1px solid var(--line);padding:1em 0;margin-top:1em}.grid,.two{display:grid;gap:1.5em;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr))}.two{grid-template-columns:1fr 1fr;align-items:center}.box{border:1px solid var(--line)}.skip:not(:focus){position:absolute;left:-9999px}#msg:not(:empty){padding:.8em 1em;background:#fff2cf;color:#371602;border-left:5px solid;margin:1em 0;font-weight:bold}main>h1:first-child{margin-top:0}
-body{padding:0 3vw}header{border-bottom:5px solid}nav{font-family:monospace;counter-reset:item}nav a:before{counter-increment:item;content:'0'counter(item);vertical-align:super;font-size:.7em}h1{font-size:clamp(2.2rem,4vw,4rem)}svg{border-block:1px solid;max-height:40vh}.row{justify-content:space-between}label{display:block}input{width:100%}
-@media(max-width:800px){body{font-size:16px;padding:0 5vw}header{gap:.6em;padding:1em 0}nav{gap:.15em 1em}nav a{padding:5px 0}body .two{grid-template-columns:1fr}main{padding-top:1.4em}section,article,aside{padding:16px}footer{margin-top:2em}}
+<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name=viewport content="width=device-width,initial-scale=1"><title>Block Letter Bureau</title><link rel=icon href="data:,"><style>*{box-sizing:border-box;min-width:0}
+body{margin:auto;overflow-wrap:anywhere;line-height:1.48}a{color:inherit;text-underline-offset:.22em}a:hover{text-decoration-thickness:3px}
+button,.go{font:inherit;font-weight:bold;cursor:pointer;display:inline-block;max-width:100%;background:var(--btn);color:var(--ink);padding:.65em 1em;border:2px solid currentColor;margin:.25em .25em .25em 0;text-decoration:none}
+button:hover,.go:hover{text-decoration:underline}
+button[aria-pressed=true]{background:var(--ink);color:var(--btn);box-shadow:0 0 0 2px currentColor}
+.skip{position:absolute;top:-200px;left:5px;background:#fff;color:#000;padding:1em;z-index:10}.skip:focus{top:5px}
+:is(a,button,input,[tabindex]):focus-visible{outline:3px solid black;outline-offset:3px;box-shadow:0 0 0 8px white;z-index:5;position:relative}
+.skip:focus-visible{position:absolute}main:focus-visible{outline-offset:-4px;box-shadow:inset 0 0 0 8px white}
+h1,h2,p{margin:.55em 0}h1,h2{line-height:1.04}small{display:block;font: bold .8rem/1.55 monospace;letter-spacing:.07em;text-transform:uppercase}header>a{text-decoration:none}
+nav a{display:inline-block;padding:.5em .3em}
+.row,footer{display:flex;gap:.6em;align-items:center;flex-wrap:wrap}footer{justify-content:space-between;font-size:.9rem;padding-block:1.3em}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4em}#msg:not(:empty){background:#ffe2c7;color:#61210c;font-weight:bold;padding:1em;border-left:6px solid;margin:1em 0}
+svg{display:block;max-width:100%}button,input{touch-action:manipulation}
+@media(max-width:700px){body .two{grid-template-columns:1fr}}
+body{--btn:#d3fa65;--ink:#082b39;display:grid;grid-template-columns:15rem minmax(0,1fr);background:#f4f2e9;color:var(--ink);font:16px/1.45 Arial,sans-serif}
+header{padding:2rem 1.35rem;background:var(--ink);color:#effffd;grid-row:1/3;min-height:100vh}
+header>a{display:block;font-size:2.1rem;letter-spacing:-.045em;font-weight:bold;line-height:.98}
+header small{margin-top:1.5em;color:var(--btn)}
+nav{counter-reset:station;margin-top:4em}nav a{border-top:1px solid #90aead;text-decoration:none;display:block;padding:.95em .35em}nav a:before{counter-increment:station;content:'0'counter(station)'  ';white-space:pre;font:14px monospace}
+nav a:hover,nav [aria-current]{color:var(--ink);background:var(--btn)}
+main,footer{margin:0 auto;padding:2em clamp(16px,4vw,80px);width:100%;max-width:1450px}
+footer{border-top:1px solid;font-family:monospace}
+h1{font-size:clamp(2rem,4.2vw,4.8rem);letter-spacing:-.055em;margin:.3em 0 .55em}h2{font-size:1.4em;letter-spacing:-.02em}
+.board{background:#0d4050;color:white;padding:1.25em;background-image:linear-gradient(#95bcca22 1px,transparent 1px),linear-gradient(90deg,#95bcca22 1px,transparent 1px);background-size:20px 20px}
+.board svg{width:100%;max-height:45vh}
+.board strong,.board small{color:var(--btn)}
+.work{display:grid;grid-template-columns:1.75fr 1fr;border:2px solid var(--ink)}
+.work>div:last-child{padding:1.2em;background:white}
+dl{margin:1em 0}dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25em;padding:.5em 0;border-top:1px solid}
+dd{font-weight:bold;margin:0;font-variant-numeric:tabular-nums}
+input{display:block;width:100%;min-height:2.5em;accent-color:#0d4050}label{display:block;font-weight:bold}output{float:right}
+article{padding:1.2em;border-top:4px solid;background:white}article svg{margin-block:1em}
+.result{display:inline-block;background:#ffe1aa;padding:.4em .8em;font:bold .95em monospace}.pass{background:#d3fa65}
+.line{max-width:48em;margin:1.5em 0;border-top:1px solid}
+.band{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;margin:1em 0}
+@media(max-width:1050px){body{display:block}header{min-height:auto;padding:1em}header>a{font-size:1.45em}header small{margin:.5em 0}nav{display:flex;gap:.2em;flex-wrap:wrap;margin:0}nav a{padding:.45em;border:0}}
+@media(max-width:760px){.work{grid-template-columns:auto}.board{padding:.8em}main{padding-top:1.25em}nav a{font-size:.9rem}}
 
-.line .section-name{font-size:1.17em;line-height:1.25;letter-spacing:normal;overflow-wrap:anywhere}
-</style><a class=skip href="#content">Skip to content</a><header><a href="#home">Block Letter Bureau<small>Display type foundry · Fictional demo</small></a><nav aria-label="Site pages"></nav></header><main tabindex="-1" id=content></main><footer><a href="#home">Block Letter Bureau / Home</a>Sample data only · This tab only · Nothing sent or ordered<button data-action=restart>Reset demo</button></footer><script>
+</style><a class=skip href="#content">Skip to content</a><header><a href="#home">Block Letter Bureau<small>Display type foundry · Fictional demo</small></a><nav aria-label="Sections"></nav></header><main tabindex="-1" id=content></main><footer><a href="#home">Block Letter Bureau / Home</a>Sample data only · This tab only · Nothing sent or ordered<button data-action=restart>Reset demo</button></footer><script>
 const routes={"home": "ABC", "bench": "Axes", "sizes": "Proof sizes", "export": "Specimen", "license": "Use notes"},key='media293',main=document.querySelector('main'),nav=document.querySelector('nav')
 let s,route,notice='';const row=(...xs)=>'<div class=row>'+xs.join('')+'</div>',scene=(...xs)=>'<div class=two>'+xs.join('')+'</div>',h=t=>'<h1>'+t+'</h1>',p=t=>'<p>'+t+'</p>',tag=t=>'<small>'+t+'</small>',draw=(art,title)=>svg(art,title,440,260),download=(name,data,type='text/plain')=>{let a=document.createElement('a');a.href='data:'+type+';charset=utf-8,'+encodeURIComponent(data);a.download=name;a.click()}
-const arr=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join(''),link=(r,t=routes[r])=>'<a class=go href="#'+r+'">'+t+' →</a>',b=(k,t,on)=>'<button data-action="'+k+'" '+(on===undefined?'':'aria-pressed="'+!!on+'"')+'>'+t+'</button>',field=(k,t,v)=>'<label>'+t+'<input type=number id="'+k+'" value="'+v+'"></label>',val=k=>document.getElementById(k).valueAsNumber,svg=(art,title,w=500,h=300)=>'<svg viewBox="0 0 '+w+' '+h+'" role=img aria-label="'+title+'">'+art+'</svg>',line=(h,p)=>'<div class=line><h2 class="section-name">'+h+'</h2><p>'+p+'</p></div>',go=r=>{if(route!==r)location.hash=r},warn=t=>{notice=t},sum=a=>a.reduce((x,y)=>x+y,0)
-const initial={w:58,t:16,ok:false},menu=([a,b,c,d,e])=>a+' / '+b+' / '+c+' / '+d+e
+const arr=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join(''),link=(r,t=routes[r])=>'<a class=go href="#'+r+'">'+t+' →</a>',b=(k,t,on)=>'<button data-action="'+k+'" '+(on===undefined?'':'aria-pressed="'+!!on+'"')+'>'+t+'</button>',field=(k,t,v)=>'<label>'+t+'<input type=number id="'+k+'" value="'+v+'"></label>',val=k=>document.getElementById(k).valueAsNumber,svg=(art,title,w=500,h=300)=>'<svg viewBox="0 0 '+w+' '+h+'" role=img aria-label="'+title+'">'+art+'</svg>',line=(h,p)=>'<div class=line><h2>'+h+'</h2><p>'+p+'</p></div>',go=r=>{if(route!==r)location.hash=r},warn=t=>{notice=t},sum=a=>a.reduce((x,y)=>x+y,0)
+const initial={w:58,t:16,ok:false},menu=items=>items.join('')
+const sound=v=>Number.isInteger(v.w)&&v.w>=36&&v.w<=98&&Number.isInteger(v.t)&&v.t>=8&&v.t<=26
+const dim=({w,t})=>({total:w*3+24,gap:Math.max(0,w-2*t)/4,top:(45-t)/4,bottom:(55-2*t)/4})
+const fits=v=>sound(v)&&dim(v).gap>=4&&dim(v).total<=300,stamp=()=>s.w+'/'+s.t
 function type(w,t){return svg(arr(3,j=>`<g transform="translate(${j*(w+12)} 10)"><rect width="${w}" height="100" rx="${j===1?0:w/3}" fill="#301755"/><rect x="${t}" y="${t}" width="${Math.max(0,w-2*t)}" height="${100-2*t}" rx="${j===1?0:10}" fill="#eee8ff"/>${j===1?'<rect x="0" y="45" width="'+w+'" height="'+t+'" fill="#301755"/>':''}</g>`),'Three geometric display marks',3*w+24,120)}
-function view(){let {w,t}=s;switch(route){case 'home':return type(87,20)+row(h('Counter • Trial 01'),link('bench','Shape the marks'))+scene(line('OO family','Three original vector signs built around an enclosed space. Stretch the shell independently of the stroke.'),line('Smallest application','Proof the internal gap at both poster and badge sizes before exporting a single SVG.'))+link('license')
-case 'bench':return h('Width / stroke')+type(w,t)+['Width','Stroke'].map((x,i)=>'<label>'+x+'<input type=range min="'+(i?8:36)+'" max="'+(i?26:98)+'" id="'+(i?'t':'w')+'" value="'+(i?t:w)+'" oninput="update()"><output>'+(i?t:w)+'</output></label>').join('')+b('apply','Proof both sizes')
-case 'sizes':return h('Screen proof')+type(w,t)+'<div style="width:'+((3*w+24)/4)+'px">'+type(w,t)+'</div>'+line('Badge gap · '+Math.max(0,(w-2*t)/4)+' px horizontal','Middle mark lower opening '+((55-2*t)/4)+' px. The 4 px requirement applies to horizontal width only. The large sign must remain within 300 design units. Current width '+(3*w+24)+'.')+b('pass','Approve artwork')+link('bench')
-case 'license':return h('Use notes')+line('Display only','These forms are standalone vector marks. There is no installed typeface, body alphabet or third-party font file.')+line('Proof scale','The badge uses one quarter scale. A 16-unit gap becomes four pixels.')+link('bench')
-default:return h('Specimen')+(s.ok?type(w,t)+tag('Width '+w+' / Stroke '+t)+b('file','Save SVG'):'')+link('sizes')}}
+function plate(){
+ let {w,t}=s,x=25+w*2,y=50+t*2,l=25+t*2,r=x-t*2
+ return `<div class=board>${tag('Section B / guide drawing')}<svg role="img" aria-label="Middle mark, ${w} units wide and ${t} stroke. Crossbar at 45. See dimension key." viewBox="0 0 280 304">
+ <defs><pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse" x="25" y="50"><path d="M0 10V0H10" stroke="#648695" stroke-width=".5" fill="none"/></pattern></defs>
+ <path fill="#d3fa65" fill-rule="evenodd" d="M25 50H${x}V250H25Z M${l} ${y}H${Math.max(l,r)}V${250-2*t}H${l}Z"/><rect x="25" y="140" width="${2*w}" height="${2*t}" fill="#d3fa65"/>
+ <rect x="25" y="50" width="200" height="200" fill="url(#mesh)"/>
+ <g stroke="#fff" stroke-width="1" fill="none"><path d="M25 46V22M${x} 46V22M25 31H${x}M231 50H250M231 250H250M240 50V250"/><path stroke="#ffb687" stroke-dasharray="3 3" d="M${l} 40V260M${r} 40V260M9 140H232"/></g>
+ <path d="M25 260V274M${l} 260V274M25 267H${l}" stroke="#ffb687"/>
+ <g fill="#fff" font-family="monospace" font-size="13"><text x="25" y="18">W ${w} u</text><text x="245" y="150">100</text><text x="25" y="292" fill="#ffbe89">T ${t} u</text></g></svg>
+ ${tag('5 units per square / 100 units high')}</div>`}
+const data=rows=>'<dl>'+rows.map(([x,y])=>'<div><dt>'+x+'</dt><dd>'+y+'</dd></div>').join('')+'</dl>'
+function legend(){let {gap,bottom,top,total}=dim(s);return data([['Sign width',total+' / 300 u'],['Horizontal gap',gap+' px'],['Upper height',top+' px'],['Lower height',bottom+' px']])}
+const badge=(a,v)=>'<span class="result '+(a?'pass':'')+'">'+(a?'Pass':'Revise')+' / '+v+'</span>'
+const axes=()=>['Width','Stroke'].map((name,i)=>{let k=i?'t':'w';return `<label for="${k}">${name} <output for="${k}">${s[k]} u</output></label><input id="${k}" type="range" min="${i?8:36}" max="${i?26:98}" value="${s[k]}" aria-describedby="tip">`}).join('')
+function notes(){let {total,gap,bottom}=dim(s);return legend()+p(total>300?'Reduce width to 92 or below.':gap<4?'Increase width or reduce stroke to open the counter.':'Both production limits pass.')+(bottom<4?p('Detail alert · lower height below 4 px. Only horizontal clearance gates approval.'):'')}
+function view(){
+ let {w,t}=s,{total,gap,bottom,top}=dim(s)
+ switch(route){
+ case 'home':return tag('Drawing office / ABC · Set 03')+h('Inside the mark.')+'<div class=work>'+plate()+'<div>'+tag('01 / Field drawing')+'<h2>A sign in three parts</h2>'+p('Two rounded ends flank a split square. Fit the full run on a 300-unit sign without closing the centre at badge scale.')+legend()+link('bench','Set the guides')+'</div></div>'+line('Reading the grid','W measures one shell. T measures its wall. The orange guides track the inner edges. All three marks share one setting and two fixed 12-unit spaces.')+link('license')
+ case 'bench':return tag('Layout / 02')+h('Construction grid')+'<div class=work><div id=sheet>'+plate()+'</div><div>'+axes()+'<p id=tip>Arrow keys move one unit. Every change clears approval.</p><div id=measure aria-live=polite>'+notes()+'</div>'+b('apply','Proof both sizes')+'</div></div>'+line('Dimension key','The first measure spans the complete sign in drawing units. All three opening measures use badge pixels at quarter scale. The centre bar starts 45 units below the top.')
+ case 'sizes':return tag('Inspection queue / '+stamp())+h('Proof sizes')+scene('<article>'+tag('01 / Sign at 1×')+'<h2>Poster width</h2>'+type(w,t).replace('<svg ','<svg style="width:'+total+'px" ')+badge(total<=300,total+' u')+p('Current width '+total+'. Three shells plus 24 units of spacing must fit 300 units. Preview shrinks on narrow screens.')+'</article>','<article>'+tag('02 / Badge at ¼×')+'<h2>Badge gap · '+gap+' px</h2><div style="width:'+total/4+'px">'+type(w,t)+'</div>'+badge(gap>=4,gap+' px horizontal')+p('Require 4 px horizontally between the walls. Upper height '+top+' px. Lower height '+bottom+' px.')+p('Smallest clear span · '+Math.min(gap,bottom,top)+' px. '+(bottom<4?'Fine vertical detail. Consider a thinner wall.':'Vertical dimensions are advisory.'))+'</article>')+'<div class=band>'+link('bench','Revise guides')+b('pass','Approve artwork')+'</div>'+p('Approval covers only this drawing. Editing a guide cancels it.')
+ case 'license':return h('Use notes')+line('Vector symbols','The SVG contains three display marks in two colours, with solid light counters. It includes no fonts or linked files. The total height includes ten units of margin on each side of the 100-unit shell.')+line('Two independent limits','At quarter scale, subtract two strokes from a shell width and divide by four. This horizontal opening must reach four pixels. At sign size the complete run can be at most 300 units wide.')+line('Check the lower opening','The bar begins 45 units down and has the same thickness as the outer wall. The bottom opening is (55 − twice the stroke) ÷ 4 in badge pixels. A very thin opening may close when printed. Inspect it before use.')+link('bench')
+ default:if(!approved())return h('Specimen pending')+p('This tab has no approval for '+stamp()+'. Set the guides and approve both sizes to unlock the local SVG.')+notes()+link('bench','Open Axes')+link('sizes')
+ return tag('Approved in this tab')+h('Specimen')+scene('<article>'+type(w,t)+p('Width '+w+' / Stroke '+t)+b('file','Save SVG')+'</article>','<div>'+tag('counter.svg / '+total+' × 120 units')+notes()+link('bench','Edit drawing')+'</div>')
+ }}
+function approved(){return fits(s)&&s.ok&&(!s.proof||s.proof===stamp())}
 function update(){
- s.w=val('w');s.t=val('t');s.ok=false
- try{sessionStorage.setItem(key,JSON.stringify(s))}catch{}
- main.querySelector('svg').outerHTML=type(val('w'),val('t'));main.querySelectorAll('input').forEach(x=>x.nextSibling.value=x.value)}
-function act(k){if(k==='apply'){s.w=val('w');s.t=val('t');s.ok=false;go('sizes')}else if(k==='pass'){if(s.w-2*s.t<16||3*s.w+24>300)return warn('Revise the badge gap or poster width.');s.ok=true;go('export')}else if(k==='file'&&s.ok&&s.w-2*s.t>=16&&3*s.w+24<=300)download('counter.svg',type(s.w,s.t).replace('role=img','role="img"').replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"'),'image/svg+xml')}
+ s={w:val('w'),t:val('t'),ok:false}
+ storeDraft()
+ main.querySelectorAll('input').forEach(x=>x.previousElementSibling.querySelector('output').value=x.value+' u')
+ document.getElementById('sheet').innerHTML=plate();document.getElementById('measure').innerHTML=notes()
+}
+main.addEventListener('input',update)
+main.addEventListener('change',()=>{if(route==='bench'&&(s.w!==val('w')||s.t!==val('t')))update()})
+function act(k){
+ if(k==='apply'){go('sizes')}
+ if(k==='pass'){
+ if(!fits(s))return warn('Revise '+(dim(s).total>300?'the sign width. Choose 92 units or less.':'the badge. Leave at least 16 horizontal units inside each shell.'))
+ s.ok=true;s.proof=stamp();go('export')}
+ if(k==='file'&&approved())download('counter.svg',type(s.w,s.t).replace('role=img','role="img"').replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"'),'image/svg+xml')
+}
+
 function reset(){s=structuredClone(initial)}
-reset();try{s=JSON.parse(sessionStorage.getItem(key))||s}catch{}
+function storeDraft(){try{sessionStorage.setItem(key,JSON.stringify(s))}catch{}}
+reset()
+try{const old=JSON.parse(sessionStorage.getItem(key));if(old&&sound(old))s={...initial,...old}}catch{}
 function render(focus){
  route=location.hash.slice(1);if(!Object.hasOwn(routes,route))route='home'
  const items=Object.entries(routes).map(([r,t])=>'<a href="#'+r+'" '+(r===route?'aria-current="page"':'')+'>'+t+'</a>')
  nav.innerHTML=menu(items)
- document.title=routes[route]+' · Block Letter Bureau'
+ document.title=routes[route]+' · '+document.querySelector('header>a').firstChild.textContent
  main.dataset.route=route;main.innerHTML=view()+'<div tabindex="-1" role=status id=msg>'+notice+'</div>'
- try{sessionStorage.setItem(key,JSON.stringify(s))}catch{}
+ storeDraft()
  if(focus){let el=notice?document.querySelector('#msg'):document.querySelector('[data-action="'+focus+'"]')||main;el.focus();if(el===main)scrollTo(0,0)}
  notice=''
 }
-document.addEventListener('click',e=>{let a=e.target.closest('[data-action]');if(!a)return;let k=a.dataset.action;if(k==='restart'){reset();go('home')}else act(k);if(location.hash.slice(1)===route||!location.hash)render(k)})
-document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus()})
-addEventListener('hashchange',()=>{if(location.hash==='#content'){history.replaceState(null,'','#'+route);main.focus()}else render('page')});render()
-
-if(["export"].includes(location.hash.slice(1)) && JSON.stringify(s)===JSON.stringify(initial)){
- const message=document.createElement('p')
- message.textContent='This view uses work from this tab. To build a new result, start with '
- const begin=document.createElement('a')
- begin.href='#bench';begin.textContent="Axes"
- message.append(begin)
- document.querySelector('main h1')?.after(message)
-}
+document.addEventListener('click',e=>{
+ if(e.target.closest('.skip')){e.preventDefault();main.focus();main.scrollIntoView();return}
+ let a=e.target.closest('[data-action]');if(!a)return
+ let k=a.dataset.action
+ if(k==='restart'){reset();go('home')}else act(k)
+ storeDraft()
+ if(location.hash.slice(1)===route||!location.hash)render(k)
+})
+addEventListener('hashchange',()=>render('page'));render()
 </script></html>

@@ -4,20 +4,20 @@
   "sector": "Media and entertainment",
   "subsector": "Screen accessibility",
   "audience": "Caption editors",
-  "style": "Subtitling console",
+  "style": "Annotated dialogue folio",
   "goal": "Line breaks",
-  "strengths": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+  "strengths": "Identify the two voices, set each phrase break, then redistribute six seconds using word rates and proof the two turns on a shared silent still.",
   "tradeoffs": "Preset screen accessibility scenarios only. Story and interactions are illustrative and local to this tab.",
-  "rationale": "Keep linguistic units together across lines. Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+  "rationale": "Break each turn at a meaningful phrase boundary. Reading rates are specific to this fictional exercise. Identify the two voices, set each phrase break, then redistribute six seconds using word rates and proof the two turns on a shared silent still.",
   "intent": "Line breaks",
-  "visual": "Subtitling console • timed transcript rail / 122846 f3f6ff 68e0ed",
-  "layout": "Subtitling console • timed transcript rail",
-  "interaction": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+  "visual": "Speaker margins, scored phrase slips and reading-rate ledger / fffaf1 152f32 006657",
+  "layout": "Speaker margins, scored phrase slips and reading-rate ledger",
+  "interaction": "Identify the two voices, set each phrase break, then redistribute six seconds using word rates and proof the two turns on a shared silent still.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://dcmp.org/learn/captioningkey/597",
-      "takeaway": "Keep linguistic units together across lines."
+      "takeaway": "Break each turn at a meaningful phrase boundary. Reading rates are specific to this fictional exercise."
     }
   ],
   "routes": [
@@ -53,15 +53,15 @@
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Screen accessibility",
-  "visualLanguage": "Subtitling console",
+  "visualLanguage": "Annotated dialogue folio",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Subtitling console • timed transcript rail",
-  "mobileNotes": "Controls wrap and respect the reading order.",
+  "desktopNotes": "Speaker margins, scored phrase slips and reading-rate ledger",
+  "mobileNotes": "Single reading order with native keyboard controls and wrapping labels.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
   "purpose": "Explore culture",

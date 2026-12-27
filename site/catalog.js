@@ -20953,15 +20953,15 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Studio week"
+        "label": "Order desk"
       },
       {
         "path": "index.html#move",
-        "label": "Move a bill"
+        "label": "Supplier slots"
       },
       {
         "path": "index.html#ledger",
-        "label": "Daily closes"
+        "label": "Cash ledger"
       },
       {
         "path": "index.html#terms",
@@ -20978,17 +20978,17 @@ const catalog = [
     "subsector": "Cash planning",
     "industry": "Cash planning",
     "audience": "Freelance studios",
-    "style": "Apricot calendar",
-    "goal": "Move a bill",
-    "strengths": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+    "style": "Ink green dispatch board with printed stock swatches",
+    "goal": "Plan a supplier handoff",
+    "strengths": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Place obligations on a calendar alongside income dates.",
-    "intent": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
-    "visual": "Apricot calendar / fff7ef 4c241c 943413 ffffff ffd8bb Arial",
-    "layout": "A week strip opens a day editor and running balance ledger",
-    "interaction": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
-    "task": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
-    "motion": "Reduced-motion aware hover",
+    "rationale": "Place obligations on a calendar alongside income dates. Paired invoices, supplier cutoff console and event-by-event account.",
+    "intent": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
+    "visual": "Ink green dispatch board with printed stock swatches",
+    "layout": "Paired invoices, supplier cutoff console and event-by-event account",
+    "interaction": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
+    "task": "Set a press commitment and release time, compare supplier slots against the deadline and audit every debit before saving the forecast.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf",
@@ -20998,9 +20998,9 @@ const catalog = [
     "references": [
       "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "A week strip opens a day editor and running balance ledger",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard skip, route focus, labelled inputs and persistent text errors",
+    "desktopNotes": "Paired invoices, supplier cutoff console and event-by-event account",
+    "mobileNotes": "Stacked sections with wrapping controls and numeric labels",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -21018,7 +21018,7 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Apricot calendar",
+    "visualLanguage": "Ink green dispatch board with printed stock swatches",
     "draftStart": "#move",
     "keywords": "finance banking investment insurance"
   },
@@ -21932,11 +21932,11 @@ const catalog = [
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Pay period"
+        "label": "Punch clock"
       },
       {
         "path": "index.html#cards",
-        "label": "Timecards"
+        "label": "Mark blocks"
       },
       {
         "path": "index.html#split",
@@ -21957,17 +21957,17 @@ const catalog = [
     "subsector": "Payroll literacy",
     "industry": "Payroll literacy",
     "audience": "Hourly work learners",
-    "style": "Yellow punch cards",
-    "goal": "Weekly split",
-    "strengths": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+    "style": "Indigo punch clock with mint hour keys",
+    "goal": "Mark overtime",
+    "strengths": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Demonstrate a weekly threshold on a simplified non-exempt example.",
-    "intent": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
-    "visual": "Yellow punch cards / ffde73 342413 352516 ffffff fff4cd Arial",
-    "layout": "Two stacked timecards lead to workweek totals and separate pay stubs",
-    "interaction": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
-    "task": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
-    "motion": "Reduced-motion aware hover",
+    "rationale": "Demonstrate a weekly threshold on a simplified non-exempt example. Two punch faces, selectable two-hour tiles and parallel weekly roll-ups.",
+    "intent": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
+    "visual": "Indigo punch clock with mint hour keys",
+    "layout": "Two punch faces, selectable two-hour tiles and parallel weekly roll-ups",
+    "interaction": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
+    "task": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://www.dol.gov/agencies/whd/overtime",
@@ -21977,9 +21977,9 @@ const catalog = [
     "references": [
       "https://www.dol.gov/agencies/whd/overtime"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "Two stacked timecards lead to workweek totals and separate pay stubs",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard skip, route focus, labelled inputs and persistent text errors",
+    "desktopNotes": "Two punch faces, selectable two-hour tiles and parallel weekly roll-ups",
+    "mobileNotes": "Stacked sections with wrapping controls and numeric labels",
     "interiorRoute": 2,
     "devices": [
       "Desktop",
@@ -21997,7 +21997,7 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Yellow punch cards",
+    "visualLanguage": "Indigo punch clock with mint hour keys",
     "draftStart": "#cards",
     "keywords": "finance banking investment insurance"
   },
@@ -22090,7 +22090,7 @@ const catalog = [
       },
       {
         "path": "index.html#proof",
-        "label": "Evidence"
+        "label": "Sort evidence"
       },
       {
         "path": "index.html#draft",
@@ -22099,7 +22099,7 @@ const catalog = [
       },
       {
         "path": "index.html#guide",
-        "label": "Review guide"
+        "label": "Filing guide"
       }
     ],
     "schemaVersion": 2,
@@ -22107,17 +22107,17 @@ const catalog = [
     "subsector": "Credit report literacy",
     "industry": "Credit report literacy",
     "audience": "Financial literacy tutors",
-    "style": "Red pencil casefile",
-    "goal": "Report",
-    "strengths": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+    "style": "Plum archive with indexed linen folders",
+    "goal": "Build an enclosure",
+    "strengths": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
     "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-    "rationale": "Tie a correction request to a particular report line and document.",
-    "intent": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
-    "visual": "Red pencil casefile / f8f7f2 252427 9d1e23 ffffff ede9dc Georgia",
-    "layout": "An annotated sample report opens an evidence drawer and correction draft",
-    "interaction": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
-    "task": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
-    "motion": "Reduced-motion aware hover",
+    "rationale": "Tie a correction request to a particular report line and document. Case rail, report selector, document sorting tray and annotated unsent letter.",
+    "intent": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
+    "visual": "Plum archive with indexed linen folders",
+    "layout": "Case rail, report selector, document sorting tray and annotated unsent letter",
+    "interaction": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
+    "task": "Classify each statement by date and account, explain every exclusion and trace the requested correction to the enclosed slip.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/",
@@ -22127,9 +22127,9 @@ const catalog = [
     "references": [
       "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/"
     ],
-    "accessibility": "Keyboard controls, skip link, reduced motion",
-    "desktopNotes": "An annotated sample report opens an evidence drawer and correction draft",
-    "mobileNotes": "Responsive controls at 320px",
+    "accessibility": "Keyboard skip, route focus, labelled inputs and persistent text errors",
+    "desktopNotes": "Case rail, report selector, document sorting tray and annotated unsent letter",
+    "mobileNotes": "Stacked sections with wrapping controls and numeric labels",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -22147,7 +22147,7 @@ const catalog = [
     "collection": "Business collections",
     "scope": "Full website",
     "density": "Medium",
-    "visualLanguage": "Red pencil casefile",
+    "visualLanguage": "Plum archive with indexed linen folders",
     "draftStart": "#file",
     "keywords": "finance banking investment insurance"
   },
@@ -23196,20 +23196,20 @@ const catalog = [
     "sector": "Media, creative & entertainment",
     "subsector": "Screen accessibility",
     "audience": "Caption editors",
-    "style": "Subtitling console",
+    "style": "Annotated dialogue folio",
     "goal": "Line breaks",
-    "strengths": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+    "strengths": "Identify the two voices, set each phrase break, then redistribute six seconds using word rates and proof the two turns on a shared silent still.",
     "tradeoffs": "Preset screen accessibility scenarios only. Story and interactions are illustrative and local to this tab.",
-    "rationale": "Keep linguistic units together across lines. Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+    "rationale": "Break each turn at a meaningful phrase boundary. Reading rates are specific to this fictional exercise. Identify the two voices, set each phrase break, then redistribute six seconds using word rates and proof the two turns on a shared silent still.",
     "intent": "Line breaks",
-    "visual": "Subtitling console • timed transcript rail / 122846 f3f6ff 68e0ed",
-    "layout": "Subtitling console • timed transcript rail",
-    "interaction": "Choose natural phrase breaks in two cues and shift their shared time boundary to respect reading limits before previewing subtitles.",
+    "visual": "Speaker margins, scored phrase slips and reading-rate ledger / fffaf1 152f32 006657",
+    "layout": "Speaker margins, scored phrase slips and reading-rate ledger",
+    "interaction": "Identify the two voices, set each phrase break, then redistribute six seconds using word rates and proof the two turns on a shared silent still.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://dcmp.org/learn/captioningkey/597",
-        "takeaway": "Keep linguistic units together across lines."
+        "takeaway": "Break each turn at a meaningful phrase boundary. Reading rates are specific to this fictional exercise."
       }
     ],
     "routes": [
@@ -23245,15 +23245,15 @@ const catalog = [
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Screen accessibility",
-    "visualLanguage": "Subtitling console",
+    "visualLanguage": "Annotated dialogue folio",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Subtitling console • timed transcript rail",
-    "mobileNotes": "Controls wrap and respect the reading order.",
+    "desktopNotes": "Speaker margins, scored phrase slips and reading-rate ledger",
+    "mobileNotes": "Single reading order with native keyboard controls and wrapping labels.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
     "purpose": "Explore culture",
@@ -23345,20 +23345,24 @@ const catalog = [
     "sector": "Media, creative & entertainment",
     "subsector": "Display type foundry",
     "audience": "Identity designers",
-    "style": "Monumental glyph",
+    "style": "Technical drafting board",
     "goal": "Axes",
-    "strengths": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+    "strengths": "Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
     "tradeoffs": "Preset display type foundry scenarios only. Story and interactions are illustrative and local to this tab.",
-    "rationale": "Expose axis changes on a live specimen. Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+    "rationale": "Place measuring guides on the drawing and isolate size-specific decisions from the construction grid. Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
     "intent": "Axes",
-    "visual": "Monumental glyph • specimen index / eee8ff 301755 c8aafa",
-    "layout": "Monumental glyph • specimen index",
-    "interaction": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+    "visual": "Station rail, gridded section drawing, dimension key and two-scale inspection queue / 082b39 f0fff9 c8fd6a",
+    "layout": "Station rail, gridded section drawing, dimension key and two-scale inspection queue",
+    "interaction": "Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
     "motion": "Static scenes and immediate control feedback",
     "research": [
       {
         "url": "https://web.dev/articles/variable-fonts",
         "takeaway": "Expose axis changes on a live specimen."
+      },
+      {
+        "url": "https://handbook.glyphsapp.com/edit-view/",
+        "takeaway": "Place measuring guides on the drawing and isolate size-specific decisions from the construction grid."
       }
     ],
     "routes": [
@@ -23388,20 +23392,21 @@ const catalog = [
     "mobile": "mobile.png",
     "interior": "interior.png",
     "references": [
-      "https://web.dev/articles/variable-fonts"
+      "https://web.dev/articles/variable-fonts",
+      "https://handbook.glyphsapp.com/edit-view/"
     ],
     "interiorRoute": 1,
     "scope": "Full website",
     "industry": "Display type foundry",
-    "visualLanguage": "Monumental glyph",
+    "visualLanguage": "Technical drafting board",
     "schemaVersion": 2,
     "devices": [
       "Desktop",
       "Mobile"
     ],
     "collection": "Business collections",
-    "desktopNotes": "Monumental glyph • specimen index",
-    "mobileNotes": "Controls wrap and respect the reading order.",
+    "desktopNotes": "Station rail, gridded section drawing, dimension key and two-scale inspection queue",
+    "mobileNotes": "Single reading order with native keyboard controls and wrapping labels.",
     "accessibility": "Skip link, keyboard activation, no animation and local reset.",
     "density": "High",
     "purpose": "Explore culture",

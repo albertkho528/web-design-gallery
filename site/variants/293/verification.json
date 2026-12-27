@@ -7,87 +7,220 @@
     "Specimen",
     "Use notes"
   ],
-  "flow": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "flow": "Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
   "views": [
     {
+      "width": 1440,
       "path": "index.html#home",
-      "width": 320,
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#bench",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#sizes",
-      "width": 320,
-      "pass": true
-    },
-    {
-      "path": "index.html#export",
-      "width": 320,
-      "pass": true
-    },
-    {
+      "width": 1440,
       "path": "index.html#license",
-      "width": 320,
+      "stage": "notes",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 1440,
+      "path": "index.html#bench",
+      "stage": "editor",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#sizes",
+      "stage": "proof",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html#export",
+      "stage": "final",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
       "path": "index.html#home",
-      "width": 390,
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#bench",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#sizes",
-      "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#export",
-      "width": 390,
-      "pass": true
-    },
-    {
+      "width": 320,
       "path": "index.html#license",
-      "width": 390,
+      "stage": "notes",
+      "tabStops": 1,
+      "axe": [],
       "pass": true
     },
     {
+      "width": 320,
+      "path": "index.html#bench",
+      "stage": "editor",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#sizes",
+      "stage": "proof",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 320,
+      "path": "index.html#export",
+      "stage": "final",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 820,
       "path": "index.html#home",
-      "width": 1440,
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     },
     {
-      "path": "index.html#bench",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#sizes",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#export",
-      "width": 1440,
-      "pass": true
-    },
-    {
+      "width": 820,
       "path": "index.html#license",
-      "width": 1440,
+      "stage": "notes",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 820,
+      "path": "index.html#bench",
+      "stage": "editor",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 820,
+      "path": "index.html#sizes",
+      "stage": "proof",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 820,
+      "path": "index.html#export",
+      "stage": "final",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#license",
+      "stage": "notes",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#bench",
+      "stage": "editor",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#sizes",
+      "stage": "proof",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "index.html#export",
+      "stage": "final",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#home",
+      "stage": "home",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#license",
+      "stage": "notes",
+      "tabStops": 1,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#bench",
+      "stage": "editor",
+      "tabStops": 3,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#sizes",
+      "stage": "proof",
+      "tabStops": 2,
+      "axe": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "path": "index.html#export",
+      "stage": "final",
+      "tabStops": 2,
+      "axe": [],
       "pass": true
     }
   ],
   "tasks": [
     {
+      "width": 1440,
+      "pass": true
+    },
+    {
       "width": 320,
+      "pass": true
+    },
+    {
+      "width": 820,
       "pass": true
     },
     {
@@ -95,13 +228,704 @@
       "pass": true
     },
     {
-      "width": 1440,
+      "width": 768,
       "pass": true
     }
+  ],
+  "cases": [
+    [
+      [
+        "w:36",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:36",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:36",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:36",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:36",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:36",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:37",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:37",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:37",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:37",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:37",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:37",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:47",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:47",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:47",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:47",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:47",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:47",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:48",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:48",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:48",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:48",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:48",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:48",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:67",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:67",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:67",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:67",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:67",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:67",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:68",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:68",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:68",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:68",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:68",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:68",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:69",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:69",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:69",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:69",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:69",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:69",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:91",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:91",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:91",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:91",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:91",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:91",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:92",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:92",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:92",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:92",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:92",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:92",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "export",
+      ""
+    ],
+    [
+      [
+        "w:93",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:93",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:93",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:93",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:93",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:93",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:98",
+        "t:8",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:98",
+        "t:10",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:98",
+        "t:11",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:98",
+        "t:16",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:98",
+        "t:25",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ],
+    [
+      [
+        "w:98",
+        "t:26",
+        "apply",
+        "pass"
+      ],
+      "sizes",
+      "Revise"
+    ]
+  ],
+  "exports": [
+    "evidence/1440-min-36-8.svg",
+    "evidence/1440-default-58-16.svg",
+    "evidence/1440-header-92-19.svg",
+    "evidence/1440-button-92-19.svg",
+    "evidence/1440-fine-68-26.svg",
+    "evidence/320-min-36-8.svg",
+    "evidence/320-default-58-16.svg",
+    "evidence/320-header-92-19.svg",
+    "evidence/320-button-92-19.svg",
+    "evidence/320-fine-68-26.svg",
+    "evidence/820-min-36-8.svg",
+    "evidence/820-default-58-16.svg",
+    "evidence/820-header-92-19.svg",
+    "evidence/820-button-92-19.svg",
+    "evidence/820-fine-68-26.svg",
+    "evidence/390-min-36-8.svg",
+    "evidence/390-default-58-16.svg",
+    "evidence/390-header-92-19.svg",
+    "evidence/390-button-92-19.svg",
+    "evidence/390-fine-68-26.svg",
+    "evidence/768-min-36-8.svg",
+    "evidence/768-default-58-16.svg",
+    "evidence/768-header-92-19.svg",
+    "evidence/768-button-92-19.svg",
+    "evidence/768-fine-68-26.svg"
   ],
   "keyboard": true,
   "reducedMotion": true,
   "offline": true,
   "consoleClean": true,
-  "localOnly": true
+  "localOnly": true,
+  "sha256": "d127b30b61b01601058c4ea21918f3c43a3c0be604b22ef624b5b73d82b591c9",
+  "engine": "156.0.8078.79"
 }

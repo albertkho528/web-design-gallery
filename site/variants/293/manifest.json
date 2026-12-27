@@ -4,20 +4,24 @@
   "sector": "Media and entertainment",
   "subsector": "Display type foundry",
   "audience": "Identity designers",
-  "style": "Monumental glyph",
+  "style": "Technical drafting board",
   "goal": "Axes",
-  "strengths": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "strengths": "Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
   "tradeoffs": "Preset display type foundry scenarios only. Story and interactions are illustrative and local to this tab.",
-  "rationale": "Expose axis changes on a live specimen. Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "rationale": "Place measuring guides on the drawing and isolate size-specific decisions from the construction grid. Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
   "intent": "Axes",
-  "visual": "Monumental glyph • specimen index / eee8ff 301755 c8aafa",
-  "layout": "Monumental glyph • specimen index",
-  "interaction": "Adjust original geometric glyph width and stroke at separate sizes, address closing counters, and download a local specimen as SVG.",
+  "visual": "Station rail, gridded section drawing, dimension key and two-scale inspection queue / 082b39 f0fff9 c8fd6a",
+  "layout": "Station rail, gridded section drawing, dimension key and two-scale inspection queue",
+  "interaction": "Move two construction guides, measure horizontal and vertical counters, verify the sign and badge separately and save only the approved geometry.",
   "motion": "Static scenes and immediate control feedback",
   "research": [
     {
       "url": "https://web.dev/articles/variable-fonts",
       "takeaway": "Expose axis changes on a live specimen."
+    },
+    {
+      "url": "https://handbook.glyphsapp.com/edit-view/",
+      "takeaway": "Place measuring guides on the drawing and isolate size-specific decisions from the construction grid."
     }
   ],
   "routes": [
@@ -47,20 +51,21 @@
   "mobile": "mobile.png",
   "interior": "interior.png",
   "references": [
-    "https://web.dev/articles/variable-fonts"
+    "https://web.dev/articles/variable-fonts",
+    "https://handbook.glyphsapp.com/edit-view/"
   ],
   "interiorRoute": 1,
   "scope": "Full website",
   "industry": "Display type foundry",
-  "visualLanguage": "Monumental glyph",
+  "visualLanguage": "Technical drafting board",
   "schemaVersion": 2,
   "devices": [
     "Desktop",
     "Mobile"
   ],
   "collection": "Business collections",
-  "desktopNotes": "Monumental glyph • specimen index",
-  "mobileNotes": "Controls wrap and respect the reading order.",
+  "desktopNotes": "Station rail, gridded section drawing, dimension key and two-scale inspection queue",
+  "mobileNotes": "Single reading order with native keyboard controls and wrapping labels.",
   "accessibility": "Skip link, keyboard activation, no animation and local reset.",
   "density": "High",
   "purpose": "Explore culture",

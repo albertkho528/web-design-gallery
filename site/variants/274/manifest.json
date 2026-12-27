@@ -4,11 +4,11 @@
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Pay period"
+      "label": "Punch clock"
     },
     {
       "path": "index.html#cards",
-      "label": "Timecards"
+      "label": "Mark blocks"
     },
     {
       "path": "index.html#split",
@@ -29,17 +29,17 @@
   "subsector": "Payroll literacy",
   "industry": "Payroll literacy",
   "audience": "Hourly work learners",
-  "style": "Yellow punch cards",
-  "goal": "Weekly split",
-  "strengths": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+  "style": "Indigo punch clock with mint hour keys",
+  "goal": "Mark overtime",
+  "strengths": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
   "tradeoffs": "Self-contained sample dataset. Reload clears work.",
-  "rationale": "Demonstrate a weekly threshold on a simplified non-exempt example.",
-  "intent": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
-  "visual": "Yellow punch cards / ffde73 342413 352516 ffffff fff4cd Arial",
-  "layout": "Two stacked timecards lead to workweek totals and separate pay stubs",
-  "interaction": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
-  "task": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
-  "motion": "Reduced-motion aware hover",
+  "rationale": "Demonstrate a weekly threshold on a simplified non-exempt example. Two punch faces, selectable two-hour tiles and parallel weekly roll-ups.",
+  "intent": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
+  "visual": "Indigo punch clock with mint hour keys",
+  "layout": "Two punch faces, selectable two-hour tiles and parallel weekly roll-ups",
+  "interaction": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
+  "task": "Mark the actual two-hour blocks beyond each weekly threshold, reconcile the count and compare the averaged result with the itemized stub.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://www.dol.gov/agencies/whd/overtime",
@@ -49,9 +49,9 @@
   "references": [
     "https://www.dol.gov/agencies/whd/overtime"
   ],
-  "accessibility": "Keyboard controls, skip link, reduced motion",
-  "desktopNotes": "Two stacked timecards lead to workweek totals and separate pay stubs",
-  "mobileNotes": "Responsive controls at 320px",
+  "accessibility": "Keyboard skip, route focus, labelled inputs and persistent text errors",
+  "desktopNotes": "Two punch faces, selectable two-hour tiles and parallel weekly roll-ups",
+  "mobileNotes": "Stacked sections with wrapping controls and numeric labels",
   "interiorRoute": 2,
   "devices": [
     "Desktop",
@@ -69,6 +69,6 @@
   "collection": "Business collections",
   "scope": "Full website",
   "density": "Medium",
-  "visualLanguage": "Yellow punch cards",
+  "visualLanguage": "Indigo punch clock with mint hour keys",
   "draftStart": "#cards"
 }
