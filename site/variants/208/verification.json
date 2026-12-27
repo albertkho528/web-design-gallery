@@ -1,0 +1,91 @@
+{
+  "id": "208",
+  "features": [
+    "Case file",
+    "Staff the desks",
+    "Compare runs",
+    "Assumptions"
+  ],
+  "flow": "Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#round",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#outcomes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#assumptions",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#round",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#outcomes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#assumptions",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#round",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#outcomes",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#assumptions",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

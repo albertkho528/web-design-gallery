@@ -1,0 +1,71 @@
+{
+  "id": "207",
+  "title": "Westbank Extension",
+  "sector": "Education and training",
+  "subsector": "University continuing education",
+  "audience": "Evening learners",
+  "style": "Campus gazette",
+  "goal": "Compare sources",
+  "strengths": "Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use browse-first access to open study material before building a reading sequence. Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+  "intent": "Compare sources",
+  "visual": "Campus gazette / fcf6e8 33291f d6bb93 764828",
+  "layout": "Dated source index and facing-page reader",
+  "interaction": "Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+      "takeaway": "Use browse-first access to open study material before building a reading sequence."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Autumn archive"
+    },
+    {
+      "path": "index.html#reader",
+      "label": "Compare sources"
+    },
+    {
+      "path": "index.html#marks",
+      "label": "Marginalia"
+    },
+    {
+      "path": "index.html#syllabus",
+      "label": "Reading list"
+    },
+    {
+      "path": "index.html#term",
+      "label": "Seminar dates"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "University continuing education",
+  "visualLanguage": "Campus gazette",
+  "density": "High",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Dated source index and facing-page reader",
+  "mobileNotes": "Open Compare sources to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.open.edu/openlearn/free-courses/full-catalogue"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

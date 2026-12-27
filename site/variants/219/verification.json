@@ -1,0 +1,107 @@
+{
+  "id": "219",
+  "features": [
+    "Conversation guide",
+    "Meet a mentor",
+    "Prioritize questions",
+    "Meeting agenda",
+    "Ground rules"
+  ],
+  "flow": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#talk",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#topics",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#norms",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#talk",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#topics",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#norms",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#talk",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#topics",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#agenda",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#norms",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

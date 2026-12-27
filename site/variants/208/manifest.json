@@ -1,0 +1,67 @@
+{
+  "id": "208",
+  "title": "Boardroom Delta",
+  "sector": "Education and training",
+  "subsector": "Business school",
+  "audience": "First-time managers",
+  "style": "Case journal",
+  "goal": "Staff the desks",
+  "strengths": "Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use a management simulation to make a tradeoff visible after repeated decisions. Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+  "intent": "Staff the desks",
+  "visual": "Case journal / eeefec 1a2c41 f6b244 214b88",
+  "layout": "Operations simulation with queue chart",
+  "interaction": "Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://hbsp.harvard.edu/simulations",
+      "takeaway": "Use a management simulation to make a tradeoff visible after repeated decisions."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Case file"
+    },
+    {
+      "path": "index.html#round",
+      "label": "Staff the desks"
+    },
+    {
+      "path": "index.html#outcomes",
+      "label": "Compare runs"
+    },
+    {
+      "path": "index.html#assumptions",
+      "label": "Assumptions"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Manage work",
+  "industry": "Business school",
+  "visualLanguage": "Case journal",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Operations simulation with queue chart",
+  "mobileNotes": "Open Staff the desks to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://hbsp.harvard.edu/simulations"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

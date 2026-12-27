@@ -1,0 +1,107 @@
+{
+  "id": "205",
+  "features": [
+    "Velvet Rest",
+    "Silent grid",
+    "Match a pattern",
+    "Rehearsal log",
+    "Studios"
+  ],
+  "flow": "Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#studios",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#studios",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#score",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#match",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#studios",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,107 @@
+{
+  "id": "212",
+  "features": [
+    "Offset Room",
+    "Pin critique",
+    "Compare layouts",
+    "Review file",
+    "The brief"
+  ],
+  "flow": "Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pin",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#export",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pin",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#export",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pin",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#export",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#brief",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

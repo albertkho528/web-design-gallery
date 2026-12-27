@@ -1,0 +1,71 @@
+{
+  "id": "209",
+  "title": "Paper Comet",
+  "sector": "Education and training",
+  "subsector": "After-school club",
+  "audience": "Family programme planners",
+  "style": "Craft sticker book",
+  "goal": "Check supplies",
+  "strengths": "Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use an illustrated folding sequence with one visible change per page. Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+  "intent": "Check supplies",
+  "visual": "Craft sticker book / ffe9ee 35255b ffcb52 6241a0",
+  "layout": "Illustrated craft sequence",
+  "interaction": "Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.origami-club.com/en/",
+      "takeaway": "Use an illustrated folding sequence with one visible change per page."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Craft table"
+    },
+    {
+      "path": "index.html#supplies",
+      "label": "Check supplies"
+    },
+    {
+      "path": "index.html#fold",
+      "label": "Fold along"
+    },
+    {
+      "path": "index.html#display",
+      "label": "Show the street"
+    },
+    {
+      "path": "index.html#club",
+      "label": "Club afternoons"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Create",
+  "industry": "After-school club",
+  "visualLanguage": "Craft sticker book",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Illustrated craft sequence",
+  "mobileNotes": "Open Check supplies to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.origami-club.com/en/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "212",
+  "title": "Offset Room",
+  "sector": "Education and training",
+  "subsector": "Design academy",
+  "audience": "Portfolio builders",
+  "style": "Exhibition wall",
+  "goal": "Pin critique",
+  "strengths": "Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Pair location-specific comments with a text alternative for design review. Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+  "intent": "Pin critique",
+  "visual": "Exhibition wall / f2efe9 171716 ff593b 233bd3",
+  "layout": "Interactive poster gallery",
+  "interaction": "Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://help.figma.com/hc/en-us/articles/360039825314-Guide-to-comments-in-Figma",
+      "takeaway": "Pair location-specific comments with a text alternative for design review."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Offset Room"
+    },
+    {
+      "path": "index.html#pin",
+      "label": "Pin critique"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Compare layouts"
+    },
+    {
+      "path": "index.html#export",
+      "label": "Review file"
+    },
+    {
+      "path": "index.html#brief",
+      "label": "The brief"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Create",
+  "industry": "Design academy",
+  "visualLanguage": "Exhibition wall",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Interactive poster gallery",
+  "mobileNotes": "Open Pin critique to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://help.figma.com/hc/en-us/articles/360039825314-Guide-to-comments-in-Figma"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

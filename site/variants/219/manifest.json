@@ -1,0 +1,71 @@
+{
+  "id": "219",
+  "title": "Crossing Paths",
+  "sector": "Education and training",
+  "subsector": "Student mentorship",
+  "audience": "Students exploring study options",
+  "style": "Dialogue map",
+  "goal": "Meet a mentor",
+  "strengths": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use a concrete exchange to explain the relationship between student and mentor before a meeting. Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "intent": "Meet a mentor",
+  "visual": "Dialogue map / f5ecff 332748 efb9cf 603483",
+  "layout": "Scripted conversation and priority stack",
+  "interaction": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.mentoring.org/",
+      "takeaway": "Use a concrete exchange to explain the relationship between student and mentor before a meeting."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Conversation guide"
+    },
+    {
+      "path": "index.html#talk",
+      "label": "Meet a mentor"
+    },
+    {
+      "path": "index.html#topics",
+      "label": "Prioritize questions"
+    },
+    {
+      "path": "index.html#agenda",
+      "label": "Meeting agenda"
+    },
+    {
+      "path": "index.html#norms",
+      "label": "Ground rules"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Student mentorship",
+  "visualLanguage": "Dialogue map",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Scripted conversation and priority stack",
+  "mobileNotes": "Open Meet a mentor to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.mentoring.org/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

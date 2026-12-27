@@ -1,0 +1,107 @@
+{
+  "id": "211",
+  "features": [
+    "Read by Day",
+    "Walk the street",
+    "Read a sign",
+    "Try again",
+    "Free lessons"
+  ],
+  "flow": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#street",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sign",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#retry",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lessons",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#street",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sign",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#retry",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lessons",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#street",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sign",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#retry",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lessons",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,107 @@
+{
+  "id": "216",
+  "features": [
+    "Reading room",
+    "Arrange stations",
+    "Supply check",
+    "Host walkthrough",
+    "Story kit library"
+  ],
+  "flow": "Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#layout",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#inventory",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#walk",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#kits",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#layout",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#inventory",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#walk",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#kits",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#layout",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#inventory",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#walk",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#kits",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

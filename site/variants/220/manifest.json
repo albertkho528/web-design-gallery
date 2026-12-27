@@ -1,0 +1,75 @@
+{
+  "id": "220",
+  "title": "Practice Ledger",
+  "sector": "Education and training",
+  "subsector": "Professional development",
+  "audience": "Working project leads",
+  "style": "Progress ledger",
+  "goal": "Set a goal",
+  "strengths": "Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Make ongoing development visible through a record of completed learning and future study. No formal credit is implied. Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+  "intent": "Set a goal",
+  "visual": "Progress ledger / f6f6f1 30312f dcf063 535b1a",
+  "layout": "Independent learning ledger",
+  "interaction": "Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.pmi.org/learning",
+      "takeaway": "Make ongoing development visible through a record of completed learning and future study. No formal credit is implied."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Practice ledger"
+    },
+    {
+      "path": "index.html#target",
+      "label": "Set a goal"
+    },
+    {
+      "path": "index.html#audit",
+      "label": "Audit entries"
+    },
+    {
+      "path": "index.html#allocate",
+      "label": "Fill the gap"
+    },
+    {
+      "path": "index.html#summary",
+      "label": "Learning record"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "Counting rules"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Manage work",
+  "industry": "Professional development",
+  "visualLanguage": "Progress ledger",
+  "density": "High",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Independent learning ledger",
+  "mobileNotes": "Open Set a goal to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.pmi.org/learning"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

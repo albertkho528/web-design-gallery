@@ -1,0 +1,71 @@
+{
+  "id": "205",
+  "title": "Velvet Rest",
+  "sector": "Education and training",
+  "subsector": "Music school",
+  "audience": "Beginning ensemble players",
+  "style": "Concert programme",
+  "goal": "Silent grid",
+  "strengths": "Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use direct visual interaction to teach the difference between occupied and empty beats. Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+  "intent": "Silent grid",
+  "visual": "Concert programme / 311d33 f9e9cf e4a689 ebd298",
+  "layout": "Silent visual rehearsal hall",
+  "interaction": "Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://learningmusic.ableton.com/",
+      "takeaway": "Use direct visual interaction to teach the difference between occupied and empty beats."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Velvet Rest"
+    },
+    {
+      "path": "index.html#score",
+      "label": "Silent grid"
+    },
+    {
+      "path": "index.html#match",
+      "label": "Match a pattern"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Rehearsal log"
+    },
+    {
+      "path": "index.html#studios",
+      "label": "Studios"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Create",
+  "industry": "Music school",
+  "visualLanguage": "Concert programme",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Silent visual rehearsal hall",
+  "mobileNotes": "Open Silent grid to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://learningmusic.ableton.com/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

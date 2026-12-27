@@ -1,0 +1,71 @@
+{
+  "id": "203",
+  "title": "Margin Minute",
+  "sector": "Education and training",
+  "subsector": "Test prep",
+  "audience": "Independent exam candidates",
+  "style": "Stopwatch graphics",
+  "goal": "Practice queue",
+  "strengths": "Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Offer distinct test preparation subjects for short, independent practice. Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+  "intent": "Practice queue",
+  "visual": "Stopwatch graphics / 141c35 eaf4ff d7f848 7fe1ff",
+  "layout": "Timed practice console",
+  "interaction": "Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.khanacademy.org/test-prep",
+      "takeaway": "Offer distinct test preparation subjects for short, independent practice."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Drill deck"
+    },
+    {
+      "path": "index.html#queue",
+      "label": "Practice queue"
+    },
+    {
+      "path": "index.html#paper",
+      "label": "Work an item"
+    },
+    {
+      "path": "index.html#pace",
+      "label": "Pacing review"
+    },
+    {
+      "path": "index.html#methods",
+      "label": "Methods"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Test prep",
+  "visualLanguage": "Stopwatch graphics",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Timed practice console",
+  "mobileNotes": "Open Practice queue to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.khanacademy.org/test-prep"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

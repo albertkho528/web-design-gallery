@@ -1,0 +1,107 @@
+{
+  "id": "210",
+  "features": [
+    "Field station",
+    "Predict",
+    "Shadow simulator",
+    "Field notebook",
+    "Camp guide"
+  ],
+  "flow": "Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#forecast",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#survey",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notebook",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#camp",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#forecast",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#survey",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notebook",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#camp",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#forecast",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#survey",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notebook",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#camp",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

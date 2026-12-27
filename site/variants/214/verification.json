@@ -1,0 +1,107 @@
+{
+  "id": "214",
+  "features": [
+    "Atlas cover",
+    "Read the chapter",
+    "Sort symbols",
+    "Review marks",
+    "Sketch exercise"
+  ],
+  "flow": "Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#chapter",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sketch",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#chapter",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sketch",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#chapter",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sort",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sketch",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

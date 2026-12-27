@@ -1,0 +1,75 @@
+{
+  "id": "206",
+  "title": "Kilobyte Yard",
+  "sector": "Education and training",
+  "subsector": "Coding bootcamp",
+  "audience": "Career explorers",
+  "style": "Command line atlas",
+  "goal": "Block editor",
+  "strengths": "Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Structure a development lesson as an acceptance challenge with observable test feedback. Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+  "intent": "Block editor",
+  "visual": "Command line atlas / 10241e eaf8df b2fa69 89c5ff",
+  "layout": "Project explorer and test runner",
+  "interaction": "Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "takeaway": "Structure a development lesson as an acceptance challenge with observable test feedback."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Boot directory"
+    },
+    {
+      "path": "index.html#editor",
+      "label": "Block editor"
+    },
+    {
+      "path": "index.html#tests",
+      "label": "Run checks"
+    },
+    {
+      "path": "index.html#history",
+      "label": "Revision trail"
+    },
+    {
+      "path": "index.html#spec",
+      "label": "Acceptance criteria"
+    },
+    {
+      "path": "index.html#track",
+      "label": "Bootcamp"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Coding bootcamp",
+  "visualLanguage": "Command line atlas",
+  "density": "High",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Project explorer and test runner",
+  "mobileNotes": "Open Block editor to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

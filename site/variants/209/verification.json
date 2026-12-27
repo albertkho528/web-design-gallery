@@ -1,0 +1,107 @@
+{
+  "id": "209",
+  "features": [
+    "Craft table",
+    "Check supplies",
+    "Fold along",
+    "Show the street",
+    "Club afternoons"
+  ],
+  "flow": "Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#supplies",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#fold",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#display",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#supplies",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#fold",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#display",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#supplies",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#fold",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#display",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#club",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

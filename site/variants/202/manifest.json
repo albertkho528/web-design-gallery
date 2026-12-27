@@ -1,0 +1,71 @@
+{
+  "id": "202",
+  "title": "Pebble Steps",
+  "sector": "Education and training",
+  "subsector": "Tutoring center",
+  "audience": "Families comparing maths support",
+  "style": "Counting blocks",
+  "goal": "Make rows",
+  "strengths": "Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Make decomposition visible by letting learners change a representation before predicting a result. Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+  "intent": "Make rows",
+  "visual": "Counting blocks / edf7f2 123e36 b7e58c 116354",
+  "layout": "Interactive counter mat",
+  "interaction": "Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://phet.colorado.edu/en/simulations/number-pairs",
+      "takeaway": "Make decomposition visible by letting learners change a representation before predicting a result."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Maths table"
+    },
+    {
+      "path": "index.html#array",
+      "label": "Make rows"
+    },
+    {
+      "path": "index.html#cover",
+      "label": "Missing row"
+    },
+    {
+      "path": "index.html#coach",
+      "label": "Next exercise"
+    },
+    {
+      "path": "index.html#pods",
+      "label": "Tutoring pods"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Tutoring center",
+  "visualLanguage": "Counting blocks",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Interactive counter mat",
+  "mobileNotes": "Open Make rows to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://phet.colorado.edu/en/simulations/number-pairs"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "204",
+  "title": "Shiftline Lab",
+  "sector": "Education and training",
+  "subsector": "Training provider",
+  "audience": "Frontline supervisors",
+  "style": "Industrial waybill",
+  "goal": "Outgoing desk",
+  "strengths": "Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Separate the transfer of ownership from the exchange of information in a handoff exercise. Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+  "intent": "Outgoing desk",
+  "visual": "Industrial waybill / f7f5ec 242929 f9bc42 86451c",
+  "layout": "Two-sided handoff board",
+  "interaction": "Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+      "takeaway": "Separate the transfer of ownership from the exchange of information in a handoff exercise."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Shift brief"
+    },
+    {
+      "path": "index.html#dispatch",
+      "label": "Outgoing desk"
+    },
+    {
+      "path": "index.html#receive",
+      "label": "Incoming board"
+    },
+    {
+      "path": "index.html#record",
+      "label": "Handoff history"
+    },
+    {
+      "path": "index.html#labs",
+      "label": "Training labs"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Manage work",
+  "industry": "Training provider",
+  "visualLanguage": "Industrial waybill",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Two-sided handoff board",
+  "mobileNotes": "Open Outgoing desk to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "217",
+  "title": "Margin Colloquium",
+  "sector": "Education and training",
+  "subsector": "Academic workshop",
+  "audience": "Graduate writers",
+  "style": "Scholarly annotations",
+  "goal": "Choose an abstract",
+  "strengths": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Connect academic writing guidance to a focused revision exercise. Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "intent": "Choose an abstract",
+  "visual": "Scholarly annotations / f4f1e7 282822 e2c6c4 76393e",
+  "layout": "Scholarly margin exchange",
+  "interaction": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://writingcenter.unc.edu/tips-and-tools/",
+      "takeaway": "Connect academic writing guidance to a focused revision exercise."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Workshop notes"
+    },
+    {
+      "path": "index.html#abstracts",
+      "label": "Choose an abstract"
+    },
+    {
+      "path": "index.html#margins",
+      "label": "Annotate draft"
+    },
+    {
+      "path": "index.html#evidence",
+      "label": "Match evidence"
+    },
+    {
+      "path": "index.html#revision",
+      "label": "Author response"
+    },
+    {
+      "path": "index.html#session",
+      "label": "Peer protocol"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Academic workshop",
+  "visualLanguage": "Scholarly annotations",
+  "density": "High",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Scholarly margin exchange",
+  "mobileNotes": "Open Choose an abstract to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://writingcenter.unc.edu/tips-and-tools/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

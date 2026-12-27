@@ -1,0 +1,107 @@
+{
+  "id": "202",
+  "features": [
+    "Maths table",
+    "Make rows",
+    "Missing row",
+    "Next exercise",
+    "Tutoring pods"
+  ],
+  "flow": "Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#array",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#cover",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#coach",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pods",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#array",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#cover",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#coach",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pods",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#array",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#cover",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#coach",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pods",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

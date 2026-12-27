@@ -1,0 +1,71 @@
+{
+  "id": "215",
+  "title": "Chalk Cart",
+  "sector": "Education and training",
+  "subsector": "Teacher resource store",
+  "audience": "Classroom teachers",
+  "style": "Supply catalogue",
+  "goal": "Preview pages",
+  "strengths": "Inspect individual worksheets, mix chosen pages and allocate copies independently to two classrooms before opening a print stylesheet with the exact requested sheets.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Preview worksheet content by grade and topic before selecting materials. Inspect individual worksheets, mix chosen pages and allocate copies independently to two classrooms before opening a print stylesheet with the exact requested sheets.",
+  "intent": "Preview pages",
+  "visual": "Supply catalogue / f1f6ff 1b2f58 ffac67 2946a0",
+  "layout": "Print shop and classroom packet",
+  "interaction": "Inspect individual worksheets, mix chosen pages and allocate copies independently to two classrooms before opening a print stylesheet with the exact requested sheets.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.education.com/worksheets/",
+      "takeaway": "Preview worksheet content by grade and topic before selecting materials."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Supply shelf"
+    },
+    {
+      "path": "index.html#preview",
+      "label": "Preview pages"
+    },
+    {
+      "path": "index.html#classes",
+      "label": "Classroom copies"
+    },
+    {
+      "path": "index.html#packet",
+      "label": "Print packet"
+    },
+    {
+      "path": "index.html#key",
+      "label": "Answer key"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Manage work",
+  "industry": "Teacher resource store",
+  "visualLanguage": "Supply catalogue",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Print shop and classroom packet",
+  "mobileNotes": "Open Preview pages to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.education.com/worksheets/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

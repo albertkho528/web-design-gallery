@@ -1,0 +1,71 @@
+{
+  "id": "216",
+  "title": "Open Shelf Circle",
+  "sector": "Education and training",
+  "subsector": "Nonprofit education program",
+  "audience": "Community reading hosts",
+  "style": "Library stamps",
+  "goal": "Arrange stations",
+  "strengths": "Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Turn reading activities into practical materials and prompts for a volunteer host. Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+  "intent": "Arrange stations",
+  "visual": "Library stamps / fff8e7 214637 fdaf7a 256448",
+  "layout": "Room allocation board",
+  "interaction": "Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.readingrockets.org/",
+      "takeaway": "Turn reading activities into practical materials and prompts for a volunteer host."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Reading room"
+    },
+    {
+      "path": "index.html#layout",
+      "label": "Arrange stations"
+    },
+    {
+      "path": "index.html#inventory",
+      "label": "Supply check"
+    },
+    {
+      "path": "index.html#walk",
+      "label": "Host walkthrough"
+    },
+    {
+      "path": "index.html#kits",
+      "label": "Story kit library"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Manage work",
+  "industry": "Nonprofit education program",
+  "visualLanguage": "Library stamps",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Room allocation board",
+  "mobileNotes": "Open Arrange stations to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.readingrockets.org/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

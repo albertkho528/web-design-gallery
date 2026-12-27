@@ -1,0 +1,71 @@
+{
+  "id": "213",
+  "title": "Benchmark Loom",
+  "sector": "Education and training",
+  "subsector": "Vocational training",
+  "audience": "Entry-level textile trainees",
+  "style": "Workshop swatches",
+  "goal": "Edit threads",
+  "strengths": "Rebuild a four-by-four weave sample, inspect its tiled repeat, correct conflicting cells and derive row instructions for the bench.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Represent a thread draft with an editable cell grid and a separate drawdown. Rebuild a four-by-four weave sample, inspect its tiled repeat, correct conflicting cells and derive row instructions for the bench.",
+  "intent": "Edit threads",
+  "visual": "Workshop swatches / ece5d8 39291e cfab78 7c3e25",
+  "layout": "Pattern drafting bench",
+  "interaction": "Rebuild a four-by-four weave sample, inspect its tiled repeat, correct conflicting cells and derive row instructions for the bench.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://weave-patterner.com/",
+      "takeaway": "Represent a thread draft with an editable cell grid and a separate drawdown."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Swatch library"
+    },
+    {
+      "path": "index.html#loom",
+      "label": "Edit threads"
+    },
+    {
+      "path": "index.html#repeat",
+      "label": "Inspect repeat"
+    },
+    {
+      "path": "index.html#card",
+      "label": "Bench card"
+    },
+    {
+      "path": "index.html#glossary",
+      "label": "Textile terms"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Create",
+  "industry": "Vocational training",
+  "visualLanguage": "Workshop swatches",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Pattern drafting bench",
+  "mobileNotes": "Open Edit threads to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://weave-patterner.com/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

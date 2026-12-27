@@ -16148,5 +16148,1458 @@ const catalog = [
       "finish": "text"
     },
     "keywords": "healthcare wellness clinics fitness wellbeing"
+  },
+  {
+    "id": "201",
+    "title": "Plaza Parlante",
+    "sector": "Education & training",
+    "subsector": "Language school",
+    "audience": "Adults learning travel Spanish",
+    "style": "Fiesta print",
+    "goal": "Enter the market",
+    "strengths": "Choose fruit, respond to a quantity question, correct a language error and switch to the seller role. Keep selected phrases with translations.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use short interactive language turns and immediate corrections as the unit of study. Choose fruit, respond to a quantity question, correct a language error and switch to the seller role. Keep selected phrases with translations.",
+    "intent": "Enter the market",
+    "visual": "Fiesta print / fff2da 2a2150 ffa54a 87394d",
+    "layout": "Street dialogue and pocket notebook",
+    "interaction": "Choose fruit, respond to a quantity question, correct a language error and switch to the seller role. Keep selected phrases with translations.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.duolingo.com/",
+        "takeaway": "Use short interactive language turns and immediate corrections as the unit of study."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "La plaza"
+      },
+      {
+        "path": "index.html#stall",
+        "label": "Enter the market"
+      },
+      {
+        "path": "index.html#swap",
+        "label": "Behind the counter"
+      },
+      {
+        "path": "index.html#book",
+        "label": "My phrases"
+      },
+      {
+        "path": "index.html#circles",
+        "label": "Conversation circles"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Language school",
+    "visualLanguage": "Fiesta print",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Street dialogue and pocket notebook",
+    "mobileNotes": "Open Enter the market to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.duolingo.com/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "202",
+    "title": "Pebble Steps",
+    "sector": "Education & training",
+    "subsector": "Tutoring center",
+    "audience": "Families comparing maths support",
+    "style": "Counting blocks",
+    "goal": "Make rows",
+    "strengths": "Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Make decomposition visible by letting learners change a representation before predicting a result. Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+    "intent": "Make rows",
+    "visual": "Counting blocks / edf7f2 123e36 b7e58c 116354",
+    "layout": "Interactive counter mat",
+    "interaction": "Build equal groups with individual counter toggles, cover a row and count what remains. A missed total changes the follow-up exercise.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://phet.colorado.edu/en/simulations/number-pairs",
+        "takeaway": "Make decomposition visible by letting learners change a representation before predicting a result."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Maths table"
+      },
+      {
+        "path": "index.html#array",
+        "label": "Make rows"
+      },
+      {
+        "path": "index.html#cover",
+        "label": "Missing row"
+      },
+      {
+        "path": "index.html#coach",
+        "label": "Next exercise"
+      },
+      {
+        "path": "index.html#pods",
+        "label": "Tutoring pods"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Tutoring center",
+    "visualLanguage": "Counting blocks",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Interactive counter mat",
+    "mobileNotes": "Open Make rows to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://phet.colorado.edu/en/simulations/number-pairs"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "203",
+    "title": "Margin Minute",
+    "sector": "Education & training",
+    "subsector": "Test prep",
+    "audience": "Independent exam candidates",
+    "style": "Stopwatch graphics",
+    "goal": "Practice queue",
+    "strengths": "Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Offer distinct test preparation subjects for short, independent practice. Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+    "intent": "Practice queue",
+    "visual": "Stopwatch graphics / 141c35 eaf4ff d7f848 7fe1ff",
+    "layout": "Timed practice console",
+    "interaction": "Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.khanacademy.org/test-prep",
+        "takeaway": "Offer distinct test preparation subjects for short, independent practice."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Drill deck"
+      },
+      {
+        "path": "index.html#queue",
+        "label": "Practice queue"
+      },
+      {
+        "path": "index.html#paper",
+        "label": "Work an item"
+      },
+      {
+        "path": "index.html#pace",
+        "label": "Pacing review"
+      },
+      {
+        "path": "index.html#methods",
+        "label": "Methods"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Test prep",
+    "visualLanguage": "Stopwatch graphics",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Timed practice console",
+    "mobileNotes": "Open Practice queue to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.khanacademy.org/test-prep"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "204",
+    "title": "Shiftline Lab",
+    "sector": "Education & training",
+    "subsector": "Training provider",
+    "audience": "Frontline supervisors",
+    "style": "Industrial waybill",
+    "goal": "Outgoing desk",
+    "strengths": "Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Separate the transfer of ownership from the exchange of information in a handoff exercise. Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+    "intent": "Outgoing desk",
+    "visual": "Industrial waybill / f7f5ec 242929 f9bc42 86451c",
+    "layout": "Two-sided handoff board",
+    "interaction": "Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "takeaway": "Separate the transfer of ownership from the exchange of information in a handoff exercise."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Shift brief"
+      },
+      {
+        "path": "index.html#dispatch",
+        "label": "Outgoing desk"
+      },
+      {
+        "path": "index.html#receive",
+        "label": "Incoming board"
+      },
+      {
+        "path": "index.html#record",
+        "label": "Handoff history"
+      },
+      {
+        "path": "index.html#labs",
+        "label": "Training labs"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Manage work",
+    "industry": "Training provider",
+    "visualLanguage": "Industrial waybill",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Two-sided handoff board",
+    "mobileNotes": "Open Outgoing desk to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "205",
+    "title": "Velvet Rest",
+    "sector": "Education & training",
+    "subsector": "Music school",
+    "audience": "Beginning ensemble players",
+    "style": "Concert programme",
+    "goal": "Silent grid",
+    "strengths": "Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use direct visual interaction to teach the difference between occupied and empty beats. Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+    "intent": "Silent grid",
+    "visual": "Concert programme / 311d33 f9e9cf e4a689 ebd298",
+    "layout": "Silent visual rehearsal hall",
+    "interaction": "Toggle beats in a free grid, recreate an original visual target and compare your attempts in a graphical rehearsal log. No audio.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://learningmusic.ableton.com/",
+        "takeaway": "Use direct visual interaction to teach the difference between occupied and empty beats."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Velvet Rest"
+      },
+      {
+        "path": "index.html#score",
+        "label": "Silent grid"
+      },
+      {
+        "path": "index.html#match",
+        "label": "Match a pattern"
+      },
+      {
+        "path": "index.html#log",
+        "label": "Rehearsal log"
+      },
+      {
+        "path": "index.html#studios",
+        "label": "Studios"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Create",
+    "industry": "Music school",
+    "visualLanguage": "Concert programme",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Silent visual rehearsal hall",
+    "mobileNotes": "Open Silent grid to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://learningmusic.ableton.com/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "206",
+    "title": "Kilobyte Yard",
+    "sector": "Education & training",
+    "subsector": "Coding bootcamp",
+    "audience": "Career explorers",
+    "style": "Command line atlas",
+    "goal": "Block editor",
+    "strengths": "Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Structure a development lesson as an acceptance challenge with observable test feedback. Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+    "intent": "Block editor",
+    "visual": "Command line atlas / 10241e eaf8df b2fa69 89c5ff",
+    "layout": "Project explorer and test runner",
+    "interaction": "Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+        "takeaway": "Structure a development lesson as an acceptance challenge with observable test feedback."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Boot directory"
+      },
+      {
+        "path": "index.html#editor",
+        "label": "Block editor"
+      },
+      {
+        "path": "index.html#tests",
+        "label": "Run checks"
+      },
+      {
+        "path": "index.html#history",
+        "label": "Revision trail"
+      },
+      {
+        "path": "index.html#spec",
+        "label": "Acceptance criteria"
+      },
+      {
+        "path": "index.html#track",
+        "label": "Bootcamp"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Coding bootcamp",
+    "visualLanguage": "Command line atlas",
+    "density": "High",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Project explorer and test runner",
+    "mobileNotes": "Open Block editor to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "207",
+    "title": "Westbank Extension",
+    "sector": "Education & training",
+    "subsector": "University continuing education",
+    "audience": "Evening learners",
+    "style": "Campus gazette",
+    "goal": "Compare sources",
+    "strengths": "Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use browse-first access to open study material before building a reading sequence. Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+    "intent": "Compare sources",
+    "visual": "Campus gazette / fcf6e8 33291f d6bb93 764828",
+    "layout": "Dated source index and facing-page reader",
+    "interaction": "Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+        "takeaway": "Use browse-first access to open study material before building a reading sequence."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Autumn archive"
+      },
+      {
+        "path": "index.html#reader",
+        "label": "Compare sources"
+      },
+      {
+        "path": "index.html#marks",
+        "label": "Marginalia"
+      },
+      {
+        "path": "index.html#syllabus",
+        "label": "Reading list"
+      },
+      {
+        "path": "index.html#term",
+        "label": "Seminar dates"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "University continuing education",
+    "visualLanguage": "Campus gazette",
+    "density": "High",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Dated source index and facing-page reader",
+    "mobileNotes": "Open Compare sources to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.open.edu/openlearn/free-courses/full-catalogue"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "208",
+    "title": "Boardroom Delta",
+    "sector": "Education & training",
+    "subsector": "Business school",
+    "audience": "First-time managers",
+    "style": "Case journal",
+    "goal": "Staff the desks",
+    "strengths": "Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use a management simulation to make a tradeoff visible after repeated decisions. Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+    "intent": "Staff the desks",
+    "visual": "Case journal / eeefec 1a2c41 f6b244 214b88",
+    "layout": "Operations simulation with queue chart",
+    "interaction": "Allocate desks over three rounds, then replay a different staffing policy and compare cumulative wait counts and operating cost.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://hbsp.harvard.edu/simulations",
+        "takeaway": "Use a management simulation to make a tradeoff visible after repeated decisions."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Case file"
+      },
+      {
+        "path": "index.html#round",
+        "label": "Staff the desks"
+      },
+      {
+        "path": "index.html#outcomes",
+        "label": "Compare runs"
+      },
+      {
+        "path": "index.html#assumptions",
+        "label": "Assumptions"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Manage work",
+    "industry": "Business school",
+    "visualLanguage": "Case journal",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Operations simulation with queue chart",
+    "mobileNotes": "Open Staff the desks to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://hbsp.harvard.edu/simulations"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "209",
+    "title": "Paper Comet",
+    "sector": "Education & training",
+    "subsector": "After-school club",
+    "audience": "Family programme planners",
+    "style": "Craft sticker book",
+    "goal": "Check supplies",
+    "strengths": "Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use an illustrated folding sequence with one visible change per page. Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+    "intent": "Check supplies",
+    "visual": "Craft sticker book / ffe9ee 35255b ffcb52 6241a0",
+    "layout": "Illustrated craft sequence",
+    "interaction": "Check a craft inventory, substitute missing tools and advance fold by fold through original illustrations to an assembled paper scene.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.origami-club.com/en/",
+        "takeaway": "Use an illustrated folding sequence with one visible change per page."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Craft table"
+      },
+      {
+        "path": "index.html#supplies",
+        "label": "Check supplies"
+      },
+      {
+        "path": "index.html#fold",
+        "label": "Fold along"
+      },
+      {
+        "path": "index.html#display",
+        "label": "Show the street"
+      },
+      {
+        "path": "index.html#club",
+        "label": "Club afternoons"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Create",
+    "industry": "After-school club",
+    "visualLanguage": "Craft sticker book",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Illustrated craft sequence",
+    "mobileNotes": "Open Check supplies to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.origami-club.com/en/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "210",
+    "title": "Orbit Meadow",
+    "sector": "Education & training",
+    "subsector": "Science camp",
+    "audience": "Families browsing field programmes",
+    "style": "Observatory field guide",
+    "goal": "Predict",
+    "strengths": "Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use direct manipulation and measurement in an exploratory simulation. Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+    "intent": "Predict",
+    "visual": "Observatory field guide / 0a1d35 e2f6ff 8ce8df f5c958",
+    "layout": "Field observation simulator",
+    "interaction": "Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://phet.colorado.edu/",
+        "takeaway": "Use direct manipulation and measurement in an exploratory simulation."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Field station"
+      },
+      {
+        "path": "index.html#forecast",
+        "label": "Predict"
+      },
+      {
+        "path": "index.html#survey",
+        "label": "Shadow simulator"
+      },
+      {
+        "path": "index.html#notebook",
+        "label": "Field notebook"
+      },
+      {
+        "path": "index.html#camp",
+        "label": "Camp guide"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Science camp",
+    "visualLanguage": "Observatory field guide",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Field observation simulator",
+    "mobileNotes": "Open Predict to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://phet.colorado.edu/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "211",
+    "title": "Read by Day",
+    "sector": "Education & training",
+    "subsector": "Adult literacy",
+    "audience": "Adults practising everyday reading",
+    "style": "Large print",
+    "goal": "Walk the street",
+    "strengths": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Teach functional reading through familiar signage instead of an abstract comprehension form. Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+    "intent": "Walk the street",
+    "visual": "Large print / fffdf5 142f3d f9d053 284a71",
+    "layout": "Large-print street directory",
+    "interaction": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/",
+        "takeaway": "Teach functional reading through familiar signage instead of an abstract comprehension form."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Read by Day"
+      },
+      {
+        "path": "index.html#street",
+        "label": "Walk the street"
+      },
+      {
+        "path": "index.html#sign",
+        "label": "Read a sign"
+      },
+      {
+        "path": "index.html#retry",
+        "label": "Try again"
+      },
+      {
+        "path": "index.html#lessons",
+        "label": "Free lessons"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Adult literacy",
+    "visualLanguage": "Large print",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Large-print street directory",
+    "mobileNotes": "Open Walk the street to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "212",
+    "title": "Offset Room",
+    "sector": "Education & training",
+    "subsector": "Design academy",
+    "audience": "Portfolio builders",
+    "style": "Exhibition wall",
+    "goal": "Pin critique",
+    "strengths": "Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Pair location-specific comments with a text alternative for design review. Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+    "intent": "Pin critique",
+    "visual": "Exhibition wall / f2efe9 171716 ff593b 233bd3",
+    "layout": "Interactive poster gallery",
+    "interaction": "Locate a critique point on an original poster or via the equivalent region list. Attach comments, inspect alternative layouts and download an annotated review.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://help.figma.com/hc/en-us/articles/360039825314-Guide-to-comments-in-Figma",
+        "takeaway": "Pair location-specific comments with a text alternative for design review."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Offset Room"
+      },
+      {
+        "path": "index.html#pin",
+        "label": "Pin critique"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Compare layouts"
+      },
+      {
+        "path": "index.html#export",
+        "label": "Review file"
+      },
+      {
+        "path": "index.html#brief",
+        "label": "The brief"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Create",
+    "industry": "Design academy",
+    "visualLanguage": "Exhibition wall",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Interactive poster gallery",
+    "mobileNotes": "Open Pin critique to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://help.figma.com/hc/en-us/articles/360039825314-Guide-to-comments-in-Figma"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "213",
+    "title": "Benchmark Loom",
+    "sector": "Education & training",
+    "subsector": "Vocational training",
+    "audience": "Entry-level textile trainees",
+    "style": "Workshop swatches",
+    "goal": "Edit threads",
+    "strengths": "Rebuild a four-by-four weave sample, inspect its tiled repeat, correct conflicting cells and derive row instructions for the bench.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Represent a thread draft with an editable cell grid and a separate drawdown. Rebuild a four-by-four weave sample, inspect its tiled repeat, correct conflicting cells and derive row instructions for the bench.",
+    "intent": "Edit threads",
+    "visual": "Workshop swatches / ece5d8 39291e cfab78 7c3e25",
+    "layout": "Pattern drafting bench",
+    "interaction": "Rebuild a four-by-four weave sample, inspect its tiled repeat, correct conflicting cells and derive row instructions for the bench.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://weave-patterner.com/",
+        "takeaway": "Represent a thread draft with an editable cell grid and a separate drawdown."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Swatch library"
+      },
+      {
+        "path": "index.html#loom",
+        "label": "Edit threads"
+      },
+      {
+        "path": "index.html#repeat",
+        "label": "Inspect repeat"
+      },
+      {
+        "path": "index.html#card",
+        "label": "Bench card"
+      },
+      {
+        "path": "index.html#glossary",
+        "label": "Textile terms"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Create",
+    "industry": "Vocational training",
+    "visualLanguage": "Workshop swatches",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Pattern drafting bench",
+    "mobileNotes": "Open Edit threads to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://weave-patterner.com/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "214",
+    "title": "Minute Atlas",
+    "sector": "Education & training",
+    "subsector": "Online course creator",
+    "audience": "Self-paced illustration learners",
+    "style": "Sketchbook chapters",
+    "goal": "Read the chapter",
+    "strengths": "Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Make reading material directly accessible in small self-paced sections. Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+    "intent": "Read the chapter",
+    "visual": "Sketchbook chapters / fff7eb 2c2733 f6a27c 793d42",
+    "layout": "Anchored chapter reader",
+    "interaction": "Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+        "takeaway": "Make reading material directly accessible in small self-paced sections."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Atlas cover"
+      },
+      {
+        "path": "index.html#chapter",
+        "label": "Read the chapter",
+        "anchors": [
+          "#section0",
+          "#section1",
+          "#section2"
+        ]
+      },
+      {
+        "path": "index.html#sort",
+        "label": "Sort symbols"
+      },
+      {
+        "path": "index.html#review",
+        "label": "Review marks"
+      },
+      {
+        "path": "index.html#sketch",
+        "label": "Sketch exercise"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Online course creator",
+    "visualLanguage": "Sketchbook chapters",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Anchored chapter reader",
+    "mobileNotes": "Open Read the chapter to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.open.edu/openlearn/free-courses/full-catalogue"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "215",
+    "title": "Chalk Cart",
+    "sector": "Education & training",
+    "subsector": "Teacher resource store",
+    "audience": "Classroom teachers",
+    "style": "Supply catalogue",
+    "goal": "Preview pages",
+    "strengths": "Inspect individual worksheets, mix chosen pages and allocate copies independently to two classrooms before opening a print stylesheet with the exact requested sheets.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Preview worksheet content by grade and topic before selecting materials. Inspect individual worksheets, mix chosen pages and allocate copies independently to two classrooms before opening a print stylesheet with the exact requested sheets.",
+    "intent": "Preview pages",
+    "visual": "Supply catalogue / f1f6ff 1b2f58 ffac67 2946a0",
+    "layout": "Print shop and classroom packet",
+    "interaction": "Inspect individual worksheets, mix chosen pages and allocate copies independently to two classrooms before opening a print stylesheet with the exact requested sheets.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.education.com/worksheets/",
+        "takeaway": "Preview worksheet content by grade and topic before selecting materials."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Supply shelf"
+      },
+      {
+        "path": "index.html#preview",
+        "label": "Preview pages"
+      },
+      {
+        "path": "index.html#classes",
+        "label": "Classroom copies"
+      },
+      {
+        "path": "index.html#packet",
+        "label": "Print packet"
+      },
+      {
+        "path": "index.html#key",
+        "label": "Answer key"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Manage work",
+    "industry": "Teacher resource store",
+    "visualLanguage": "Supply catalogue",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Print shop and classroom packet",
+    "mobileNotes": "Open Preview pages to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.education.com/worksheets/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "216",
+    "title": "Open Shelf Circle",
+    "sector": "Education & training",
+    "subsector": "Nonprofit education program",
+    "audience": "Community reading hosts",
+    "style": "Library stamps",
+    "goal": "Arrange stations",
+    "strengths": "Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Turn reading activities into practical materials and prompts for a volunteer host. Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+    "intent": "Arrange stations",
+    "visual": "Library stamps / fff8e7 214637 fdaf7a 256448",
+    "layout": "Room allocation board",
+    "interaction": "Arrange three reading stations on a floor diagram, compare kit needs to a live stock list and host a guided walk in the configured order.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.readingrockets.org/",
+        "takeaway": "Turn reading activities into practical materials and prompts for a volunteer host."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Reading room"
+      },
+      {
+        "path": "index.html#layout",
+        "label": "Arrange stations"
+      },
+      {
+        "path": "index.html#inventory",
+        "label": "Supply check"
+      },
+      {
+        "path": "index.html#walk",
+        "label": "Host walkthrough"
+      },
+      {
+        "path": "index.html#kits",
+        "label": "Story kit library"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Manage work",
+    "industry": "Nonprofit education program",
+    "visualLanguage": "Library stamps",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Room allocation board",
+    "mobileNotes": "Open Arrange stations to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.readingrockets.org/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "217",
+    "title": "Margin Colloquium",
+    "sector": "Education & training",
+    "subsector": "Academic workshop",
+    "audience": "Graduate writers",
+    "style": "Scholarly annotations",
+    "goal": "Choose an abstract",
+    "strengths": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Connect academic writing guidance to a focused revision exercise. Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+    "intent": "Choose an abstract",
+    "visual": "Scholarly annotations / f4f1e7 282822 e2c6c4 76393e",
+    "layout": "Scholarly margin exchange",
+    "interaction": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://writingcenter.unc.edu/tips-and-tools/",
+        "takeaway": "Connect academic writing guidance to a focused revision exercise."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Workshop notes"
+      },
+      {
+        "path": "index.html#abstracts",
+        "label": "Choose an abstract"
+      },
+      {
+        "path": "index.html#margins",
+        "label": "Annotate draft"
+      },
+      {
+        "path": "index.html#evidence",
+        "label": "Match evidence"
+      },
+      {
+        "path": "index.html#revision",
+        "label": "Author response"
+      },
+      {
+        "path": "index.html#session",
+        "label": "Peer protocol"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Academic workshop",
+    "visualLanguage": "Scholarly annotations",
+    "density": "High",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Scholarly margin exchange",
+    "mobileNotes": "Open Choose an abstract to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://writingcenter.unc.edu/tips-and-tools/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "218",
+    "title": "Common Ladder",
+    "sector": "Education & training",
+    "subsector": "Corporate training",
+    "audience": "People operations teams",
+    "style": "Modular rollout board",
+    "goal": "Rollout calendar",
+    "strengths": "Schedule teams into trainer-day slots. Resolve collisions, save two different valid waves and compare elapsed days before choosing a delivery agenda.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use calendar resources to expose overlapping trainer assignments across departments. Schedule teams into trainer-day slots. Resolve collisions, save two different valid waves and compare elapsed days before choosing a delivery agenda.",
+    "intent": "Rollout calendar",
+    "visual": "Modular rollout board / f4f7ff 162652 a4c1ff 254199",
+    "layout": "Resource calendar with alternate delivery waves",
+    "interaction": "Schedule teams into trainer-day slots. Resolve collisions, save two different valid waves and compare elapsed days before choosing a delivery agenda.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.teamup.com/",
+        "takeaway": "Use calendar resources to expose overlapping trainer assignments across departments."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Training operations"
+      },
+      {
+        "path": "index.html#calendar",
+        "label": "Rollout calendar"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Compare waves"
+      },
+      {
+        "path": "index.html#teams",
+        "label": "Team roster"
+      },
+      {
+        "path": "index.html#agenda",
+        "label": "Delivery brief"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Manage work",
+    "industry": "Corporate training",
+    "visualLanguage": "Modular rollout board",
+    "density": "High",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Resource calendar with alternate delivery waves",
+    "mobileNotes": "Open Rollout calendar to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.teamup.com/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "219",
+    "title": "Crossing Paths",
+    "sector": "Education & training",
+    "subsector": "Student mentorship",
+    "audience": "Students exploring study options",
+    "style": "Dialogue map",
+    "goal": "Meet a mentor",
+    "strengths": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Use a concrete exchange to explain the relationship between student and mentor before a meeting. Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+    "intent": "Meet a mentor",
+    "visual": "Dialogue map / f5ecff 332748 efb9cf 603483",
+    "layout": "Scripted conversation and priority stack",
+    "interaction": "Pick a mentor conversation branch, ask contextual follow-ups and prioritize saved questions for a timed meeting agenda.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.mentoring.org/",
+        "takeaway": "Use a concrete exchange to explain the relationship between student and mentor before a meeting."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Conversation guide"
+      },
+      {
+        "path": "index.html#talk",
+        "label": "Meet a mentor"
+      },
+      {
+        "path": "index.html#topics",
+        "label": "Prioritize questions"
+      },
+      {
+        "path": "index.html#agenda",
+        "label": "Meeting agenda"
+      },
+      {
+        "path": "index.html#norms",
+        "label": "Ground rules"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Learn",
+    "industry": "Student mentorship",
+    "visualLanguage": "Dialogue map",
+    "density": "Medium",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Scripted conversation and priority stack",
+    "mobileNotes": "Open Meet a mentor to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.mentoring.org/"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
+  },
+  {
+    "id": "220",
+    "title": "Practice Ledger",
+    "sector": "Education & training",
+    "subsector": "Professional development",
+    "audience": "Working project leads",
+    "style": "Progress ledger",
+    "goal": "Set a goal",
+    "strengths": "Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+    "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+    "rationale": "Make ongoing development visible through a record of completed learning and future study. No formal credit is implied. Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+    "intent": "Set a goal",
+    "visual": "Progress ledger / f6f6f1 30312f dcf063 535b1a",
+    "layout": "Independent learning ledger",
+    "interaction": "Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+    "motion": "Motion-free activities and optional hover shift",
+    "research": [
+      {
+        "url": "https://www.pmi.org/learning",
+        "takeaway": "Make ongoing development visible through a record of completed learning and future study. No formal credit is implied."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Practice ledger"
+      },
+      {
+        "path": "index.html#target",
+        "label": "Set a goal"
+      },
+      {
+        "path": "index.html#audit",
+        "label": "Audit entries"
+      },
+      {
+        "path": "index.html#allocate",
+        "label": "Fill the gap"
+      },
+      {
+        "path": "index.html#summary",
+        "label": "Learning record"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "Counting rules"
+      }
+    ],
+    "desktop": "desktop.png",
+    "schemaVersion": 2,
+    "purpose": "Manage work",
+    "industry": "Professional development",
+    "visualLanguage": "Progress ledger",
+    "density": "High",
+    "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+    "desktopNotes": "Independent learning ledger",
+    "mobileNotes": "Open Set a goal to try the activity at phone width.",
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "scope": "Full website",
+    "references": [
+      "https://www.pmi.org/learning"
+    ],
+    "interiorRoute": 1,
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "keywords": "courses education training learning schools"
   }
 ];

@@ -237,7 +237,23 @@ function displayRoute(i,link=true,state=""){
 }
 function jump(i,link=true,state=""){
   displayRoute(i,link,state);
-  frame.src=byId('full').href;
+  const target=new URL(byId('full').href);
+  // Pages redirects index.html to its directory. Keep hash changes in the same document.
+  if(location.protocol!=='file:')target.pathname=target.pathname.replace(/\/index\.html$/, '/');
+  frame.src=target.href;
+  // An interactive document can take input while illustrations are still loading.
+  cancelAnimationFrame(previewCheck);
+  function whenReady(){
+    if(!viewer.open)return;
+    try{
+      const doc=frame.contentDocument;
+      if(!doc)return;
+      if(doc.readyState==='loading'||doc.URL==='about:blank'||routePath(new URL(doc.URL))!==routePath(target)){
+        previewCheck=requestAnimationFrame(whenReady);
+      }else bindPreview();
+    }catch{/* The load listener also covers isolated local files. */}
+  }
+  previewCheck=requestAnimationFrame(whenReady);
 }
 byId('route').onchange=e=>jump(Number(e.target.value));
 on('permalink',async e=>{
@@ -256,12 +272,17 @@ function syncRoute(){
     const here=new URL(frame.contentWindow.location.href);
     const i=current.routes.findIndex(r=>{
       const target=new URL(path(current)+r.path,location.href);
-      return routePath(here)===routePath(target)&&(!target.hash||here.hash===target.hash||(!here.hash&&target.hash==='#home'))&&here.search===target.search;
+      return routePath(here)===routePath(target)&&(!target.hash||here.hash===target.hash||r.anchors?.includes(here.hash)||(!here.hash&&target.hash==='#home'))&&here.search===target.search;
     });
     if(i>=0)displayRoute(i,true,numericState(current,i,here.hash.slice(1)));
   }catch{/* Direct file URLs may isolate documents. The explicit selector still works. */}
 }
-frame.onload=()=>{
+let previewCheck=0;
+const boundPreviews=new WeakSet();
+function bindPreview(){
+  const doc=frame.contentDocument;
+  if(!doc||boundPreviews.has(doc))return;
+  boundPreviews.add(doc);
   syncRoute();
   try{frame.contentWindow.addEventListener('hashchange',syncRoute);frame.contentWindow.addEventListener('popstate',syncRoute);
     frame.contentDocument.addEventListener('keydown',event=>{
@@ -269,7 +290,8 @@ frame.onload=()=>{
         event.preventDefault();viewer.close();
       }
     })}catch{}
-};
+}
+frame.onload=()=>{cancelAnimationFrame(previewCheck);bindPreview()};
 function preview(x,link=true,i=0,state=""){
   current=x;
   text('heading',x.title);frame.title='Interactive preview of '+x.title;

@@ -1,0 +1,107 @@
+{
+  "id": "207",
+  "features": [
+    "Autumn archive",
+    "Compare sources",
+    "Marginalia",
+    "Reading list",
+    "Seminar dates"
+  ],
+  "flow": "Compare an early map against two later print sources, annotate evidence with preset margin notes and arrange a seminar reading order.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#marks",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#syllabus",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#term",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#marks",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#syllabus",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#term",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#reader",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#marks",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#syllabus",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#term",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

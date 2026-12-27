@@ -1,0 +1,123 @@
+{
+  "id": "206",
+  "features": [
+    "Boot directory",
+    "Block editor",
+    "Run checks",
+    "Revision trail",
+    "Acceptance criteria",
+    "Bootcamp"
+  ],
+  "flow": "Assemble a fixed-block empty state, inspect dependency checks, change the block order and compare revision snapshots. No user code runs.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#editor",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#tests",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#history",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#track",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#editor",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#tests",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#history",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#track",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#editor",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#tests",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#history",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#track",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

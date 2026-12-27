@@ -1,0 +1,107 @@
+{
+  "id": "204",
+  "features": [
+    "Shift brief",
+    "Outgoing desk",
+    "Incoming board",
+    "Handoff history",
+    "Training labs"
+  ],
+  "flow": "Assemble a shift note, face the receiving desk, identify omissions and return an incomplete handoff before signing off a revised version.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#receive",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#labs",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#receive",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#labs",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#dispatch",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#receive",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#record",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#labs",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

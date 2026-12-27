@@ -1,0 +1,71 @@
+{
+  "id": "210",
+  "title": "Orbit Meadow",
+  "sector": "Education and training",
+  "subsector": "Science camp",
+  "audience": "Families browsing field programmes",
+  "style": "Observatory field guide",
+  "goal": "Predict",
+  "strengths": "Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use direct manipulation and measurement in an exploratory simulation. Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+  "intent": "Predict",
+  "visual": "Observatory field guide / 0a1d35 e2f6ff 8ce8df f5c958",
+  "layout": "Field observation simulator",
+  "interaction": "Predict a minimum, move the virtual sun by hour, take readings and publish a local prediction comparison with the measured table.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://phet.colorado.edu/",
+      "takeaway": "Use direct manipulation and measurement in an exploratory simulation."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Field station"
+    },
+    {
+      "path": "index.html#forecast",
+      "label": "Predict"
+    },
+    {
+      "path": "index.html#survey",
+      "label": "Shadow simulator"
+    },
+    {
+      "path": "index.html#notebook",
+      "label": "Field notebook"
+    },
+    {
+      "path": "index.html#camp",
+      "label": "Camp guide"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Science camp",
+  "visualLanguage": "Observatory field guide",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Field observation simulator",
+  "mobileNotes": "Open Predict to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://phet.colorado.edu/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "211",
+  "title": "Read by Day",
+  "sector": "Education and training",
+  "subsector": "Adult literacy",
+  "audience": "Adults practising everyday reading",
+  "style": "Large print",
+  "goal": "Walk the street",
+  "strengths": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Teach functional reading through familiar signage instead of an abstract comprehension form. Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "intent": "Walk the street",
+  "visual": "Large print / fffdf5 142f3d f9d053 284a71",
+  "layout": "Large-print street directory",
+  "interaction": "Visit three storefronts, uncover hours on signs and enter the opening hour. A personal retry street keeps only missed signs until corrected.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/",
+      "takeaway": "Teach functional reading through familiar signage instead of an abstract comprehension form."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Read by Day"
+    },
+    {
+      "path": "index.html#street",
+      "label": "Walk the street"
+    },
+    {
+      "path": "index.html#sign",
+      "label": "Read a sign"
+    },
+    {
+      "path": "index.html#retry",
+      "label": "Try again"
+    },
+    {
+      "path": "index.html#lessons",
+      "label": "Free lessons"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Adult literacy",
+  "visualLanguage": "Large print",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Large-print street directory",
+  "mobileNotes": "Open Walk the street to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://lifelearner.net/getting-started/beginning-language-learners/reading-the-signs/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

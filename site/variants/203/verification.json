@@ -1,0 +1,107 @@
+{
+  "id": "203",
+  "features": [
+    "Drill deck",
+    "Practice queue",
+    "Work an item",
+    "Pacing review",
+    "Methods"
+  ],
+  "flow": "Flag individual questions, run an optional stopwatch and revisit errors from a report of measured attempts.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#queue",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pace",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#methods",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#queue",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pace",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#methods",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#queue",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#paper",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pace",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#methods",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,76 @@
+{
+  "id": "214",
+  "title": "Minute Atlas",
+  "sector": "Education and training",
+  "subsector": "Online course creator",
+  "audience": "Self-paced illustration learners",
+  "style": "Sketchbook chapters",
+  "goal": "Read the chapter",
+  "strengths": "Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Make reading material directly accessible in small self-paced sections. Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+  "intent": "Read the chapter",
+  "visual": "Sketchbook chapters / fff7eb 2c2733 f6a27c 793d42",
+  "layout": "Anchored chapter reader",
+  "interaction": "Navigate a chapter by section, assign map symbols to landmarks and return to the exact explanation behind each error before a final sketch.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+      "takeaway": "Make reading material directly accessible in small self-paced sections."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Atlas cover"
+    },
+    {
+      "path": "index.html#chapter",
+      "label": "Read the chapter",
+      "anchors": [
+        "#section0",
+        "#section1",
+        "#section2"
+      ]
+    },
+    {
+      "path": "index.html#sort",
+      "label": "Sort symbols"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Review marks"
+    },
+    {
+      "path": "index.html#sketch",
+      "label": "Sketch exercise"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Online course creator",
+  "visualLanguage": "Sketchbook chapters",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Anchored chapter reader",
+  "mobileNotes": "Open Read the chapter to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.open.edu/openlearn/free-courses/full-catalogue"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

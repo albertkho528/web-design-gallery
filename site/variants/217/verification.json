@@ -1,0 +1,123 @@
+{
+  "id": "217",
+  "features": [
+    "Workshop notes",
+    "Choose an abstract",
+    "Annotate draft",
+    "Match evidence",
+    "Author response",
+    "Peer protocol"
+  ],
+  "flow": "Read a fictional abstract, attach two margin questions, connect claims to supporting records and switch to author for a revised conclusion.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#abstracts",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#margins",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#evidence",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#revision",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#session",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#abstracts",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#margins",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#evidence",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#revision",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#session",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#abstracts",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#margins",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#evidence",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#revision",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#session",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

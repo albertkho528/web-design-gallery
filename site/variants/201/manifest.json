@@ -1,0 +1,71 @@
+{
+  "id": "201",
+  "title": "Plaza Parlante",
+  "sector": "Education and training",
+  "subsector": "Language school",
+  "audience": "Adults learning travel Spanish",
+  "style": "Fiesta print",
+  "goal": "Enter the market",
+  "strengths": "Choose fruit, respond to a quantity question, correct a language error and switch to the seller role. Keep selected phrases with translations.",
+  "tradeoffs": "Illustrative session only. Progress may clear when the tab closes.",
+  "rationale": "Use short interactive language turns and immediate corrections as the unit of study. Choose fruit, respond to a quantity question, correct a language error and switch to the seller role. Keep selected phrases with translations.",
+  "intent": "Enter the market",
+  "visual": "Fiesta print / fff2da 2a2150 ffa54a 87394d",
+  "layout": "Street dialogue and pocket notebook",
+  "interaction": "Choose fruit, respond to a quantity question, correct a language error and switch to the seller role. Keep selected phrases with translations.",
+  "motion": "Motion-free activities and optional hover shift",
+  "research": [
+    {
+      "url": "https://www.duolingo.com/",
+      "takeaway": "Use short interactive language turns and immediate corrections as the unit of study."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "La plaza"
+    },
+    {
+      "path": "index.html#stall",
+      "label": "Enter the market"
+    },
+    {
+      "path": "index.html#swap",
+      "label": "Behind the counter"
+    },
+    {
+      "path": "index.html#book",
+      "label": "My phrases"
+    },
+    {
+      "path": "index.html#circles",
+      "label": "Conversation circles"
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "purpose": "Learn",
+  "industry": "Language school",
+  "visualLanguage": "Fiesta print",
+  "density": "Medium",
+  "accessibility": "Keyboard controls, a skip link and reduced motion. Demo activity is stored for the current session when available.",
+  "desktopNotes": "Street dialogue and pocket notebook",
+  "mobileNotes": "Open Enter the market to try the activity at phone width.",
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "scope": "Full website",
+  "references": [
+    "https://www.duolingo.com/"
+  ],
+  "interiorRoute": 1,
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "mobile": "mobile.png",
+  "interior": "interior.png"
+}

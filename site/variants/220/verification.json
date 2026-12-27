@@ -1,0 +1,123 @@
+{
+  "id": "220",
+  "features": [
+    "Practice ledger",
+    "Set a goal",
+    "Audit entries",
+    "Fill the gap",
+    "Learning record",
+    "Counting rules"
+  ],
+  "flow": "Choose an informal hour target, deduplicate activity IDs, exclude incomplete work and allocate an exact mix of future practice to cover the remaining time.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#target",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#audit",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#allocate",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#summary",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#target",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#audit",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#allocate",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#summary",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#target",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#audit",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#allocate",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#summary",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}
