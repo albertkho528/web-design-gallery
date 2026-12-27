@@ -2,7 +2,7 @@
 const byId=id=>document.getElementById(id);
 const all=selector=>[...document.querySelectorAll(selector)];
 const lookup=new Map(catalog.map(x=>[x.id,x]));
-const fields={scope:'Scope',purpose:'Purpose',industry:'Industry',style:'Visual language',layout:'Layout',interaction:'Interaction',density:'Content density',motion:'Motion',audience:'Audience',goal:'Goal'};
+const fields={purpose:'Purpose',industry:'Industry',style:'Visual language',layout:'Layout',interaction:'Interaction',density:'Content density',motion:'Motion',audience:'Audience',goal:'Goal'};
 const notes={...fields,desktopNotes:'Desktop',mobileNotes:'Mobile',strengths:'Strengths',tradeoffs:'Tradeoffs',accessibility:'Accessibility considerations'};
 const path=x=>'variants/'+x.id+'/';
 const storeKey='ak-favorites-v1',limit=12;
@@ -18,10 +18,10 @@ function element(tag,parent,content){
 let interior=false;
 let saved=new Set(),pairs=new Set(),only=false,collection='',page=1,phone=false,current,fromCompare=false;
 try{saved=new Set(JSON.parse(localStorage.getItem(storeKey)||'[]').filter(id=>lookup.has(id)))}catch{}
-const searchText=x=>[x.id,x.title,x.sector,x.keywords,x.collection,x.rationale,x.description,...Object.keys(notes).map(key=>x[key])].join(' ').toLowerCase();
+const searchText=x=>[x.id,x.task,x.routes.map(r=>r.label).join(" "),x.title,x.sector,x.keywords,x.collection,x.rationale,x.description,...Object.keys(notes).map(key=>x[key])].join(' ').toLowerCase();
 const index=new Map(catalog.map(x=>[x.id,searchText(x)]));
 const select=key=>byId(key+'Filter');
-text('edition',catalog.length+' distinct concepts · '+new Set(catalog.map(x=>x.layout)).size+' layouts');
+text('edition',catalog.length+' distinct concepts · '+new Set(catalog.map(x=>x.collection)).size+' collections');
 const upgraded=catalog.filter(x=>x.scope==='Full website'&&Number(x.id)<=20).length;
 const added=catalog.filter(x=>x.scope==='Full website'&&Number(x.id)>20).length;
 text('counts',upgraded+' upgraded sites · '+added+' new sites · '+(catalog.length-upgraded-added)+' original concepts');
@@ -50,6 +50,16 @@ function render(){
   const matches=catalog.filter(x=>(!sectorPicker.value||sectorPicker.value===x.sector)&&(!interior||x.interior)&&(!only||saved.has(x.id))&&(!collection||x.collection===collection)
     &&tokens.every(t=>index.get(x.id).includes(t))
     &&Object.keys(fields).every(k=>!select(k).value||select(k).value===x[k]));
+  for(const k of Object.keys(fields)){
+    const eligible=new Set(catalog.filter(x=>(!sectorPicker.value||x.sector===sectorPicker.value)&&
+      (!collection||x.collection===collection)&&(!only||saved.has(x.id))&&
+      (!interior||x.interior)&&tokens.every(t=>index.get(x.id).includes(t))&&
+      Object.keys(fields).every(key=>key===k||!select(key).value||select(key).value===x[key])).map(x=>x[k]));
+    for(const option of select(k).options){
+      option.disabled=Boolean(option.value)&&!option.selected&&!eligible.has(option.value);
+      option.hidden=option.disabled;
+    }
+  }
   const pages=Math.max(1,Math.ceil(matches.length/limit));
   page=Math.min(page,pages);
   for(const btn of all('#collections button'))press(btn,btn.dataset.group===collection);
@@ -166,7 +176,7 @@ function syncRoute(){
     const here=new URL(frame.contentWindow.location.href);
     const i=current.routes.findIndex(r=>{
       const target=new URL(path(current)+r.path,location.href);
-      return routePath(here)===routePath(target)&&(!target.hash||here.hash===target.hash)&&here.search===target.search;
+      return routePath(here)===routePath(target)&&(!target.hash||here.hash===target.hash||(!here.hash&&target.hash==='#home'))&&here.search===target.search;
     });
     if(i>=0)displayRoute(i,true,numericState(current,i,here.hash.slice(1)));
   }catch{/* Direct file URLs may isolate documents. The explicit selector still works. */}
@@ -179,7 +189,7 @@ function preview(x,link=true,i=0,state=""){
   current=x;
   text('heading',x.title);frame.title='Interactive preview of '+x.title;
   byId('routeBar').hidden=x.routes.length<2;
-  byId('route').replaceChildren(...x.routes.map((r,n)=>new Option(r.label,String(n))));
+  byId('route').replaceChildren(...x.routes.map((r,n)=>new Option(r.label+(r.requiresDraft?' · finish plan first':''),String(n))));
   jump(i,link,numericState(x,i,state));
   mark(byId('saveCurrent'),x);
   if(!viewer.open)viewer.showModal();
@@ -187,6 +197,7 @@ function preview(x,link=true,i=0,state=""){
 
 }
 function updateHash(hash){
+  if(location.hash===hash)return;
   try{history.replaceState(null,'',location.href.split('#')[0]+hash)}catch{}
 }
 function route(){
@@ -210,7 +221,7 @@ function fit(){
   frame.style.transform='translateX(-50%) scale('+s+')';
 }
 new ResizeObserver(fit).observe(stage);
-function chosen(){return [...saved].map(id=>{const x=lookup.get(id);return x.id+' · '+x.title+' — '+[x.style,x.goal,x.layout,x.interaction].join(' / ')})}
+function chosen(){return [...saved].map(id=>{const x=lookup.get(id);return x.id+' · '+x.title+' — '+[x.sector,x.style,x.goal,x.layout,x.interaction].join(' / ')})}
 function briefOpen(){
   const list=byId('shortlist');list.replaceChildren();
   for(const title of chosen())element('li',list,title);

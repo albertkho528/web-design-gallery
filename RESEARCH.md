@@ -26,7 +26,7 @@ These are design references. No remote assets load from these sites. Study-speci
 
 These are practical browsing groups. The [U.S. Census NAICS overview](https://www.census.gov/naics/) shows how industries can be organized around economic activity, while [Made in Webflow](https://webflow.com/made-in-webflow/popular) mixes industry, purpose and format. Our groups are editorial and sometimes combine related industries. They have no official codes and do not claim exhaustive coverage.
 
-The sector picker counts actual entries in each group, including clearly labeled original concepts. The scope filter distinguishes full sites. For IDs 01–100 the picker uses each entry's industry. For dedicated collections, the broad sector comes from `sectors.json` and the manifest industry provides a narrower filter. Reserved ranges do not contribute to counts.
+The sector picker counts actual entries in each group, including clearly labeled original concepts. The summary distinguishes upgraded sites, new sites and retained originals. For IDs 01–100 the picker uses each entry's industry. For dedicated collections, the broad sector comes from `sectors.json` and the manifest industry provides a narrower filter. Reserved ranges do not contribute to counts.
 
 To add a sector, append an object with a new nonoverlapping numeric ID range, a plain-language name and space-separated search terms. Keep ranges in ascending order. Never reassign an ID. Add a folder only for a reviewed design. Use two digits for 01–99 and ordinary decimal notation thereafter. Keep existing local URLs and screenshot names stable.
 

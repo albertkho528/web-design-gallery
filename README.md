@@ -17,3 +17,11 @@ Run `node check.mjs` to verify the inventory and local assets. For browser check
 ## Project context
 
 Albert’s [portfolio](https://albertkho.com/) identifies the work and collaborators. The [Bitcoin course project](https://github.com/albertkho528/btc-risk-return-predictability) reports team research and simulated backtests. [Market Lab](https://marketlabcity.albertkho.com/) uses fictional scenarios. The examples are design studies. No package constitutes a quote or a client engagement.
+
+## Scope and local state
+
+The original portfolio occupies 01–20. IDs 21–40 explore commercial tasks, 41–60 cover learning and public information, 61–80 explore narrative and visual interactions, and 81–100 cover applications. IDs from 101 are reserved for sector collections. The gallery only counts entries that are present.
+
+These examples use shared components and some shared task structures. For example, the visual studies introduce an interactive object, provide a guide and turn choices into an exportable record. Compare the subject, layout and result before choosing a direction. Distinct sites do not imply unique software engines.
+
+Most demo data resets on reload. Portfolio journeys can use tab storage, and the habit tracker saves local checkmarks and routine labels. Use fictional details. A link opens a view, not a copy of a personal session. Finish any required selections before opening a confirmation screen. To clear saved data, use the browser’s site-data controls.
