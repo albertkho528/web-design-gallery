@@ -5,7 +5,7 @@
   "style": "Minimal",
   "strengths": "Low visual noise · One project in focus",
   "tradeoffs": "Additional work requires selection",
-  "rationale": "A quiet landscape balances a small numbered reading list with a single project note.",
+  "rationale": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
   "goal": "Introduce yourself",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Japanese-inspired spatial composition with an ink landscape",
   "intendedAudience": "Readers who prefer a quiet portfolio",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "mist.html",
+      "label": "Mist"
+    },
+    {
+      "path": "water.html",
+      "label": "Water"
+    },
+    {
+      "path": "stone.html",
+      "label": "Stone"
+    },
+    {
+      "path": "journal.html",
+      "label": "Journal"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away."
 }

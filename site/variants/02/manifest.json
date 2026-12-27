@@ -6,7 +6,7 @@
   "goal": "Teach a concept",
   "strengths": "Hands-on lending example",
   "tradeoffs": "Other work sits below the lead",
-  "rationale": "A simulated loan turns a finance question into a decision readers can check.",
+  "rationale": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
   "desktop": "desktop.png",
   "purpose": "Education",
   "industry": "Finance",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Illustrated",
   "intendedAudience": "Students",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://pudding.cool/",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Front page",
       "path": "index.html"
+    },
+    {
+      "label": "Money desk",
+      "path": "money-desk.html"
+    },
+    {
+      "label": "Glossary",
+      "path": "glossary.html"
+    },
+    {
+      "label": "Calculator",
+      "path": "calculator.html"
+    },
+    {
+      "label": "Statement",
+      "path": "statement.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Adjust holding size and recovery to calculate cash and loss against purchase price."
 }

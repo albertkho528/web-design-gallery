@@ -1,0 +1,76 @@
+{
+  "id": "18",
+  "features": [
+    "Project switcher",
+    "Forecast",
+    "Notebook"
+  ],
+  "flow": "Open a desk drawer, try a challenge and collect a note for each solved puzzle. You can retry every experiment.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "forecast.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "harbor.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "workshop.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "notebook.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "forecast.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "harbor.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "workshop.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "notebook.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

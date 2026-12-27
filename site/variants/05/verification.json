@@ -1,0 +1,75 @@
+{
+  "id": "05",
+  "features": [
+    "Three benchmark panels",
+    "Compare hypothetical transaction charges at a chosen rate versus 25 bp."
+  ],
+  "flow": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "model-log.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "backtest.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "cost-lab.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "report.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "model-log.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "backtest.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "cost-lab.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "report.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

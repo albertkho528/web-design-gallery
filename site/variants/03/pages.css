@@ -1,0 +1,44 @@
+body{--rule:color-mix(in srgb,var(--ink) 26%,transparent);--pad:clamp(18px,3vw,46px)}
+.x{width:min(100%,1250px);margin-inline:auto;overflow-wrap:anywhere;color:var(--ink);line-height:1.55}
+.x *{box-sizing:border-box;min-width:0}
+.x a,.skip{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
+.x a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.x a:focus-visible,.x button:focus-visible,.x input:focus-visible,.skip:focus{outline:3px solid var(--spot);outline-offset:3px}
+.skip{position:absolute;top:-200px;background:var(--bg);padding:12px;z-index:20}.skip:focus{top:8px;left:10px}
+.x.menu,.x.foot,.x .actions{display:flex;align-items:center;flex-wrap:wrap;gap:0 clamp(12px,2vw,32px)}
+.x.menu{border-bottom:1px solid var(--rule);padding-block:6px;font:600 .94rem/1.35 var(--ui,Arial)}
+.x.menu a,.x.foot a,.x .actions a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.x.menu a[aria-current],.x.menu a:hover,.x.foot a:hover{color:var(--spot);text-decoration:underline;text-decoration-thickness:2px}
+.x.menu .lead,.x .lead,.x button.lead{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;text-decoration:none;background:var(--spot);color:var(--on);border:0;border-radius:var(--round,0px);font:600 1rem/1.3 var(--ui,Arial);min-height:46px;cursor:pointer}
+.x.menu .lead{margin-left:auto}.x .lead:hover,.x.menu .lead[aria-current]{text-decoration:underline;color:var(--on)}
+.x.foot{border-top:1px solid;padding:20px 0 38px;font-size:.92rem;margin-top:52px}
+.x.foot span{margin-right:auto}
+.x .stamp{font:700 .78rem/1.5 monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--spot);display:block;margin-block:15px}
+.x .title,.x .headline,.x .sub{font-family:var(--display,inherit);font-weight:var(--weight,650);letter-spacing:var(--track,-.045em);line-height:1.04;text-align:left;margin:0;padding:0;border:none;color:var(--ink);text-wrap:balance}
+.x .title{font-size:clamp(2.35rem,5.9vw,5.8rem)}
+.x .headline{font-size:clamp(1.8rem,3.8vw,3.7rem)}
+.x .sub{font-size:clamp(1.38rem,2.25vw,2.1rem);display:block}
+.x p{font:inherit;line-height:1.58;max-width:64ch;margin:12px 0}
+.x p.intro{font-size:clamp(1.08rem,1.55vw,1.44rem);margin-block:20px 30px;max-width:52ch}
+.x.feature{margin-block:56px 24px;padding-top:28px;border-top:1px solid}
+.x .grid,.x .spread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--pad);margin-block:28px;align-items:start}
+.x .spread{grid-template-columns:1fr 1.08fr;margin-block:clamp(28px,5vw,78px)}
+.x .tile,.x .chunk{display:block;padding:24px 0;border-top:1px solid var(--rule);text-decoration:none}
+.x .chunk:first-child{border-top:2px solid var(--spot)}
+.x .tile:hover{color:var(--spot);text-decoration:none}.x .tile:hover .sub{text-decoration:underline}
+.x .art{max-width:78%;margin:36px auto 0}
+.x .art svg{width:100%;height:auto;display:block;max-height:310px}
+.x .actions{border-top:1px solid var(--rule);padding:20px 0;justify-content:space-between;row-gap:12px}
+.x fieldset{margin:0 0 24px;border:0;padding:0}.x legend{font-size:1.25rem;font-weight:bold;margin-bottom:12px}
+.x label{display:flex;align-items:center;gap:12px;padding:14px 8px;border-top:1px solid var(--rule);cursor:pointer}
+.x label:has(:checked){background:color-mix(in srgb,var(--spot) 10%,transparent)}
+.x input{font:inherit;color:var(--ink);background:var(--bg);accent-color:var(--spot)}
+.x input[type=radio]{width:20px;height:20px;flex:none;margin:0}
+.x input[type=number]{border:1px solid;width:100%;padding:13px;font-size:1.3rem}
+.x .fine{font-size:.94rem}.x .chunk a{display:inline-block;padding:10px 0}
+.x .meter{height:10px;background:var(--rule);margin:12px 0}.x .meter div{height:100%;background:var(--spot)}
+.x [hidden]{display:none!important}
+@media(max-width:760px){.x .grid,.x .spread{grid-template-columns:1fr;gap:16px}.x .art{max-width:50%;margin:20px 0}.x .art svg{max-height:150px}.x.menu .lead{margin-left:0;padding:10px 12px}.x.menu{font-size:.88rem;gap:4px 14px}.x .tile{padding:12px 0}.x.feature{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+body{--spot:#ad3519;--on:white}.x{--weight:500;--track:-.065em}.x .grid{display:block}.x .tile{display:grid;grid-template-columns:20% 35% 1fr;gap:14px}.x .spread{gap:6vw}.x .art{max-width:36%;margin-left:0}.x .title{font-size:clamp(2.8rem,6.3vw,7rem)}@media(max-width:760px){.x .tile{display:block}}

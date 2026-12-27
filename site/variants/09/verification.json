@@ -1,0 +1,75 @@
+{
+  "id": "09",
+  "features": [
+    "Finance and web filters plus project detail dialogs",
+    "Generate a project-specific review check from a visitor goal."
+  ],
+  "flow": "Generate a project-specific review check from a visitor goal.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "finance-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "web-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "pick-a-project.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "review.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "finance-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "web-shelf.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "pick-a-project.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "review.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

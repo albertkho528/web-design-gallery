@@ -5,7 +5,7 @@
   "style": "Brutalist",
   "strengths": "Compact navigation · High contrast",
   "tradeoffs": "Visually assertive",
-  "rationale": "A filterable project table keeps decisions fast and opens details in place.",
+  "rationale": "Pick two projects and compare the public evidence for each. Turn the gaps in the record into interview questions.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Brutalist grid with a type-led project index",
   "intendedAudience": "Recruiters and design-conscious clients",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "research.html",
+      "label": "Research"
+    },
+    {
+      "path": "lab.html",
+      "label": "Lab"
+    },
+    {
+      "path": "web.html",
+      "label": "Web"
+    },
+    {
+      "path": "compare.html",
+      "label": "Compare"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Pick two projects and compare the public evidence for each. Turn the gaps in the record into interview questions."
 }

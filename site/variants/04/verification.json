@@ -1,0 +1,75 @@
+{
+  "id": "04",
+  "features": [
+    "Map and list switching",
+    "Choose departure and duration to build an ordered tour with linked reading stops."
+  ],
+  "flow": "Choose departure and duration to build an ordered tour with linked reading stops.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "north-route.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "south-route.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "plan-a-tour.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "itinerary.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "north-route.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "south-route.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "plan-a-tour.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "itinerary.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

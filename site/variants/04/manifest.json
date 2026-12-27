@@ -6,7 +6,7 @@
   "goal": "Explore projects",
   "strengths": "Spatial browsing with a list alternative",
   "tradeoffs": "Less direct for linear reading",
-  "rationale": "Three chapter markers turn the portfolio into a small navigable map.",
+  "rationale": "Choose departure and duration to build an ordered tour with linked reading stops.",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Technology",
@@ -27,16 +27,40 @@
   "schemaVersion": 2,
   "description": "Playful",
   "intendedAudience": "Explorers",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Map",
       "path": "index.html"
+    },
+    {
+      "label": "North route",
+      "path": "north-route.html"
+    },
+    {
+      "label": "South route",
+      "path": "south-route.html"
+    },
+    {
+      "label": "Plan a tour",
+      "path": "plan-a-tour.html"
+    },
+    {
+      "label": "Itinerary",
+      "path": "itinerary.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Choose departure and duration to build an ordered tour with linked reading stops."
 }

@@ -7,7 +7,7 @@ const catalog = [
     "goal": "Explain research",
     "strengths": "Clear evidence and context",
     "tradeoffs": "Longer reading time",
-    "rationale": "A numbered file keeps each finding beside the question that motivated it.",
+    "rationale": "Pair a finding with a seminar prompt to file a qualified interpretation.",
     "desktop": "desktop.png",
     "purpose": "Research",
     "industry": "Finance",
@@ -28,18 +28,42 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Editorial",
     "intendedAudience": "Researchers",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Contents",
         "path": "index.html"
+      },
+      {
+        "label": "Methods",
+        "path": "methods.html"
+      },
+      {
+        "label": "Findings",
+        "path": "findings.html"
+      },
+      {
+        "label": "Annotate",
+        "path": "annotate.html"
+      },
+      {
+        "label": "Notes",
+        "path": "notes.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Pair a finding with a seminar prompt to file a qualified interpretation.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -51,7 +75,7 @@ const catalog = [
     "goal": "Teach a concept",
     "strengths": "Hands-on lending example",
     "tradeoffs": "Other work sits below the lead",
-    "rationale": "A simulated loan turns a finance question into a decision readers can check.",
+    "rationale": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
     "desktop": "desktop.png",
     "purpose": "Education",
     "industry": "Finance",
@@ -72,18 +96,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Illustrated",
     "intendedAudience": "Students",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://pudding.cool/",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/02"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Front page",
         "path": "index.html"
+      },
+      {
+        "label": "Money desk",
+        "path": "money-desk.html"
+      },
+      {
+        "label": "Glossary",
+        "path": "glossary.html"
+      },
+      {
+        "label": "Calculator",
+        "path": "calculator.html"
+      },
+      {
+        "label": "Statement",
+        "path": "statement.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -95,7 +144,7 @@ const catalog = [
     "goal": "Introduce yourself",
     "strengths": "Fast introduction and optional detail",
     "tradeoffs": "Project evidence starts collapsed",
-    "rationale": "A personal wordmark and short introduction make the first impression. Expand only the relevant projects.",
+    "rationale": "Combine a project-specific question and follow-up into an unsent note.",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Professional services",
@@ -116,18 +165,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Minimal",
     "intendedAudience": "Recruiters",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.pentagram.com/work",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Index",
         "path": "index.html"
+      },
+      {
+        "label": "Web work",
+        "path": "web-work.html"
+      },
+      {
+        "label": "Finance",
+        "path": "finance.html"
+      },
+      {
+        "label": "Conversation",
+        "path": "conversation.html"
+      },
+      {
+        "label": "Draft",
+        "path": "draft.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Combine a project-specific question and follow-up into an unsent note.",
     "sector": "Professional services",
     "keywords": ""
   },
@@ -139,7 +213,7 @@ const catalog = [
     "goal": "Explore projects",
     "strengths": "Spatial browsing with a list alternative",
     "tradeoffs": "Less direct for linear reading",
-    "rationale": "Three chapter markers turn the portfolio into a small navigable map.",
+    "rationale": "Choose departure and duration to build an ordered tour with linked reading stops.",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
     "industry": "Technology",
@@ -160,18 +234,42 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Playful",
     "intendedAudience": "Explorers",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/04"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Map",
         "path": "index.html"
+      },
+      {
+        "label": "North route",
+        "path": "north-route.html"
+      },
+      {
+        "label": "South route",
+        "path": "south-route.html"
+      },
+      {
+        "label": "Plan a tour",
+        "path": "plan-a-tour.html"
+      },
+      {
+        "label": "Itinerary",
+        "path": "itinerary.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Choose departure and duration to build an ordered tour with linked reading stops.",
     "sector": "Technology",
     "keywords": ""
   },
@@ -183,7 +281,7 @@ const catalog = [
     "goal": "Compare evidence",
     "strengths": "Compares tested specifications and results",
     "tradeoffs": "More technical language",
-    "rationale": "Switching the research question changes both the graphic and its interpretation.",
+    "rationale": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
     "desktop": "desktop.png",
     "purpose": "Research",
     "industry": "Finance",
@@ -204,18 +302,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Dashboard",
     "intendedAudience": "Analysts",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://carbondesignsystem.com/data-visualization/chart-types/",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Desk",
         "path": "index.html"
+      },
+      {
+        "label": "Model log",
+        "path": "model-log.html"
+      },
+      {
+        "label": "Backtest",
+        "path": "backtest.html"
+      },
+      {
+        "label": "Cost lab",
+        "path": "cost-lab.html"
+      },
+      {
+        "label": "Report",
+        "path": "report.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -226,7 +349,7 @@ const catalog = [
     "style": "Glass",
     "strengths": "Project dock · Adjustable sculpture",
     "tradeoffs": "Project details require a click",
-    "rationale": "A floating work selector lets the introduction stay in view while visitors pick a project.",
+    "rationale": "Pair purpose with a three-swatch color direction and hex values.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -248,18 +371,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Translucent glass and spectral line art",
     "intendedAudience": "Creative founders",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.pentagram.com/work",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/06"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Studio",
         "path": "index.html"
+      },
+      {
+        "label": "Selected builds",
+        "path": "selected-builds.html"
+      },
+      {
+        "label": "Objects",
+        "path": "objects.html"
+      },
+      {
+        "label": "Art direction",
+        "path": "art-direction.html"
+      },
+      {
+        "label": "Brief",
+        "path": "brief.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Pair purpose with a three-swatch color direction and hex values.",
     "sector": "Technology",
     "keywords": ""
   },
@@ -270,7 +418,7 @@ const catalog = [
     "style": "Terminal",
     "strengths": "Fast project switching · Inline case notes",
     "tradeoffs": "Command-line styling may feel specialized",
-    "rationale": "A persistent directory lets readers compare project files without losing their place.",
+    "rationale": "Match claims to evidence and review the reason for a pass or mismatch.",
     "goal": "Explain research",
     "desktop": "desktop.png",
     "purpose": "Research",
@@ -292,18 +440,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Dark terminal with a keyboard-driven file list",
     "intendedAudience": "Technical recruiters and research readers",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://primer.style/product/components/tree-view/",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/07"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "~/home",
         "path": "index.html"
+      },
+      {
+        "label": "research.md",
+        "path": "research-md.html"
+      },
+      {
+        "label": "build.md",
+        "path": "build-md.html"
+      },
+      {
+        "label": "run check",
+        "path": "run-check.html"
+      },
+      {
+        "label": "log",
+        "path": "log.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Match claims to evidence and review the reason for a pass or mismatch.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -314,7 +487,7 @@ const catalog = [
     "style": "Product",
     "strengths": "Immediate hands-on example · Clear cash flow comparison",
     "tradeoffs": "Gives the simulation more space than other projects",
-    "rationale": "Visitors can explore one concrete finance decision before reading the broader portfolio.",
+    "rationale": "Run a position settlement and compare it with the 70% stress example.",
     "goal": "Teach a concept",
     "desktop": "desktop.png",
     "purpose": "Education",
@@ -336,18 +509,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Bright product showcase with an embedded scenario",
     "intendedAudience": "Students and product teams",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://pudding.cool/",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/08"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Harbor",
         "path": "index.html"
+      },
+      {
+        "label": "Borrower",
+        "path": "borrower.html"
+      },
+      {
+        "label": "Lesson",
+        "path": "lesson.html"
+      },
+      {
+        "label": "Run scenario",
+        "path": "run-scenario.html"
+      },
+      {
+        "label": "Settlement",
+        "path": "settlement.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Run a position settlement and compare it with the 70% stress example.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -358,7 +556,7 @@ const catalog = [
     "style": "Bento",
     "strengths": "Topic filters · All project types visible together",
     "tradeoffs": "Less space for long summaries",
-    "rationale": "Distinctive tiles make each discipline easy to find again.",
+    "rationale": "Generate a project-specific review check from a visitor goal.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -380,18 +578,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Graphic Bento with oversized symbols",
     "intendedAudience": "Visual browsers and small businesses",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.pentagram.com/work",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "All work",
         "path": "index.html"
+      },
+      {
+        "label": "Finance shelf",
+        "path": "finance-shelf.html"
+      },
+      {
+        "label": "Web shelf",
+        "path": "web-shelf.html"
+      },
+      {
+        "label": "Pick a project",
+        "path": "pick-a-project.html"
+      },
+      {
+        "label": "Review",
+        "path": "review.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Generate a project-specific review check from a visitor goal.",
     "sector": "Technology",
     "keywords": ""
   },
@@ -402,7 +625,7 @@ const catalog = [
     "style": "Blueprint",
     "strengths": "Interactive diagram · Readable project specification",
     "tradeoffs": "Diagram needs vertical room on small screens",
-    "rationale": "The active drawing layer and the project note change together, linking spatial exploration to real work.",
+    "rationale": "Compute track widths and draw a scaled example with margins and gutters.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -424,18 +647,43 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Cobalt drafting sheet with exploded project layers",
     "intendedAudience": "Engineering teams and technically curious clients",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.ibm.com/design/language/2x-grid/",
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
+        "label": "Drawing",
         "path": "index.html"
+      },
+      {
+        "label": "Layer key",
+        "path": "layer-key.html"
+      },
+      {
+        "label": "Grid specs",
+        "path": "grid-specs.html"
+      },
+      {
+        "label": "Size a grid",
+        "path": "size-a-grid.html"
+      },
+      {
+        "label": "Dimensions",
+        "path": "dimensions.html"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Compute track widths and draw a scaled example with margins and gutters.",
     "sector": "Engineering",
     "keywords": ""
   },
@@ -446,7 +694,7 @@ const catalog = [
     "style": "Industrial",
     "strengths": "Direct entry by need · Related evidence",
     "tradeoffs": "Less room for personal history",
-    "rationale": "A short diagnostic connects a business goal with relevant work.",
+    "rationale": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
     "goal": "Plan a website",
     "desktop": "desktop.png",
     "purpose": "Services",
@@ -468,18 +716,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Technical blue, heavy sans serif and isometric illustration",
     "intendedAudience": "Business owners with a specific website problem",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "journey.html",
+        "label": "Journey"
+      },
+      {
+        "path": "materials.html",
+        "label": "Materials"
+      },
+      {
+        "path": "launch.html",
+        "label": "Launch"
+      },
+      {
+        "path": "brief.html",
+        "label": "Brief"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
     "sector": "Professional services",
     "keywords": ""
   },
@@ -490,7 +764,7 @@ const catalog = [
     "style": "Illustrated",
     "strengths": "Memorable welcome · Category browsing",
     "tradeoffs": "Playful styling may feel informal",
-    "rationale": "An imaginary waterfront shop turns a project list into a browsable shop window.",
+    "rationale": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -512,18 +786,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Hand-drawn storefront, warm serif lettering and awning",
     "intendedAudience": "Local shops and community groups",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "counter.html",
+        "label": "Counter"
+      },
+      {
+        "path": "workshop.html",
+        "label": "Workshop"
+      },
+      {
+        "path": "parcel.html",
+        "label": "Parcel"
+      },
+      {
+        "path": "postcard.html",
+        "label": "Postcard"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Make a little paper shop of your own. Choose a fictional stall, dress the window and take away a postcard with a sample visitor journey.",
     "sector": "Professional services",
     "keywords": ""
   },
@@ -534,7 +834,7 @@ const catalog = [
     "style": "Editorial",
     "strengths": "Clear attribution · Detailed project notes",
     "tradeoffs": "Subdued calls to action",
-    "rationale": "A numbered contents rail lets readers inspect methods and responsibilities at their own pace.",
+    "rationale": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -556,18 +856,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Navy and brass editorial layout with a persistent contents rail",
     "intendedAudience": "Organizations evaluating a potential collaborator",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "mandate.html",
+        "label": "Mandate"
+      },
+      {
+        "path": "evidence.html",
+        "label": "Evidence"
+      },
+      {
+        "path": "interview.html",
+        "label": "Interview"
+      },
+      {
+        "path": "agenda.html",
+        "label": "Agenda"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -578,7 +904,7 @@ const catalog = [
     "style": "Collage",
     "strengths": "High visual recognition · Fast case switching",
     "tradeoffs": "One project visible at a time",
-    "rationale": "Each case pairs an original poster with a practical design or research question.",
+    "rationale": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -600,18 +926,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Oversized grotesque headlines and graphic poster carousel",
     "intendedAudience": "Creative teams looking for work samples",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "posters.html",
+        "label": "Posters"
+      },
+      {
+        "path": "crop.html",
+        "label": "Crop"
+      },
+      {
+        "path": "type.html",
+        "label": "Type"
+      },
+      {
+        "path": "art-brief.html",
+        "label": "Art Brief"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
     "sector": "Design",
     "keywords": ""
   },
@@ -622,7 +974,7 @@ const catalog = [
     "style": "Product",
     "strengths": "Transparent scope · Editable enquiry",
     "tradeoffs": "Requires a selection before a useful brief",
-    "rationale": "A live summary makes proposed deliverables comparable without suggesting unverified rates.",
+    "rationale": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
     "goal": "Plan a website",
     "desktop": "desktop.png",
     "purpose": "Services",
@@ -644,18 +996,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Compact lavender configurator with diagram icons",
     "intendedAudience": "Buyers comparing website options",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "format.html",
+        "label": "Format"
+      },
+      {
+        "path": "inventory.html",
+        "label": "Inventory"
+      },
+      {
+        "path": "delivery.html",
+        "label": "Delivery"
+      },
+      {
+        "path": "scope.html",
+        "label": "Scope"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
     "sector": "Professional services",
     "keywords": ""
   },
@@ -666,7 +1044,7 @@ const catalog = [
     "style": "Cinematic",
     "strengths": "Immersive cover · Direct chapter jumps",
     "tradeoffs": "Longer scroll",
-    "rationale": "A changing horizon and three questions introduce the work in sequence.",
+    "rationale": "Follow the harbor story through three decisions. In this fictional companion to Market Lab, a yard must bridge the gap between finishing a ship and collecting the final invoice.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -688,18 +1066,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Cinematic landscape and numbered chapters",
     "intendedAudience": "Visitors who enjoy a guided introduction",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "shipyard.html",
+        "label": "Shipyard"
+      },
+      {
+        "path": "tide.html",
+        "label": "Tide"
+      },
+      {
+        "path": "settlement.html",
+        "label": "Settlement"
+      },
+      {
+        "path": "logbook.html",
+        "label": "Logbook"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Follow the harbor story through three decisions. In this fictional companion to Market Lab, a yard must bridge the gap between finishing a ship and collecting the final invoice.",
     "sector": "Design",
     "keywords": ""
   },
@@ -710,7 +1114,7 @@ const catalog = [
     "style": "Editorial",
     "strengths": "Scannable contents · Expandable briefs",
     "tradeoffs": "Denser first view",
-    "rationale": "A lead story puts the research question first while side columns surface other disciplines.",
+    "rationale": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
     "goal": "Explain research",
     "desktop": "desktop.png",
     "purpose": "Research",
@@ -732,18 +1136,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Newsprint magazine with an illustrated lead",
     "intendedAudience": "Readers interested in method and context",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "method.html",
+        "label": "Method"
+      },
+      {
+        "path": "dispatch.html",
+        "label": "Dispatch"
+      },
+      {
+        "path": "design.html",
+        "label": "Design"
+      },
+      {
+        "path": "clippings.html",
+        "label": "Clippings"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
     "sector": "Finance",
     "keywords": ""
   },
@@ -754,7 +1184,7 @@ const catalog = [
     "style": "Playful",
     "strengths": "Memorable mascot · Fast project switching",
     "tradeoffs": "Less formal tone",
-    "rationale": "A friendly computer guides visitors from a short introduction to one project at a time.",
+    "rationale": "Open a desk drawer, try a challenge and collect a note for each solved puzzle. You can retry every experiment.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -776,18 +1206,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Playful illustrated desktop with a project switcher",
     "intendedAudience": "Creative teams and curious learners",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "forecast.html",
+        "label": "Forecast"
+      },
+      {
+        "path": "harbor.html",
+        "label": "Harbor"
+      },
+      {
+        "path": "workshop.html",
+        "label": "Workshop"
+      },
+      {
+        "path": "notebook.html",
+        "label": "Notebook"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Open a desk drawer, try a challenge and collect a note for each solved puzzle. You can retry every experiment.",
     "sector": "Technology",
     "keywords": ""
   },
@@ -798,7 +1254,7 @@ const catalog = [
     "style": "Brutalist",
     "strengths": "Compact navigation · High contrast",
     "tradeoffs": "Visually assertive",
-    "rationale": "A filterable project table keeps decisions fast and opens details in place.",
+    "rationale": "Pick two projects and compare the public evidence for each. Turn the gaps in the record into interview questions.",
     "goal": "Explore projects",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -820,18 +1276,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Brutalist grid with a type-led project index",
     "intendedAudience": "Recruiters and design-conscious clients",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "research.html",
+        "label": "Research"
+      },
+      {
+        "path": "lab.html",
+        "label": "Lab"
+      },
+      {
+        "path": "web.html",
+        "label": "Web"
+      },
+      {
+        "path": "compare.html",
+        "label": "Compare"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Pick two projects and compare the public evidence for each. Turn the gaps in the record into interview questions.",
     "sector": "Design",
     "keywords": ""
   },
@@ -842,7 +1324,7 @@ const catalog = [
     "style": "Minimal",
     "strengths": "Low visual noise · One project in focus",
     "tradeoffs": "Additional work requires selection",
-    "rationale": "A quiet landscape balances a small numbered reading list with a single project note.",
+    "rationale": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
     "goal": "Introduce yourself",
     "desktop": "desktop.png",
     "purpose": "Portfolio",
@@ -864,18 +1346,44 @@ const catalog = [
     "schemaVersion": 2,
     "description": "Japanese-inspired spatial composition with an ink landscape",
     "intendedAudience": "Readers who prefer a quiet portfolio",
-    "references": [],
-    "scope": "Original concept",
+    "references": [
+      "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://www.pentagram.com/work",
+      "https://pudding.cool/",
+      "https://www.nngroup.com/articles/ux-design-portfolios/"
+    ],
+    "scope": "Full website",
     "routes": [
       {
-        "label": "Home",
-        "path": "index.html"
+        "path": "index.html",
+        "label": "Home"
+      },
+      {
+        "path": "mist.html",
+        "label": "Mist"
+      },
+      {
+        "path": "water.html",
+        "label": "Water"
+      },
+      {
+        "path": "stone.html",
+        "label": "Stone"
+      },
+      {
+        "path": "journal.html",
+        "label": "Journal"
       }
     ],
     "thumbs": {
       "desktop": "thumb-desktop.webp",
-      "mobile": "thumb-mobile.webp"
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
     },
+    "interior": "interior-desktop.png",
+    "interiorRoute": 1,
+    "task": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
     "sector": "Design",
     "keywords": ""
   }

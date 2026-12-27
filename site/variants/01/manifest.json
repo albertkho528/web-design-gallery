@@ -6,7 +6,7 @@
   "goal": "Explain research",
   "strengths": "Clear evidence and context",
   "tradeoffs": "Longer reading time",
-  "rationale": "A numbered file keeps each finding beside the question that motivated it.",
+  "rationale": "Pair a finding with a seminar prompt to file a qualified interpretation.",
   "desktop": "desktop.png",
   "purpose": "Research",
   "industry": "Finance",
@@ -27,16 +27,40 @@
   "schemaVersion": 2,
   "description": "Editorial",
   "intendedAudience": "Researchers",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/01"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Contents",
       "path": "index.html"
+    },
+    {
+      "label": "Methods",
+      "path": "methods.html"
+    },
+    {
+      "label": "Findings",
+      "path": "findings.html"
+    },
+    {
+      "label": "Annotate",
+      "path": "annotate.html"
+    },
+    {
+      "label": "Notes",
+      "path": "notes.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Pair a finding with a seminar prompt to file a qualified interpretation."
 }

@@ -1,0 +1,76 @@
+{
+  "id": "11",
+  "features": [
+    "Questionnaire",
+    "Journey",
+    "Brief"
+  ],
+  "flow": "Trace one visitor from the first click to a useful reply. The board turns three design decisions into a testable website brief.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "journey.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "materials.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "launch.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "brief.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "journey.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "materials.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "launch.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "brief.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

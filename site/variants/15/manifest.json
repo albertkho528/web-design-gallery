@@ -5,7 +5,7 @@
   "style": "Product",
   "strengths": "Transparent scope · Editable enquiry",
   "tradeoffs": "Requires a selection before a useful brief",
-  "rationale": "A live summary makes proposed deliverables comparable without suggesting unverified rates.",
+  "rationale": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate.",
   "goal": "Plan a website",
   "desktop": "desktop.png",
   "purpose": "Services",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Compact lavender configurator with diagram icons",
   "intendedAudience": "Buyers comparing website options",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "format.html",
+      "label": "Format"
+    },
+    {
+      "path": "inventory.html",
+      "label": "Inventory"
+    },
+    {
+      "path": "delivery.html",
+      "label": "Delivery"
+    },
+    {
+      "path": "scope.html",
+      "label": "Scope"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Move from a sample package to a screen inventory and an acceptance checklist. Keep a local copy for a future estimate."
 }

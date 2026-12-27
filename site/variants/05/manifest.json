@@ -6,7 +6,7 @@
   "goal": "Compare evidence",
   "strengths": "Compares tested specifications and results",
   "tradeoffs": "More technical language",
-  "rationale": "Switching the research question changes both the graphic and its interpretation.",
+  "rationale": "Compare hypothetical transaction charges at a chosen rate versus 25 bp.",
   "desktop": "desktop.png",
   "purpose": "Research",
   "industry": "Finance",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Dashboard",
   "intendedAudience": "Analysts",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://carbondesignsystem.com/data-visualization/chart-types/",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/05"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Desk",
       "path": "index.html"
+    },
+    {
+      "label": "Model log",
+      "path": "model-log.html"
+    },
+    {
+      "label": "Backtest",
+      "path": "backtest.html"
+    },
+    {
+      "label": "Cost lab",
+      "path": "cost-lab.html"
+    },
+    {
+      "label": "Report",
+      "path": "report.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Compare hypothetical transaction charges at a chosen rate versus 25 bp."
 }

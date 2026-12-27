@@ -1,0 +1,75 @@
+{
+  "id": "10",
+  "features": [
+    "Drawing layer control and spacing slider",
+    "Compute track widths and draw a scaled example with margins and gutters."
+  ],
+  "flow": "Compute track widths and draw a scaled example with margins and gutters.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "layer-key.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "grid-specs.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "size-a-grid.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "dimensions.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "layer-key.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "grid-specs.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "size-a-grid.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "dimensions.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

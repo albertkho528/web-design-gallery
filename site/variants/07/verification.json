@@ -1,0 +1,75 @@
+{
+  "id": "07",
+  "features": [
+    "Numeric file switching",
+    "Match claims to evidence and review the reason for a pass or mismatch."
+  ],
+  "flow": "Match claims to evidence and review the reason for a pass or mismatch.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "research-md.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "build-md.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "run-check.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "log.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "research-md.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "build-md.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "run-check.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "log.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

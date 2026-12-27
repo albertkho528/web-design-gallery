@@ -1,0 +1,76 @@
+{
+  "id": "16",
+  "features": [
+    "Section links",
+    "Shipyard",
+    "Logbook"
+  ],
+  "flow": "Follow the harbor story through three decisions. In this fictional companion to Market Lab, a yard must bridge the gap between finishing a ship and collecting the final invoice.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "shipyard.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "tide.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "settlement.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "logbook.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "shipyard.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "tide.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "settlement.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "logbook.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

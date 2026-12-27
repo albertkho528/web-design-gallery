@@ -1,0 +1,76 @@
+{
+  "id": "20",
+  "features": [
+    "Project switcher",
+    "Mist",
+    "Journal"
+  ],
+  "flow": "Choose a question at each stop. The journal gathers your three questions into a quiet reading exercise you can take away.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "mist.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "water.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "stone.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "journal.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "mist.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "water.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "stone.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "journal.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

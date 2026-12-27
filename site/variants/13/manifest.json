@@ -5,7 +5,7 @@
   "style": "Editorial",
   "strengths": "Clear attribution · Detailed project notes",
   "tradeoffs": "Subdued calls to action",
-  "rationale": "A numbered contents rail lets readers inspect methods and responsibilities at their own pace.",
+  "rationale": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review.",
   "goal": "Introduce yourself",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Navy and brass editorial layout with a persistent contents rail",
   "intendedAudience": "Organizations evaluating a potential collaborator",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "mandate.html",
+      "label": "Mandate"
+    },
+    {
+      "path": "evidence.html",
+      "label": "Evidence"
+    },
+    {
+      "path": "interview.html",
+      "label": "Interview"
+    },
+    {
+      "path": "agenda.html",
+      "label": "Agenda"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Prepare a focused portfolio conversation. Separate individual responsibilities from team outcomes, then take a short agenda into the review."
 }

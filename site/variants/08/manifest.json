@@ -5,7 +5,7 @@
   "style": "Product",
   "strengths": "Immediate hands-on example · Clear cash flow comparison",
   "tradeoffs": "Gives the simulation more space than other projects",
-  "rationale": "Visitors can explore one concrete finance decision before reading the broader portfolio.",
+  "rationale": "Run a position settlement and compare it with the 70% stress example.",
   "goal": "Teach a concept",
   "desktop": "desktop.png",
   "purpose": "Education",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Bright product showcase with an embedded scenario",
   "intendedAudience": "Students and product teams",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://pudding.cool/",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/08"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Harbor",
       "path": "index.html"
+    },
+    {
+      "label": "Borrower",
+      "path": "borrower.html"
+    },
+    {
+      "label": "Lesson",
+      "path": "lesson.html"
+    },
+    {
+      "label": "Run scenario",
+      "path": "run-scenario.html"
+    },
+    {
+      "label": "Settlement",
+      "path": "settlement.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Run a position settlement and compare it with the 70% stress example."
 }

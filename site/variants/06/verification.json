@@ -1,0 +1,75 @@
+{
+  "id": "06",
+  "features": [
+    "Rotatable line sculpture and project dialogs",
+    "Pair purpose with a three-swatch color direction and hex values."
+  ],
+  "flow": "Pair purpose with a three-swatch color direction and hex values.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "selected-builds.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "objects.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "art-direction.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "brief.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "selected-builds.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "objects.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "art-direction.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "brief.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

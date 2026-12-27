@@ -1,0 +1,75 @@
+{
+  "id": "03",
+  "features": [
+    "Original project disclosures",
+    "Combine a project-specific question and follow-up into an unsent note."
+  ],
+  "flow": "Combine a project-specific question and follow-up into an unsent note.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "web-work.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "finance.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "conversation.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "draft.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "web-work.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "finance.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "conversation.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "draft.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

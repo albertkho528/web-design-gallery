@@ -5,7 +5,7 @@
   "style": "Editorial",
   "strengths": "Scannable contents · Expandable briefs",
   "tradeoffs": "Denser first view",
-  "rationale": "A lead story puts the research question first while side columns surface other disciplines.",
+  "rationale": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading.",
   "goal": "Explain research",
   "desktop": "desktop.png",
   "purpose": "Research",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Newsprint magazine with an illustrated lead",
   "intendedAudience": "Readers interested in method and context",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "method.html",
+      "label": "Method"
+    },
+    {
+      "path": "dispatch.html",
+      "label": "Dispatch"
+    },
+    {
+      "path": "design.html",
+      "label": "Design"
+    },
+    {
+      "path": "clippings.html",
+      "label": "Clippings"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Read the three features below, mark passages worth keeping and assemble a personal edition for offline reading."
 }

@@ -135,17 +135,18 @@ function compare(){
   if(!box.open)box.showModal();
 }
 function routeHash(x,i){return '#design-'+x.id+(i?'/'+(i+1):'')}
-function displayRoute(i,link=true){
+function displayRoute(i,link=true,state=""){
   const x=current;
   const item=x.routes[i];
   byId('route').value=String(i);
-  byId('full').href=path(x)+item.path;
-  byId('permalink').href=routeHash(x,i);
+  byId('full').href=path(x)+item.path+(state?'#'+state:'');
+  const hash=routeHash(x,i)+(state?'/'+state:'');
+  byId('permalink').href=hash;
   text('linkStatus','');
-  if(link)updateHash(routeHash(x,i));
+  if(link)updateHash(hash);
 }
-function jump(i,link=true){
-  displayRoute(i,link);
+function jump(i,link=true,state=""){
+  displayRoute(i,link,state);
   frame.src=byId('full').href;
 }
 byId('route').onchange=e=>jump(Number(e.target.value));
@@ -155,27 +156,31 @@ on('permalink',async e=>{
   catch{text('linkStatus','Copy the address bar')}
 });
 byId('permalink').textContent='Copy link';
+function numericState(x,i,raw){
+  return Number(x.id)<=10&&i>=3&&/^\d{1,6}(?:\.\d{1,2})?(?:,\d{1,6}(?:\.\d{1,2})?){1,3}$/.test(raw)?raw:'';
+}
+const routePath=u=>u.pathname.replace(/(?:index)?\.html$/,'').replace(/\/$/,'');
 function syncRoute(){
   if(!viewer.open||!current)return;
   try{
     const here=new URL(frame.contentWindow.location.href);
     const i=current.routes.findIndex(r=>{
       const target=new URL(path(current)+r.path,location.href);
-      return here.pathname.replace(/index\.html$/,'')===target.pathname.replace(/index\.html$/,'')&&here.hash===target.hash&&here.search===target.search;
+      return routePath(here)===routePath(target)&&(!target.hash||here.hash===target.hash)&&here.search===target.search;
     });
-    if(i>=0&&String(i)!==byId('route').value)displayRoute(i);
+    if(i>=0)displayRoute(i,true,numericState(current,i,here.hash.slice(1)));
   }catch{/* Direct file URLs may isolate documents. The explicit selector still works. */}
 }
 frame.onload=()=>{
   syncRoute();
   try{frame.contentWindow.addEventListener('hashchange',syncRoute);frame.contentWindow.addEventListener('popstate',syncRoute)}catch{}
 };
-function preview(x,link=true,i=0){
+function preview(x,link=true,i=0,state=""){
   current=x;
   text('heading',x.title);frame.title='Interactive preview of '+x.title;
   byId('routeBar').hidden=x.routes.length<2;
   byId('route').replaceChildren(...x.routes.map((r,n)=>new Option(r.label,String(n))));
-  jump(i,link);
+  jump(i,link,numericState(x,i,state));
   mark(byId('saveCurrent'),x);
   if(!viewer.open)viewer.showModal();
   size(innerWidth<760||grid.classList.contains('phone'));
@@ -185,9 +190,9 @@ function updateHash(hash){
   try{history.replaceState(null,'',location.href.split('#')[0]+hash)}catch{}
 }
 function route(){
-  const [id,num]=location.hash.replace(/^#design-/,'').split('/');
+  const [id,num,state]=location.hash.replace(/^#design-/,'').split('/');
   const x=lookup.get(id);
-  if(x)preview(x,false,x.routes[Number(num)-1]?Number(num)-1:0);
+  if(x)preview(x,false,x.routes[Number(num)-1]?Number(num)-1:0,state);
   else if(viewer.open)viewer.close();
 }
 viewer.onclose=()=>{

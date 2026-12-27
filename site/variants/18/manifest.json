@@ -5,7 +5,7 @@
   "style": "Playful",
   "strengths": "Memorable mascot · Fast project switching",
   "tradeoffs": "Less formal tone",
-  "rationale": "A friendly computer guides visitors from a short introduction to one project at a time.",
+  "rationale": "Open a desk drawer, try a challenge and collect a note for each solved puzzle. You can retry every experiment.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Playful illustrated desktop with a project switcher",
   "intendedAudience": "Creative teams and curious learners",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "forecast.html",
+      "label": "Forecast"
+    },
+    {
+      "path": "harbor.html",
+      "label": "Harbor"
+    },
+    {
+      "path": "workshop.html",
+      "label": "Workshop"
+    },
+    {
+      "path": "notebook.html",
+      "label": "Notebook"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Open a desk drawer, try a challenge and collect a note for each solved puzzle. You can retry every experiment."
 }

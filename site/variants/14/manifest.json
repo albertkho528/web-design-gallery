@@ -5,7 +5,7 @@
   "style": "Collage",
   "strengths": "High visual recognition · Fast case switching",
   "tradeoffs": "One project visible at a time",
-  "rationale": "Each case pairs an original poster with a practical design or research question.",
+  "rationale": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,42 @@
   "schemaVersion": 2,
   "description": "Oversized grotesque headlines and graphic poster carousel",
   "intendedAudience": "Creative teams looking for work samples",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://www.pentagram.com/work",
+    "https://pudding.cool/",
+    "https://www.nngroup.com/articles/ux-design-portfolios/"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
-      "path": "index.html"
+      "path": "index.html",
+      "label": "Home"
+    },
+    {
+      "path": "posters.html",
+      "label": "Posters"
+    },
+    {
+      "path": "crop.html",
+      "label": "Crop"
+    },
+    {
+      "path": "type.html",
+      "label": "Type"
+    },
+    {
+      "path": "art-brief.html",
+      "label": "Art Brief"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Pull a poster from the carousel, try a new crop and set the lettering. Take the finished direction sheet into a creative review."
 }

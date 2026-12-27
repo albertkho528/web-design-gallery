@@ -1,0 +1,75 @@
+{
+  "id": "02",
+  "features": [
+    "Full and partial recovery controls",
+    "Adjust holding size and recovery to calculate cash and loss against purchase price."
+  ],
+  "flow": "Adjust holding size and recovery to calculate cash and loss against purchase price.",
+  "views": [
+    {
+      "width": 390,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "money-desk.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "glossary.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "calculator.html",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "statement.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "index.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "money-desk.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "glossary.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "calculator.html",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "path": "statement.html",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

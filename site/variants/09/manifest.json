@@ -5,7 +5,7 @@
   "style": "Bento",
   "strengths": "Topic filters · All project types visible together",
   "tradeoffs": "Less space for long summaries",
-  "rationale": "Distinctive tiles make each discipline easy to find again.",
+  "rationale": "Generate a project-specific review check from a visitor goal.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Graphic Bento with oversized symbols",
   "intendedAudience": "Visual browsers and small businesses",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.pentagram.com/work",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/09"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "All work",
       "path": "index.html"
+    },
+    {
+      "label": "Finance shelf",
+      "path": "finance-shelf.html"
+    },
+    {
+      "label": "Web shelf",
+      "path": "web-shelf.html"
+    },
+    {
+      "label": "Pick a project",
+      "path": "pick-a-project.html"
+    },
+    {
+      "label": "Review",
+      "path": "review.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Generate a project-specific review check from a visitor goal."
 }

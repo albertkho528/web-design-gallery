@@ -5,7 +5,7 @@
   "style": "Blueprint",
   "strengths": "Interactive diagram · Readable project specification",
   "tradeoffs": "Diagram needs vertical room on small screens",
-  "rationale": "The active drawing layer and the project note change together, linking spatial exploration to real work.",
+  "rationale": "Compute track widths and draw a scaled example with margins and gutters.",
   "goal": "Explore projects",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Cobalt drafting sheet with exploded project layers",
   "intendedAudience": "Engineering teams and technically curious clients",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.ibm.com/design/language/2x-grid/",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/10"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Drawing",
       "path": "index.html"
+    },
+    {
+      "label": "Layer key",
+      "path": "layer-key.html"
+    },
+    {
+      "label": "Grid specs",
+      "path": "grid-specs.html"
+    },
+    {
+      "label": "Size a grid",
+      "path": "size-a-grid.html"
+    },
+    {
+      "label": "Dimensions",
+      "path": "dimensions.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Compute track widths and draw a scaled example with margins and gutters."
 }

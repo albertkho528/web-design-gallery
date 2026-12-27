@@ -5,7 +5,7 @@
   "style": "Terminal",
   "strengths": "Fast project switching · Inline case notes",
   "tradeoffs": "Command-line styling may feel specialized",
-  "rationale": "A persistent directory lets readers compare project files without losing their place.",
+  "rationale": "Match claims to evidence and review the reason for a pass or mismatch.",
   "goal": "Explain research",
   "desktop": "desktop.png",
   "purpose": "Research",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Dark terminal with a keyboard-driven file list",
   "intendedAudience": "Technical recruiters and research readers",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://primer.style/product/components/tree-view/",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/07"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "~/home",
       "path": "index.html"
+    },
+    {
+      "label": "research.md",
+      "path": "research-md.html"
+    },
+    {
+      "label": "build.md",
+      "path": "build-md.html"
+    },
+    {
+      "label": "run check",
+      "path": "run-check.html"
+    },
+    {
+      "label": "log",
+      "path": "log.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Match claims to evidence and review the reason for a pass or mismatch."
 }

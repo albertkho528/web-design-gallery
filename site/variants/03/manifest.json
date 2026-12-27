@@ -6,7 +6,7 @@
   "goal": "Introduce yourself",
   "strengths": "Fast introduction and optional detail",
   "tradeoffs": "Project evidence starts collapsed",
-  "rationale": "A personal wordmark and short introduction make the first impression. Expand only the relevant projects.",
+  "rationale": "Combine a project-specific question and follow-up into an unsent note.",
   "desktop": "desktop.png",
   "purpose": "Portfolio",
   "industry": "Professional services",
@@ -27,16 +27,41 @@
   "schemaVersion": 2,
   "description": "Minimal",
   "intendedAudience": "Recruiters",
-  "references": [],
-  "scope": "Original concept",
+  "references": [
+    "https://www.pentagram.com/work",
+    "https://www.w3.org/WAI/tutorials/forms/multi-page/",
+    "https://design-system.service.gov.uk/patterns/check-answers/",
+    "https://github.com/albertkho528/web-design-gallery/tree/844b95bc87131f4c229c15c6a5eb7b89e1543cbe/site/variants/03"
+  ],
+  "scope": "Full website",
   "routes": [
     {
-      "label": "Home",
+      "label": "Index",
       "path": "index.html"
+    },
+    {
+      "label": "Web work",
+      "path": "web-work.html"
+    },
+    {
+      "label": "Finance",
+      "path": "finance.html"
+    },
+    {
+      "label": "Conversation",
+      "path": "conversation.html"
+    },
+    {
+      "label": "Draft",
+      "path": "draft.html"
     }
   ],
   "thumbs": {
     "desktop": "thumb-desktop.webp",
-    "mobile": "thumb-mobile.webp"
-  }
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  },
+  "interior": "interior-desktop.png",
+  "interiorRoute": 1,
+  "task": "Combine a project-specific question and follow-up into an unsent note."
 }
