@@ -3,17 +3,17 @@
   "title": "Porchlight File",
   "audience": "First-time buyers",
   "style": "Illustrated field notebook",
-  "goal": "Rehearse an inspection package",
+  "goal": "Question queue",
   "strengths": "Shows package boundaries in plain language",
   "tradeoffs": "Cannot evaluate condition",
-  "rationale": "The notebook separates visible observations from questions for a later discussion.",
+  "rationale": "Request lists work best when an observation stays attached to its room",
   "sector": "Construction and property",
   "subsector": "Home inspection",
-  "intent": "Rehearse an inspection package",
-  "visual": "Illustrated field notebook / fffdf3 243948 963f22 ffffff f3e4bf",
-  "layout": "Tabbed field book with a preparation checklist",
-  "interaction": "Check preparation tasks and estimate report discussion time",
-  "motion": "Subtle",
+  "intent": "Queue prewritten questions by room and reconcile unresolved preparation with discussion time",
+  "visual": "Ring-bound inspection notebook with shared readiness ticks and room tabs / fff3d9 45301f 824016 ffffff f4d39d Georgia",
+  "layout": "Ring-bound inspection notebook with shared readiness ticks and room tabs",
+  "interaction": "Queue prewritten questions by room and reconcile unresolved preparation with discussion time",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://support.homegauge.com/en/articles/14831372-setup-and-manage-crl-create-request-list",
+      "takeaway": "Request lists work best when an observation stays attached to its room"
     }
   ],
   "desktop": "desktop.png",
@@ -34,12 +38,12 @@
   "collection": "Business collections",
   "industry": "Home inspection",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "What goes in the report?"
+      "label": "Preparation book"
     },
     {
       "path": "index.html#browse",
@@ -47,7 +51,7 @@
     },
     {
       "path": "index.html#guide",
-      "label": "Before a visit"
+      "label": "Room tabs"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Try a package"
+      "label": "Question queue"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Discussion outline",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Discussion plan",
+      "label": "Preparation sheet",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://support.homegauge.com/en/articles/14831372-setup-and-manage-crl-create-request-list"
   ],
   "visualLanguage": "Illustrated field notebook",
   "density": "Medium",
-  "desktopNotes": "Tabbed field book with a preparation checklist · Check preparation tasks and estimate report discussion time",
-  "mobileNotes": "Check the brief file view and the what goes in the report? controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Check preparation tasks and estimate report discussion time",
+  "desktopNotes": "Ring-bound inspection notebook with shared readiness ticks and room tabs",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Queue prewritten questions by room and reconcile unresolved preparation with discussion time",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

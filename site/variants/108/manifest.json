@@ -3,17 +3,17 @@
   "title": "Hinge House",
   "audience": "Owners staying in place",
   "style": "Graph paper workshop",
-  "goal": "Phase a remodel",
+  "goal": "Sequence board",
   "strengths": "Makes disruption explicit",
   "tradeoffs": "Sequential blocks assume no overlap",
-  "rationale": "An illustrated room scope lets households weigh access before talking finishes.",
+  "rationale": "Room planning should show how the rest of the house remains usable",
   "sector": "Construction and property",
   "subsector": "Renovation",
-  "intent": "Phase a remodel",
-  "visual": "Graph paper workshop / faf5ed 37231d b73319 ffffff f1d6c2",
-  "layout": "Room sketchbook over a sequence of work cards",
-  "interaction": "Set room count and occupancy to model work blocks",
-  "motion": "Subtle",
+  "intent": "Order several renovations, change occupancy without losing the sequence and read non-overlapping weekly access notes",
+  "visual": "Stacked cutaway rooms with moveable work blocks / f5ede6 452519 953e26 ffffff ecd2ba Arial",
+  "layout": "Stacked cutaway rooms with moveable work blocks",
+  "interaction": "Order several renovations, change occupancy without losing the sequence and read non-overlapping weekly access notes",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.neilkelly.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.ikea.com/us/en/customer-service/knowledge/articles/42b5fc4f-4ccc-4fca-94f9-00fe5b4bb336.html",
+      "takeaway": "Room planning should show how the rest of the house remains usable"
     }
   ],
   "desktop": "desktop.png",
@@ -34,12 +38,12 @@
   "collection": "Business collections",
   "industry": "Renovation",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "One room at a time."
+      "label": "House section"
     },
     {
       "path": "index.html#browse",
@@ -47,7 +51,7 @@
     },
     {
       "path": "index.html#guide",
-      "label": "Work sequence"
+      "label": "Living plan"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Phase the work"
+      "label": "Sequence board"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Review access",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Occupancy sketch",
+      "label": "Household calendar",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.neilkelly.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.ikea.com/us/en/customer-service/knowledge/articles/42b5fc4f-4ccc-4fca-94f9-00fe5b4bb336.html"
   ],
   "visualLanguage": "Graph paper workshop",
   "density": "Medium",
-  "desktopNotes": "Room sketchbook over a sequence of work cards · Set room count and occupancy to model work blocks",
-  "mobileNotes": "Check the galley reset view and the one room at a time. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Set room count and occupancy to model work blocks",
+  "desktopNotes": "Stacked cutaway rooms with moveable work blocks",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Order several renovations, change occupancy without losing the sequence and read non-overlapping weekly access notes",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

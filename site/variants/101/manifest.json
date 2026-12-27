@@ -3,17 +3,17 @@
   "title": "Strata Dept.",
   "audience": "Trade buyers",
   "style": "Technical cutaway",
-  "goal": "Estimate pack counts",
+  "goal": "Surface takeoff",
   "strengths": "Fast pack comparison",
   "tradeoffs": "Excludes actual substrate and waste allowances",
-  "rationale": "The section diagram links a material family to its ordering unit.",
+  "rationale": "A yield estimator should make the rounding unit visible next to each product",
   "sector": "Construction and property",
   "subsector": "Waterproofing supply",
-  "intent": "Estimate pack counts",
-  "visual": "Technical cutaway / f2f2eb 17282e e5ff54 17282e d6dfdc",
-  "layout": "Engineering plate with indexed stock table",
-  "interaction": "Area to whole packs and surplus by system",
-  "motion": "Subtle",
+  "intent": "Group measured surfaces by material before rounding whole packs and surplus",
+  "visual": "Indexed technical section and editable measurement lines / f3f4eb 172b28 17453c ffffff dee9e0 monospace",
+  "layout": "Indexed technical section and editable measurement lines",
+  "interaction": "Group measured surfaces by material before rounding whole packs and surplus",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.tremcosealants.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://schonox.sika.com/calculator/",
+      "takeaway": "A yield estimator should make the rounding unit visible next to each product"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Waterproofing supply",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Water out. Work on."
+      "label": "Section A"
     },
     {
       "path": "index.html#browse",
-      "label": "Stock index"
+      "label": "Material matrix"
     },
     {
       "path": "index.html#guide",
-      "label": "Ordering notes"
+      "label": "Measurement rules"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Count packs"
+      "label": "Surface takeoff"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Grouped quantities",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Sample pick list",
+      "label": "Yard pick list",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.tremcosealants.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://schonox.sika.com/calculator/"
   ],
   "visualLanguage": "Technical cutaway",
   "density": "Medium",
-  "desktopNotes": "Engineering plate with indexed stock table · Area to whole packs and surplus by system",
-  "mobileNotes": "Check the bond 18 view and the water out. work on. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Area to whole packs and surplus by system",
+  "desktopNotes": "Indexed technical section and editable measurement lines",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Group measured surfaces by material before rounding whole packs and surplus",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

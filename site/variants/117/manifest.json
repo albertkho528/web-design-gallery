@@ -3,17 +3,17 @@
   "title": "Rill & Grade",
   "audience": "Municipal project teams",
   "style": "Topographic atlas",
-  "goal": "Outline a feasibility study",
+  "goal": "Scope study",
   "strengths": "Makes an initial scope tangible",
   "tradeoffs": "Map is schematic and cannot support design",
-  "rationale": "Layered drawings show how the same corridor raises different questions.",
+  "rationale": "Sidecar narratives need explicit page controls and text distance ranges",
   "sector": "Construction and property",
   "subsector": "Civil engineering consultancy",
-  "intent": "Outline a feasibility study",
-  "visual": "Topographic atlas / eaf1ef 133d4a 064f66 ffffff d0e1de",
-  "layout": "Survey plate with indexed study layers",
-  "interaction": "Convert corridor length into study sheets and select consultation focus",
-  "motion": "Subtle",
+  "intent": "Split metres into bounded sheets and move through a consultation lens without relying on scroll",
+  "visual": "Linear corridor atlas with distance scale and paged narratives / dfeeea 16373c 135859 ffffff f5faf8 Georgia",
+  "layout": "Linear corridor atlas with distance scale and paged narratives",
+  "interaction": "Split metres into bounded sheets and move through a consultation lens without relying on scroll",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.arup.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://doc.esri.com/en/arcgis-storymaps/latest/author-and-share/add-sidecars.html",
+      "takeaway": "Sidecar narratives need explicit page controls and text distance ranges"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Civil engineering consultancy",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Start with the ground."
+      "label": "Corridor atlas"
     },
     {
       "path": "index.html#browse",
-      "label": "Study layers"
+      "label": "Document index"
     },
     {
       "path": "index.html#guide",
-      "label": "Field method"
+      "label": "Consultation lenses"
     },
     {
       "path": "index.html#view-1",
@@ -67,12 +71,12 @@
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Sheet reader",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Feasibility outline",
+      "label": "Study index",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.arup.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://doc.esri.com/en/arcgis-storymaps/latest/author-and-share/add-sidecars.html"
   ],
   "visualLanguage": "Topographic atlas",
   "density": "Medium",
-  "desktopNotes": "Survey plate with indexed study layers · Convert corridor length into study sheets and select consultation focus",
-  "mobileNotes": "Check the water edge view and the start with the ground. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Convert corridor length into study sheets and select consultation focus",
+  "desktopNotes": "Linear corridor atlas with distance scale and paged narratives",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Split metres into bounded sheets and move through a consultation lens without relying on scroll",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

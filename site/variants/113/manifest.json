@@ -3,17 +3,17 @@
   "title": "Westward Desk",
   "audience": "Buyers comparing neighborhoods",
   "style": "Newspaper property pages",
-  "goal": "Build a viewing shortlist",
+  "goal": "Trip preference",
   "strengths": "Supports a decision beyond list price",
   "tradeoffs": "No live maps or market data",
-  "rationale": "Putting travel time beside each listing makes the tradeoff legible before a viewing.",
+  "rationale": "Comparable listings need equivalent dimensions and separate links to their plans",
   "sector": "Construction and property",
   "subsector": "Real estate brokerage",
-  "intent": "Build a viewing shortlist",
-  "visual": "Newspaper property pages / fcfaf3 202820 9e361d ffffff e7e8da",
-  "layout": "Classified listings with side-by-side comparison",
-  "interaction": "Compare two homes then check a daily trip preference",
-  "motion": "Subtle",
+  "intent": "Swap either home, keep a travel threshold and choose a feasible viewing priority",
+  "visual": "Independent twin property pins with station walk scales / faf6e9 302d27 284b37 ffffff e1e4ce Georgia",
+  "layout": "Independent twin property pins with station walk scales",
+  "interaction": "Swap either home, keep a travel threshold and choose a feasible viewing priority",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.redfin.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.redfin.com/blog/why-floor-plans-matter/",
+      "takeaway": "Comparable listings need equivalent dimensions and separate links to their plans"
     }
   ],
   "desktop": "desktop.png",
@@ -34,12 +38,12 @@
   "collection": "Business collections",
   "industry": "Real estate brokerage",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "The walk home."
+      "label": "Pinned homes"
     },
     {
       "path": "index.html#browse",
@@ -47,7 +51,7 @@
     },
     {
       "path": "index.html#guide",
-      "label": "Buyer notes"
+      "label": "Viewing priorities"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Plan viewing"
+      "label": "Trip preference"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Walk comparison",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Viewing agenda",
+      "label": "Visit agenda",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.redfin.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.redfin.com/blog/why-floor-plans-matter/"
   ],
   "visualLanguage": "Newspaper property pages",
   "density": "Medium",
-  "desktopNotes": "Classified listings with side-by-side comparison · Compare two homes then check a daily trip preference",
-  "mobileNotes": "Check the aster row view and the the walk home. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Compare two homes then check a daily trip preference",
+  "desktopNotes": "Independent twin property pins with station walk scales",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Swap either home, keep a travel threshold and choose a feasible viewing priority",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

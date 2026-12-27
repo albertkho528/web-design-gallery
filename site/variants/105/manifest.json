@@ -3,17 +3,17 @@
   "title": "Loopdrop",
   "audience": "Renters and homeowners",
   "style": "Pop utility",
-  "goal": "Rehearse a service call",
+  "goal": "Visit calendar",
   "strengths": "Low effort symptom routing",
   "tradeoffs": "Routine jobs only",
-  "rationale": "A fixture-first menu lets residents describe a problem without naming a repair.",
+  "rationale": "A parts finder helps visitors identify the fixture before selecting a routine service window",
   "sector": "Construction and property",
   "subsector": "Plumbing",
-  "intent": "Rehearse a service call",
-  "visual": "Pop utility / e5f5ff 112871 153ec9 ffffff c1e7ff",
-  "layout": "Curved pipe mural with large issue shortcuts",
-  "interaction": "Select fixture, count and preferred visit window",
-  "motion": "Subtle",
+  "intent": "Queue fixtures in several rooms and move the visit while counting arrival once",
+  "visual": "Room directory with component key and proportional calendar blocks / ebffff 073b43 005466 ffffff bce8e2 Arial",
+  "layout": "Room directory with component key and proportional calendar blocks",
+  "interaction": "Queue fixtures in several rooms and move the visit while counting arrival once",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.mrrooter.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.kohler.com/en/support/find-a-service-part",
+      "takeaway": "A parts finder helps visitors identify the fixture before selecting a routine service window"
     }
   ],
   "desktop": "desktop.png",
@@ -34,16 +38,16 @@
   "collection": "Business collections",
   "industry": "Plumbing",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "What’s dripping?"
+      "label": "Routine visits"
     },
     {
       "path": "index.html#browse",
-      "label": "Fixtures"
+      "label": "Room directory"
     },
     {
       "path": "index.html#guide",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Try a visit"
+      "label": "Visit calendar"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Time allowance",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Practice visit card",
+      "label": "Editable visit card",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.mrrooter.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.kohler.com/en/support/find-a-service-part"
   ],
   "visualLanguage": "Pop utility",
   "density": "Medium",
-  "desktopNotes": "Curved pipe mural with large issue shortcuts · Select fixture, count and preferred visit window",
-  "mobileNotes": "Check the tap drip view and the what’s dripping? controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Select fixture, count and preferred visit window",
+  "desktopNotes": "Room directory with component key and proportional calendar blocks",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Queue fixtures in several rooms and move the visit while counting arrival once",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

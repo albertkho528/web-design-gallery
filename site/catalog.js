@@ -7266,17 +7266,17 @@ const catalog = [
     "title": "Strata Dept.",
     "audience": "Trade buyers",
     "style": "Technical cutaway",
-    "goal": "Estimate pack counts",
+    "goal": "Surface takeoff",
     "strengths": "Fast pack comparison",
     "tradeoffs": "Excludes actual substrate and waste allowances",
-    "rationale": "The section diagram links a material family to its ordering unit.",
+    "rationale": "A yield estimator should make the rounding unit visible next to each product",
     "sector": "Construction & property",
     "subsector": "Waterproofing supply",
-    "intent": "Estimate pack counts",
-    "visual": "Technical cutaway / f2f2eb 17282e e5ff54 17282e d6dfdc",
-    "layout": "Engineering plate with indexed stock table",
-    "interaction": "Area to whole packs and surplus by system",
-    "motion": "Subtle",
+    "intent": "Group measured surfaces by material before rounding whole packs and surplus",
+    "visual": "Indexed technical section and editable measurement lines / f3f4eb 172b28 17453c ffffff dee9e0 monospace",
+    "layout": "Indexed technical section and editable measurement lines",
+    "interaction": "Group measured surfaces by material before rounding whole packs and surplus",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.tremcosealants.com/",
@@ -7289,6 +7289,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://schonox.sika.com/calculator/",
+        "takeaway": "A yield estimator should make the rounding unit visible next to each product"
       }
     ],
     "desktop": "desktop.png",
@@ -7297,20 +7301,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Waterproofing supply",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Water out. Work on."
+        "label": "Section A"
       },
       {
         "path": "index.html#browse",
-        "label": "Stock index"
+        "label": "Material matrix"
       },
       {
         "path": "index.html#guide",
-        "label": "Ordering notes"
+        "label": "Measurement rules"
       },
       {
         "path": "index.html#view-1",
@@ -7326,16 +7330,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Count packs"
+        "label": "Surface takeoff"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Grouped quantities",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Sample pick list",
+        "label": "Yard pick list",
         "requiresDraft": true
       }
     ],
@@ -7347,14 +7351,15 @@ const catalog = [
     "references": [
       "https://www.tremcosealants.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://schonox.sika.com/calculator/"
     ],
     "visualLanguage": "Technical cutaway",
     "density": "Medium",
-    "desktopNotes": "Engineering plate with indexed stock table · Area to whole packs and surplus by system",
-    "mobileNotes": "Check the bond 18 view and the water out. work on. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Area to whole packs and surplus by system",
+    "desktopNotes": "Indexed technical section and editable measurement lines",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Group measured surfaces by material before rounding whole packs and surplus",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7367,17 +7372,17 @@ const catalog = [
     "title": "Alder & Eave",
     "audience": "Families building on their own land",
     "style": "Woodcut landscape",
-    "goal": "Prepare a home brief",
+    "goal": "Studio layer",
     "strengths": "Readable room and land tradeoffs",
     "tradeoffs": "Limited to three starter footprints",
-    "rationale": "The landscape sets a rural context before the family chooses rooms and a site condition.",
+    "rationale": "Room counts and parcel shape can organize a plan atlas ahead of exterior renderings",
     "sector": "Construction & property",
     "subsector": "Residential contractor",
-    "intent": "Prepare a home brief",
-    "visual": "Woodcut landscape / f7f1e5 233e32 294b38 fff9ec e6decb",
-    "layout": "Full landscape panorama and home folio",
-    "interaction": "Choose a base home and size a studio extension",
-    "motion": "Subtle",
+    "intent": "Compare original and extended enclosure areas while preserving unresolved survey status",
+    "visual": "Measured floor plate with room index and optional studio layer / f9f2df 332c17 79400f ffffff ebd6ae Georgia",
+    "layout": "Measured floor plate with room index and optional studio layer",
+    "interaction": "Compare original and extended enclosure areas while preserving unresolved survey status",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.lennar.com/",
@@ -7390,6 +7395,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.keystonecustomhome.com/find-your-home/floorplans/",
+        "takeaway": "Room counts and parcel shape can organize a plan atlas ahead of exterior renderings"
       }
     ],
     "desktop": "desktop.png",
@@ -7398,20 +7407,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Residential contractor",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Room to put down roots."
+        "label": "Plan atlas"
       },
       {
         "path": "index.html#browse",
-        "label": "House plans"
+        "label": "Room directory"
       },
       {
         "path": "index.html#guide",
-        "label": "How we build"
+        "label": "Site notes"
       },
       {
         "path": "index.html#view-1",
@@ -7427,16 +7436,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Shape a home"
+        "label": "Studio layer"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Footprint comparison",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Design meeting brief",
+        "label": "Design brief",
         "requiresDraft": true
       }
     ],
@@ -7448,14 +7457,15 @@ const catalog = [
     "references": [
       "https://www.lennar.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.keystonecustomhome.com/find-your-home/floorplans/"
     ],
     "visualLanguage": "Woodcut landscape",
     "density": "Medium",
-    "desktopNotes": "Full landscape panorama and home folio · Choose a base home and size a studio extension",
-    "mobileNotes": "Check the orchard view and the room to put down roots. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Choose a base home and size a studio extension",
+    "desktopNotes": "Measured floor plate with room index and optional studio layer",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Compare original and extended enclosure areas while preserving unresolved survey status",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7468,17 +7478,17 @@ const catalog = [
     "title": "Bayform",
     "audience": "Development teams",
     "style": "Industrial poster",
-    "goal": "Scope a tender",
+    "goal": "Tender matrix",
     "strengths": "Clear procurement milestones",
     "tradeoffs": "Less useful for small domestic work",
-    "rationale": "A project register connects building type to the procurement questions that change a bid.",
+    "rationale": "A phased project dossier connects access constraints to handovers",
     "sector": "Construction & property",
     "subsector": "Commercial builder",
-    "intent": "Scope a tender",
-    "visual": "Industrial poster / 181b1b f6f4e9 ff663d 161717 303534",
-    "layout": "Oversized masthead over a three-column project register",
-    "interaction": "Split gross area into bid packages by project type",
-    "motion": "Subtle",
+    "intent": "Distribute gross area by handover zone and reveal stage-specific open questions",
+    "visual": "Commercial project register with phased tender matrix / f4f4f0 222523 263b31 ffffff d6e1d9 Arial",
+    "layout": "Commercial project register with phased tender matrix",
+    "interaction": "Distribute gross area by handover zone and reveal stage-specific open questions",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.turnerconstruction.com/",
@@ -7491,6 +7501,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://fgspilcher.co.uk/project/barton-business-park/",
+        "takeaway": "A phased project dossier connects access constraints to handovers"
       }
     ],
     "desktop": "desktop.png",
@@ -7499,20 +7513,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Commercial builder",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Built in phases."
+        "label": "Project register"
       },
       {
         "path": "index.html#browse",
-        "label": "Projects"
+        "label": "Dossiers"
       },
       {
         "path": "index.html#guide",
-        "label": "Delivery stages"
+        "label": "Access constraints"
       },
       {
         "path": "index.html#view-1",
@@ -7528,16 +7542,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Frame a tender"
+        "label": "Tender matrix"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Handover schedule",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Tender agenda",
+        "label": "Bid register",
         "requiresDraft": true
       }
     ],
@@ -7549,14 +7563,15 @@ const catalog = [
     "references": [
       "https://www.turnerconstruction.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://fgspilcher.co.uk/project/barton-business-park/"
     ],
     "visualLanguage": "Industrial poster",
     "density": "Medium",
-    "desktopNotes": "Oversized masthead over a three-column project register · Split gross area into bid packages by project type",
-    "mobileNotes": "Check the pier exchange view and the built in phases. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Split gross area into bid packages by project type",
+    "desktopNotes": "Commercial project register with phased tender matrix",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Distribute gross area by handover zone and reveal stage-specific open questions",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7569,17 +7584,17 @@ const catalog = [
     "title": "Peakpost",
     "audience": "Household decision makers",
     "style": "Alpine field guide",
-    "goal": "Plan a roof survey",
+    "goal": "Survey checklist",
     "strengths": "Clear preparation list",
     "tradeoffs": "No material price comparison",
-    "rationale": "A roof silhouette helps owners describe their property without technical measurements.",
+    "rationale": "An exterior visualizer can distinguish roof profiles without suggesting access or a diagnosis",
     "sector": "Construction & property",
     "subsector": "Roofing",
-    "intent": "Plan a roof survey",
-    "visual": "Alpine field guide / fff9ec 32252b a63422 fff9ec f1dec6",
-    "layout": "Stamp-shaped roof study and service tabs",
-    "interaction": "Match roof profile and building height to survey notes",
-    "motion": "Subtle",
+    "intent": "Identify a sample profile and carry a dated observation and height-aware record request into a survey brief",
+    "visual": "Skyline selector with annotated ground elevations / dceaf6 152d47 183d71 ffffff ffffff Arial",
+    "layout": "Skyline selector with annotated ground elevations",
+    "interaction": "Identify a sample profile and carry a dated observation and height-aware record request into a survey brief",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.gaf.com/",
@@ -7592,6 +7607,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.gaf.com/en-us/plan-design/design-your-roof",
+        "takeaway": "An exterior visualizer can distinguish roof profiles without suggesting access or a diagnosis"
       }
     ],
     "desktop": "desktop.png",
@@ -7600,20 +7619,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Roofing",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Read your roof."
+        "label": "Ground guide"
       },
       {
         "path": "index.html#browse",
-        "label": "Roof types"
+        "label": "Profiles"
       },
       {
         "path": "index.html#guide",
-        "label": "Visit guide"
+        "label": "Building history"
       },
       {
         "path": "index.html#view-1",
@@ -7629,16 +7648,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Plan a survey"
+        "label": "Survey checklist"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Observation file",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Survey checklist",
+        "label": "Survey brief",
         "requiresDraft": true
       }
     ],
@@ -7650,14 +7669,15 @@ const catalog = [
     "references": [
       "https://www.gaf.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.gaf.com/en-us/plan-design/design-your-roof"
     ],
     "visualLanguage": "Alpine field guide",
     "density": "Medium",
-    "desktopNotes": "Stamp-shaped roof study and service tabs · Match roof profile and building height to survey notes",
-    "mobileNotes": "Check the clay tile view and the read your roof. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Match roof profile and building height to survey notes",
+    "desktopNotes": "Skyline selector with annotated ground elevations",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Identify a sample profile and carry a dated observation and height-aware record request into a survey brief",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7670,17 +7690,17 @@ const catalog = [
     "title": "Loopdrop",
     "audience": "Renters and homeowners",
     "style": "Pop utility",
-    "goal": "Rehearse a service call",
+    "goal": "Visit calendar",
     "strengths": "Low effort symptom routing",
     "tradeoffs": "Routine jobs only",
-    "rationale": "A fixture-first menu lets residents describe a problem without naming a repair.",
+    "rationale": "A parts finder helps visitors identify the fixture before selecting a routine service window",
     "sector": "Construction & property",
     "subsector": "Plumbing",
-    "intent": "Rehearse a service call",
-    "visual": "Pop utility / e5f5ff 112871 153ec9 ffffff c1e7ff",
-    "layout": "Curved pipe mural with large issue shortcuts",
-    "interaction": "Select fixture, count and preferred visit window",
-    "motion": "Subtle",
+    "intent": "Queue fixtures in several rooms and move the visit while counting arrival once",
+    "visual": "Room directory with component key and proportional calendar blocks / ebffff 073b43 005466 ffffff bce8e2 Arial",
+    "layout": "Room directory with component key and proportional calendar blocks",
+    "interaction": "Queue fixtures in several rooms and move the visit while counting arrival once",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.mrrooter.com/",
@@ -7693,6 +7713,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.kohler.com/en/support/find-a-service-part",
+        "takeaway": "A parts finder helps visitors identify the fixture before selecting a routine service window"
       }
     ],
     "desktop": "desktop.png",
@@ -7701,16 +7725,16 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Plumbing",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "What’s dripping?"
+        "label": "Routine visits"
       },
       {
         "path": "index.html#browse",
-        "label": "Fixtures"
+        "label": "Room directory"
       },
       {
         "path": "index.html#guide",
@@ -7730,16 +7754,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Try a visit"
+        "label": "Visit calendar"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Time allowance",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Practice visit card",
+        "label": "Editable visit card",
         "requiresDraft": true
       }
     ],
@@ -7751,14 +7775,15 @@ const catalog = [
     "references": [
       "https://www.mrrooter.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.kohler.com/en/support/find-a-service-part"
     ],
     "visualLanguage": "Pop utility",
     "density": "Medium",
-    "desktopNotes": "Curved pipe mural with large issue shortcuts · Select fixture, count and preferred visit window",
-    "mobileNotes": "Check the tap drip view and the what’s dripping? controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Select fixture, count and preferred visit window",
+    "desktopNotes": "Room directory with component key and proportional calendar blocks",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Queue fixtures in several rooms and move the visit while counting arrival once",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7771,17 +7796,17 @@ const catalog = [
     "title": "Flux Lane",
     "audience": "Small shop operators",
     "style": "Night circuit diagram",
-    "goal": "Map a lighting visit",
+    "goal": "Fixture schedule",
     "strengths": "Gives operators a handoff checklist",
     "tradeoffs": "No wiring or load design",
-    "rationale": "A routing diagram echoes the floor walk a shop manager would make.",
+    "rationale": "Lighting study tools use a spatial inventory before any detailed technical work",
     "sector": "Construction & property",
     "subsector": "Electrical",
-    "intent": "Map a lighting visit",
-    "visual": "Night circuit diagram / 11172d f6f6ff d8ff3b 151634 242d4c",
-    "layout": "Circuit board service rail with numbered nodes",
-    "interaction": "Count fixture groups and build a lighting audit agenda",
-    "motion": "Subtle",
+    "intent": "Multiply fixtures by repeated bays, schedule each space and group the walk by access period",
+    "visual": "Selectable retail floor map with equivalent list and trading overlay / fff3bf 27281d 232920 ffffff ffd531 Arial",
+    "layout": "Selectable retail floor map with equivalent list and trading overlay",
+    "interaction": "Multiply fixtures by repeated bays, schedule each space and group the walk by access period",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.mrelectric.com/",
@@ -7794,6 +7819,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.dialux.com/en-GB/indoor-lighting",
+        "takeaway": "Lighting study tools use a spatial inventory before any detailed technical work"
       }
     ],
     "desktop": "desktop.png",
@@ -7802,20 +7831,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Electrical",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Light the late shift."
+        "label": "Store audit"
       },
       {
         "path": "index.html#browse",
-        "label": "Spaces"
+        "label": "Space list"
       },
       {
         "path": "index.html#guide",
-        "label": "Walkthrough"
+        "label": "Walk sequence"
       },
       {
         "path": "index.html#view-1",
@@ -7831,16 +7860,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Map a visit"
+        "label": "Fixture schedule"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Trading overlay",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Lighting audit sheet",
+        "label": "Field sheet",
         "requiresDraft": true
       }
     ],
@@ -7852,14 +7881,15 @@ const catalog = [
     "references": [
       "https://www.mrelectric.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.dialux.com/en-GB/indoor-lighting"
     ],
     "visualLanguage": "Night circuit diagram",
     "density": "Medium",
-    "desktopNotes": "Circuit board service rail with numbered nodes · Count fixture groups and build a lighting audit agenda",
-    "mobileNotes": "Check the window bay view and the light the late shift. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Count fixture groups and build a lighting audit agenda",
+    "desktopNotes": "Selectable retail floor map with equivalent list and trading overlay",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Multiply fixtures by repeated bays, schedule each space and group the walk by access period",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7872,17 +7902,17 @@ const catalog = [
     "title": "Moss Parade",
     "audience": "Courtyard committees",
     "style": "Botanical collage",
-    "goal": "Draft a grounds calendar",
+    "goal": "Plan a season",
     "strengths": "Connects appearance to ongoing care",
     "tradeoffs": "Does not model local climate",
-    "rationale": "Changing the garden in place lets a committee compare the character of each care plan.",
+    "rationale": "Monthly garden notes tie maintenance to seasons rather than a single quote",
     "sector": "Construction & property",
     "subsector": "Landscaping",
-    "intent": "Draft a grounds calendar",
-    "visual": "Botanical collage / f4f6de 153d2b 18573b ffffee dbe9bf",
-    "layout": "Seasonal garden switcher with a maintenance journal",
-    "interaction": "Preview planting treatments and convert visits into crew hours",
-    "motion": "Subtle",
+    "intent": "Distribute visits across months and treatments, then reconcile seasonal and annual crew hours",
+    "visual": "Seasonal almanac with year grid and illustrated bed records / f5f4df 244529 37562b ffffff d9e5be Georgia",
+    "layout": "Seasonal almanac with year grid and illustrated bed records",
+    "interaction": "Distribute visits across months and treatments, then reconcile seasonal and annual crew hours",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.brightview.com/",
@@ -7895,6 +7925,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.rhs.org.uk/advice/in-month/october/trees-shrubs",
+        "takeaway": "Monthly garden notes tie maintenance to seasons rather than a single quote"
       }
     ],
     "desktop": "desktop.png",
@@ -7903,16 +7937,16 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Landscaping",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Keep a courtyard growing."
+        "label": "Garden year"
       },
       {
         "path": "index.html#browse",
-        "label": "Gardens"
+        "label": "Seasonal records"
       },
       {
         "path": "index.html#guide",
@@ -7936,12 +7970,12 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Workload ledger",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Season calendar",
+        "label": "Year calendar",
         "requiresDraft": true
       }
     ],
@@ -7953,14 +7987,15 @@ const catalog = [
     "references": [
       "https://www.brightview.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.rhs.org.uk/advice/in-month/october/trees-shrubs"
     ],
     "visualLanguage": "Botanical collage",
     "density": "Medium",
-    "desktopNotes": "Seasonal garden switcher with a maintenance journal · Preview planting treatments and convert visits into crew hours",
-    "mobileNotes": "Check the fern court view and the keep a courtyard growing. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Preview planting treatments and convert visits into crew hours",
+    "desktopNotes": "Seasonal almanac with year grid and illustrated bed records",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Distribute visits across months and treatments, then reconcile seasonal and annual crew hours",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -7973,17 +8008,17 @@ const catalog = [
     "title": "Hinge House",
     "audience": "Owners staying in place",
     "style": "Graph paper workshop",
-    "goal": "Phase a remodel",
+    "goal": "Sequence board",
     "strengths": "Makes disruption explicit",
     "tradeoffs": "Sequential blocks assume no overlap",
-    "rationale": "An illustrated room scope lets households weigh access before talking finishes.",
+    "rationale": "Room planning should show how the rest of the house remains usable",
     "sector": "Construction & property",
     "subsector": "Renovation",
-    "intent": "Phase a remodel",
-    "visual": "Graph paper workshop / faf5ed 37231d b73319 ffffff f1d6c2",
-    "layout": "Room sketchbook over a sequence of work cards",
-    "interaction": "Set room count and occupancy to model work blocks",
-    "motion": "Subtle",
+    "intent": "Order several renovations, change occupancy without losing the sequence and read non-overlapping weekly access notes",
+    "visual": "Stacked cutaway rooms with moveable work blocks / f5ede6 452519 953e26 ffffff ecd2ba Arial",
+    "layout": "Stacked cutaway rooms with moveable work blocks",
+    "interaction": "Order several renovations, change occupancy without losing the sequence and read non-overlapping weekly access notes",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.neilkelly.com/",
@@ -7996,6 +8031,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.ikea.com/us/en/customer-service/knowledge/articles/42b5fc4f-4ccc-4fca-94f9-00fe5b4bb336.html",
+        "takeaway": "Room planning should show how the rest of the house remains usable"
       }
     ],
     "desktop": "desktop.png",
@@ -8004,12 +8043,12 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Renovation",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "One room at a time."
+        "label": "House section"
       },
       {
         "path": "index.html#browse",
@@ -8017,7 +8056,7 @@ const catalog = [
       },
       {
         "path": "index.html#guide",
-        "label": "Work sequence"
+        "label": "Living plan"
       },
       {
         "path": "index.html#view-1",
@@ -8033,16 +8072,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Phase the work"
+        "label": "Sequence board"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Review access",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Occupancy sketch",
+        "label": "Household calendar",
         "requiresDraft": true
       }
     ],
@@ -8054,14 +8093,15 @@ const catalog = [
     "references": [
       "https://www.neilkelly.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.ikea.com/us/en/customer-service/knowledge/articles/42b5fc4f-4ccc-4fca-94f9-00fe5b4bb336.html"
     ],
     "visualLanguage": "Graph paper workshop",
     "density": "Medium",
-    "desktopNotes": "Room sketchbook over a sequence of work cards · Set room count and occupancy to model work blocks",
-    "mobileNotes": "Check the galley reset view and the one room at a time. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Set room count and occupancy to model work blocks",
+    "desktopNotes": "Stacked cutaway rooms with moveable work blocks",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Order several renovations, change occupancy without losing the sequence and read non-overlapping weekly access notes",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8074,17 +8114,17 @@ const catalog = [
     "title": "Soft Index",
     "audience": "Apartment dwellers",
     "style": "Modernist color study",
-    "goal": "Compose a room palette",
+    "goal": "Room lab",
     "strengths": "A visual way to describe taste",
     "tradeoffs": "No furniture sourcing",
-    "rationale": "An illustrated palette gives clients a concrete starting point for a remote room discussion.",
+    "rationale": "Related room previews need explicit colour names and uses in text",
     "sector": "Construction & property",
     "subsector": "Interior design",
-    "intent": "Compose a room palette",
-    "visual": "Modernist color study / fff2e7 462133 792c55 ffffff f3d9de",
-    "layout": "Gallery wall with interactive fabric studies",
-    "interaction": "Mix a palette with daylight and room size for a styling card",
-    "motion": "Subtle",
+    "intent": "Pin swatches by use, keep a textile and compare room light before sizing a card",
+    "visual": "Full-width textile wall and paired daylight studies / f9eef0 442133 6a2648 ffffff f0d8df Georgia",
+    "layout": "Full-width textile wall and paired daylight studies",
+    "interaction": "Pin swatches by use, keep a textile and compare room light before sizing a card",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.havenly.com/",
@@ -8097,6 +8137,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.benjaminmoore.com/en-us/color-overview/personal-color-viewer",
+        "takeaway": "Related room previews need explicit colour names and uses in text"
       }
     ],
     "desktop": "desktop.png",
@@ -8105,20 +8149,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Interior design",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Color, in good company."
+        "label": "Palette wall"
       },
       {
         "path": "index.html#browse",
-        "label": "Palettes"
+        "label": "Colour register"
       },
       {
         "path": "index.html#guide",
-        "label": "Studio notes"
+        "label": "Daylight notes"
       },
       {
         "path": "index.html#view-1",
@@ -8134,16 +8178,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Mix a room"
+        "label": "Room lab"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Pinned board",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Room recipe",
+        "label": "Styling card",
         "requiresDraft": true
       }
     ],
@@ -8155,14 +8199,15 @@ const catalog = [
     "references": [
       "https://www.havenly.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.benjaminmoore.com/en-us/color-overview/personal-color-viewer"
     ],
     "visualLanguage": "Modernist color study",
     "density": "Medium",
-    "desktopNotes": "Gallery wall with interactive fabric studies · Mix a palette with daylight and room size for a styling card",
-    "mobileNotes": "Check the apricot view and the color, in good company. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Mix a palette with daylight and room size for a styling card",
+    "desktopNotes": "Full-width textile wall and paired daylight studies",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Pin swatches by use, keep a textile and compare room light before sizing a card",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8175,17 +8220,17 @@ const catalog = [
     "title": "Line / Common",
     "audience": "Cultural organizations",
     "style": "Monochrome monograph",
-    "goal": "Prepare a cultural programme",
+    "goal": "Activity map",
     "strengths": "Puts spatial requirements beside a precedent",
     "tradeoffs": "Abstract for residential buyers",
-    "rationale": "The archive presents three different ways a public room can be shared.",
+    "rationale": "An archive should retain the visitor’s filter when reading a project",
     "sector": "Construction & property",
     "subsector": "Architecture",
-    "intent": "Prepare a cultural programme",
-    "visual": "Monochrome monograph / f8f8f6 191919 171717 ffffff e6e6e3",
-    "layout": "Asymmetric drawing archive with typographic project index",
-    "interaction": "Translate visitor groups into a concept programme",
-    "motion": "Subtle",
+    "intent": "Translate groups into connected activity spaces and unresolved design questions",
+    "visual": "Type-led civic archive with filtered precedents and adjacency strip / fcfbf8 181817 183ea6 ffffff e5edff Arial",
+    "layout": "Type-led civic archive with filtered precedents and adjacency strip",
+    "interaction": "Translate groups into connected activity spaces and unresolved design questions",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.snohetta.com/",
@@ -8198,6 +8243,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.oma.com/projects?tags=library",
+        "takeaway": "An archive should retain the visitor’s filter when reading a project"
       }
     ],
     "desktop": "desktop.png",
@@ -8206,20 +8255,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Architecture",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Rooms for public life."
+        "label": "Civic index"
       },
       {
         "path": "index.html#browse",
-        "label": "Archive"
+        "label": "Precedents"
       },
       {
         "path": "index.html#guide",
-        "label": "Method"
+        "label": "Process essay"
       },
       {
         "path": "index.html#view-1",
@@ -8235,16 +8284,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Write programme"
+        "label": "Activity map"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Spatial programme",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Programme study",
+        "label": "Studio sheet",
         "requiresDraft": true
       }
     ],
@@ -8256,14 +8305,15 @@ const catalog = [
     "references": [
       "https://www.snohetta.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.oma.com/projects?tags=library"
     ],
     "visualLanguage": "Monochrome monograph",
     "density": "Medium",
-    "desktopNotes": "Asymmetric drawing archive with typographic project index · Translate visitor groups into a concept programme",
-    "mobileNotes": "Check the lantern hall view and the rooms for public life. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Translate visitor groups into a concept programme",
+    "desktopNotes": "Type-led civic archive with filtered precedents and adjacency strip",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Translate groups into connected activity spaces and unresolved design questions",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8276,17 +8326,17 @@ const catalog = [
     "title": "Ledger Grove",
     "audience": "Owners of small portfolios",
     "style": "Quiet operations dashboard",
-    "goal": "Plan owner reporting",
+    "goal": "Reporting cadence",
     "strengths": "Sets expectations for repeat work",
     "tradeoffs": "Omits fees and leasing commissions",
-    "rationale": "A lightweight owner dashboard demonstrates what each reporting plan covers.",
+    "rationale": "Owner portals benefit from contextual exceptions beside each period statement",
     "sector": "Construction & property",
     "subsector": "Property management",
-    "intent": "Plan owner reporting",
-    "visual": "Quiet operations dashboard / eff4f6 122f40 13564d ffffff d7e6e7",
-    "layout": "Owner dashboard with expandable service register",
-    "interaction": "Translate unit count and reporting cadence into annual review load",
-    "motion": "Subtle",
+    "intent": "Keep an exception open across plan and cadence changes, reconciling annual records with meetings",
+    "visual": "Owner statement dashboard with exception drawer and period charts / f4f6fa 1a304c 1b4467 ffffff dce7f7 Arial",
+    "layout": "Owner statement dashboard with exception drawer and period charts",
+    "interaction": "Keep an exception open across plan and cadence changes, reconciling annual records with meetings",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.realpropertymgt.com/",
@@ -8299,6 +8349,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.buildium.com/features/property-owner-portal/",
+        "takeaway": "Owner portals benefit from contextual exceptions beside each period statement"
       }
     ],
     "desktop": "desktop.png",
@@ -8307,20 +8361,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Property management",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "A clearer month-end."
+        "label": "Owner statement"
       },
       {
         "path": "index.html#browse",
-        "label": "Service plans"
+        "label": "Plan ledger"
       },
       {
         "path": "index.html#guide",
-        "label": "Owner handbook"
+        "label": "Exceptions"
       },
       {
         "path": "index.html#view-1",
@@ -8336,16 +8390,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Model reporting"
+        "label": "Reporting cadence"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Year calendar",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Owner calendar",
+        "label": "Owner record",
         "requiresDraft": true
       }
     ],
@@ -8357,14 +8411,15 @@ const catalog = [
     "references": [
       "https://www.realpropertymgt.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.buildium.com/features/property-owner-portal/"
     ],
     "visualLanguage": "Quiet operations dashboard",
     "density": "Medium",
-    "desktopNotes": "Owner dashboard with expandable service register · Translate unit count and reporting cadence into annual review load",
-    "mobileNotes": "Check the essentials view and the a clearer month-end. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Translate unit count and reporting cadence into annual review load",
+    "desktopNotes": "Owner statement dashboard with exception drawer and period charts",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Keep an exception open across plan and cadence changes, reconciling annual records with meetings",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8377,17 +8432,17 @@ const catalog = [
     "title": "Brickberry",
     "audience": "Apartment seekers",
     "style": "Playful floor-plan atlas",
-    "goal": "Shortlist a rental tour",
+    "goal": "Move window",
     "strengths": "Quick comparison without registration",
     "tradeoffs": "Simulated inventory only",
-    "rationale": "A visible ceiling and drawn plans let renters narrow the list before rehearsing a visit.",
+    "rationale": "A price filter needs a visible match count and an easy exit from zero matches",
     "sector": "Construction & property",
     "subsector": "Rental leasing",
-    "intent": "Shortlist a rental tour",
-    "visual": "Playful floor-plan atlas / fff9ed 342153 6031a9 ffffff e8d9ff",
-    "layout": "Price filter over illustrated floor plans",
-    "interaction": "Filter by asking rent and test a move window against a monthly cap",
-    "motion": "Subtle",
+    "intent": "Filter flats, check a shared cap and reconcile opening month before drafting a tour agenda",
+    "visual": "Courtyard map with persistent rent filter rail / fff0ee 521837 8b184c ffffff f9cad4 Arial",
+    "layout": "Courtyard map with persistent rent filter rail",
+    "interaction": "Filter flats, check a shared cap and reconcile opening month before drafting a tour agenda",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.avaloncommunities.com/",
@@ -8400,6 +8455,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.apartments.com/blog/how-apartments.com-helps-you-find-the-perfect-fit",
+        "takeaway": "A price filter needs a visible match count and an easy exit from zero matches"
       }
     ],
     "desktop": "desktop.png",
@@ -8408,16 +8467,16 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Rental leasing",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Find your little corner."
+        "label": "Courtyard"
       },
       {
         "path": "index.html#browse",
-        "label": "Apartments"
+        "label": "All flats"
       },
       {
         "path": "index.html#guide",
@@ -8437,16 +8496,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Try a tour"
+        "label": "Move window"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Floor plan drawer",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Rental tour card",
+        "label": "Tour agenda",
         "requiresDraft": true
       }
     ],
@@ -8458,14 +8517,15 @@ const catalog = [
     "references": [
       "https://www.avaloncommunities.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.apartments.com/blog/how-apartments.com-helps-you-find-the-perfect-fit"
     ],
     "visualLanguage": "Playful floor-plan atlas",
     "density": "Medium",
-    "desktopNotes": "Price filter over illustrated floor plans · Filter by asking rent and test a move window against a monthly cap",
-    "mobileNotes": "Check the pip studio view and the find your little corner. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Filter by asking rent and test a move window against a monthly cap",
+    "desktopNotes": "Courtyard map with persistent rent filter rail",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Filter flats, check a shared cap and reconcile opening month before drafting a tour agenda",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8478,17 +8538,17 @@ const catalog = [
     "title": "Westward Desk",
     "audience": "Buyers comparing neighborhoods",
     "style": "Newspaper property pages",
-    "goal": "Build a viewing shortlist",
+    "goal": "Trip preference",
     "strengths": "Supports a decision beyond list price",
     "tradeoffs": "No live maps or market data",
-    "rationale": "Putting travel time beside each listing makes the tradeoff legible before a viewing.",
+    "rationale": "Comparable listings need equivalent dimensions and separate links to their plans",
     "sector": "Construction & property",
     "subsector": "Real estate brokerage",
-    "intent": "Build a viewing shortlist",
-    "visual": "Newspaper property pages / fcfaf3 202820 9e361d ffffff e7e8da",
-    "layout": "Classified listings with side-by-side comparison",
-    "interaction": "Compare two homes then check a daily trip preference",
-    "motion": "Subtle",
+    "intent": "Swap either home, keep a travel threshold and choose a feasible viewing priority",
+    "visual": "Independent twin property pins with station walk scales / faf6e9 302d27 284b37 ffffff e1e4ce Georgia",
+    "layout": "Independent twin property pins with station walk scales",
+    "interaction": "Swap either home, keep a travel threshold and choose a feasible viewing priority",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.redfin.com/",
@@ -8501,6 +8561,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.redfin.com/blog/why-floor-plans-matter/",
+        "takeaway": "Comparable listings need equivalent dimensions and separate links to their plans"
       }
     ],
     "desktop": "desktop.png",
@@ -8509,12 +8573,12 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Real estate brokerage",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "The walk home."
+        "label": "Pinned homes"
       },
       {
         "path": "index.html#browse",
@@ -8522,7 +8586,7 @@ const catalog = [
       },
       {
         "path": "index.html#guide",
-        "label": "Buyer notes"
+        "label": "Viewing priorities"
       },
       {
         "path": "index.html#view-1",
@@ -8538,16 +8602,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Plan viewing"
+        "label": "Trip preference"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Walk comparison",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Viewing agenda",
+        "label": "Visit agenda",
         "requiresDraft": true
       }
     ],
@@ -8559,14 +8623,15 @@ const catalog = [
     "references": [
       "https://www.redfin.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.redfin.com/blog/why-floor-plans-matter/"
     ],
     "visualLanguage": "Newspaper property pages",
     "density": "Medium",
-    "desktopNotes": "Classified listings with side-by-side comparison · Compare two homes then check a daily trip preference",
-    "mobileNotes": "Check the aster row view and the the walk home. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Compare two homes then check a daily trip preference",
+    "desktopNotes": "Independent twin property pins with station walk scales",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Swap either home, keep a travel threshold and choose a feasible viewing priority",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8579,17 +8644,17 @@ const catalog = [
     "title": "Solmere Quay",
     "audience": "Prospective residents and visitors",
     "style": "Coastal travel poster",
-    "goal": "Design a district walk",
+    "goal": "Plan a walk",
     "strengths": "Explains the public realm before sales",
     "tradeoffs": "No unit availability",
-    "rationale": "A district walk ties the homes to public spaces and amenities.",
+    "rationale": "Numbered trail stories should expose timing next to each destination",
     "sector": "Construction & property",
     "subsector": "New development",
-    "intent": "Design a district walk",
-    "visual": "Coastal travel poster / f7eddc 113e52 124d62 ffffff f2ceaa",
-    "layout": "Waterfront panorama with destination selector",
-    "interaction": "Build a timed preview route through a mixed-use neighborhood",
-    "motion": "Subtle",
+    "intent": "Set a gate and walking budget then find a feasible one-way stop and dwell period",
+    "visual": "Waterfront route list and optional illustrated stop map / 073d4f fff5df f7cb74 073d4f 13576c Arial",
+    "layout": "Waterfront route list and optional illustrated stop map",
+    "interaction": "Set a gate and walking budget then find a feasible one-way stop and dwell period",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.hudsonyardsnewyork.com/",
@@ -8602,6 +8667,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.nps.gov/tours/view.htm?id=38D0F31A-0EBF-C889-7CE6A071481F20B6",
+        "takeaway": "Numbered trail stories should expose timing next to each destination"
       }
     ],
     "desktop": "desktop.png",
@@ -8610,16 +8679,16 @@ const catalog = [
     "collection": "Business collections",
     "industry": "New development",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Meet the water."
+        "label": "Harbour walk"
       },
       {
         "path": "index.html#browse",
-        "label": "Destinations"
+        "label": "Stop stories"
       },
       {
         "path": "index.html#guide",
@@ -8643,12 +8712,12 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Time budget",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Quay itinerary",
+        "label": "Walking itinerary",
         "requiresDraft": true
       }
     ],
@@ -8660,14 +8729,15 @@ const catalog = [
     "references": [
       "https://www.hudsonyardsnewyork.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.nps.gov/tours/view.htm?id=38D0F31A-0EBF-C889-7CE6A071481F20B6"
     ],
     "visualLanguage": "Coastal travel poster",
     "density": "Medium",
-    "desktopNotes": "Waterfront panorama with destination selector · Build a timed preview route through a mixed-use neighborhood",
-    "mobileNotes": "Check the tide square view and the meet the water. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Build a timed preview route through a mixed-use neighborhood",
+    "desktopNotes": "Waterfront route list and optional illustrated stop map",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Set a gate and walking budget then find a feasible one-way stop and dwell period",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8680,17 +8750,17 @@ const catalog = [
     "title": "Castlot",
     "audience": "Site procurement teams",
     "style": "Warehouse docket",
-    "goal": "Prepare a dispatch request",
+    "goal": "Pallet docket",
     "strengths": "Ordering units and freight visible together",
     "tradeoffs": "Product suitability requires separate review",
-    "rationale": "A warehouse docket makes order multiples explicit before a request is prepared.",
+    "rationale": "Packing tables must distinguish per-piece weight and whole-pallet quantity",
     "sector": "Construction & property",
     "subsector": "Precast distribution",
-    "intent": "Prepare a dispatch request",
-    "visual": "Warehouse docket / f2f2ee 282828 ffc234 211903 ddded7",
-    "layout": "Stock-code matrix with dispatch docket",
-    "interaction": "Calculate pallet rounding and sample freight weight",
-    "motion": "Subtle",
+    "intent": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+    "visual": "Searchable stock-code yard with pallet stack diagrams / f6f4e9 292823 543a16 ffffff fdd361 Arial",
+    "layout": "Searchable stock-code yard with pallet stack diagrams",
+    "interaction": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.oldcastleinfrastructure.com/",
@@ -8703,6 +8773,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15",
+        "takeaway": "Packing tables must distinguish per-piece weight and whole-pallet quantity"
       }
     ],
     "desktop": "desktop.png",
@@ -8711,20 +8785,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Precast distribution",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Precast by the pallet."
+        "label": "Dispatch yard"
       },
       {
         "path": "index.html#browse",
-        "label": "Stock codes"
+        "label": "Packing table"
       },
       {
         "path": "index.html#guide",
-        "label": "Freight desk"
+        "label": "Delivery zone"
       },
       {
         "path": "index.html#view-1",
@@ -8740,16 +8814,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Build docket"
+        "label": "Pallet docket"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Load reconciliation",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Dispatch docket",
+        "label": "Freight docket",
         "requiresDraft": true
       }
     ],
@@ -8761,14 +8835,15 @@ const catalog = [
     "references": [
       "https://www.oldcastleinfrastructure.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15"
     ],
     "visualLanguage": "Warehouse docket",
     "density": "Medium",
-    "desktopNotes": "Stock-code matrix with dispatch docket · Calculate pallet rounding and sample freight weight",
-    "mobileNotes": "Check the k-08 view and the precast by the pallet. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Calculate pallet rounding and sample freight weight",
+    "desktopNotes": "Searchable stock-code yard with pallet stack diagrams",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8781,17 +8856,17 @@ const catalog = [
     "title": "Bandworks",
     "audience": "Plant coordinators",
     "style": "High-contrast wayfinding",
-    "goal": "Model a shutdown sequence",
+    "goal": "Assign zones",
     "strengths": "Connects finish choice to operational phasing",
     "tradeoffs": "Excludes preparation and cure schedules",
-    "rationale": "A floor graphic makes the work boundary the first planning decision.",
+    "rationale": "Design grids are useful when the same zones are addressable in text",
     "sector": "Construction & property",
     "subsector": "Industrial flooring and painting",
-    "intent": "Model a shutdown sequence",
-    "visual": "High-contrast wayfinding / 20211e f8f6eb f9dc32 151810 393a36",
-    "layout": "Diagonal finish swatches with production lanes",
-    "interaction": "Divide floor area into mock work zones and choose a shift",
-    "motion": "Subtle",
+    "intent": "Apply a finish and split the final partial zone before distributing work across access windows",
+    "visual": "Warehouse plan with clickable zones and numbered shift list / 222331 fff9ed ffcc48 222331 37394c Arial",
+    "layout": "Warehouse plan with clickable zones and numbered shift list",
+    "interaction": "Apply a finish and split the final partial zone before distributing work across access windows",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.stonhard.com/",
@@ -8804,6 +8879,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://www.flor.com/design-studio-landing",
+        "takeaway": "Design grids are useful when the same zones are addressable in text"
       }
     ],
     "desktop": "desktop.png",
@@ -8812,16 +8891,16 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Industrial flooring and painting",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Mark the next shutdown."
+        "label": "Warehouse grid"
       },
       {
         "path": "index.html#browse",
-        "label": "Finish book"
+        "label": "Finish legend"
       },
       {
         "path": "index.html#guide",
@@ -8841,16 +8920,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Split the floor"
+        "label": "Assign zones"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Shift roster",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Work zone plan",
+        "label": "Zone handoff",
         "requiresDraft": true
       }
     ],
@@ -8862,14 +8941,15 @@ const catalog = [
     "references": [
       "https://www.stonhard.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://www.flor.com/design-studio-landing"
     ],
     "visualLanguage": "High-contrast wayfinding",
     "density": "Medium",
-    "desktopNotes": "Diagonal finish swatches with production lanes · Divide floor area into mock work zones and choose a shift",
-    "mobileNotes": "Check the signal view and the mark the next shutdown. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Divide floor area into mock work zones and choose a shift",
+    "desktopNotes": "Warehouse plan with clickable zones and numbered shift list",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Apply a finish and split the final partial zone before distributing work across access windows",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8882,17 +8962,17 @@ const catalog = [
     "title": "Rill & Grade",
     "audience": "Municipal project teams",
     "style": "Topographic atlas",
-    "goal": "Outline a feasibility study",
+    "goal": "Scope study",
     "strengths": "Makes an initial scope tangible",
     "tradeoffs": "Map is schematic and cannot support design",
-    "rationale": "Layered drawings show how the same corridor raises different questions.",
+    "rationale": "Sidecar narratives need explicit page controls and text distance ranges",
     "sector": "Construction & property",
     "subsector": "Civil engineering consultancy",
-    "intent": "Outline a feasibility study",
-    "visual": "Topographic atlas / eaf1ef 133d4a 064f66 ffffff d0e1de",
-    "layout": "Survey plate with indexed study layers",
-    "interaction": "Convert corridor length into study sheets and select consultation focus",
-    "motion": "Subtle",
+    "intent": "Split metres into bounded sheets and move through a consultation lens without relying on scroll",
+    "visual": "Linear corridor atlas with distance scale and paged narratives / dfeeea 16373c 135859 ffffff f5faf8 Georgia",
+    "layout": "Linear corridor atlas with distance scale and paged narratives",
+    "interaction": "Split metres into bounded sheets and move through a consultation lens without relying on scroll",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.arup.com/",
@@ -8905,6 +8985,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://doc.esri.com/en/arcgis-storymaps/latest/author-and-share/add-sidecars.html",
+        "takeaway": "Sidecar narratives need explicit page controls and text distance ranges"
       }
     ],
     "desktop": "desktop.png",
@@ -8913,20 +8997,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Civil engineering consultancy",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Start with the ground."
+        "label": "Corridor atlas"
       },
       {
         "path": "index.html#browse",
-        "label": "Study layers"
+        "label": "Document index"
       },
       {
         "path": "index.html#guide",
-        "label": "Field method"
+        "label": "Consultation lenses"
       },
       {
         "path": "index.html#view-1",
@@ -8946,12 +9030,12 @@ const catalog = [
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Sheet reader",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Feasibility outline",
+        "label": "Study index",
         "requiresDraft": true
       }
     ],
@@ -8963,14 +9047,15 @@ const catalog = [
     "references": [
       "https://www.arup.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://doc.esri.com/en/arcgis-storymaps/latest/author-and-share/add-sidecars.html"
     ],
     "visualLanguage": "Topographic atlas",
     "density": "Medium",
-    "desktopNotes": "Survey plate with indexed study layers · Convert corridor length into study sheets and select consultation focus",
-    "mobileNotes": "Check the water edge view and the start with the ground. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Convert corridor length into study sheets and select consultation focus",
+    "desktopNotes": "Linear corridor atlas with distance scale and paged narratives",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Split metres into bounded sheets and move through a consultation lens without relying on scroll",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -8983,17 +9068,17 @@ const catalog = [
     "title": "Porchlight File",
     "audience": "First-time buyers",
     "style": "Illustrated field notebook",
-    "goal": "Rehearse an inspection package",
+    "goal": "Question queue",
     "strengths": "Shows package boundaries in plain language",
     "tradeoffs": "Cannot evaluate condition",
-    "rationale": "The notebook separates visible observations from questions for a later discussion.",
+    "rationale": "Request lists work best when an observation stays attached to its room",
     "sector": "Construction & property",
     "subsector": "Home inspection",
-    "intent": "Rehearse an inspection package",
-    "visual": "Illustrated field notebook / fffdf3 243948 963f22 ffffff f3e4bf",
-    "layout": "Tabbed field book with a preparation checklist",
-    "interaction": "Check preparation tasks and estimate report discussion time",
-    "motion": "Subtle",
+    "intent": "Queue prewritten questions by room and reconcile unresolved preparation with discussion time",
+    "visual": "Ring-bound inspection notebook with shared readiness ticks and room tabs / fff3d9 45301f 824016 ffffff f4d39d Georgia",
+    "layout": "Ring-bound inspection notebook with shared readiness ticks and room tabs",
+    "interaction": "Queue prewritten questions by room and reconcile unresolved preparation with discussion time",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
@@ -9006,6 +9091,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://support.homegauge.com/en/articles/14831372-setup-and-manage-crl-create-request-list",
+        "takeaway": "Request lists work best when an observation stays attached to its room"
       }
     ],
     "desktop": "desktop.png",
@@ -9014,12 +9103,12 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Home inspection",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "What goes in the report?"
+        "label": "Preparation book"
       },
       {
         "path": "index.html#browse",
@@ -9027,7 +9116,7 @@ const catalog = [
       },
       {
         "path": "index.html#guide",
-        "label": "Before a visit"
+        "label": "Room tabs"
       },
       {
         "path": "index.html#view-1",
@@ -9043,16 +9132,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Try a package"
+        "label": "Question queue"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Discussion outline",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Discussion plan",
+        "label": "Preparation sheet",
         "requiresDraft": true
       }
     ],
@@ -9064,14 +9153,15 @@ const catalog = [
     "references": [
       "https://lynchteam.pillartopost.com/pdf/2/HomeInspectionPackagesBrochure.pdf",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://support.homegauge.com/en/articles/14831372-setup-and-manage-crl-create-request-list"
     ],
     "visualLanguage": "Illustrated field notebook",
     "density": "Medium",
-    "desktopNotes": "Tabbed field book with a preparation checklist · Check preparation tasks and estimate report discussion time",
-    "mobileNotes": "Check the brief file view and the what goes in the report? controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Check preparation tasks and estimate report discussion time",
+    "desktopNotes": "Ring-bound inspection notebook with shared readiness ticks and room tabs",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Queue prewritten questions by room and reconcile unresolved preparation with discussion time",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -9084,17 +9174,17 @@ const catalog = [
     "title": "Roundshift",
     "audience": "Multi-site operators",
     "style": "Control-room timetable",
-    "goal": "Simulate a maintenance rota",
+    "goal": "Building roster",
     "strengths": "Clear workload and ownership",
     "tradeoffs": "No real dispatch or emergency response",
-    "rationale": "The timetable puts frequency and handover responsibility in one place.",
+    "rationale": "A recurring plan should expose exceptions at the exact day and location",
     "sector": "Construction & property",
     "subsector": "Facilities maintenance",
-    "intent": "Simulate a maintenance rota",
-    "visual": "Control-room timetable / 0f2728 f2f9e9 a4edc2 0f2728 1a393a",
-    "layout": "Shift board and expandable work orders",
-    "interaction": "Estimate routine crew rounds across locations and assign a handover",
-    "motion": "Subtle",
+    "intent": "Resize a building roster and defer individual rounds to a named team while reconciling hours",
+    "visual": "Operations board with weekly location grid and accessible work-order list / 102723 f4f6d6 aae97c 102723 23463b monospace",
+    "layout": "Operations board with weekly location grid and accessible work-order list",
+    "interaction": "Resize a building roster and defer individual rounds to a named team while reconciling hours",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.abm.com/",
@@ -9107,6 +9197,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://help.getmaintainx.com/about-maintenance-plans",
+        "takeaway": "A recurring plan should expose exceptions at the exact day and location"
       }
     ],
     "desktop": "desktop.png",
@@ -9115,20 +9209,20 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Facilities maintenance",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Every shift accounted for."
+        "label": "Weekly board"
       },
       {
         "path": "index.html#browse",
-        "label": "Rounds"
+        "label": "Routine catalogue"
       },
       {
         "path": "index.html#guide",
-        "label": "Handover log"
+        "label": "Handover queue"
       },
       {
         "path": "index.html#view-1",
@@ -9144,16 +9238,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Draft rota"
+        "label": "Building roster"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Open rounds",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Weekly rota",
+        "label": "Shift log",
         "requiresDraft": true
       }
     ],
@@ -9165,14 +9259,15 @@ const catalog = [
     "references": [
       "https://www.abm.com/",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://help.getmaintainx.com/about-maintenance-plans"
     ],
     "visualLanguage": "Control-room timetable",
     "density": "Medium",
-    "desktopNotes": "Shift board and expandable work orders · Estimate routine crew rounds across locations and assign a handover",
-    "mobileNotes": "Check the entry round view and the every shift accounted for. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Estimate routine crew rounds across locations and assign a handover",
+    "desktopNotes": "Operations board with weekly location grid and accessible work-order list",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Resize a building roster and defer individual rounds to a named team while reconciling hours",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
@@ -9185,17 +9280,17 @@ const catalog = [
     "title": "Datum Folio",
     "audience": "Commercial property administrators",
     "style": "Formal stationery",
-    "goal": "Draft an illustrative inquiry",
+    "goal": "Document organizer",
     "strengths": "Clarifies what to discuss without sensitive data",
     "tradeoffs": "No value, advice or fee estimate",
-    "rationale": "A document register keeps the focus on preparing an inquiry and prevents a simulated price being mistaken for a valuation.",
+    "rationale": "A task list should keep incomplete records visible when the scope changes",
     "sector": "Construction & property",
     "subsector": "Property valuation inquiry",
-    "intent": "Draft an illustrative inquiry",
-    "visual": "Formal stationery / f6f1e6 302431 512944 ffffff e9ddce",
-    "layout": "Folio title page with numbered document register",
-    "interaction": "Generate a document checklist by property type and scope",
-    "motion": "Subtle",
+    "intent": "Review categories across sample properties and preserve common checks while reporting retired categories",
+    "visual": "Evidence rail with property-specific checklists and scope change log / eeedf4 29203b 513d7d ffffff dbd4f5 Arial",
+    "layout": "Evidence rail with property-specific checklists and scope change log",
+    "interaction": "Review categories across sample properties and preserve common checks while reporting retired categories",
+    "motion": "Reduced motion support",
     "research": [
       {
         "url": "https://www.cbre.com/services/invest-finance-and-value/valuation-and-advisory",
@@ -9208,6 +9303,10 @@ const catalog = [
       {
         "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
         "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+      },
+      {
+        "url": "https://design-system.service.gov.uk/components/task-list/",
+        "takeaway": "A task list should keep incomplete records visible when the scope changes"
       }
     ],
     "desktop": "desktop.png",
@@ -9216,16 +9315,16 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Property valuation inquiry",
     "mobile": "mobile.png",
-    "interior": "detail.png",
-    "interiorRoute": 3,
+    "interior": "interior.png",
+    "interiorRoute": 6,
     "routes": [
       {
         "path": "index.html#home",
-        "label": "Before a valuation."
+        "label": "Evidence file"
       },
       {
         "path": "index.html#browse",
-        "label": "Property files"
+        "label": "Property types"
       },
       {
         "path": "index.html#guide",
@@ -9245,16 +9344,16 @@ const catalog = [
       },
       {
         "path": "index.html#plan",
-        "label": "Draft inquiry"
+        "label": "Document organizer"
       },
       {
         "path": "index.html#review",
-        "label": "Edit or accept local selections",
+        "label": "Missing evidence",
         "requiresDraft": true
       },
       {
         "path": "index.html#result",
-        "label": "Illustrative inquiry",
+        "label": "Scope memo",
         "requiresDraft": true
       }
     ],
@@ -9266,14 +9365,15 @@ const catalog = [
     "references": [
       "https://www.cbre.com/services/invest-finance-and-value/valuation-and-advisory",
       "https://webflow.com/templates/search/business",
-      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+      "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "https://design-system.service.gov.uk/components/task-list/"
     ],
     "visualLanguage": "Formal stationery",
     "density": "Medium",
-    "desktopNotes": "Folio title page with numbered document register · Generate a document checklist by property type and scope",
-    "mobileNotes": "Check the office view and the before a valuation. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Generate a document checklist by property type and scope",
+    "desktopNotes": "Evidence rail with property-specific checklists and scope change log",
+    "mobileNotes": "Responsive controls and diagrams at 320 px",
+    "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+    "task": "Review categories across sample properties and preserve common checks while reporting retired categories",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",

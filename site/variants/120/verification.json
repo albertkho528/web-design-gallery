@@ -1,36 +1,71 @@
 {
   "id": "120",
   "features": [
-    "Generate a document checklist by property type and scope",
-    "Property files",
+    "Evidence file",
+    "Property types",
     "Scope guide",
     "Office",
     "Shopfront",
     "Warehouse",
-    "Draft inquiry",
-    "Edit or accept local selections",
-    "Illustrative inquiry"
+    "Document organizer",
+    "Missing evidence",
+    "Scope memo"
   ],
-  "flow": "Generate a document checklist by property type and scope",
+  "flow": "Review categories across sample properties and preserve common checks while reporting retired categories",
   "views": [
     {
       "path": "index.html#home",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#browse",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-1",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-2",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-3",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#browse",
       "width": 390,
       "pass": true
     },
     {
       "path": "index.html#browse",
-      "width": 1440,
+      "width": 390,
       "pass": true
     },
     {
@@ -39,18 +74,8 @@
       "pass": true
     },
     {
-      "path": "index.html#guide",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#view-1",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#view-1",
-      "width": 1440,
       "pass": true
     },
     {
@@ -59,18 +84,8 @@
       "pass": true
     },
     {
-      "path": "index.html#view-2",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#view-3",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#view-3",
-      "width": 1440,
       "pass": true
     },
     {
@@ -79,23 +94,98 @@
       "pass": true
     },
     {
-      "path": "index.html#plan",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#review",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#review",
-      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#result",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#browse",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-1",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-2",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-3",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#browse",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-1",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-2",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#view-3",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
       "pass": true
     },
     {
@@ -106,7 +196,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

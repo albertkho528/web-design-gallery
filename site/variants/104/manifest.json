@@ -3,17 +3,17 @@
   "title": "Peakpost",
   "audience": "Household decision makers",
   "style": "Alpine field guide",
-  "goal": "Plan a roof survey",
+  "goal": "Survey checklist",
   "strengths": "Clear preparation list",
   "tradeoffs": "No material price comparison",
-  "rationale": "A roof silhouette helps owners describe their property without technical measurements.",
+  "rationale": "An exterior visualizer can distinguish roof profiles without suggesting access or a diagnosis",
   "sector": "Construction and property",
   "subsector": "Roofing",
-  "intent": "Plan a roof survey",
-  "visual": "Alpine field guide / fff9ec 32252b a63422 fff9ec f1dec6",
-  "layout": "Stamp-shaped roof study and service tabs",
-  "interaction": "Match roof profile and building height to survey notes",
-  "motion": "Subtle",
+  "intent": "Identify a sample profile and carry a dated observation and height-aware record request into a survey brief",
+  "visual": "Skyline selector with annotated ground elevations / dceaf6 152d47 183d71 ffffff ffffff Arial",
+  "layout": "Skyline selector with annotated ground elevations",
+  "interaction": "Identify a sample profile and carry a dated observation and height-aware record request into a survey brief",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.gaf.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.gaf.com/en-us/plan-design/design-your-roof",
+      "takeaway": "An exterior visualizer can distinguish roof profiles without suggesting access or a diagnosis"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Roofing",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Read your roof."
+      "label": "Ground guide"
     },
     {
       "path": "index.html#browse",
-      "label": "Roof types"
+      "label": "Profiles"
     },
     {
       "path": "index.html#guide",
-      "label": "Visit guide"
+      "label": "Building history"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Plan a survey"
+      "label": "Survey checklist"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Observation file",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Survey checklist",
+      "label": "Survey brief",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.gaf.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.gaf.com/en-us/plan-design/design-your-roof"
   ],
   "visualLanguage": "Alpine field guide",
   "density": "Medium",
-  "desktopNotes": "Stamp-shaped roof study and service tabs · Match roof profile and building height to survey notes",
-  "mobileNotes": "Check the clay tile view and the read your roof. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Match roof profile and building height to survey notes",
+  "desktopNotes": "Skyline selector with annotated ground elevations",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Identify a sample profile and carry a dated observation and height-aware record request into a survey brief",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

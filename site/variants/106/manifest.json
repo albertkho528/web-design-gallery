@@ -3,17 +3,17 @@
   "title": "Flux Lane",
   "audience": "Small shop operators",
   "style": "Night circuit diagram",
-  "goal": "Map a lighting visit",
+  "goal": "Fixture schedule",
   "strengths": "Gives operators a handoff checklist",
   "tradeoffs": "No wiring or load design",
-  "rationale": "A routing diagram echoes the floor walk a shop manager would make.",
+  "rationale": "Lighting study tools use a spatial inventory before any detailed technical work",
   "sector": "Construction and property",
   "subsector": "Electrical",
-  "intent": "Map a lighting visit",
-  "visual": "Night circuit diagram / 11172d f6f6ff d8ff3b 151634 242d4c",
-  "layout": "Circuit board service rail with numbered nodes",
-  "interaction": "Count fixture groups and build a lighting audit agenda",
-  "motion": "Subtle",
+  "intent": "Multiply fixtures by repeated bays, schedule each space and group the walk by access period",
+  "visual": "Selectable retail floor map with equivalent list and trading overlay / fff3bf 27281d 232920 ffffff ffd531 Arial",
+  "layout": "Selectable retail floor map with equivalent list and trading overlay",
+  "interaction": "Multiply fixtures by repeated bays, schedule each space and group the walk by access period",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.mrelectric.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.dialux.com/en-GB/indoor-lighting",
+      "takeaway": "Lighting study tools use a spatial inventory before any detailed technical work"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Electrical",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Light the late shift."
+      "label": "Store audit"
     },
     {
       "path": "index.html#browse",
-      "label": "Spaces"
+      "label": "Space list"
     },
     {
       "path": "index.html#guide",
-      "label": "Walkthrough"
+      "label": "Walk sequence"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Map a visit"
+      "label": "Fixture schedule"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Trading overlay",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Lighting audit sheet",
+      "label": "Field sheet",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.mrelectric.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.dialux.com/en-GB/indoor-lighting"
   ],
   "visualLanguage": "Night circuit diagram",
   "density": "Medium",
-  "desktopNotes": "Circuit board service rail with numbered nodes · Count fixture groups and build a lighting audit agenda",
-  "mobileNotes": "Check the window bay view and the light the late shift. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Count fixture groups and build a lighting audit agenda",
+  "desktopNotes": "Selectable retail floor map with equivalent list and trading overlay",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Multiply fixtures by repeated bays, schedule each space and group the walk by access period",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

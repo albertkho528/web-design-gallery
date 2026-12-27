@@ -3,17 +3,17 @@
   "title": "Bayform",
   "audience": "Development teams",
   "style": "Industrial poster",
-  "goal": "Scope a tender",
+  "goal": "Tender matrix",
   "strengths": "Clear procurement milestones",
   "tradeoffs": "Less useful for small domestic work",
-  "rationale": "A project register connects building type to the procurement questions that change a bid.",
+  "rationale": "A phased project dossier connects access constraints to handovers",
   "sector": "Construction and property",
   "subsector": "Commercial builder",
-  "intent": "Scope a tender",
-  "visual": "Industrial poster / 181b1b f6f4e9 ff663d 161717 303534",
-  "layout": "Oversized masthead over a three-column project register",
-  "interaction": "Split gross area into bid packages by project type",
-  "motion": "Subtle",
+  "intent": "Distribute gross area by handover zone and reveal stage-specific open questions",
+  "visual": "Commercial project register with phased tender matrix / f4f4f0 222523 263b31 ffffff d6e1d9 Arial",
+  "layout": "Commercial project register with phased tender matrix",
+  "interaction": "Distribute gross area by handover zone and reveal stage-specific open questions",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.turnerconstruction.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://fgspilcher.co.uk/project/barton-business-park/",
+      "takeaway": "A phased project dossier connects access constraints to handovers"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Commercial builder",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Built in phases."
+      "label": "Project register"
     },
     {
       "path": "index.html#browse",
-      "label": "Projects"
+      "label": "Dossiers"
     },
     {
       "path": "index.html#guide",
-      "label": "Delivery stages"
+      "label": "Access constraints"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Frame a tender"
+      "label": "Tender matrix"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Handover schedule",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Tender agenda",
+      "label": "Bid register",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.turnerconstruction.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://fgspilcher.co.uk/project/barton-business-park/"
   ],
   "visualLanguage": "Industrial poster",
   "density": "Medium",
-  "desktopNotes": "Oversized masthead over a three-column project register · Split gross area into bid packages by project type",
-  "mobileNotes": "Check the pier exchange view and the built in phases. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Split gross area into bid packages by project type",
+  "desktopNotes": "Commercial project register with phased tender matrix",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Distribute gross area by handover zone and reveal stage-specific open questions",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

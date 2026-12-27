@@ -3,17 +3,17 @@
   "title": "Ledger Grove",
   "audience": "Owners of small portfolios",
   "style": "Quiet operations dashboard",
-  "goal": "Plan owner reporting",
+  "goal": "Reporting cadence",
   "strengths": "Sets expectations for repeat work",
   "tradeoffs": "Omits fees and leasing commissions",
-  "rationale": "A lightweight owner dashboard demonstrates what each reporting plan covers.",
+  "rationale": "Owner portals benefit from contextual exceptions beside each period statement",
   "sector": "Construction and property",
   "subsector": "Property management",
-  "intent": "Plan owner reporting",
-  "visual": "Quiet operations dashboard / eff4f6 122f40 13564d ffffff d7e6e7",
-  "layout": "Owner dashboard with expandable service register",
-  "interaction": "Translate unit count and reporting cadence into annual review load",
-  "motion": "Subtle",
+  "intent": "Keep an exception open across plan and cadence changes, reconciling annual records with meetings",
+  "visual": "Owner statement dashboard with exception drawer and period charts / f4f6fa 1a304c 1b4467 ffffff dce7f7 Arial",
+  "layout": "Owner statement dashboard with exception drawer and period charts",
+  "interaction": "Keep an exception open across plan and cadence changes, reconciling annual records with meetings",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.realpropertymgt.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.buildium.com/features/property-owner-portal/",
+      "takeaway": "Owner portals benefit from contextual exceptions beside each period statement"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Property management",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "A clearer month-end."
+      "label": "Owner statement"
     },
     {
       "path": "index.html#browse",
-      "label": "Service plans"
+      "label": "Plan ledger"
     },
     {
       "path": "index.html#guide",
-      "label": "Owner handbook"
+      "label": "Exceptions"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Model reporting"
+      "label": "Reporting cadence"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Year calendar",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Owner calendar",
+      "label": "Owner record",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.realpropertymgt.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.buildium.com/features/property-owner-portal/"
   ],
   "visualLanguage": "Quiet operations dashboard",
   "density": "Medium",
-  "desktopNotes": "Owner dashboard with expandable service register · Translate unit count and reporting cadence into annual review load",
-  "mobileNotes": "Check the essentials view and the a clearer month-end. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Translate unit count and reporting cadence into annual review load",
+  "desktopNotes": "Owner statement dashboard with exception drawer and period charts",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Keep an exception open across plan and cadence changes, reconciling annual records with meetings",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

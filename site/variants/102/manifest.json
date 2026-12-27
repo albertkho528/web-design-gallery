@@ -3,17 +3,17 @@
   "title": "Alder & Eave",
   "audience": "Families building on their own land",
   "style": "Woodcut landscape",
-  "goal": "Prepare a home brief",
+  "goal": "Studio layer",
   "strengths": "Readable room and land tradeoffs",
   "tradeoffs": "Limited to three starter footprints",
-  "rationale": "The landscape sets a rural context before the family chooses rooms and a site condition.",
+  "rationale": "Room counts and parcel shape can organize a plan atlas ahead of exterior renderings",
   "sector": "Construction and property",
   "subsector": "Residential contractor",
-  "intent": "Prepare a home brief",
-  "visual": "Woodcut landscape / f7f1e5 233e32 294b38 fff9ec e6decb",
-  "layout": "Full landscape panorama and home folio",
-  "interaction": "Choose a base home and size a studio extension",
-  "motion": "Subtle",
+  "intent": "Compare original and extended enclosure areas while preserving unresolved survey status",
+  "visual": "Measured floor plate with room index and optional studio layer / f9f2df 332c17 79400f ffffff ebd6ae Georgia",
+  "layout": "Measured floor plate with room index and optional studio layer",
+  "interaction": "Compare original and extended enclosure areas while preserving unresolved survey status",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.lennar.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.keystonecustomhome.com/find-your-home/floorplans/",
+      "takeaway": "Room counts and parcel shape can organize a plan atlas ahead of exterior renderings"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Residential contractor",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Room to put down roots."
+      "label": "Plan atlas"
     },
     {
       "path": "index.html#browse",
-      "label": "House plans"
+      "label": "Room directory"
     },
     {
       "path": "index.html#guide",
-      "label": "How we build"
+      "label": "Site notes"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Shape a home"
+      "label": "Studio layer"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Footprint comparison",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Design meeting brief",
+      "label": "Design brief",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.lennar.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.keystonecustomhome.com/find-your-home/floorplans/"
   ],
   "visualLanguage": "Woodcut landscape",
   "density": "Medium",
-  "desktopNotes": "Full landscape panorama and home folio · Choose a base home and size a studio extension",
-  "mobileNotes": "Check the orchard view and the room to put down roots. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Choose a base home and size a studio extension",
+  "desktopNotes": "Measured floor plate with room index and optional studio layer",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Compare original and extended enclosure areas while preserving unresolved survey status",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

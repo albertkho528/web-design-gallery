@@ -3,17 +3,17 @@
   "title": "Bandworks",
   "audience": "Plant coordinators",
   "style": "High-contrast wayfinding",
-  "goal": "Model a shutdown sequence",
+  "goal": "Assign zones",
   "strengths": "Connects finish choice to operational phasing",
   "tradeoffs": "Excludes preparation and cure schedules",
-  "rationale": "A floor graphic makes the work boundary the first planning decision.",
+  "rationale": "Design grids are useful when the same zones are addressable in text",
   "sector": "Construction and property",
   "subsector": "Industrial flooring and painting",
-  "intent": "Model a shutdown sequence",
-  "visual": "High-contrast wayfinding / 20211e f8f6eb f9dc32 151810 393a36",
-  "layout": "Diagonal finish swatches with production lanes",
-  "interaction": "Divide floor area into mock work zones and choose a shift",
-  "motion": "Subtle",
+  "intent": "Apply a finish and split the final partial zone before distributing work across access windows",
+  "visual": "Warehouse plan with clickable zones and numbered shift list / 222331 fff9ed ffcc48 222331 37394c Arial",
+  "layout": "Warehouse plan with clickable zones and numbered shift list",
+  "interaction": "Apply a finish and split the final partial zone before distributing work across access windows",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.stonhard.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.flor.com/design-studio-landing",
+      "takeaway": "Design grids are useful when the same zones are addressable in text"
     }
   ],
   "desktop": "desktop.png",
@@ -34,16 +38,16 @@
   "collection": "Business collections",
   "industry": "Industrial flooring and painting",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Mark the next shutdown."
+      "label": "Warehouse grid"
     },
     {
       "path": "index.html#browse",
-      "label": "Finish book"
+      "label": "Finish legend"
     },
     {
       "path": "index.html#guide",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Split the floor"
+      "label": "Assign zones"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Shift roster",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Work zone plan",
+      "label": "Zone handoff",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.stonhard.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.flor.com/design-studio-landing"
   ],
   "visualLanguage": "High-contrast wayfinding",
   "density": "Medium",
-  "desktopNotes": "Diagonal finish swatches with production lanes · Divide floor area into mock work zones and choose a shift",
-  "mobileNotes": "Check the signal view and the mark the next shutdown. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Divide floor area into mock work zones and choose a shift",
+  "desktopNotes": "Warehouse plan with clickable zones and numbered shift list",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Apply a finish and split the final partial zone before distributing work across access windows",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

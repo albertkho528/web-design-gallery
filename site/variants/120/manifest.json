@@ -3,17 +3,17 @@
   "title": "Datum Folio",
   "audience": "Commercial property administrators",
   "style": "Formal stationery",
-  "goal": "Draft an illustrative inquiry",
+  "goal": "Document organizer",
   "strengths": "Clarifies what to discuss without sensitive data",
   "tradeoffs": "No value, advice or fee estimate",
-  "rationale": "A document register keeps the focus on preparing an inquiry and prevents a simulated price being mistaken for a valuation.",
+  "rationale": "A task list should keep incomplete records visible when the scope changes",
   "sector": "Construction and property",
   "subsector": "Property valuation inquiry",
-  "intent": "Draft an illustrative inquiry",
-  "visual": "Formal stationery / f6f1e6 302431 512944 ffffff e9ddce",
-  "layout": "Folio title page with numbered document register",
-  "interaction": "Generate a document checklist by property type and scope",
-  "motion": "Subtle",
+  "intent": "Review categories across sample properties and preserve common checks while reporting retired categories",
+  "visual": "Evidence rail with property-specific checklists and scope change log / eeedf4 29203b 513d7d ffffff dbd4f5 Arial",
+  "layout": "Evidence rail with property-specific checklists and scope change log",
+  "interaction": "Review categories across sample properties and preserve common checks while reporting retired categories",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.cbre.com/services/invest-finance-and-value/valuation-and-advisory",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://design-system.service.gov.uk/components/task-list/",
+      "takeaway": "A task list should keep incomplete records visible when the scope changes"
     }
   ],
   "desktop": "desktop.png",
@@ -34,16 +38,16 @@
   "collection": "Business collections",
   "industry": "Property valuation inquiry",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Before a valuation."
+      "label": "Evidence file"
     },
     {
       "path": "index.html#browse",
-      "label": "Property files"
+      "label": "Property types"
     },
     {
       "path": "index.html#guide",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Draft inquiry"
+      "label": "Document organizer"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Missing evidence",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Illustrative inquiry",
+      "label": "Scope memo",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.cbre.com/services/invest-finance-and-value/valuation-and-advisory",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://design-system.service.gov.uk/components/task-list/"
   ],
   "visualLanguage": "Formal stationery",
   "density": "Medium",
-  "desktopNotes": "Folio title page with numbered document register · Generate a document checklist by property type and scope",
-  "mobileNotes": "Check the office view and the before a valuation. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Generate a document checklist by property type and scope",
+  "desktopNotes": "Evidence rail with property-specific checklists and scope change log",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Review categories across sample properties and preserve common checks while reporting retired categories",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

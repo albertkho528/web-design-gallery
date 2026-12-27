@@ -3,17 +3,17 @@
   "title": "Moss Parade",
   "audience": "Courtyard committees",
   "style": "Botanical collage",
-  "goal": "Draft a grounds calendar",
+  "goal": "Plan a season",
   "strengths": "Connects appearance to ongoing care",
   "tradeoffs": "Does not model local climate",
-  "rationale": "Changing the garden in place lets a committee compare the character of each care plan.",
+  "rationale": "Monthly garden notes tie maintenance to seasons rather than a single quote",
   "sector": "Construction and property",
   "subsector": "Landscaping",
-  "intent": "Draft a grounds calendar",
-  "visual": "Botanical collage / f4f6de 153d2b 18573b ffffee dbe9bf",
-  "layout": "Seasonal garden switcher with a maintenance journal",
-  "interaction": "Preview planting treatments and convert visits into crew hours",
-  "motion": "Subtle",
+  "intent": "Distribute visits across months and treatments, then reconcile seasonal and annual crew hours",
+  "visual": "Seasonal almanac with year grid and illustrated bed records / f5f4df 244529 37562b ffffff d9e5be Georgia",
+  "layout": "Seasonal almanac with year grid and illustrated bed records",
+  "interaction": "Distribute visits across months and treatments, then reconcile seasonal and annual crew hours",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.brightview.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.rhs.org.uk/advice/in-month/october/trees-shrubs",
+      "takeaway": "Monthly garden notes tie maintenance to seasons rather than a single quote"
     }
   ],
   "desktop": "desktop.png",
@@ -34,16 +38,16 @@
   "collection": "Business collections",
   "industry": "Landscaping",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Keep a courtyard growing."
+      "label": "Garden year"
     },
     {
       "path": "index.html#browse",
-      "label": "Gardens"
+      "label": "Seasonal records"
     },
     {
       "path": "index.html#guide",
@@ -67,12 +71,12 @@
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Workload ledger",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Season calendar",
+      "label": "Year calendar",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.brightview.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.rhs.org.uk/advice/in-month/october/trees-shrubs"
   ],
   "visualLanguage": "Botanical collage",
   "density": "Medium",
-  "desktopNotes": "Seasonal garden switcher with a maintenance journal · Preview planting treatments and convert visits into crew hours",
-  "mobileNotes": "Check the fern court view and the keep a courtyard growing. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Preview planting treatments and convert visits into crew hours",
+  "desktopNotes": "Seasonal almanac with year grid and illustrated bed records",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Distribute visits across months and treatments, then reconcile seasonal and annual crew hours",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

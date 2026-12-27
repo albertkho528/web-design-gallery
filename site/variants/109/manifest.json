@@ -3,17 +3,17 @@
   "title": "Soft Index",
   "audience": "Apartment dwellers",
   "style": "Modernist color study",
-  "goal": "Compose a room palette",
+  "goal": "Room lab",
   "strengths": "A visual way to describe taste",
   "tradeoffs": "No furniture sourcing",
-  "rationale": "An illustrated palette gives clients a concrete starting point for a remote room discussion.",
+  "rationale": "Related room previews need explicit colour names and uses in text",
   "sector": "Construction and property",
   "subsector": "Interior design",
-  "intent": "Compose a room palette",
-  "visual": "Modernist color study / fff2e7 462133 792c55 ffffff f3d9de",
-  "layout": "Gallery wall with interactive fabric studies",
-  "interaction": "Mix a palette with daylight and room size for a styling card",
-  "motion": "Subtle",
+  "intent": "Pin swatches by use, keep a textile and compare room light before sizing a card",
+  "visual": "Full-width textile wall and paired daylight studies / f9eef0 442133 6a2648 ffffff f0d8df Georgia",
+  "layout": "Full-width textile wall and paired daylight studies",
+  "interaction": "Pin swatches by use, keep a textile and compare room light before sizing a card",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.havenly.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.benjaminmoore.com/en-us/color-overview/personal-color-viewer",
+      "takeaway": "Related room previews need explicit colour names and uses in text"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Interior design",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Color, in good company."
+      "label": "Palette wall"
     },
     {
       "path": "index.html#browse",
-      "label": "Palettes"
+      "label": "Colour register"
     },
     {
       "path": "index.html#guide",
-      "label": "Studio notes"
+      "label": "Daylight notes"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Mix a room"
+      "label": "Room lab"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Pinned board",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Room recipe",
+      "label": "Styling card",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.havenly.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.benjaminmoore.com/en-us/color-overview/personal-color-viewer"
   ],
   "visualLanguage": "Modernist color study",
   "density": "Medium",
-  "desktopNotes": "Gallery wall with interactive fabric studies · Mix a palette with daylight and room size for a styling card",
-  "mobileNotes": "Check the apricot view and the color, in good company. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Mix a palette with daylight and room size for a styling card",
+  "desktopNotes": "Full-width textile wall and paired daylight studies",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Pin swatches by use, keep a textile and compare room light before sizing a card",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

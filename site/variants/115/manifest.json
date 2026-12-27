@@ -3,17 +3,17 @@
   "title": "Castlot",
   "audience": "Site procurement teams",
   "style": "Warehouse docket",
-  "goal": "Prepare a dispatch request",
+  "goal": "Pallet docket",
   "strengths": "Ordering units and freight visible together",
   "tradeoffs": "Product suitability requires separate review",
-  "rationale": "A warehouse docket makes order multiples explicit before a request is prepared.",
+  "rationale": "Packing tables must distinguish per-piece weight and whole-pallet quantity",
   "sector": "Construction and property",
   "subsector": "Precast distribution",
-  "intent": "Prepare a dispatch request",
-  "visual": "Warehouse docket / f2f2ee 282828 ffc234 211903 ddded7",
-  "layout": "Stock-code matrix with dispatch docket",
-  "interaction": "Calculate pallet rounding and sample freight weight",
-  "motion": "Subtle",
+  "intent": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+  "visual": "Searchable stock-code yard with pallet stack diagrams / f6f4e9 292823 543a16 ffffff fdd361 Arial",
+  "layout": "Searchable stock-code yard with pallet stack diagrams",
+  "interaction": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.oldcastleinfrastructure.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15",
+      "takeaway": "Packing tables must distinguish per-piece weight and whole-pallet quantity"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Precast distribution",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Precast by the pallet."
+      "label": "Dispatch yard"
     },
     {
       "path": "index.html#browse",
-      "label": "Stock codes"
+      "label": "Packing table"
     },
     {
       "path": "index.html#guide",
-      "label": "Freight desk"
+      "label": "Delivery zone"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Build docket"
+      "label": "Pallet docket"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Load reconciliation",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Dispatch docket",
+      "label": "Freight docket",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.oldcastleinfrastructure.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://unilock.com/wp-content/uploads/2026/02/ProductData_Chicago_2026_compressed.pdf#page=15"
   ],
   "visualLanguage": "Warehouse docket",
   "density": "Medium",
-  "desktopNotes": "Stock-code matrix with dispatch docket · Calculate pallet rounding and sample freight weight",
-  "mobileNotes": "Check the k-08 view and the precast by the pallet. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Calculate pallet rounding and sample freight weight",
+  "desktopNotes": "Searchable stock-code yard with pallet stack diagrams",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Build editable mixed loads with independent pallet rounding and zone-specific handoff desks",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",

@@ -3,17 +3,17 @@
   "title": "Line / Common",
   "audience": "Cultural organizations",
   "style": "Monochrome monograph",
-  "goal": "Prepare a cultural programme",
+  "goal": "Activity map",
   "strengths": "Puts spatial requirements beside a precedent",
   "tradeoffs": "Abstract for residential buyers",
-  "rationale": "The archive presents three different ways a public room can be shared.",
+  "rationale": "An archive should retain the visitor’s filter when reading a project",
   "sector": "Construction and property",
   "subsector": "Architecture",
-  "intent": "Prepare a cultural programme",
-  "visual": "Monochrome monograph / f8f8f6 191919 171717 ffffff e6e6e3",
-  "layout": "Asymmetric drawing archive with typographic project index",
-  "interaction": "Translate visitor groups into a concept programme",
-  "motion": "Subtle",
+  "intent": "Translate groups into connected activity spaces and unresolved design questions",
+  "visual": "Type-led civic archive with filtered precedents and adjacency strip / fcfbf8 181817 183ea6 ffffff e5edff Arial",
+  "layout": "Type-led civic archive with filtered precedents and adjacency strip",
+  "interaction": "Translate groups into connected activity spaces and unresolved design questions",
+  "motion": "Reduced motion support",
   "research": [
     {
       "url": "https://www.snohetta.com/",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
       "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    },
+    {
+      "url": "https://www.oma.com/projects?tags=library",
+      "takeaway": "An archive should retain the visitor’s filter when reading a project"
     }
   ],
   "desktop": "desktop.png",
@@ -34,20 +38,20 @@
   "collection": "Business collections",
   "industry": "Architecture",
   "mobile": "mobile.png",
-  "interior": "detail.png",
-  "interiorRoute": 3,
+  "interior": "interior.png",
+  "interiorRoute": 6,
   "routes": [
     {
       "path": "index.html#home",
-      "label": "Rooms for public life."
+      "label": "Civic index"
     },
     {
       "path": "index.html#browse",
-      "label": "Archive"
+      "label": "Precedents"
     },
     {
       "path": "index.html#guide",
-      "label": "Method"
+      "label": "Process essay"
     },
     {
       "path": "index.html#view-1",
@@ -63,16 +67,16 @@
     },
     {
       "path": "index.html#plan",
-      "label": "Write programme"
+      "label": "Activity map"
     },
     {
       "path": "index.html#review",
-      "label": "Edit or accept local selections",
+      "label": "Spatial programme",
       "requiresDraft": true
     },
     {
       "path": "index.html#result",
-      "label": "Programme study",
+      "label": "Studio sheet",
       "requiresDraft": true
     }
   ],
@@ -84,14 +88,15 @@
   "references": [
     "https://www.snohetta.com/",
     "https://webflow.com/templates/search/business",
-    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.oma.com/projects?tags=library"
   ],
   "visualLanguage": "Monochrome monograph",
   "density": "Medium",
-  "desktopNotes": "Asymmetric drawing archive with typographic project index · Translate visitor groups into a concept programme",
-  "mobileNotes": "Check the lantern hall view and the rooms for public life. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Translate visitor groups into a concept programme",
+  "desktopNotes": "Type-led civic archive with filtered precedents and adjacency strip",
+  "mobileNotes": "Responsive controls and diagrams at 320 px",
+  "accessibility": "Two-tone keyboard focus, reduced motion, semantic headings and native controls",
+  "task": "Translate groups into connected activity spaces and unresolved design questions",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
