@@ -1,0 +1,100 @@
+{
+  "id": "130",
+  "title": "Stem & Supper",
+  "subsector": "Event catering",
+  "sector": "Hospitality, food and drink",
+  "audience": "Celebration hosts",
+  "style": "Botanical salon",
+  "goal": "Draft a reception",
+  "intent": "Draft a reception",
+  "strengths": "Staffing and timing together",
+  "tradeoffs": "One party menu",
+  "rationale": "Comparing circulation and seating lets hosts plan the social rhythm alongside the cost.",
+  "visual": "Botanical salon • f5eddf 393823 834339 ddc9b0",
+  "layout": "Split poster",
+  "interaction": "Setting / Guest arrival / guests → Reception brief",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.pinchfooddesign.com",
+      "takeaway": "Organize catering by occasion and service style."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "A party in bloom."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Party menus"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Run of show"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Draft a reception"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Reception brief",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Petal pass"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Meadow table"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Twilight feast"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Event catering",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.pinchfooddesign.com"
+  ],
+  "visualLanguage": "Botanical salon",
+  "density": "Medium",
+  "desktopNotes": "Split poster · Setting / Guest arrival / guests → Reception brief",
+  "mobileNotes": "Check the party menus view and the a party in bloom. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Setting / Guest arrival / guests → Reception brief",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "127",
+  "title": "Papier Rouge",
+  "subsector": "Bistro",
+  "sector": "Hospitality, food and drink",
+  "audience": "Theatre audiences",
+  "style": "Paris playbill",
+  "goal": "Time supper",
+  "intent": "Time supper",
+  "strengths": "Works back from showtime",
+  "tradeoffs": "No à la carte choices",
+  "rationale": "A calculated arrival time helps diners choose how many courses fit.",
+  "visual": "Paris playbill • fff4da 6e1e29 97362d f2d7b6",
+  "layout": "Journal",
+  "interaction": "Seating / Curtain / guests → Supper timetable",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.buvette.com",
+      "takeaway": "Connect menu browsing with the dining room."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Supper before the curtain."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Prix fixe"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Theatre notes"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Time supper"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Supper timetable",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Matinée"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Overture"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Encore"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Bistro",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.buvette.com"
+  ],
+  "visualLanguage": "Paris playbill",
+  "density": "Medium",
+  "desktopNotes": "Journal · Seating / Curtain / guests → Supper timetable",
+  "mobileNotes": "Check the prix fixe view and the supper before the curtain. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Seating / Curtain / guests → Supper timetable",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

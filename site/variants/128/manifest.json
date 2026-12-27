@@ -1,0 +1,100 @@
+{
+  "id": "128",
+  "title": "Bloop Works",
+  "subsector": "Bubble tea",
+  "sector": "Hospitality, food and drink",
+  "audience": "Tea experimenters",
+  "style": "Pop confectionery",
+  "goal": "Mix a cup",
+  "intent": "Mix a cup",
+  "strengths": "Recipe preview",
+  "tradeoffs": "One size",
+  "rationale": "Pairing texture notes with sweetness controls makes custom drinks easier to explore.",
+  "visual": "Pop confectionery • ffe2ed 392454 772d83 baa7fa",
+  "layout": "Split poster",
+  "interaction": "Texture / Added sweetness / cups → Recipe card",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.kungfutea.com",
+      "takeaway": "Give toppings their own guide beside the drinks."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Shake up a cloud."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Tea lab"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Texture guide"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Mix a cup"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Recipe card",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Peach fog"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Violet moon"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Lime flash"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Bubble tea",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.kungfutea.com"
+  ],
+  "visualLanguage": "Pop confectionery",
+  "density": "Medium",
+  "desktopNotes": "Split poster · Texture / Added sweetness / cups → Recipe card",
+  "mobileNotes": "Check the tea lab view and the shake up a cloud. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Texture / Added sweetness / cups → Recipe card",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

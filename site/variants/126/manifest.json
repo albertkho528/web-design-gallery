@@ -1,0 +1,100 @@
+{
+  "id": "126",
+  "title": "Batch March",
+  "subsector": "Meal prep",
+  "sector": "Hospitality, food and drink",
+  "audience": "Shift workers",
+  "style": "Utility planner",
+  "goal": "Plan my shifts",
+  "intent": "Plan my shifts",
+  "strengths": "Two-drop breakdown",
+  "tradeoffs": "Repeats one dish",
+  "rationale": "Split deliveries suit people whose working week starts outside the usual weekend cycle.",
+  "visual": "Utility planner • f4f5ed 162c28 337356 c5ed94",
+  "layout": "Service desk",
+  "interaction": "Route / Start day / meals → Shift calendar",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.factor75.com",
+      "takeaway": "Offer meal choices alongside plan information."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "A week in the fridge."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Meal roster"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Drop schedule"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan my shifts"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Shift calendar",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Ginger rice"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Smoky beans"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Lemon orzo"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Meal prep",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.factor75.com"
+  ],
+  "visualLanguage": "Utility planner",
+  "density": "Medium",
+  "desktopNotes": "Service desk · Route / Start day / meals → Shift calendar",
+  "mobileNotes": "Check the meal roster view and the a week in the fridge. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Route / Start day / meals → Shift calendar",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

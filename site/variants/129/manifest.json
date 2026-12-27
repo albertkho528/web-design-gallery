@@ -1,0 +1,100 @@
+{
+  "id": "129",
+  "title": "Ring Road Bagels",
+  "subsector": "Franchise",
+  "sector": "Hospitality, food and drink",
+  "audience": "Prospective operators",
+  "style": "Industrial handbook",
+  "goal": "Model a shop",
+  "intent": "Model a shop",
+  "strengths": "Crew and floor estimates",
+  "tradeoffs": "Illustrative equipment only",
+  "rationale": "Operational comparisons give prospective owners a concrete starting point without a profit forecast.",
+  "visual": "Industrial handbook • 16344d fcedc9 f9b843 265577",
+  "layout": "Center stage",
+  "interaction": "Pitch / Practice emphasis / outlets → Equipment sketch",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group designs by business use so owners can compare relevant choices."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Adapt industry groupings for clients. These labels are editorial."
+    },
+    {
+      "url": "https://www.kungfutea.com/franchise",
+      "takeaway": "Separate the operator journey from customer menus."
+    }
+  ],
+  "desktop": "desktop.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Run the morning loop."
+    },
+    {
+      "path": "index.html#menu",
+      "label": "Shop formats"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Training path"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Model a shop"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Editable summary",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#done",
+      "label": "Equipment sketch",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#item0",
+      "label": "Cart"
+    },
+    {
+      "path": "index.html#item1",
+      "label": "Kiosk"
+    },
+    {
+      "path": "index.html#item2",
+      "label": "Bake shop"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Franchise",
+  "mobile": "mobile.png",
+  "interior": "menu.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "https://www.kungfutea.com/franchise"
+  ],
+  "visualLanguage": "Industrial handbook",
+  "density": "Medium",
+  "desktopNotes": "Center stage · Pitch / Practice emphasis / outlets → Equipment sketch",
+  "mobileNotes": "Check the shop formats view and the run the morning loop. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Pitch / Practice emphasis / outlets → Equipment sketch",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
