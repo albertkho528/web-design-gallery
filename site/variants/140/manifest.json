@@ -9,11 +9,11 @@
   "intent": "Choose a class",
   "strengths": "Bench count and finish time",
   "tradeoffs": "Single lesson selection",
-  "rationale": "Duration and equipment details help a group choose its first hands-on lesson.",
+  "rationale": "Explain technique and supplies alongside class timing. Pair cooks on benches and update the lesson clock and take-home materials.",
   "visual": "Kitchen workbook • f6e8ce 243925 993824 e9aa63",
-  "layout": "Split poster",
-  "interaction": "Materials / Class starts / cooks → Lesson card",
-  "motion": "Subtle",
+  "layout": "Folding syllabus and cook roster",
+  "interaction": "Pair cooks on benches and update the lesson clock and take-home materials.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.surlatable.com/cooking-classes/",
       "takeaway": "Make class selection depend on skill and session time."
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/baking-school/classes/pasta-basics",
+      "takeaway": "Explain technique and supplies alongside class timing."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Culinary class",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.surlatable.com/cooking-classes/"
+    "https://www.surlatable.com/cooking-classes/",
+    "https://www.kingarthurbaking.com/baking-school/classes/pasta-basics"
   ],
   "visualLanguage": "Kitchen workbook",
   "density": "Medium",
-  "desktopNotes": "Split poster · Materials / Class starts / cooks → Lesson card",
-  "mobileNotes": "Check the workshops view and the flour on your sleeves. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Materials / Class starts / cooks → Lesson card",
+  "desktopNotes": "Folding syllabus and cook roster",
+  "mobileNotes": "Labeled controls and price intervals wrap. Pair cooks on benches and update the lesson clock and take-home materials.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Pair cooks on benches and update the lesson clock and take-home materials.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Pair cooks on benches and update the lesson clock and take-home materials."
 }

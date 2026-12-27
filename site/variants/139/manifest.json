@@ -9,11 +9,11 @@
   "intent": "Block out time",
   "strengths": "Net guest hours",
   "tradeoffs": "Fixed setup allowance",
-  "rationale": "Counting setup and strike inside the hire period prevents an optimistic run sheet.",
+  "rationale": "Compare spaces by capacity and available presentation equipment. Divide an hourly venue block into load-in, guest time and clearance.",
   "visual": "Warehouse type • ffe04c 211f1e 702625 fff5cd",
-  "layout": "Broadside",
-  "interaction": "Equipment / Access starts / hours → Hire sheet",
-  "motion": "Subtle",
+  "layout": "Space directory and access strip",
+  "interaction": "Divide an hourly venue block into load-in, guest time and clearance.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.peerspace.com",
       "takeaway": "Show event use and venue capacity before quoting."
+    },
+    {
+      "url": "https://www.wework.com/ideas/workspace-solutions/flexible-products/a-complete-guide-to-wework-meeting-rooms",
+      "takeaway": "Compare spaces by capacity and available presentation equipment."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Venue booking",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.peerspace.com"
+    "https://www.peerspace.com",
+    "https://www.wework.com/ideas/workspace-solutions/flexible-products/a-complete-guide-to-wework-meeting-rooms"
   ],
   "visualLanguage": "Warehouse type",
   "density": "Medium",
-  "desktopNotes": "Broadside · Equipment / Access starts / hours → Hire sheet",
-  "mobileNotes": "Check the spaces view and the a room for the run. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Equipment / Access starts / hours → Hire sheet",
+  "desktopNotes": "Space directory and access strip",
+  "mobileNotes": "Labeled controls and price intervals wrap. Divide an hourly venue block into load-in, guest time and clearance.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Divide an hourly venue block into load-in, guest time and clearance.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Divide an hourly venue block into load-in, guest time and clearance."
 }

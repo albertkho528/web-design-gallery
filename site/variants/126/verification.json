@@ -1,7 +1,7 @@
 {
   "id": "126",
   "features": [
-    "Route / Start day / meals → Shift calendar",
+    "A week in the fridge.",
     "Meal roster",
     "Drop schedule",
     "Plan my shifts",
@@ -11,26 +11,61 @@
     "Smoky beans",
     "Lemon orzo"
   ],
-  "flow": "Route / Start day / meals → Shift calendar",
+  "flow": "Split a repeat dish between two dated deliveries and check off tote returns.",
   "views": [
     {
       "path": "index.html#home",
-      "width": 390,
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#menu",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#done",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#item0",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#item1",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#item2",
+      "width": 320,
       "pass": true
     },
     {
       "path": "index.html#home",
-      "width": 1440,
-      "pass": true
-    },
-    {
-      "path": "index.html#menu",
       "width": 390,
       "pass": true
     },
     {
       "path": "index.html#menu",
-      "width": 1440,
+      "width": 390,
       "pass": true
     },
     {
@@ -39,18 +74,8 @@
       "pass": true
     },
     {
-      "path": "index.html#guide",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#plan",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#plan",
-      "width": 1440,
       "pass": true
     },
     {
@@ -59,18 +84,8 @@
       "pass": true
     },
     {
-      "path": "index.html#review",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#done",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#done",
-      "width": 1440,
       "pass": true
     },
     {
@@ -79,23 +94,98 @@
       "pass": true
     },
     {
-      "path": "index.html#item0",
-      "width": 1440,
-      "pass": true
-    },
-    {
       "path": "index.html#item1",
       "width": 390,
-      "pass": true
-    },
-    {
-      "path": "index.html#item1",
-      "width": 1440,
       "pass": true
     },
     {
       "path": "index.html#item2",
       "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#menu",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#done",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#item0",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#item1",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#item2",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#menu",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#done",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#item0",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#item1",
+      "width": 1440,
       "pass": true
     },
     {
@@ -106,7 +196,15 @@
   ],
   "tasks": [
     {
+      "width": 320,
+      "pass": true
+    },
+    {
       "width": 390,
+      "pass": true
+    },
+    {
+      "width": 768,
       "pass": true
     },
     {

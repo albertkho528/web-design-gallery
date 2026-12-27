@@ -9,11 +9,11 @@
   "intent": "Set aside bread",
   "strengths": "Bake timeline",
   "tradeoffs": "One weekly service",
-  "rationale": "A dated bake sheet makes the small production cycle legible to regulars.",
+  "rationale": "Connect bakery hours and product choices to pickup. Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
   "visual": "Country letterpress • fff8e8 492a29 8d4034 e3ba8e",
-  "layout": "Journal",
-  "interaction": "Finish / Sunday shelf / loaves → Shelf slip",
-  "motion": "Subtle",
+  "layout": "Weekly oven issue and shelf locator",
+  "interaction": "Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://tartinebakery.com",
       "takeaway": "Give collection location a prominent place."
+    },
+    {
+      "url": "https://tartinebakery.com/san-francisco/bakery",
+      "takeaway": "Connect bakery hours and product choices to pickup."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Bakery",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://tartinebakery.com"
+    "https://tartinebakery.com",
+    "https://tartinebakery.com/san-francisco/bakery"
   ],
   "visualLanguage": "Country letterpress",
   "density": "Medium",
-  "desktopNotes": "Journal · Finish / Sunday shelf / loaves → Shelf slip",
-  "mobileNotes": "Check the bake sheet view and the the sunday bake. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Finish / Sunday shelf / loaves → Shelf slip",
+  "desktopNotes": "Weekly oven issue and shelf locator",
+  "mobileNotes": "Labeled controls and price intervals wrap. Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Follow the bake chronology and find a loaf by shelf, finish and collection hour."
 }

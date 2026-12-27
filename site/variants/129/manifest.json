@@ -9,11 +9,11 @@
   "intent": "Model a shop",
   "strengths": "Crew and floor estimates",
   "tradeoffs": "Illustrative equipment only",
-  "rationale": "Operational comparisons give prospective owners a concrete starting point without a profit forecast.",
+  "rationale": "Show alternative operating formats for different sites. Scale a measured shop footprint and turn a training priority into a rehearsal.",
   "visual": "Industrial handbook • 16344d fcedc9 f9b843 265577",
-  "layout": "Center stage",
-  "interaction": "Pitch / Practice emphasis / outlets → Equipment sketch",
-  "motion": "Subtle",
+  "layout": "Operator field book",
+  "interaction": "Scale a measured shop footprint and turn a training priority into a rehearsal.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.kungfutea.com/franchise",
       "takeaway": "Separate the operator journey from customer menus."
+    },
+    {
+      "url": "https://www.subwayfranchise.com/en-us/growth-opportunities",
+      "takeaway": "Show alternative operating formats for different sites."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Franchise",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.kungfutea.com/franchise"
+    "https://www.kungfutea.com/franchise",
+    "https://www.subwayfranchise.com/en-us/growth-opportunities"
   ],
   "visualLanguage": "Industrial handbook",
   "density": "Medium",
-  "desktopNotes": "Center stage · Pitch / Practice emphasis / outlets → Equipment sketch",
-  "mobileNotes": "Check the shop formats view and the run the morning loop. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Pitch / Practice emphasis / outlets → Equipment sketch",
+  "desktopNotes": "Operator field book",
+  "mobileNotes": "Labeled controls and price intervals wrap. Scale a measured shop footprint and turn a training priority into a rehearsal.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Scale a measured shop footprint and turn a training priority into a rehearsal.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Scale a measured shop footprint and turn a training priority into a rehearsal."
 }

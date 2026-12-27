@@ -9,11 +9,11 @@
   "intent": "Build a coffee",
   "strengths": "Quick repeat pickup",
   "tradeoffs": "Single recipe per ticket",
-  "rationale": "The gate schedule gives rail commuters a quick route from drink to collection.",
+  "rationale": "Make pickup timing accessible during drink customization. Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
   "visual": "Warm modernist • f7edda 213e31 d8552e e4b64b",
-  "layout": "Split poster",
-  "interaction": "Milk / Pickup window / cups → Drink ticket",
-  "motion": "Subtle",
+  "layout": "Timeboard and tear-off cup ticket",
+  "interaction": "Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://bluebottlecoffee.com",
       "takeaway": "Highlight café access beside the coffee range."
+    },
+    {
+      "url": "https://www.work.co/clients/philz-coffee/",
+      "takeaway": "Make pickup timing accessible during drink customization."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Independent café",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://bluebottlecoffee.com"
+    "https://bluebottlecoffee.com",
+    "https://www.work.co/clients/philz-coffee/"
   ],
   "visualLanguage": "Warm modernist",
   "density": "Medium",
-  "desktopNotes": "Split poster · Milk / Pickup window / cups → Drink ticket",
-  "mobileNotes": "Check the drink list view and the a little time for coffee. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Milk / Pickup window / cups → Drink ticket",
+  "desktopNotes": "Timeboard and tear-off cup ticket",
+  "mobileNotes": "Labeled controls and price intervals wrap. Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Move pickup on a recipe ticket and recalculate its ten-minute deadline."
 }

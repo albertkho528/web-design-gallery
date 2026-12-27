@@ -9,11 +9,11 @@
   "intent": "Feed the table",
   "strengths": "Rounds up whole pies",
   "tradeoffs": "Equal portions assumed",
-  "rationale": "A slice calculator helps parents estimate leftovers and cost before arriving.",
+  "rationale": "Translate a party size into food quantities. Calculate pie demand, leftover slices and table allocation separately.",
   "visual": "Diner stripes • fff1d8 56242b a42a2c ffc784",
-  "layout": "Broadside",
-  "interaction": "Slices each / Dinner time / diners → Table share",
-  "motion": "Subtle",
+  "layout": "Round booth and slice markers",
+  "interaction": "Calculate pie demand, leftover slices and table allocation separately.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.redrobin.com",
       "takeaway": "Make a family dining visit easy to plan."
+    },
+    {
+      "url": "https://www.papajohns.com/catering/",
+      "takeaway": "Translate a party size into food quantities."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Casual family restaurant",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.redrobin.com"
+    "https://www.redrobin.com",
+    "https://www.papajohns.com/catering/"
   ],
   "visualLanguage": "Diner stripes",
   "density": "Medium",
-  "desktopNotes": "Broadside · Slices each / Dinner time / diners → Table share",
-  "mobileNotes": "Check the big pies view and the pass the pizza! controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Slices each / Dinner time / diners → Table share",
+  "desktopNotes": "Round booth and slice markers",
+  "mobileNotes": "Labeled controls and price intervals wrap. Calculate pie demand, leftover slices and table allocation separately.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Calculate pie demand, leftover slices and table allocation separately.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Calculate pie demand, leftover slices and table allocation separately."
 }

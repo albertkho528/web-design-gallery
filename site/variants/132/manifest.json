@@ -9,11 +9,11 @@
   "intent": "Pack a case",
   "strengths": "Per-bottle gift pricing",
   "tradeoffs": "Single grove per case",
-  "rationale": "Tasting notes and suggested dishes help cooks decide which oil deserves shelf space.",
+  "rationale": "Describe differences in oils through their flavor profiles. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
   "visual": "Harvest label • f6f2cd 364509 6f441c d6d979",
-  "layout": "Journal",
-  "interaction": "Wrap / Dispatch / bottles → Case label",
-  "motion": "Subtle",
+  "layout": "Harvest atlas and packing grid",
+  "interaction": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.brightland.co",
       "takeaway": "Show the range beside gifting choices."
+    },
+    {
+      "url": "https://www.californiaoliveranch.com/articles/grades-of-olive-oil",
+      "takeaway": "Describe differences in oils through their flavor profiles."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Food retail producer",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.brightland.co"
+    "https://www.brightland.co",
+    "https://www.californiaoliveranch.com/articles/grades-of-olive-oil"
   ],
   "visualLanguage": "Harvest label",
   "density": "Medium",
-  "desktopNotes": "Journal · Wrap / Dispatch / bottles → Case label",
-  "mobileNotes": "Check the pressings view and the oil from the ridge. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Wrap / Dispatch / bottles → Case label",
+  "desktopNotes": "Harvest atlas and packing grid",
+  "mobileNotes": "Labeled controls and price intervals wrap. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons."
 }

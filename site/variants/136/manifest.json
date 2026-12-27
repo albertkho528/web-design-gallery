@@ -9,11 +9,11 @@
   "intent": "Shape a retreat",
   "strengths": "Activity count and transfer timing",
   "tradeoffs": "Fixed two-person pass",
-  "rationale": "The itinerary links arrival to a first activity for a short retreat.",
+  "rationale": "Use day programs to explain a stay beyond the room. Connect ferry to shuttle and schedule a paired activity for each day.",
   "visual": "Coastal panorama • f5f0df 153f41 805326 97d1ca",
-  "layout": "Split poster",
-  "interaction": "Daily rhythm / Arrival ferry / nights → Cove itinerary",
-  "motion": "Subtle",
+  "layout": "Dock map and island daybook",
+  "interaction": "Connect ferry to shuttle and schedule a paired activity for each day.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.sixsenses.com",
       "takeaway": "Pair accommodation choices with experiences."
+    },
+    {
+      "url": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/reconnection-journeys/",
+      "takeaway": "Use day programs to explain a stay beyond the room."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Resort",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.sixsenses.com"
+    "https://www.sixsenses.com",
+    "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/reconnection-journeys/"
   ],
   "visualLanguage": "Coastal panorama",
   "density": "Medium",
-  "desktopNotes": "Split poster · Daily rhythm / Arrival ferry / nights → Cove itinerary",
-  "mobileNotes": "Check the cabins view and the stay by the tide. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Daily rhythm / Arrival ferry / nights → Cove itinerary",
+  "desktopNotes": "Dock map and island daybook",
+  "mobileNotes": "Labeled controls and price intervals wrap. Connect ferry to shuttle and schedule a paired activity for each day.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Connect ferry to shuttle and schedule a paired activity for each day.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Connect ferry to shuttle and schedule a paired activity for each day."
 }

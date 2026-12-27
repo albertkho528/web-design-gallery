@@ -9,11 +9,11 @@
   "intent": "Time supper",
   "strengths": "Works back from showtime",
   "tradeoffs": "No à la carte choices",
-  "rationale": "A calculated arrival time helps diners choose how many courses fit.",
+  "rationale": "Show dining duration and performance timing together. Count backwards from curtain, comparing supper durations and locations.",
   "visual": "Paris playbill • fff4da 6e1e29 97362d f2d7b6",
-  "layout": "Journal",
-  "interaction": "Seating / Curtain / guests → Supper timetable",
-  "motion": "Subtle",
+  "layout": "Reverse theatre programme",
+  "interaction": "Count backwards from curtain, comparing supper durations and locations.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.buvette.com",
       "takeaway": "Connect menu browsing with the dining room."
+    },
+    {
+      "url": "https://www.rsc.org.uk/rooftop-restaurant/menus/pre-theatre-menu",
+      "takeaway": "Show dining duration and performance timing together."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Bistro",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.buvette.com"
+    "https://www.buvette.com",
+    "https://www.rsc.org.uk/rooftop-restaurant/menus/pre-theatre-menu"
   ],
   "visualLanguage": "Paris playbill",
   "density": "Medium",
-  "desktopNotes": "Journal · Seating / Curtain / guests → Supper timetable",
-  "mobileNotes": "Check the prix fixe view and the supper before the curtain. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Seating / Curtain / guests → Supper timetable",
+  "desktopNotes": "Reverse theatre programme",
+  "mobileNotes": "Labeled controls and price intervals wrap. Count backwards from curtain, comparing supper durations and locations.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Count backwards from curtain, comparing supper durations and locations.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Count backwards from curtain, comparing supper durations and locations."
 }

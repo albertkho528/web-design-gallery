@@ -9,11 +9,11 @@
   "intent": "Plan my shifts",
   "strengths": "Two-drop breakdown",
   "tradeoffs": "Repeats one dish",
-  "rationale": "Split deliveries suit people whose working week starts outside the usual weekend cycle.",
+  "rationale": "Build the service around the cadence of meal deliveries. Split a repeat dish between two dated deliveries and check off tote returns.",
   "visual": "Utility planner • f4f5ed 162c28 337356 c5ed94",
-  "layout": "Service desk",
-  "interaction": "Route / Start day / meals → Shift calendar",
-  "motion": "Subtle",
+  "layout": "Two-drop agenda and tote exchange",
+  "interaction": "Split a repeat dish between two dated deliveries and check off tote returns.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.factor75.com",
       "takeaway": "Offer meal choices alongside plan information."
+    },
+    {
+      "url": "https://www.factor75.com/about/how-it-works",
+      "takeaway": "Build the service around the cadence of meal deliveries."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Meal prep",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.factor75.com"
+    "https://www.factor75.com",
+    "https://www.factor75.com/about/how-it-works"
   ],
   "visualLanguage": "Utility planner",
   "density": "Medium",
-  "desktopNotes": "Service desk · Route / Start day / meals → Shift calendar",
-  "mobileNotes": "Check the meal roster view and the a week in the fridge. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Route / Start day / meals → Shift calendar",
+  "desktopNotes": "Two-drop agenda and tote exchange",
+  "mobileNotes": "Labeled controls and price intervals wrap. Split a repeat dish between two dated deliveries and check off tote returns.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Split a repeat dish between two dated deliveries and check off tote returns.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Split a repeat dish between two dated deliveries and check off tote returns."
 }

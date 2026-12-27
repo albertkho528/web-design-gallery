@@ -9,11 +9,11 @@
   "intent": "Pick my bunk",
   "strengths": "Cost per night after extras",
   "tradeoffs": "Single bed only",
-  "rationale": "A concise arrival board supports travellers coming in at different hours.",
+  "rationale": "Distinguish shared berths and dorm sizes. Fit arrival before desk closure and spread a one-time wash across nightly costs.",
   "visual": "Rail zine • ddedff 201550 422aac b7fc6e",
-  "layout": "Sidebar and house board",
-  "interaction": "Extras / Arrival / nights → Rail stop card",
-  "motion": "Subtle",
+  "layout": "Platform board and sleeper ticket",
+  "interaction": "Fit arrival before desk closure and spread a one-time wash across nightly costs.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.generatorhostels.com",
       "takeaway": "Put budget accommodation choices near arrival details."
+    },
+    {
+      "url": "https://www.hostelworld.com/blog/dorm-vs-private-room-in-a-hostel-how-to-choose/",
+      "takeaway": "Distinguish shared berths and dorm sizes."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Hostel",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.generatorhostels.com"
+    "https://www.generatorhostels.com",
+    "https://www.hostelworld.com/blog/dorm-vs-private-room-in-a-hostel-how-to-choose/"
   ],
   "visualLanguage": "Rail zine",
   "density": "Medium",
-  "desktopNotes": "Sidebar and house board · Extras / Arrival / nights → Rail stop card",
-  "mobileNotes": "Check the bunks view and the drop your pack. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Extras / Arrival / nights → Rail stop card",
+  "desktopNotes": "Platform board and sleeper ticket",
+  "mobileNotes": "Labeled controls and price intervals wrap. Fit arrival before desk closure and spread a one-time wash across nightly costs.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Fit arrival before desk closure and spread a one-time wash across nightly costs.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Fit arrival before desk closure and spread a one-time wash across nightly costs."
 }

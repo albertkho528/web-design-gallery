@@ -9,11 +9,11 @@
   "intent": "Estimate lunch",
   "strengths": "Transparent setup cost",
   "tradeoffs": "One menu per group",
-  "rationale": "A live headcount estimate helps coordinators compare lunch formats before a meeting.",
+  "rationale": "Differentiate individual packaging from shared catering. Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
   "visual": "Swiss grid • edf2ef 142f47 244ac2 b9d8f6",
-  "layout": "Service desk",
-  "interaction": "Handoff / Delivery slot / people → Delivery estimate",
-  "motion": "Subtle",
+  "layout": "Floor worksheet and crate map",
+  "interaction": "Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.ezcater.com",
       "takeaway": "Start with workplace handoff logistics."
+    },
+    {
+      "url": "https://www.ezcater.com/lunchrush/office/how-to-order-individually-packaged-meals-on-ezcater/",
+      "takeaway": "Differentiate individual packaging from shared catering."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Catering",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.ezcater.com"
+    "https://www.ezcater.com",
+    "https://www.ezcater.com/lunchrush/office/how-to-order-individually-packaged-meals-on-ezcater/"
   ],
   "visualLanguage": "Swiss grid",
   "density": "Medium",
-  "desktopNotes": "Service desk · Handoff / Delivery slot / people → Delivery estimate",
-  "mobileNotes": "Check the lunch formats view and the lunch for the whole floor. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Handoff / Delivery slot / people → Delivery estimate",
+  "desktopNotes": "Floor worksheet and crate map",
+  "mobileNotes": "Labeled controls and price intervals wrap. Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Scale a lunch delivery by headcount and inspect the handoff route and setup fee."
 }

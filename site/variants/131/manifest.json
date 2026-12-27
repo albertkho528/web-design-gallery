@@ -9,11 +9,11 @@
   "intent": "Choose a stop",
   "strengths": "Walking and wok time",
   "tradeoffs": "Assumes no queue delay",
-  "rationale": "Stop directions come first because a nearby truck matters more than a long menu at lunch.",
+  "rationale": "Anchor mobile food service to a stop directory. Trace a return walk and a cooking queue with the actual delay excluded.",
   "visual": "Transit signage • f2f0dc 0f3437 096156 fdbb52",
-  "layout": "Broadside",
-  "interaction": "Lunch run / Queue time / bowls → Lunch route",
-  "motion": "Subtle",
+  "layout": "Truck route strip",
+  "interaction": "Trace a return walk and a cooking queue with the actual delay excluded.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://kogibbq.com",
       "takeaway": "Tie a mobile food brand to its service locations."
+    },
+    {
+      "url": "https://kogibbq.com/",
+      "takeaway": "Anchor mobile food service to a stop directory."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Food truck",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://kogibbq.com"
+    "https://kogibbq.com",
+    "https://kogibbq.com/"
   ],
   "visualLanguage": "Transit signage",
   "density": "Medium",
-  "desktopNotes": "Broadside · Lunch run / Queue time / bowls → Lunch route",
-  "mobileNotes": "Check the wok list view and the follow the wok. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Lunch run / Queue time / bowls → Lunch route",
+  "desktopNotes": "Truck route strip",
+  "mobileNotes": "Labeled controls and price intervals wrap. Trace a return walk and a cooking queue with the actual delay excluded.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Trace a return walk and a cooking queue with the actual delay excluded.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Trace a return walk and a cooking queue with the actual delay excluded."
 }

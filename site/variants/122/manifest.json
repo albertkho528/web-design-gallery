@@ -9,11 +9,11 @@
   "intent": "Find a sitting",
   "strengths": "Duration beside price",
   "tradeoffs": "Limited group size",
-  "rationale": "Reading the progression before choosing a seat sets expectations for a long dinner.",
+  "rationale": "Separate the reservation context and party arrangements from the menu. Seat a party in one four-place section and trace the selected tasting from broth to finish.",
   "visual": "Nocturnal etching • 112a30 f6dec0 f1ad76 24515a",
-  "layout": "Center stage",
-  "interaction": "Sitting / Counter section / diners → Table plan",
-  "motion": "Subtle",
+  "layout": "Counter diagram and tasting courses",
+  "interaction": "Seat a party in one four-place section and trace the selected tasting from broth to finish.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.thomaskeller.com/tfl",
       "takeaway": "Separate tasting menus and reservation information."
+    },
+    {
+      "url": "https://www.alinearestaurant.com/faq",
+      "takeaway": "Separate the reservation context and party arrangements from the menu."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Fine dining",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.thomaskeller.com/tfl"
+    "https://www.thomaskeller.com/tfl",
+    "https://www.alinearestaurant.com/faq"
   ],
   "visualLanguage": "Nocturnal etching",
   "density": "Medium",
-  "desktopNotes": "Center stage · Sitting / Counter section / diners → Table plan",
-  "mobileNotes": "Check the tastings view and the an evening on the tide. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Sitting / Counter section / diners → Table plan",
+  "desktopNotes": "Counter diagram and tasting courses",
+  "mobileNotes": "Labeled controls and price intervals wrap. Seat a party in one four-place section and trace the selected tasting from broth to finish.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Seat a party in one four-place section and trace the selected tasting from broth to finish.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Seat a party in one four-place section and trace the selected tasting from broth to finish."
 }

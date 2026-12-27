@@ -9,11 +9,11 @@
   "intent": "Stack a bag",
   "strengths": "Visible sauce options",
   "tradeoffs": "One filling per bag",
-  "rationale": "Large numbers and a short board suit people deciding in a queue.",
+  "rationale": "Show food components in relation to the group meal. Pack pockets into paired bags by market day and account for sauce tubs.",
   "visual": "Block print • ffcb37 271916 b22619 ffebc5",
-  "layout": "Broadside",
-  "interaction": "Sauce / Market pickup / pockets → Bag list",
-  "motion": "Subtle",
+  "layout": "Striped stall and paper sacks",
+  "interaction": "Pack pockets into paired bags by market day and account for sauce tubs.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.tacombi.com",
       "takeaway": "Keep ordering close to location details."
+    },
+    {
+      "url": "https://www.chipotle.com/family-meals",
+      "takeaway": "Show food components in relation to the group meal."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Street food",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.tacombi.com"
+    "https://www.tacombi.com",
+    "https://www.chipotle.com/family-meals"
   ],
   "visualLanguage": "Block print",
   "density": "Medium",
-  "desktopNotes": "Broadside · Sauce / Market pickup / pockets → Bag list",
-  "mobileNotes": "Check the pocket board view and the big crunch. small stall. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Sauce / Market pickup / pockets → Bag list",
+  "desktopNotes": "Striped stall and paper sacks",
+  "mobileNotes": "Labeled controls and price intervals wrap. Pack pockets into paired bags by market day and account for sauce tubs.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Pack pockets into paired bags by market day and account for sauce tubs.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Pack pockets into paired bags by market day and account for sauce tubs."
 }

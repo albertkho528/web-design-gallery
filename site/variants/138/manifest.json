@@ -9,11 +9,11 @@
   "intent": "Price my stay",
   "strengths": "Daily cost and service cycles",
   "tradeoffs": "Whole weeks only",
-  "rationale": "Weekly math gives relocating guests a comparable daily figure for each floor plan.",
+  "rationale": "Make included work amenities explicit alongside rental terms. Separate the first four weeks and the full furnished term without repeating the monitor fee.",
   "visual": "Modular property guide • eef1f2 172933 175192 bed3ea",
-  "layout": "Service desk",
-  "interaction": "Desk / Move in / weeks → Move-in budget",
-  "motion": "Subtle",
+  "layout": "Weekly ledger and setup checklist",
+  "interaction": "Separate the first four weeks and the full furnished term without repeating the monitor fee.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.staycity.com",
       "takeaway": "Explain apartment features alongside hotel services."
+    },
+    {
+      "url": "https://www.theblueground.com/short-term-rentals",
+      "takeaway": "Make included work amenities explicit alongside rental terms."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Serviced apartments",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.staycity.com"
+    "https://www.staycity.com",
+    "https://www.theblueground.com/short-term-rentals"
   ],
   "visualLanguage": "Modular property guide",
   "density": "Medium",
-  "desktopNotes": "Service desk · Desk / Move in / weeks → Move-in budget",
-  "mobileNotes": "Check the floor plans view and the make the week yours. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Desk / Move in / weeks → Move-in budget",
+  "desktopNotes": "Weekly ledger and setup checklist",
+  "mobileNotes": "Labeled controls and price intervals wrap. Separate the first four weeks and the full furnished term without repeating the monitor fee.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Separate the first four weeks and the full furnished term without repeating the monitor fee.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Separate the first four weeks and the full furnished term without repeating the monitor fee."
 }

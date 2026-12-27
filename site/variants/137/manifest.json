@@ -9,11 +9,11 @@
   "intent": "Plan a walking break",
   "strengths": "Bath sharing and walk durations",
   "tradeoffs": "All rooms upstairs",
-  "rationale": "A route-led stay card connects room choice to the next morning outside.",
+  "rationale": "Surface terrain and duration with each trail. Choose a trail by terrain and finish time and budget daily baskets.",
   "visual": "Cottage notebook • faf0e6 48382d 813e35 eccbb7",
-  "layout": "Journal",
-  "interaction": "Breakfast / First walk / nights → Walking card",
-  "motion": "Subtle",
+  "layout": "Trail profiles and walking card",
+  "interaction": "Choose a trail by terrain and finish time and budget daily baskets.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.bedandbreakfast.eu",
       "takeaway": "Use small lodging details to help guests choose a base."
+    },
+    {
+      "url": "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk",
+      "takeaway": "Surface terrain and duration with each trail."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Guesthouse",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.bedandbreakfast.eu"
+    "https://www.bedandbreakfast.eu",
+    "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk"
   ],
   "visualLanguage": "Cottage notebook",
   "density": "Medium",
-  "desktopNotes": "Journal · Breakfast / First walk / nights → Walking card",
-  "mobileNotes": "Check the bedrooms view and the boots off by the fire. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Breakfast / First walk / nights → Walking card",
+  "desktopNotes": "Trail profiles and walking card",
+  "mobileNotes": "Labeled controls and price intervals wrap. Choose a trail by terrain and finish time and budget daily baskets.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Choose a trail by terrain and finish time and budget daily baskets.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Choose a trail by terrain and finish time and budget daily baskets."
 }

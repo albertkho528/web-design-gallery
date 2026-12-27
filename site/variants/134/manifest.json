@@ -9,11 +9,11 @@
   "intent": "Plan a stay",
   "strengths": "Checkout day and breakfast total",
   "tradeoffs": "One room only",
-  "rationale": "Room descriptions foreground the view and street character that shape a short city stay.",
+  "rationale": "Compare guest rooms by outlook and room features. Pick a room by outlook, count dates and reconcile portions by night.",
   "visual": "Architectural journal • e9e2d5 203342 883d27 c99472",
-  "layout": "Journal",
-  "interaction": "Breakfast / Arrival / nights → Stay outline",
-  "motion": "Subtle",
+  "layout": "Arcade cross section and folio",
+  "interaction": "Pick a room by outlook, count dates and reconcile portions by night.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.thehoxton.com",
       "takeaway": "Connect room search with neighbourhood discovery."
+    },
+    {
+      "url": "https://thehoxton.com/london/shoreditch/bedrooms/",
+      "takeaway": "Compare guest rooms by outlook and room features."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Boutique hotel",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.thehoxton.com"
+    "https://www.thehoxton.com",
+    "https://thehoxton.com/london/shoreditch/bedrooms/"
   ],
   "visualLanguage": "Architectural journal",
   "density": "Medium",
-  "desktopNotes": "Journal · Breakfast / Arrival / nights → Stay outline",
-  "mobileNotes": "Check the rooms view and the sleep above the arcade. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Breakfast / Arrival / nights → Stay outline",
+  "desktopNotes": "Arcade cross section and folio",
+  "mobileNotes": "Labeled controls and price intervals wrap. Pick a room by outlook, count dates and reconcile portions by night.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Pick a room by outlook, count dates and reconcile portions by night.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Pick a room by outlook, count dates and reconcile portions by night."
 }

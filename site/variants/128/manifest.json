@@ -9,11 +9,11 @@
   "intent": "Mix a cup",
   "strengths": "Recipe preview",
   "tradeoffs": "One size",
-  "rationale": "Pairing texture notes with sweetness controls makes custom drinks easier to explore.",
+  "rationale": "Explain toppings as part of the customization process. Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
   "visual": "Pop confectionery • ffe2ed 392454 772d83 baa7fa",
-  "layout": "Split poster",
-  "interaction": "Texture / Added sweetness / cups → Recipe card",
-  "motion": "Subtle",
+  "layout": "Layered tea lab",
+  "interaction": "Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
+  "motion": "Static",
   "research": [
     {
       "url": "https://webflow.com/templates/search/business",
@@ -26,6 +26,10 @@
     {
       "url": "https://www.kungfutea.com",
       "takeaway": "Give toppings their own guide beside the drinks."
+    },
+    {
+      "url": "https://www.kungfutea.com/faq/",
+      "takeaway": "Explain toppings as part of the customization process."
     }
   ],
   "desktop": "desktop.png",
@@ -74,7 +78,7 @@
   "collection": "Business collections",
   "industry": "Bubble tea",
   "mobile": "mobile.png",
-  "interior": "menu.png",
+  "interior": "interior.png",
   "interiorRoute": 1,
   "devices": [
     "Desktop",
@@ -84,17 +88,19 @@
   "references": [
     "https://webflow.com/templates/search/business",
     "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-    "https://www.kungfutea.com"
+    "https://www.kungfutea.com",
+    "https://www.kungfutea.com/faq/"
   ],
   "visualLanguage": "Pop confectionery",
   "density": "Medium",
-  "desktopNotes": "Split poster · Texture / Added sweetness / cups → Recipe card",
-  "mobileNotes": "Check the tea lab view and the shake up a cloud. controls at phone width.",
-  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-  "task": "Texture / Added sweetness / cups → Recipe card",
+  "desktopNotes": "Layered tea lab",
+  "mobileNotes": "Labeled controls and price intervals wrap. Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
+  "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+  "task": "Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
   "thumbs": {
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "distinctness": "Build an illustrated cup by tea, texture and sweetness with an open-rim rule."
 }

@@ -9392,11 +9392,11 @@ const catalog = [
     "intent": "Build a coffee",
     "strengths": "Quick repeat pickup",
     "tradeoffs": "Single recipe per ticket",
-    "rationale": "The gate schedule gives rail commuters a quick route from drink to collection.",
+    "rationale": "Make pickup timing accessible during drink customization. Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
     "visual": "Warm modernist • f7edda 213e31 d8552e e4b64b",
-    "layout": "Split poster",
-    "interaction": "Milk / Pickup window / cups → Drink ticket",
-    "motion": "Subtle",
+    "layout": "Timeboard and tear-off cup ticket",
+    "interaction": "Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -9409,6 +9409,10 @@ const catalog = [
       {
         "url": "https://bluebottlecoffee.com",
         "takeaway": "Highlight café access beside the coffee range."
+      },
+      {
+        "url": "https://www.work.co/clients/philz-coffee/",
+        "takeaway": "Make pickup timing accessible during drink customization."
       }
     ],
     "desktop": "desktop.png",
@@ -9457,7 +9461,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Independent café",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -9467,19 +9471,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://bluebottlecoffee.com"
+      "https://bluebottlecoffee.com",
+      "https://www.work.co/clients/philz-coffee/"
     ],
     "visualLanguage": "Warm modernist",
     "density": "Medium",
-    "desktopNotes": "Split poster · Milk / Pickup window / cups → Drink ticket",
-    "mobileNotes": "Check the drink list view and the a little time for coffee. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Milk / Pickup window / cups → Drink ticket",
+    "desktopNotes": "Timeboard and tear-off cup ticket",
+    "mobileNotes": "Labeled controls and price intervals wrap. Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Move pickup on a recipe ticket and recalculate its ten-minute deadline.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -9493,11 +9499,11 @@ const catalog = [
     "intent": "Find a sitting",
     "strengths": "Duration beside price",
     "tradeoffs": "Limited group size",
-    "rationale": "Reading the progression before choosing a seat sets expectations for a long dinner.",
+    "rationale": "Separate the reservation context and party arrangements from the menu. Seat a party in one four-place section and trace the selected tasting from broth to finish.",
     "visual": "Nocturnal etching • 112a30 f6dec0 f1ad76 24515a",
-    "layout": "Center stage",
-    "interaction": "Sitting / Counter section / diners → Table plan",
-    "motion": "Subtle",
+    "layout": "Counter diagram and tasting courses",
+    "interaction": "Seat a party in one four-place section and trace the selected tasting from broth to finish.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -9510,6 +9516,10 @@ const catalog = [
       {
         "url": "https://www.thomaskeller.com/tfl",
         "takeaway": "Separate tasting menus and reservation information."
+      },
+      {
+        "url": "https://www.alinearestaurant.com/faq",
+        "takeaway": "Separate the reservation context and party arrangements from the menu."
       }
     ],
     "desktop": "desktop.png",
@@ -9558,7 +9568,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Fine dining",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -9568,19 +9578,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.thomaskeller.com/tfl"
+      "https://www.thomaskeller.com/tfl",
+      "https://www.alinearestaurant.com/faq"
     ],
     "visualLanguage": "Nocturnal etching",
     "density": "Medium",
-    "desktopNotes": "Center stage · Sitting / Counter section / diners → Table plan",
-    "mobileNotes": "Check the tastings view and the an evening on the tide. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Sitting / Counter section / diners → Table plan",
+    "desktopNotes": "Counter diagram and tasting courses",
+    "mobileNotes": "Labeled controls and price intervals wrap. Seat a party in one four-place section and trace the selected tasting from broth to finish.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Seat a party in one four-place section and trace the selected tasting from broth to finish.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Seat a party in one four-place section and trace the selected tasting from broth to finish.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -9594,11 +9606,11 @@ const catalog = [
     "intent": "Stack a bag",
     "strengths": "Visible sauce options",
     "tradeoffs": "One filling per bag",
-    "rationale": "Large numbers and a short board suit people deciding in a queue.",
+    "rationale": "Show food components in relation to the group meal. Pack pockets into paired bags by market day and account for sauce tubs.",
     "visual": "Block print • ffcb37 271916 b22619 ffebc5",
-    "layout": "Broadside",
-    "interaction": "Sauce / Market pickup / pockets → Bag list",
-    "motion": "Subtle",
+    "layout": "Striped stall and paper sacks",
+    "interaction": "Pack pockets into paired bags by market day and account for sauce tubs.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -9611,6 +9623,10 @@ const catalog = [
       {
         "url": "https://www.tacombi.com",
         "takeaway": "Keep ordering close to location details."
+      },
+      {
+        "url": "https://www.chipotle.com/family-meals",
+        "takeaway": "Show food components in relation to the group meal."
       }
     ],
     "desktop": "desktop.png",
@@ -9659,7 +9675,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Street food",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -9669,19 +9685,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.tacombi.com"
+      "https://www.tacombi.com",
+      "https://www.chipotle.com/family-meals"
     ],
     "visualLanguage": "Block print",
     "density": "Medium",
-    "desktopNotes": "Broadside · Sauce / Market pickup / pockets → Bag list",
-    "mobileNotes": "Check the pocket board view and the big crunch. small stall. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Sauce / Market pickup / pockets → Bag list",
+    "desktopNotes": "Striped stall and paper sacks",
+    "mobileNotes": "Labeled controls and price intervals wrap. Pack pockets into paired bags by market day and account for sauce tubs.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Pack pockets into paired bags by market day and account for sauce tubs.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Pack pockets into paired bags by market day and account for sauce tubs.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -9695,11 +9713,11 @@ const catalog = [
     "intent": "Set aside bread",
     "strengths": "Bake timeline",
     "tradeoffs": "One weekly service",
-    "rationale": "A dated bake sheet makes the small production cycle legible to regulars.",
+    "rationale": "Connect bakery hours and product choices to pickup. Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
     "visual": "Country letterpress • fff8e8 492a29 8d4034 e3ba8e",
-    "layout": "Journal",
-    "interaction": "Finish / Sunday shelf / loaves → Shelf slip",
-    "motion": "Subtle",
+    "layout": "Weekly oven issue and shelf locator",
+    "interaction": "Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -9712,6 +9730,10 @@ const catalog = [
       {
         "url": "https://tartinebakery.com",
         "takeaway": "Give collection location a prominent place."
+      },
+      {
+        "url": "https://tartinebakery.com/san-francisco/bakery",
+        "takeaway": "Connect bakery hours and product choices to pickup."
       }
     ],
     "desktop": "desktop.png",
@@ -9760,7 +9782,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Bakery",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -9770,19 +9792,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://tartinebakery.com"
+      "https://tartinebakery.com",
+      "https://tartinebakery.com/san-francisco/bakery"
     ],
     "visualLanguage": "Country letterpress",
     "density": "Medium",
-    "desktopNotes": "Journal · Finish / Sunday shelf / loaves → Shelf slip",
-    "mobileNotes": "Check the bake sheet view and the the sunday bake. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Finish / Sunday shelf / loaves → Shelf slip",
+    "desktopNotes": "Weekly oven issue and shelf locator",
+    "mobileNotes": "Labeled controls and price intervals wrap. Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Follow the bake chronology and find a loaf by shelf, finish and collection hour.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -9796,11 +9820,11 @@ const catalog = [
     "intent": "Estimate lunch",
     "strengths": "Transparent setup cost",
     "tradeoffs": "One menu per group",
-    "rationale": "A live headcount estimate helps coordinators compare lunch formats before a meeting.",
+    "rationale": "Differentiate individual packaging from shared catering. Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
     "visual": "Swiss grid • edf2ef 142f47 244ac2 b9d8f6",
-    "layout": "Service desk",
-    "interaction": "Handoff / Delivery slot / people → Delivery estimate",
-    "motion": "Subtle",
+    "layout": "Floor worksheet and crate map",
+    "interaction": "Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -9813,6 +9837,10 @@ const catalog = [
       {
         "url": "https://www.ezcater.com",
         "takeaway": "Start with workplace handoff logistics."
+      },
+      {
+        "url": "https://www.ezcater.com/lunchrush/office/how-to-order-individually-packaged-meals-on-ezcater/",
+        "takeaway": "Differentiate individual packaging from shared catering."
       }
     ],
     "desktop": "desktop.png",
@@ -9861,7 +9889,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Catering",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -9871,19 +9899,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.ezcater.com"
+      "https://www.ezcater.com",
+      "https://www.ezcater.com/lunchrush/office/how-to-order-individually-packaged-meals-on-ezcater/"
     ],
     "visualLanguage": "Swiss grid",
     "density": "Medium",
-    "desktopNotes": "Service desk · Handoff / Delivery slot / people → Delivery estimate",
-    "mobileNotes": "Check the lunch formats view and the lunch for the whole floor. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Handoff / Delivery slot / people → Delivery estimate",
+    "desktopNotes": "Floor worksheet and crate map",
+    "mobileNotes": "Labeled controls and price intervals wrap. Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Scale a lunch delivery by headcount and inspect the handoff route and setup fee.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -9897,11 +9927,11 @@ const catalog = [
     "intent": "Plan my shifts",
     "strengths": "Two-drop breakdown",
     "tradeoffs": "Repeats one dish",
-    "rationale": "Split deliveries suit people whose working week starts outside the usual weekend cycle.",
+    "rationale": "Build the service around the cadence of meal deliveries. Split a repeat dish between two dated deliveries and check off tote returns.",
     "visual": "Utility planner • f4f5ed 162c28 337356 c5ed94",
-    "layout": "Service desk",
-    "interaction": "Route / Start day / meals → Shift calendar",
-    "motion": "Subtle",
+    "layout": "Two-drop agenda and tote exchange",
+    "interaction": "Split a repeat dish between two dated deliveries and check off tote returns.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -9914,6 +9944,10 @@ const catalog = [
       {
         "url": "https://www.factor75.com",
         "takeaway": "Offer meal choices alongside plan information."
+      },
+      {
+        "url": "https://www.factor75.com/about/how-it-works",
+        "takeaway": "Build the service around the cadence of meal deliveries."
       }
     ],
     "desktop": "desktop.png",
@@ -9962,7 +9996,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Meal prep",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -9972,19 +10006,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.factor75.com"
+      "https://www.factor75.com",
+      "https://www.factor75.com/about/how-it-works"
     ],
     "visualLanguage": "Utility planner",
     "density": "Medium",
-    "desktopNotes": "Service desk · Route / Start day / meals → Shift calendar",
-    "mobileNotes": "Check the meal roster view and the a week in the fridge. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Route / Start day / meals → Shift calendar",
+    "desktopNotes": "Two-drop agenda and tote exchange",
+    "mobileNotes": "Labeled controls and price intervals wrap. Split a repeat dish between two dated deliveries and check off tote returns.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Split a repeat dish between two dated deliveries and check off tote returns.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Split a repeat dish between two dated deliveries and check off tote returns.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -9998,11 +10034,11 @@ const catalog = [
     "intent": "Time supper",
     "strengths": "Works back from showtime",
     "tradeoffs": "No à la carte choices",
-    "rationale": "A calculated arrival time helps diners choose how many courses fit.",
+    "rationale": "Show dining duration and performance timing together. Count backwards from curtain, comparing supper durations and locations.",
     "visual": "Paris playbill • fff4da 6e1e29 97362d f2d7b6",
-    "layout": "Journal",
-    "interaction": "Seating / Curtain / guests → Supper timetable",
-    "motion": "Subtle",
+    "layout": "Reverse theatre programme",
+    "interaction": "Count backwards from curtain, comparing supper durations and locations.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10015,6 +10051,10 @@ const catalog = [
       {
         "url": "https://www.buvette.com",
         "takeaway": "Connect menu browsing with the dining room."
+      },
+      {
+        "url": "https://www.rsc.org.uk/rooftop-restaurant/menus/pre-theatre-menu",
+        "takeaway": "Show dining duration and performance timing together."
       }
     ],
     "desktop": "desktop.png",
@@ -10063,7 +10103,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Bistro",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10073,19 +10113,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.buvette.com"
+      "https://www.buvette.com",
+      "https://www.rsc.org.uk/rooftop-restaurant/menus/pre-theatre-menu"
     ],
     "visualLanguage": "Paris playbill",
     "density": "Medium",
-    "desktopNotes": "Journal · Seating / Curtain / guests → Supper timetable",
-    "mobileNotes": "Check the prix fixe view and the supper before the curtain. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Seating / Curtain / guests → Supper timetable",
+    "desktopNotes": "Reverse theatre programme",
+    "mobileNotes": "Labeled controls and price intervals wrap. Count backwards from curtain, comparing supper durations and locations.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Count backwards from curtain, comparing supper durations and locations.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Count backwards from curtain, comparing supper durations and locations.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10099,11 +10141,11 @@ const catalog = [
     "intent": "Mix a cup",
     "strengths": "Recipe preview",
     "tradeoffs": "One size",
-    "rationale": "Pairing texture notes with sweetness controls makes custom drinks easier to explore.",
+    "rationale": "Explain toppings as part of the customization process. Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
     "visual": "Pop confectionery • ffe2ed 392454 772d83 baa7fa",
-    "layout": "Split poster",
-    "interaction": "Texture / Added sweetness / cups → Recipe card",
-    "motion": "Subtle",
+    "layout": "Layered tea lab",
+    "interaction": "Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10116,6 +10158,10 @@ const catalog = [
       {
         "url": "https://www.kungfutea.com",
         "takeaway": "Give toppings their own guide beside the drinks."
+      },
+      {
+        "url": "https://www.kungfutea.com/faq/",
+        "takeaway": "Explain toppings as part of the customization process."
       }
     ],
     "desktop": "desktop.png",
@@ -10164,7 +10210,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Bubble tea",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10174,19 +10220,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.kungfutea.com"
+      "https://www.kungfutea.com",
+      "https://www.kungfutea.com/faq/"
     ],
     "visualLanguage": "Pop confectionery",
     "density": "Medium",
-    "desktopNotes": "Split poster · Texture / Added sweetness / cups → Recipe card",
-    "mobileNotes": "Check the tea lab view and the shake up a cloud. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Texture / Added sweetness / cups → Recipe card",
+    "desktopNotes": "Layered tea lab",
+    "mobileNotes": "Labeled controls and price intervals wrap. Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Build an illustrated cup by tea, texture and sweetness with an open-rim rule.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10200,11 +10248,11 @@ const catalog = [
     "intent": "Model a shop",
     "strengths": "Crew and floor estimates",
     "tradeoffs": "Illustrative equipment only",
-    "rationale": "Operational comparisons give prospective owners a concrete starting point without a profit forecast.",
+    "rationale": "Show alternative operating formats for different sites. Scale a measured shop footprint and turn a training priority into a rehearsal.",
     "visual": "Industrial handbook • 16344d fcedc9 f9b843 265577",
-    "layout": "Center stage",
-    "interaction": "Pitch / Practice emphasis / outlets → Equipment sketch",
-    "motion": "Subtle",
+    "layout": "Operator field book",
+    "interaction": "Scale a measured shop footprint and turn a training priority into a rehearsal.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10217,6 +10265,10 @@ const catalog = [
       {
         "url": "https://www.kungfutea.com/franchise",
         "takeaway": "Separate the operator journey from customer menus."
+      },
+      {
+        "url": "https://www.subwayfranchise.com/en-us/growth-opportunities",
+        "takeaway": "Show alternative operating formats for different sites."
       }
     ],
     "desktop": "desktop.png",
@@ -10265,7 +10317,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Franchise",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10275,19 +10327,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.kungfutea.com/franchise"
+      "https://www.kungfutea.com/franchise",
+      "https://www.subwayfranchise.com/en-us/growth-opportunities"
     ],
     "visualLanguage": "Industrial handbook",
     "density": "Medium",
-    "desktopNotes": "Center stage · Pitch / Practice emphasis / outlets → Equipment sketch",
-    "mobileNotes": "Check the shop formats view and the run the morning loop. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Pitch / Practice emphasis / outlets → Equipment sketch",
+    "desktopNotes": "Operator field book",
+    "mobileNotes": "Labeled controls and price intervals wrap. Scale a measured shop footprint and turn a training priority into a rehearsal.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Scale a measured shop footprint and turn a training priority into a rehearsal.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Scale a measured shop footprint and turn a training priority into a rehearsal.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10301,11 +10355,11 @@ const catalog = [
     "intent": "Draft a reception",
     "strengths": "Staffing and timing together",
     "tradeoffs": "One party menu",
-    "rationale": "Comparing circulation and seating lets hosts plan the social rhythm alongside the cost.",
+    "rationale": "Distinguish setup time from the service window. Compare weather settings and arrange staffing, coffee and cleanup around arrival.",
     "visual": "Botanical salon • f5eddf 393823 834339 ddc9b0",
-    "layout": "Split poster",
-    "interaction": "Setting / Guest arrival / guests → Reception brief",
-    "motion": "Subtle",
+    "layout": "Botanical reception timeline",
+    "interaction": "Compare weather settings and arrange staffing, coffee and cleanup around arrival.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10318,6 +10372,10 @@ const catalog = [
       {
         "url": "https://www.pinchfooddesign.com",
         "takeaway": "Organize catering by occasion and service style."
+      },
+      {
+        "url": "https://rubensteintreehouse.harvard.edu/sites/g/files/omnuum3046/files/2026-06/HTCC_Catering_Menu.pdf#page=20",
+        "takeaway": "Distinguish setup time from the service window."
       }
     ],
     "desktop": "desktop.png",
@@ -10366,7 +10424,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Event catering",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10376,19 +10434,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.pinchfooddesign.com"
+      "https://www.pinchfooddesign.com",
+      "https://rubensteintreehouse.harvard.edu/sites/g/files/omnuum3046/files/2026-06/HTCC_Catering_Menu.pdf#page=20"
     ],
     "visualLanguage": "Botanical salon",
     "density": "Medium",
-    "desktopNotes": "Split poster · Setting / Guest arrival / guests → Reception brief",
-    "mobileNotes": "Check the party menus view and the a party in bloom. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Setting / Guest arrival / guests → Reception brief",
+    "desktopNotes": "Botanical reception timeline",
+    "mobileNotes": "Labeled controls and price intervals wrap. Compare weather settings and arrange staffing, coffee and cleanup around arrival.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Compare weather settings and arrange staffing, coffee and cleanup around arrival.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Compare weather settings and arrange staffing, coffee and cleanup around arrival.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10402,11 +10462,11 @@ const catalog = [
     "intent": "Choose a stop",
     "strengths": "Walking and wok time",
     "tradeoffs": "Assumes no queue delay",
-    "rationale": "Stop directions come first because a nearby truck matters more than a long menu at lunch.",
+    "rationale": "Anchor mobile food service to a stop directory. Trace a return walk and a cooking queue with the actual delay excluded.",
     "visual": "Transit signage • f2f0dc 0f3437 096156 fdbb52",
-    "layout": "Broadside",
-    "interaction": "Lunch run / Queue time / bowls → Lunch route",
-    "motion": "Subtle",
+    "layout": "Truck route strip",
+    "interaction": "Trace a return walk and a cooking queue with the actual delay excluded.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10419,6 +10479,10 @@ const catalog = [
       {
         "url": "https://kogibbq.com",
         "takeaway": "Tie a mobile food brand to its service locations."
+      },
+      {
+        "url": "https://kogibbq.com/",
+        "takeaway": "Anchor mobile food service to a stop directory."
       }
     ],
     "desktop": "desktop.png",
@@ -10467,7 +10531,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Food truck",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10477,19 +10541,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://kogibbq.com"
+      "https://kogibbq.com",
+      "https://kogibbq.com/"
     ],
     "visualLanguage": "Transit signage",
     "density": "Medium",
-    "desktopNotes": "Broadside · Lunch run / Queue time / bowls → Lunch route",
-    "mobileNotes": "Check the wok list view and the follow the wok. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Lunch run / Queue time / bowls → Lunch route",
+    "desktopNotes": "Truck route strip",
+    "mobileNotes": "Labeled controls and price intervals wrap. Trace a return walk and a cooking queue with the actual delay excluded.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Trace a return walk and a cooking queue with the actual delay excluded.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Trace a return walk and a cooking queue with the actual delay excluded.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10503,11 +10569,11 @@ const catalog = [
     "intent": "Pack a case",
     "strengths": "Per-bottle gift pricing",
     "tradeoffs": "Single grove per case",
-    "rationale": "Tasting notes and suggested dishes help cooks decide which oil deserves shelf space.",
+    "rationale": "Describe differences in oils through their flavor profiles. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
     "visual": "Harvest label • f6f2cd 364509 6f441c d6d979",
-    "layout": "Journal",
-    "interaction": "Wrap / Dispatch / bottles → Case label",
-    "motion": "Subtle",
+    "layout": "Harvest atlas and packing grid",
+    "interaction": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10520,6 +10586,10 @@ const catalog = [
       {
         "url": "https://www.brightland.co",
         "takeaway": "Show the range beside gifting choices."
+      },
+      {
+        "url": "https://www.californiaoliveranch.com/articles/grades-of-olive-oil",
+        "takeaway": "Describe differences in oils through their flavor profiles."
       }
     ],
     "desktop": "desktop.png",
@@ -10568,7 +10638,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Food retail producer",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10578,19 +10648,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.brightland.co"
+      "https://www.brightland.co",
+      "https://www.californiaoliveranch.com/articles/grades-of-olive-oil"
     ],
     "visualLanguage": "Harvest label",
     "density": "Medium",
-    "desktopNotes": "Journal · Wrap / Dispatch / bottles → Case label",
-    "mobileNotes": "Check the pressings view and the oil from the ridge. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Wrap / Dispatch / bottles → Case label",
+    "desktopNotes": "Harvest atlas and packing grid",
+    "mobileNotes": "Labeled controls and price intervals wrap. Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Taste by intensity and fit bottles and sleeves into numbered six-slot cartons.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10604,11 +10676,11 @@ const catalog = [
     "intent": "Feed the table",
     "strengths": "Rounds up whole pies",
     "tradeoffs": "Equal portions assumed",
-    "rationale": "A slice calculator helps parents estimate leftovers and cost before arriving.",
+    "rationale": "Translate a party size into food quantities. Calculate pie demand, leftover slices and table allocation separately.",
     "visual": "Diner stripes • fff1d8 56242b a42a2c ffc784",
-    "layout": "Broadside",
-    "interaction": "Slices each / Dinner time / diners → Table share",
-    "motion": "Subtle",
+    "layout": "Round booth and slice markers",
+    "interaction": "Calculate pie demand, leftover slices and table allocation separately.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10621,6 +10693,10 @@ const catalog = [
       {
         "url": "https://www.redrobin.com",
         "takeaway": "Make a family dining visit easy to plan."
+      },
+      {
+        "url": "https://www.papajohns.com/catering/",
+        "takeaway": "Translate a party size into food quantities."
       }
     ],
     "desktop": "desktop.png",
@@ -10669,7 +10745,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Casual family restaurant",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10679,19 +10755,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.redrobin.com"
+      "https://www.redrobin.com",
+      "https://www.papajohns.com/catering/"
     ],
     "visualLanguage": "Diner stripes",
     "density": "Medium",
-    "desktopNotes": "Broadside · Slices each / Dinner time / diners → Table share",
-    "mobileNotes": "Check the big pies view and the pass the pizza! controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Slices each / Dinner time / diners → Table share",
+    "desktopNotes": "Round booth and slice markers",
+    "mobileNotes": "Labeled controls and price intervals wrap. Calculate pie demand, leftover slices and table allocation separately.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Calculate pie demand, leftover slices and table allocation separately.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Calculate pie demand, leftover slices and table allocation separately.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10705,11 +10783,11 @@ const catalog = [
     "intent": "Plan a stay",
     "strengths": "Checkout day and breakfast total",
     "tradeoffs": "One room only",
-    "rationale": "Room descriptions foreground the view and street character that shape a short city stay.",
+    "rationale": "Compare guest rooms by outlook and room features. Pick a room by outlook, count dates and reconcile portions by night.",
     "visual": "Architectural journal • e9e2d5 203342 883d27 c99472",
-    "layout": "Journal",
-    "interaction": "Breakfast / Arrival / nights → Stay outline",
-    "motion": "Subtle",
+    "layout": "Arcade cross section and folio",
+    "interaction": "Pick a room by outlook, count dates and reconcile portions by night.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10722,6 +10800,10 @@ const catalog = [
       {
         "url": "https://www.thehoxton.com",
         "takeaway": "Connect room search with neighbourhood discovery."
+      },
+      {
+        "url": "https://thehoxton.com/london/shoreditch/bedrooms/",
+        "takeaway": "Compare guest rooms by outlook and room features."
       }
     ],
     "desktop": "desktop.png",
@@ -10770,7 +10852,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Boutique hotel",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10780,19 +10862,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.thehoxton.com"
+      "https://www.thehoxton.com",
+      "https://thehoxton.com/london/shoreditch/bedrooms/"
     ],
     "visualLanguage": "Architectural journal",
     "density": "Medium",
-    "desktopNotes": "Journal · Breakfast / Arrival / nights → Stay outline",
-    "mobileNotes": "Check the rooms view and the sleep above the arcade. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Breakfast / Arrival / nights → Stay outline",
+    "desktopNotes": "Arcade cross section and folio",
+    "mobileNotes": "Labeled controls and price intervals wrap. Pick a room by outlook, count dates and reconcile portions by night.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Pick a room by outlook, count dates and reconcile portions by night.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Pick a room by outlook, count dates and reconcile portions by night.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10806,11 +10890,11 @@ const catalog = [
     "intent": "Pick my bunk",
     "strengths": "Cost per night after extras",
     "tradeoffs": "Single bed only",
-    "rationale": "A concise arrival board supports travellers coming in at different hours.",
+    "rationale": "Distinguish shared berths and dorm sizes. Fit arrival before desk closure and spread a one-time wash across nightly costs.",
     "visual": "Rail zine • ddedff 201550 422aac b7fc6e",
-    "layout": "Sidebar and house board",
-    "interaction": "Extras / Arrival / nights → Rail stop card",
-    "motion": "Subtle",
+    "layout": "Platform board and sleeper ticket",
+    "interaction": "Fit arrival before desk closure and spread a one-time wash across nightly costs.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10823,6 +10907,10 @@ const catalog = [
       {
         "url": "https://www.generatorhostels.com",
         "takeaway": "Put budget accommodation choices near arrival details."
+      },
+      {
+        "url": "https://www.hostelworld.com/blog/dorm-vs-private-room-in-a-hostel-how-to-choose/",
+        "takeaway": "Distinguish shared berths and dorm sizes."
       }
     ],
     "desktop": "desktop.png",
@@ -10871,7 +10959,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Hostel",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10881,19 +10969,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.generatorhostels.com"
+      "https://www.generatorhostels.com",
+      "https://www.hostelworld.com/blog/dorm-vs-private-room-in-a-hostel-how-to-choose/"
     ],
     "visualLanguage": "Rail zine",
     "density": "Medium",
-    "desktopNotes": "Sidebar and house board · Extras / Arrival / nights → Rail stop card",
-    "mobileNotes": "Check the bunks view and the drop your pack. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Extras / Arrival / nights → Rail stop card",
+    "desktopNotes": "Platform board and sleeper ticket",
+    "mobileNotes": "Labeled controls and price intervals wrap. Fit arrival before desk closure and spread a one-time wash across nightly costs.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Fit arrival before desk closure and spread a one-time wash across nightly costs.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Fit arrival before desk closure and spread a one-time wash across nightly costs.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -10907,11 +10997,11 @@ const catalog = [
     "intent": "Shape a retreat",
     "strengths": "Activity count and transfer timing",
     "tradeoffs": "Fixed two-person pass",
-    "rationale": "The itinerary links arrival to a first activity for a short retreat.",
+    "rationale": "Use day programs to explain a stay beyond the room. Connect ferry to shuttle and schedule a paired activity for each day.",
     "visual": "Coastal panorama • f5f0df 153f41 805326 97d1ca",
-    "layout": "Split poster",
-    "interaction": "Daily rhythm / Arrival ferry / nights → Cove itinerary",
-    "motion": "Subtle",
+    "layout": "Dock map and island daybook",
+    "interaction": "Connect ferry to shuttle and schedule a paired activity for each day.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -10924,6 +11014,10 @@ const catalog = [
       {
         "url": "https://www.sixsenses.com",
         "takeaway": "Pair accommodation choices with experiences."
+      },
+      {
+        "url": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/reconnection-journeys/",
+        "takeaway": "Use day programs to explain a stay beyond the room."
       }
     ],
     "desktop": "desktop.png",
@@ -10972,7 +11066,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Resort",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -10982,19 +11076,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.sixsenses.com"
+      "https://www.sixsenses.com",
+      "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/reconnection-journeys/"
     ],
     "visualLanguage": "Coastal panorama",
     "density": "Medium",
-    "desktopNotes": "Split poster · Daily rhythm / Arrival ferry / nights → Cove itinerary",
-    "mobileNotes": "Check the cabins view and the stay by the tide. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Daily rhythm / Arrival ferry / nights → Cove itinerary",
+    "desktopNotes": "Dock map and island daybook",
+    "mobileNotes": "Labeled controls and price intervals wrap. Connect ferry to shuttle and schedule a paired activity for each day.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Connect ferry to shuttle and schedule a paired activity for each day.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Connect ferry to shuttle and schedule a paired activity for each day.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -11008,11 +11104,11 @@ const catalog = [
     "intent": "Plan a walking break",
     "strengths": "Bath sharing and walk durations",
     "tradeoffs": "All rooms upstairs",
-    "rationale": "A route-led stay card connects room choice to the next morning outside.",
+    "rationale": "Surface terrain and duration with each trail. Choose a trail by terrain and finish time and budget daily baskets.",
     "visual": "Cottage notebook • faf0e6 48382d 813e35 eccbb7",
-    "layout": "Journal",
-    "interaction": "Breakfast / First walk / nights → Walking card",
-    "motion": "Subtle",
+    "layout": "Trail profiles and walking card",
+    "interaction": "Choose a trail by terrain and finish time and budget daily baskets.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -11025,6 +11121,10 @@ const catalog = [
       {
         "url": "https://www.bedandbreakfast.eu",
         "takeaway": "Use small lodging details to help guests choose a base."
+      },
+      {
+        "url": "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk",
+        "takeaway": "Surface terrain and duration with each trail."
       }
     ],
     "desktop": "desktop.png",
@@ -11073,7 +11173,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Guesthouse",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -11083,19 +11183,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.bedandbreakfast.eu"
+      "https://www.bedandbreakfast.eu",
+      "https://www.nationaltrust.org.uk/visit/kent/sissinghurst-castle-garden/sissinghurst-castle-garden-and-estate-walk"
     ],
     "visualLanguage": "Cottage notebook",
     "density": "Medium",
-    "desktopNotes": "Journal · Breakfast / First walk / nights → Walking card",
-    "mobileNotes": "Check the bedrooms view and the boots off by the fire. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Breakfast / First walk / nights → Walking card",
+    "desktopNotes": "Trail profiles and walking card",
+    "mobileNotes": "Labeled controls and price intervals wrap. Choose a trail by terrain and finish time and budget daily baskets.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Choose a trail by terrain and finish time and budget daily baskets.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Choose a trail by terrain and finish time and budget daily baskets.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -11109,11 +11211,11 @@ const catalog = [
     "intent": "Price my stay",
     "strengths": "Daily cost and service cycles",
     "tradeoffs": "Whole weeks only",
-    "rationale": "Weekly math gives relocating guests a comparable daily figure for each floor plan.",
+    "rationale": "Make included work amenities explicit alongside rental terms. Separate the first four weeks and the full furnished term without repeating the monitor fee.",
     "visual": "Modular property guide • eef1f2 172933 175192 bed3ea",
-    "layout": "Service desk",
-    "interaction": "Desk / Move in / weeks → Move-in budget",
-    "motion": "Subtle",
+    "layout": "Weekly ledger and setup checklist",
+    "interaction": "Separate the first four weeks and the full furnished term without repeating the monitor fee.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -11126,6 +11228,10 @@ const catalog = [
       {
         "url": "https://www.staycity.com",
         "takeaway": "Explain apartment features alongside hotel services."
+      },
+      {
+        "url": "https://www.theblueground.com/short-term-rentals",
+        "takeaway": "Make included work amenities explicit alongside rental terms."
       }
     ],
     "desktop": "desktop.png",
@@ -11174,7 +11280,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Serviced apartments",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -11184,19 +11290,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.staycity.com"
+      "https://www.staycity.com",
+      "https://www.theblueground.com/short-term-rentals"
     ],
     "visualLanguage": "Modular property guide",
     "density": "Medium",
-    "desktopNotes": "Service desk · Desk / Move in / weeks → Move-in budget",
-    "mobileNotes": "Check the floor plans view and the make the week yours. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Desk / Move in / weeks → Move-in budget",
+    "desktopNotes": "Weekly ledger and setup checklist",
+    "mobileNotes": "Labeled controls and price intervals wrap. Separate the first four weeks and the full furnished term without repeating the monitor fee.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Separate the first four weeks and the full furnished term without repeating the monitor fee.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Separate the first four weeks and the full furnished term without repeating the monitor fee.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -11210,11 +11318,11 @@ const catalog = [
     "intent": "Block out time",
     "strengths": "Net guest hours",
     "tradeoffs": "Fixed setup allowance",
-    "rationale": "Counting setup and strike inside the hire period prevents an optimistic run sheet.",
+    "rationale": "Compare spaces by capacity and available presentation equipment. Divide an hourly venue block into load-in, guest time and clearance.",
     "visual": "Warehouse type • ffe04c 211f1e 702625 fff5cd",
-    "layout": "Broadside",
-    "interaction": "Equipment / Access starts / hours → Hire sheet",
-    "motion": "Subtle",
+    "layout": "Space directory and access strip",
+    "interaction": "Divide an hourly venue block into load-in, guest time and clearance.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -11227,6 +11335,10 @@ const catalog = [
       {
         "url": "https://www.peerspace.com",
         "takeaway": "Show event use and venue capacity before quoting."
+      },
+      {
+        "url": "https://www.wework.com/ideas/workspace-solutions/flexible-products/a-complete-guide-to-wework-meeting-rooms",
+        "takeaway": "Compare spaces by capacity and available presentation equipment."
       }
     ],
     "desktop": "desktop.png",
@@ -11275,7 +11387,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Venue booking",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -11285,19 +11397,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.peerspace.com"
+      "https://www.peerspace.com",
+      "https://www.wework.com/ideas/workspace-solutions/flexible-products/a-complete-guide-to-wework-meeting-rooms"
     ],
     "visualLanguage": "Warehouse type",
     "density": "Medium",
-    "desktopNotes": "Broadside · Equipment / Access starts / hours → Hire sheet",
-    "mobileNotes": "Check the spaces view and the a room for the run. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Equipment / Access starts / hours → Hire sheet",
+    "desktopNotes": "Space directory and access strip",
+    "mobileNotes": "Labeled controls and price intervals wrap. Divide an hourly venue block into load-in, guest time and clearance.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Divide an hourly venue block into load-in, guest time and clearance.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Divide an hourly venue block into load-in, guest time and clearance.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
@@ -11311,11 +11425,11 @@ const catalog = [
     "intent": "Choose a class",
     "strengths": "Bench count and finish time",
     "tradeoffs": "Single lesson selection",
-    "rationale": "Duration and equipment details help a group choose its first hands-on lesson.",
+    "rationale": "Explain technique and supplies alongside class timing. Pair cooks on benches and update the lesson clock and take-home materials.",
     "visual": "Kitchen workbook • f6e8ce 243925 993824 e9aa63",
-    "layout": "Split poster",
-    "interaction": "Materials / Class starts / cooks → Lesson card",
-    "motion": "Subtle",
+    "layout": "Folding syllabus and cook roster",
+    "interaction": "Pair cooks on benches and update the lesson clock and take-home materials.",
+    "motion": "Static",
     "research": [
       {
         "url": "https://webflow.com/templates/search/business",
@@ -11328,6 +11442,10 @@ const catalog = [
       {
         "url": "https://www.surlatable.com/cooking-classes/",
         "takeaway": "Make class selection depend on skill and session time."
+      },
+      {
+        "url": "https://www.kingarthurbaking.com/baking-school/classes/pasta-basics",
+        "takeaway": "Explain technique and supplies alongside class timing."
       }
     ],
     "desktop": "desktop.png",
@@ -11376,7 +11494,7 @@ const catalog = [
     "collection": "Business collections",
     "industry": "Culinary class",
     "mobile": "mobile.png",
-    "interior": "menu.png",
+    "interior": "interior.png",
     "interiorRoute": 1,
     "devices": [
       "Desktop",
@@ -11386,19 +11504,21 @@ const catalog = [
     "references": [
       "https://webflow.com/templates/search/business",
       "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
-      "https://www.surlatable.com/cooking-classes/"
+      "https://www.surlatable.com/cooking-classes/",
+      "https://www.kingarthurbaking.com/baking-school/classes/pasta-basics"
     ],
     "visualLanguage": "Kitchen workbook",
     "density": "Medium",
-    "desktopNotes": "Split poster · Materials / Class starts / cooks → Lesson card",
-    "mobileNotes": "Check the workshops view and the flour on your sleeves. controls at phone width.",
-    "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
-    "task": "Materials / Class starts / cooks → Lesson card",
+    "desktopNotes": "Folding syllabus and cook roster",
+    "mobileNotes": "Labeled controls and price intervals wrap. Pair cooks on benches and update the lesson clock and take-home materials.",
+    "accessibility": "Skip link, dual focus rings, reduced motion, inline errors and local reset.",
+    "task": "Pair cooks on benches and update the lesson clock and take-home materials.",
     "thumbs": {
       "desktop": "thumb-desktop.webp",
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "distinctness": "Pair cooks on benches and update the lesson clock and take-home materials.",
     "keywords": "restaurants food catering cafes hotels hospitality lodging"
   },
   {
