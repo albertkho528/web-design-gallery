@@ -4,7 +4,7 @@ function press(q,i){all(q).forEach((x,j)=>x.setAttribute('aria-pressed',i===j))}
 const put=(q,t)=>$(q).textContent=t;
 
 const palettes=[['#f4bb38','#fea49b','#c6aaff','#72dbc4'],['#612211','#aa4529','#e78166','#ffc9ae'],['#877d7a','#b56b59','#db5330','#ff3b00']];
-function lesson(i){press('section button',i);put('h1',['Hue','Value','Saturation'][i]);put('section p',['Hue is a color family. Compare yellow with violet, then look at the shift from pink to green.','Value describes light and dark. Notice how the same warm family ranges from deep brown to pale peach.','Saturation describes color intensity. Compare the muted gray-red with the vivid orange-red.'][i]);all('circle').forEach((x,j)=>x.setAttribute('fill',palettes[i][j]))}
+let unit=0;function lesson(i){unit=i;press('section button',i);put('h1',['Hue','Value','Saturation'][i]);put('section p',['Hue is a color family. Compare yellow with violet, then look at the shift from pink to green.','Value describes light and dark. Notice how the same warm family ranges from deep brown to pale peach.','Saturation describes color intensity. Compare the muted gray-red with the vivid orange-red.'][i]);all('circle').forEach((x,j)=>x.setAttribute('fill',palettes[i][j]))}
 bind('section button',lesson);lesson(0)
 ;(()=>{
 const pages=["Lessons", "Studio", "Knowledge check", "Progress"],paths=["home", "studio", "knowledge-check", "progress"];
@@ -39,14 +39,22 @@ function mount(render,more){
  window.addEventListener('hashchange',load);load()
 }
 
-let light=45,result=null;
+const names=['Hue','Value','Saturation'],controls=['Hue','Saturation','Lightness'];
+const axes=[0,2,1],settings=[[15,80,45],[15,80,45],[15,80,45]],results=[null,null,null];
+const feedback=['Hue turns around the color wheel in degrees.','In HSL, the last percentage moves the sample between black and white.','The middle percentage moves from neutral gray toward intense color.'];
 function renderPage(r){
- if(r===1){view('Keep hue and saturation fixed. Adjust lightness to change the sample.',grid('<div id="swatch"></div>','<label>Lightness<input type="range" min="10" max="90" value="'+light+'"></label><output></output>'+link(2,'Check your understanding')),true);
- const x=$('#panel input');x.oninput=()=>{light=x.value;$('#swatch').style.background='hsl(15 80% '+light+'%)';put('#panel output','HSL · 15° / 80% / '+light+'%')};x.oninput()
+ const axis=axes[unit],values=settings[unit],result=results[unit];
+ const label=()=>values[0]+'° / '+values[1]+'% / '+values[2]+'%';
+ if(r===1){
+  view(names[unit]+' · '+feedback[unit],grid('<div id="swatch"></div>','<label>'+controls[axis]+'<input type="range" min="'+(axis?10:0)+'" max="'+(axis?90:359)+'" value="'+values[axis]+'"></label><output></output>'+link(2,'Check your understanding')),true);
+  const x=$('#panel input');
+  function show(){ $('#swatch').style.background='hsl('+values[0]+' '+values[1]+'% '+values[2]+'%)';put('#panel output','HSL · '+label()) }
+  x.oninput=()=>{values[axis]=+x.value;results[unit]=null;show()};show()
  }else if(r===2){
- view('Which control did you change in the studio?',box('Your sample','HSL · 15° / 80% / '+light+'%')+['Hue','Saturation','Lightness'].map(s=>'<button class="answer">'+s+'</button>').join(''));bind('.answer',i=>{result=i;go(3)})
- }else view(result===null?'No check submitted yet.':result===2?'Lesson complete.':'Try the studio again.',box('Reading HSL','The final percentage sets lightness. Hue stayed at 15 degrees and saturation stayed at 80%.')+row('Your answer',['Hue','Saturation','Lightness'][result]||'Pending')+link(1,'Adjust sample')+link(2,'Retry question'))
+  view('Which control belongs to the '+names[unit]+' exercise?',box('Your sample','HSL · '+label())+controls.map(s=>'<button class="answer">'+s+'</button>').join(''));
+  bind('.answer',i=>{results[unit]=i;go(3)})
+ }else view(result===null?'No check submitted yet.':result===axis?'Lesson complete.':'Try the studio again.',box(names[unit],feedback[unit])+row('Your answer',controls[result]||'Pending')+names.map((n,i)=>row(n,results[i]===null?'Pending':results[i]===axes[i]?'Complete':'Retry')).join('')+link(1,'Adjust sample')+link(2,'Retry question'))
 }
 
-mount(renderPage,cols(box('Practice','Explore lightness in a controlled color sample.',link(1))+box('Check your progress','Review what changed in the exercise and test your understanding.',link(2))));
+mount(renderPage,cols(box('Practice','Try the control for the selected lesson.',link(1))+box('Check your progress','Review what changed in the exercise and test your understanding.',link(2))));
 })();

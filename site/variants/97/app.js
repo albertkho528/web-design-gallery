@@ -45,11 +45,18 @@ function mount(render,more){
  window.addEventListener('hashchange',load);load()
 }
 
-let level='Standard';const suggestions=['Request a replacement notice from the pickup desk.','Keep the packaging and record which items were affected.','Check the delivery window on the dispatch slip.','Confirm the station name with the pickup desk.'];
+const levels=subjects.map(()=>'Standard');
+const suggestions=['Request a replacement notice from the pickup desk.','Keep the packaging and record which items were affected.','Check the delivery window on the dispatch slip.','Confirm the station name with the pickup desk.'];
 function renderPage(r){
+ const level=levels[ticket];
  if(r===1){
  view('PD-'+(400+ticket)+' · '+subjects[ticket],grid(box('Customer request',requests[ticket]),resolved[ticket]?link(3,'Already resolved · see log'):choices('Priority',['Standard','Urgent'])+box('Routing','Urgent cases require a shift lead review in this simulation.')+saveBtn('Prepare response')),true);
- if($('#save'))$('#save').onclick=()=>{level=$('#panel select').value;go(2)}
+ if($('#save')){
+  const priority=$('#panel select');
+  priority.value=level;
+  priority.onchange=()=>{levels[ticket]=priority.value};
+  $('#save').onclick=()=>{levels[ticket]=priority.value;go(2)}
+ }
  }else if(r===2){
  view('PD-'+(400+ticket)+' · '+level+' · '+(level==='Urgent'?'Shift lead':'Desk agent'),resolved[ticket]?link(3,'See resolved cases'):box('Suggested next step',suggestions[ticket])+field('Resolution note','Describe how the request was handled')+saveBtn('Resolve locally'));
  if($('#save'))$('#save').onclick=()=>accept(s=>{resolved[ticket]=true;reasons[ticket]=level+' · '+s;queue(0,true);go(3)})

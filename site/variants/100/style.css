@@ -88,3 +88,7 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .unit:nth-child(3n){background:#83ebca}
 #panel .line{background:white;padding-inline:16px}
 #menu{border-bottom:0}
+#home{scroll-margin-block-start:max(100vh,36rem)}
+
+figure button:focus{z-index:4;outline:4px solid #4c37be;outline-offset:2px}
+aside select{max-width:100%;display:block}

@@ -15,6 +15,8 @@ function search(){
 $('input').oninput=search;$('input').onkeydown=e=>{if(!matches.length)return;if(e.key==='Enter')inspect(cursor);if(['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();cursor=(cursor+(e.key==='ArrowUp'?-1:1)+matches.length)%matches.length;press('#results button',cursor);all('#results button')[cursor].scrollIntoView({block:'nearest'})}};search()
 
 ;(()=>{
+panelStatus();
+function panelStatus(){const status=document.createElement('output');status.id='removed';status.setAttribute('role','status');$('#panel').after(status)}
 const pages=["Search", "Clip", "Sequence", "Cue sheet"],paths=["home", "clip", "sequence", "cue-sheet"];
 
 const home=document.querySelector('#home'),panel=document.querySelector('#panel');
@@ -34,7 +36,7 @@ let route=0;
 function mount(render,more){
  const menu=$('#menu');menu.innerHTML=pages.map((s,i)=>link(i)).join('');
  $('#more').innerHTML=more;
- function load(){
+ function load(){put('#removed','');
  route=Math.max(0,paths.indexOf(location.hash.slice(1)));
  all('#menu a').forEach((x,i)=>i===route?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
  home.hidden=route!==0;panel.hidden=!route;
@@ -53,7 +55,7 @@ function renderPage(r){
  if(r===1){view(clips[current],box(tags[current],['Steady drops on a metal awning.','A single bell above waterfront noise.','Layered evening chirps.','A carriage crossing a bridge.','Passing tires in light rain.','A creaking mooring line.'][current])+'<div class="wave">'+Array.from({length:48},(_,j)=>'<i style="height:'+(14+Math.abs(Math.sin(j*3.4+current))*80)+'%"></i>').join('')+'</div><small>Illustrative waveform · metadata only, no audio file</small>'+saveBtn('Add to sequence'));$('#save').onclick=()=>{queue.push(current);go(2)}
  }else if(r===2){
  view('Clips play in insertion order on this planning sheet.',queue.length?lines(queue)+link(0,'Find another clip')+'<button id="undo">Remove last clip</button>'+field('Sequence name','Harbor opening')+saveBtn('Generate cue sheet'):link(0,'Choose a recording first'));
- if(queue.length){$('#undo').onclick=()=>{queue.pop();renderPage(2)};$('#save').onclick=()=>accept(s=>{sheet=box(s,queue.length+' clips · timing snapshot')+lines(queue);go(3)})}
+ if(queue.length){$('#undo').onclick=()=>{queue.pop();renderPage(2);put('#removed','Last clip removed');($('#undo')||$('#panel h1')).focus()};$('#save').onclick=()=>accept(s=>{sheet=box(s,queue.length+' clips · timing snapshot')+lines(queue);go(3)})}
  }else view(sheet?'Cue sheet ready.':'No cue sheet yet.',sheet+link(2,'Edit sequence'))
 }
 

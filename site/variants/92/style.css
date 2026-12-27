@@ -83,3 +83,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .desk{padding:5%;border:3px solid #282422;box-shadow:6px 6px #282422;background:#fff9eb}
 #panel .line{font-family:monospace;border-bottom:1px dashed}
 #panel .unit{background:#f5fca7}
+#home{scroll-margin-block-start:max(100vh,36rem)}

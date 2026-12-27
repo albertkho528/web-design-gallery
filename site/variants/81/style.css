@@ -91,3 +91,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel button.gear{width:100%;text-align:left;padding:22px}
 #panel button.go{justify-self:center}
 #menu{justify-content:center}
+#home{scroll-margin-block-start:max(100vh,36rem)}

@@ -89,3 +89,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .line span{color:#7e311d;font-weight:bold}
 #panel .line strong:before{content:'● ';color:#27726a}
 #panel .desk:not(.wide){padding:4%;border:1px solid;border-radius:28px}
+#home{scroll-margin-block-start:max(100vh,36rem)}

@@ -45,15 +45,20 @@ function mount(render,more){
  window.addEventListener('hashchange',load);load()
 }
 
-const series=['Night markets','A quiet port','Making bread'],shares=[.42,.33,.25];let episode=0,brief=null;
+const series=['Night markets','A quiet port','Making bread'],shares=[.42,.33,.25];let episode=0,brief=null,captured=null;
 function snapshot(){const count=Number($('#plays').textContent.split(' ')[0]);return row('Period',week?'Last week':'This week')+row('Day',days[day])+row('All plays',count)+row(series[episode],Math.round(count*shares[episode])+' estimated plays')}
 function renderPage(r){
  if(r===1){
- view('Estimated episode mix for '+days[day]+'. Select a story for the weekly brief.',series.map((x,i)=>box(x,Math.round(100*shares[i])+'% of daily plays · '+['Food after sunset','Meet the ferry crew','A morning at the bakery'][i],'<div class="share" style="width:'+shares[i]*180+'%"></div><button class="pick">Use this episode</button>')).join(''));bind('.pick',i=>{episode=i;go(2)})
+ view('Estimated episode mix for '+days[day]+'. Select a story for the weekly brief.',series.map((x,i)=>box(x,Math.round(100*shares[i])+'% of daily plays · '+['Food after sunset','Meet the ferry crew','A morning at the bakery'][i],'<div class="share" style="width:'+shares[i]*180+'%"></div><button class="pick" aria-label="Use this episode · '+esc(x)+'">Use this episode</button>')).join(''));bind('.pick',i=>{episode=i;go(2)})
  }else if(r===2){
  view('Give the editor a snapshot of the current selection.',grid(snapshot(),field('Report title','Monday notes')+choices('Audience',['Editorial','Production'])+saveBtn('Create brief')),true);
- $('#save').onclick=()=>accept(s=>{brief=box(s,'Prepared for '+$('#panel select').value)+snapshot()+box('Method','Episode plays use the sample audience mix multiplied by total daily plays, rounded to the nearest play.');go(3)})
- }else view(brief?'Brief ready for review.':'No brief yet.',(brief||'')+link(2,brief?'Revise brief':'Build a brief'))
+ if(captured&&captured.week===week&&captured.day===day&&captured.episode===episode){
+  $('#entry').value=captured.title;$('#panel select').value=captured.audience
+ }
+ $('#save').onclick=()=>accept(s=>{captured={week,day,episode,title:s,audience:$('#panel select').value};brief=box(s,'Prepared for '+$('#panel select').value)+snapshot()+box('Method','Episode plays use the sample audience mix multiplied by total daily plays, rounded to the nearest play.');go(3)})
+ }else{view(brief?'Brief ready for review.':'No brief yet.',(brief||'')+link(2,brief?'Revise brief':'Build a brief'));
+ if(captured)$('#panel a').onclick=()=>{({week,day,episode}=captured);draw()}
+ }
 }
 
 mount(renderPage,cols(box('Episode mix','See which stories contributed to the selected day.',link(1))+box('Method','The total combines seven daily counts. Listener type uses illustrative percentages.',link(2))));

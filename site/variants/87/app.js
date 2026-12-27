@@ -47,7 +47,7 @@ function mount(render,more){
 let latest=null,canceled=false;
 function renderPage(r){
  if(r===1){
- view('Week of 10 May · choose a day to reserve time.',cols(all('#home nav button').map((x,i)=>box(x.textContent.slice(0,3)+' '+(10+i)+' May',(7-Object.keys(book[i]||{}).length)+' free hours','<button class="date">Plan this day</button>')).join('')),true);
+ view('Week of 10 May · choose a day to reserve time.',cols(all('#home nav button').map((x,i)=>box(x.textContent.slice(0,3)+' '+(10+i)+' May',(7-Object.keys(book[i]||{}).length)+' free hours','<button class="date" aria-label="Plan this day · '+x.textContent.slice(0,3)+' '+(10+i)+' May">Plan this day</button>')).join('')),true);
  bind('.date',i=>{day=i;draw();go(2)})
  }else if(r===2){
  let slots=Array.from({length:7},(_,i)=>i).filter(i=>!book[day][i]);

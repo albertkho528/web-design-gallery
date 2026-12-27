@@ -5,7 +5,7 @@ const put=(q,t)=>$(q).textContent=t;
 
 const stages=['Inquiry','Proposal','Review','Won'],stage=[0,1,0,2,1,0],values=[1400,600,2800,900,1250,500];
 $('#deals').innerHTML=['Garden identity','Label refresh','Transit map','Retail display','Cafe signage','Print series'].map((x,i)=>'<div class="row"><b>'+x+'<small>$'+values[i]+'</small></b><select aria-label="'+x+' stage">'+stages.map((s,j)=>'<option '+(stage[i]===j?'selected':'')+'>'+s+'</option>').join('')+'</select></div>').join('');
-function draw(){put('output','$'+values.reduce((a,v,i)=>a+(stage[i]===3?0:v),0)+' open');$('figure').innerHTML=stages.map((s,j)=>{const n=stage.filter(x=>x===j).length;return '<div style="width:'+(43+9*n)+'%;background:'+['#481451','#692c81','#823589','#97456e'][j]+'">'+s+' · '+n+'</div>'}).join('')}
+function draw(){put('output','$'+values.reduce((a,v,i)=>a+(stage[i]===3?0:v),0)+' open');$('figure').innerHTML=stages.map((s,j)=>{const n=stage.filter(x=>x===j).length;return '<div>'+s+' · '+n+'<i style="display:block;height:12px;width:'+(100*n/stage.length)+'%;background:'+['#481451','#692c81','#823589','#97456e'][j]+'"></i></div>'}).join('')}
 all('select').forEach((x,i)=>x.onchange=()=>{stage[i]=x.selectedIndex;draw()});draw()
 ;(()=>{
 const pages=["Pipeline", "Opportunities", "Follow-up", "Agenda"],paths=["home", "opportunities", "follow-up", "agenda"];
@@ -42,7 +42,7 @@ function mount(render,more){
 
 const names=all('#deals b').map(x=>x.firstChild.textContent);let selected=0,tasks=[];
 function renderPage(r){
- if(r===1){view('Choose a project to plan the next conversation.',cols(names.map((s,i)=>box(s,stages[stage[i]]+' · $'+values[i],'<button class="pick">Plan next action</button>')).join('')),true);bind('.pick',i=>{selected=i;go(2)})
+ if(r===1){view('Choose a project to plan the next conversation.',cols(names.map((s,i)=>box(s,stages[stage[i]]+' · $'+values[i],'<button class="pick" aria-label="Plan next action · '+esc(s)+'">Plan next action</button>')).join('')),true);bind('.pick',i=>{selected=i;go(2)})
  }else if(r===2){view(names[selected]+' · '+stages[stage[selected]],box('Suggested next step',['Clarify scope and timeline.','Check that the estimate covers deliverables.','Resolve feedback on the proposal.','Prepare the project handoff.'][stage[selected]])+field('Action','Confirm delivery date')+choices('Due',['Today','Tomorrow','Next week'])+saveBtn('Add to agenda'));$('#save').onclick=()=>accept(s=>{tasks.push([names[selected],s,$('#panel select').value,false]);go(3)})
  }else{view(tasks.length?'Local agenda · '+tasks.filter(x=>!x[3]).length+' remaining':'No follow-ups scheduled.',tasks.map(([name,s,d,c])=>box(name,s+' · '+d,'<button class="finish">'+(c?'Completed':'Mark done')+'</button>')).join('')+link(1,'Plan another action'));bind('.finish',i=>{tasks[i][3]=!tasks[i][3];renderPage(3);all('.finish')[i].focus()})}
 }

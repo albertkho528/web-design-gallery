@@ -46,7 +46,7 @@ function mount(render,more){
 
 let q=0,hits=0,missed=[],finished=false;
 function renderPage(r){
- if(r===1){view('Everyday Indonesian · select a word to put it first in a fresh practice deck.',cols(words.map((w,i)=>box(w+' · '+english[i],sentences[i],'<button class="first">Start here</button>')).join(''))+link(2,'Test recall'),true);bind('.first',i=>{deck=words.map((w,j)=>(i+j)%6);seen=[];retry=[];card();go(0)})
+ if(r===1){view('Everyday Indonesian · select a word to put it first in a fresh practice deck.',cols(words.map((w,i)=>box(w+' · '+english[i],sentences[i],'<button class="first" aria-label="Start here · '+esc(w)+'">Start here</button>')).join(''))+link(2,'Test recall'),true);bind('.first',i=>{deck=words.map((w,j)=>(i+j)%6);seen=[];retry=[];card();go(0)})
  }else if(r===2){
  if(finished){q=0;hits=0;missed=[];finished=false}
  view('Question '+(q+1)+' of 3 · choose the English meaning.',box(words[q],sentences[q])+[2,0,1].map(j=>'<button class="answer">'+english[j]+'</button>').join(''));

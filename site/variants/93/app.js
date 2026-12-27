@@ -3,8 +3,8 @@ const bind=(q,fn)=>all(q).forEach((x,i)=>x.onclick=()=>fn(i,x));
 function press(q,i){all(q).forEach((x,j)=>x.setAttribute('aria-pressed',i===j))}
 const put=(q,t)=>$(q).textContent=t;
 
-let tracks='1fr 1fr';
-function recipe(i){tracks=['1fr 1fr','1fr 3fr','1fr 2fr 1fr'][i];press('aside button',i);put('pre','grid-template-columns: '+tracks+';');$('figure').style.gridTemplateColumns=tracks}
+let tracks='1fr 1fr',tracksDraft=tracks,snippet='';
+function recipe(i){tracks=['1fr 1fr','1fr 3fr','1fr 2fr 1fr'][i];tracksDraft=tracks;snippet='';press('aside button',i);put('pre','grid-template-columns: '+tracks+';');$('figure').style.gridTemplateColumns=tracks}
 bind('aside button',recipe);recipe(0)
 ;(()=>{
 const pages=["Recipes", "Playground", "Inspector", "Snippet"],paths=["home", "playground", "inspector", "snippet"];
@@ -39,11 +39,10 @@ function mount(render,more){
  window.addEventListener('hashchange',load);load()
 }
 
-let tracksDraft='1fr 1fr',snippet='';
 function renderPage(r){
  if(r===1){
  view('Enter one to four whole fractional sizes from 1fr through 9fr.',box('Syntax','Use spaces between tracks. For a narrow rail next to a wide column, enter 1fr 3fr.')+field('Column list')+saveBtn('Render grid'));
- $('#entry').value=tracks;$('#save').onclick=()=>{const x=$('#entry').value.trim().split(/ +/);if(x.length>4||!x.every(t=>/^[1-9]fr$/.test(t)))return put('#error','Use one to four valid fr values.');tracksDraft=x.join(' ');go(2)}
+ $('#entry').value=tracksDraft;$('#save').onclick=()=>{const x=$('#entry').value.trim().split(/ +/);if(x.length>4||!x.every(t=>/^[1-9]fr$/.test(t)))return put('#error','Use one to four valid fr values.');tracksDraft=x.join(' ');snippet='';go(2)}
  }else if(r===2){
  view(tracksDraft,grid('<div class="preview" style="grid-template-columns:'+tracksDraft+'">'+$('figure').innerHTML+'</div>',field('Class name','layout')+saveBtn('Generate CSS')+link(1,'Change tracks')),true);
  $('#save').onclick=()=>{const name=$('#entry').value;if(!/^[a-z][a-z0-9-]*$/.test(name))return put('#error','Start with a lowercase letter. Use letters, digits and hyphens.');snippet='.'+name+' { display: grid; grid-template-columns: '+tracksDraft+'; gap: 10px; }';go(3)}

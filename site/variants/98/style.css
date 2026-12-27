@@ -88,3 +88,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .line{font-family:monospace}
 #menu{justify-content:end;border-bottom:1px solid #aaa}
 #panel .unit{background:#ffd6e1}
+#home{scroll-margin-block-start:max(100vh,36rem)}

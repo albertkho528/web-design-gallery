@@ -86,3 +86,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .edge{width:100%;text-align:left}
 #panel .edge:before{content:'○  ';color:#b2fb92}
 #panel .unit a{color:#b2fb92}
+#home{scroll-margin-block-start:max(100vh,36rem)}

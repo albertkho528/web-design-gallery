@@ -5,7 +5,7 @@ const put=(q,t)=>$(q).textContent=t;
 
 const channels=['Exhibition','Production','Launch'],posts=[['Can the entrance panel include a tactile map?','The west wall gets direct afternoon light. Let’s move the prints.'],['The printer can run a proof on Thursday.','Should we use recycled paper for the foldout?'],['The opening needs a quiet viewing hour.','The access guide should go out with the invitation.']],roles=['Curator','Designer'];let channel=0,thread=0;const replies=Array.from({length:6},()=>[]);
 function stream(i){
- channel=i;thread=i*2;press('aside button',i);put('h1',channels[i]);$('#stream').innerHTML=posts[i].map((x,j)=>'<article><i>'+roles[j][0]+'</i><div><b>'+roles[j]+'</b><small> · '+(10+j)+':15</small><p>'+x+'</p><button>Thread · '+replies[2*i+j].length+' replies</button></div></article>').join('');
+ channel=i;thread=i*2;press('aside button',i);put('h1',channels[i]);$('#stream').innerHTML=posts[i].map((x,j)=>'<article><i>'+roles[j][0]+'</i><div><b>'+roles[j]+'</b><small> · '+(10+j)+':15</small><p>'+x+'</p><button aria-label="Thread · '+replies[2*i+j].length+(replies[2*i+j].length===1?' reply':' replies')+' · '+roles[j]+' '+(10+j)+':15">Thread · '+replies[2*i+j].length+(replies[2*i+j].length===1?' reply':' replies')+'</button></div></article>').join('');
  bind('article button',j=>{thread=2*i+j;location.hash='thread'})
 }
 bind('aside button',stream);stream(0)

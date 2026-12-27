@@ -49,13 +49,14 @@ function mount(render,more){
 }
 
 let picks=[0,1],note='';
+const notes=new Map(),pairKey=()=>picks.join('-');
 function sample(i){return 'Tree '+(i+1)+' · '+(i%2?'Birch':'Pine')}
 function comparison(){return cols(picks.map(i=>box(sample(i),data[i][0]+' years · '+data[i][1]+' m','<div class="tree" style="height:'+data[i][1]*5+'px"></div>')).join(''))+row('Height difference',Math.abs(data[picks[0]][1]-data[picks[1]][1])+' m')}
 function renderPage(r){
  if(r===1){
  view('Choose two distinct observations from the simulated sample.',grid(choices('First specimen',data.map((x,i)=>sample(i)))+choices('Second specimen',data.map((x,i)=>sample(i)))+saveBtn('Compare trees')+'<output role="alert"></output>',box('Sampling notes','Eight synthetic observations describe different trees. Height differences between individual trees cannot measure growth over time.')),true);
- all('#panel select').forEach((x,i)=>x.selectedIndex=picks[i]);$('#save').onclick=()=>{const next=all('#panel select').map(x=>x.selectedIndex);if(next[0]===next[1])return put('#panel output','Select two different trees.');picks=next;note='';go(2)}
- }else if(r===2){view('Observed height in metres, with age at measurement.',comparison()+field('Interpretation','Describe one difference')+saveBtn('Record note'));$('#save').onclick=()=>accept(s=>{note=s;go(3)})
+ all('#panel select').forEach((x,i)=>x.selectedIndex=picks[i]);$('#save').onclick=()=>{const next=all('#panel select').map(x=>x.selectedIndex);if(next[0]===next[1])return put('#panel output','Select two different trees.');picks=next;note=notes.get(pairKey())||'';go(2)}
+ }else if(r===2){view('Observed height in metres, with age at measurement.',comparison()+field('Interpretation','Describe one difference')+saveBtn('Record note'));$('#entry').value=note;$('#save').onclick=()=>accept(s=>{note=s;notes.set(pairKey(),s);go(3)})
  }else view(note?'Field note recorded.':'No field note yet.',(note?box('Interpretation',note)+comparison():'')+link(1,'Select another pair'))
 }
 

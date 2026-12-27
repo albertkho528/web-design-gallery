@@ -81,3 +81,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .unit{border:2px solid;background:#ffd264;box-shadow:4px 4px var(--ink)}
 #panel button.answer{width:100%;text-align:left;background:#fff8e7}
 #panel .line{border-bottom:2px solid}
+#home{scroll-margin-block-start:max(100vh,36rem)}

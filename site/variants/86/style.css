@@ -60,7 +60,7 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #home:focus,#panel h1:focus{outline:none;box-shadow:none}
 
 #more{margin-top:44px;padding-top:24px;border-top:1px solid}
-#panel .lead{font-size:1.18rem;margin:16px 0 32px}
+#panel .lead{font-size:1.18rem;margin:16px 0 32px;overflow-wrap:anywhere}
 #panel .desk{max-width:780px;margin:0 auto 0 0;display:grid;align-content:start;gap:20px}
 #panel .wide{max-width:none}
 .duo,.cols{display:grid;gap:20px;grid-template-columns:1fr 1fr}
@@ -87,3 +87,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .unit{background:#ffae90}
 #panel .line{border-bottom:2px solid}
 #panel h1{font:italic clamp(2rem,5vw,4rem) Georgia}
+#home{scroll-margin-block-start:max(100vh,36rem)}

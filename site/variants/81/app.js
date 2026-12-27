@@ -68,6 +68,13 @@ function renderPage(r){
  }
 }
 $('.go').addEventListener('click',()=>{done=false;trail=-1});
+$('#options').addEventListener('click',e=>{
+ const option=e.target.closest('button');
+ if(option&&step<2&&option!==all('#options button')[answers[step]]){
+  done=false;
+  if(step===0)trail=-1;
+ }
+},true);
 
 mount(renderPage,cols(box('Explore three paths','Compare the terrain and return options for each setting.',link(1))+box('Before leaving','Check your gear and confirm your walk.',link(2))));
 })();

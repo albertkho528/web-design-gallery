@@ -5,6 +5,8 @@ const put=(q,t)=>$(q).textContent=t;
 
 let diff=false;$('#diff').onclick=()=>{diff=!diff;$('#diff').setAttribute('aria-pressed',diff);all('tbody tr').forEach(r=>r.hidden=diff&&new Set([...r.cells].slice(1).map(x=>x.innerText)).size===1);put('output',all('tbody tr:not([hidden])').length+' specifications')}
 ;(()=>{
+panelStatus();
+function panelStatus(){const status=document.createElement('output');status.id='removed';status.setAttribute('role','status');$('#panel').after(status)}
 const pages=["Compare", "Listening guide", "Model detail", "Shortlist"],paths=["home", "listening-guide", "model-detail", "shortlist"];
 
 const home=document.querySelector('#home'),panel=document.querySelector('#panel');
@@ -24,7 +26,7 @@ let route=0;
 function mount(render,more){
  const menu=$('#menu');menu.innerHTML=pages.map((s,i)=>link(i)).join('');
  $('#more').innerHTML=more;
- function load(){
+ function load(){put('#removed','');
  route=Math.max(0,paths.indexOf(location.hash.slice(1)));
  all('#menu a').forEach((x,i)=>i===route?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
  home.hidden=route!==0;panel.hidden=!route;
@@ -43,7 +45,7 @@ function renderPage(r){
  }else if(r===2){
  view(models[model]+' · '+info[model],grid(all('thead svg')[model].outerHTML,all('tbody tr').map(x=>row(x.cells[0].textContent,x.cells[model+1].textContent)).join('')+saveBtn(list.includes(model)?'View shortlist':'Add to shortlist')+link(1,'Try another priority')),true);
  $('#save').onclick=()=>{if(!list.includes(model))list.push(model);go(3)}
- }else{view(list.length?'Saved for comparison in this session.':'Your shortlist is empty.',cols(list.map(i=>box(models[i],info[i],'<button class="remove">Remove '+models[i]+'</button>')).join(''))+link(1,'Find another model'),true);bind('.remove',i=>{list.splice(i,1);renderPage(3)})}
+ }else{view(list.length?'Saved for comparison in this session.':'Your shortlist is empty.',cols(list.map(i=>box(models[i],info[i],'<button class="remove">Remove '+models[i]+'</button>')).join(''))+link(1,'Find another model'),true);bind('.remove',i=>{const removed=models[list[i]];list.splice(i,1);renderPage(3);put('#removed',removed+' removed');(all('.remove')[Math.min(i,list.length-1)]||$('#panel h1')).focus()})}
 }
 
 mount(renderPage,cols(box('Find your fit','Choose by weight, battery life or packing space.',link(1))+box('Shortlist','Keep the editions you want to compare. No purchase or signup.',link(3))));

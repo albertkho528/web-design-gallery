@@ -92,3 +92,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .unit:last-child{border-color:#20201e}
 #panel .line:nth-child(even){background:#ffe7d9}
 #panel .line{padding-inline:12px}
+#home{scroll-margin-block-start:max(100vh,36rem)}

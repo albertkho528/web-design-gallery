@@ -92,3 +92,6 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .line{color:#642074}
 @media(max-width:720px){#panel .cols{grid-template-columns:auto}
 }
+#home{scroll-margin-block-start:max(100vh,36rem)}
+
+figure div{color:inherit;text-align:left;padding:6px 0}figure i{border-radius:6px}

@@ -87,3 +87,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 .line strong{color:#304cdc}
 #menu a{border-radius:0}
 #menu a[aria-current]{background:none;color:#304cdc;box-shadow:inset 0 -3px}
+#home{scroll-margin-block-start:max(100vh,36rem)}

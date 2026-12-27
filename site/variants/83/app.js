@@ -43,7 +43,7 @@ function renderPage(r){
  if(r===1){
  view('Image worker · latency above the 250 ms threshold for eight minutes.',grid(row('Opened','09:29 UTC')+row('Peak','380 ms')+row('Recovered','09:37 UTC')+row('Owner',ack?'You · local':'Unassigned'),box('Impact','Delayed thumbnail rendering. Gateway requests continued to respond.',ack?link(2,'Open runbook'):link(0,'Acknowledge on monitor'))),true)
  }else if(r===2){
- view('Review the simulated recovery readings before closing the incident.',steps.map((s,i)=>box(s,checked[i]?['09:55 · 112 ms, below the threshold.','09:55 · 3 jobs pending, below the limit of 12.'][i]:'Snapshot available. No live service is queried.','<button class="run" aria-pressed="'+checked[i]+'">'+(checked[i]?'Checked':'Run check')+'</button>')).join('')+link(3,'Write postmortem'));
+ view('Review the simulated recovery readings before closing the incident.',steps.map((s,i)=>box(s,checked[i]?['09:55 · 112 ms, below the threshold.','09:55 · 3 jobs pending, below the limit of 12.'][i]:'Snapshot available. No live service is queried.','<button class="run" aria-label="'+(checked[i]?'Checked':'Run check')+' · '+esc(s)+'" aria-pressed="'+checked[i]+'">'+(checked[i]?'Checked':'Run check')+'</button>')).join('')+link(3,'Write postmortem'));
  bind('.run',i=>{checked[i]=true;renderPage(2);all('.run')[i].focus()})
  }else{
  view(summary?'Review closed.':'Record the recovery decision.',summary?box('Closure note',summary)+link(1):!ack?link(0,'Acknowledge first'):!checked.every(Boolean)?link(2,'Complete both checks'):field('Follow-up action','Review queue capacity')+saveBtn('Close review'));

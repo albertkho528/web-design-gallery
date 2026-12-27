@@ -90,3 +90,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel summary{cursor:pointer;font-size:1.2rem}
 #panel .line span{color:#285a34;font-weight:bold}
 #menu{justify-content:center}
+#home{scroll-margin-block-start:max(100vh,36rem)}

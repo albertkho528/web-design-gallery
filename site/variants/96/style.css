@@ -88,3 +88,4 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 #panel .unit:nth-child(even){background:#d5dcff}
 #panel h1{font-size:2.25rem}
 #menu{border-color:#bfd1d9}
+#home{scroll-margin-block-start:max(100vh,36rem)}
