@@ -1,0 +1,72 @@
+{
+  "id": "266",
+  "title": "Tandem Quay",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Queue"
+    },
+    {
+      "path": "index.html#draft",
+      "label": "Preparation"
+    },
+    {
+      "path": "index.html#check",
+      "label": "Review station"
+    },
+    {
+      "path": "index.html#audit",
+      "label": "Activity trail"
+    },
+    {
+      "path": "index.html#roles",
+      "label": "Role policy"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Treasury operations",
+  "industry": "Treasury operations",
+  "audience": "Payments trainees",
+  "style": "Midnight control desk",
+  "goal": "Preparation",
+  "strengths": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Separate preparation from authorization.",
+  "intent": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+  "visual": "Midnight control desk / 101e38 e0f4ff 8edcec 101e38 1b3559 monospace",
+  "layout": "A two-role console links a batch queue, instruction and independent review",
+  "interaction": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+  "task": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.oracle.com/en/industries/financial-services/banking-payments/14.8.1.0.0/obpsg/maker-checker.html",
+      "takeaway": "Separate preparation from authorization."
+    }
+  ],
+  "references": [
+    "https://docs.oracle.com/en/industries/financial-services/banking-payments/14.8.1.0.0/obpsg/maker-checker.html"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A two-role console links a batch queue, instruction and independent review",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Midnight control desk"
+}

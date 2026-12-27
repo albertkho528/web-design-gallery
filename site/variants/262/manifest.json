@@ -1,0 +1,72 @@
+{
+  "id": "262",
+  "title": "Roomprint",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Rooms"
+    },
+    {
+      "path": "index.html#object",
+      "label": "Object file"
+    },
+    {
+      "path": "index.html#archive",
+      "label": "Record drawer"
+    },
+    {
+      "path": "index.html#album",
+      "label": "Inventory album"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Keeping records"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Contents insurance",
+  "industry": "Contents insurance",
+  "audience": "Renters",
+  "style": "Blue cutaway house",
+  "goal": "Object file",
+  "strengths": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Associate each possession with a description and visual evidence.",
+  "intent": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+  "visual": "Blue cutaway house / e1effc 0c2c51 11497d ffffff ffffff Georgia",
+  "layout": "An illustrated room index opens object files and an inventory album",
+  "interaction": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+  "task": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://content.naic.org/consumer/home-inventory",
+      "takeaway": "Associate each possession with a description and visual evidence."
+    }
+  ],
+  "references": [
+    "https://content.naic.org/consumer/home-inventory"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "An illustrated room index opens object files and an inventory album",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Blue cutaway house"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "268",
+  "features": [
+    "Departure",
+    "Lost bag",
+    "Plan wording",
+    "Loss table",
+    "Cap notes"
+  ],
+  "flow": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#case",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#wording",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#explain",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#case",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#wording",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#explain",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#case",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#wording",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#compare",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#explain",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,72 @@
+{
+  "id": "277",
+  "title": "Purpose Grove",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Allotment"
+    },
+    {
+      "path": "index.html#funds",
+      "label": "Grant deeds"
+    },
+    {
+      "path": "index.html#stamp",
+      "label": "Invoice bench"
+    },
+    {
+      "path": "index.html#accounts",
+      "label": "Fund ledger"
+    },
+    {
+      "path": "index.html#report",
+      "label": "Stewardship note"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Charity funds",
+  "industry": "Charity funds",
+  "audience": "Volunteer treasurers",
+  "style": "Botanical grant tabs",
+  "goal": "Invoice bench",
+  "strengths": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Show restricted gifts separately from discretionary reserves.",
+  "intent": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+  "visual": "Botanical grant tabs / f0f1d6 1f432d 225137 ffffff dce8ad Georgia",
+  "layout": "Two grant folders and invoice stamps lead to separate fund accounts",
+  "interaction": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+  "task": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves",
+      "takeaway": "Show restricted gifts separately from discretionary reserves."
+    }
+  ],
+  "references": [
+    "https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Two grant folders and invoice stamps lead to separate fund accounts",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Botanical grant tabs"
+}

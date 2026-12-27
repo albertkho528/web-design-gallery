@@ -1,0 +1,123 @@
+{
+  "id": "265",
+  "features": [
+    "The square",
+    "Proposals",
+    "Rank projects",
+    "Counting floor",
+    "Funded work",
+    "Budget rules"
+  ],
+  "flow": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#projects",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#ballot",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#count",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#projects",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#ballot",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#count",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#projects",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#ballot",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#count",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#result",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

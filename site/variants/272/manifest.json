@@ -1,0 +1,72 @@
+{
+  "id": "272",
+  "title": "Roofpot",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "The reserve"
+    },
+    {
+      "path": "index.html#year",
+      "label": "Quarter desk"
+    },
+    {
+      "path": "index.html#charges",
+      "label": "Due dates"
+    },
+    {
+      "path": "index.html#gap",
+      "label": "Shortfall"
+    },
+    {
+      "path": "index.html#closing",
+      "label": "Annual record"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Escrow education",
+  "industry": "Escrow education",
+  "audience": "Homebuyer classes",
+  "style": "Terracotta house section",
+  "goal": "Quarter desk",
+  "strengths": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Separate recurring deposits from irregular property bills.",
+  "intent": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+  "visual": "Terracotta house section / f9e9e2 542923 8c3224 ffffff f7b49b Arial",
+  "layout": "A house cross-section leads into a quarterly simulation and reserve history",
+  "interaction": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+  "task": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/",
+      "takeaway": "Separate recurring deposits from irregular property bills."
+    }
+  ],
+  "references": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A house cross-section leads into a quarterly simulation and reserve history",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Terracotta house section"
+}

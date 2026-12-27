@@ -1,0 +1,107 @@
+{
+  "id": "264",
+  "features": [
+    "Exchange",
+    "Note drawer",
+    "Count tray",
+    "Exchange slip",
+    "Rate board"
+  ],
+  "flow": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#drawer",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#tray",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rate",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#drawer",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#tray",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rate",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#drawer",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#tray",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#receipt",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rate",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

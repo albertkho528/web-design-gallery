@@ -1,0 +1,72 @@
+{
+  "id": "278",
+  "title": "Yearmark Works",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Service clock"
+    },
+    {
+      "path": "index.html#dial",
+      "label": "Anniversaries"
+    },
+    {
+      "path": "index.html#sources",
+      "label": "Plan rules"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Departure snapshots"
+    },
+    {
+      "path": "index.html#note",
+      "label": "Ownership record"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Benefits literacy",
+  "industry": "Benefits literacy",
+  "audience": "Workplace educators",
+  "style": "Indigo anniversary rings",
+  "goal": "Anniversaries",
+  "strengths": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Separate immediately owned contributions from employer vesting.",
+  "intent": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+  "visual": "Indigo anniversary rings / 211843 f2edff dfbcff 211843 44327f Arial",
+  "layout": "Anniversary dial opens an employment timeline and two benefit sources",
+  "interaction": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+  "task": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan",
+      "takeaway": "Separate immediately owned contributions from employer vesting."
+    }
+  ],
+  "references": [
+    "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Anniversary dial opens an employment timeline and two benefit sources",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Indigo anniversary rings"
+}

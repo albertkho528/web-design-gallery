@@ -1,0 +1,72 @@
+{
+  "id": "267",
+  "title": "Rainline Mutual",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Station 04"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Trigger lab"
+    },
+    {
+      "path": "index.html#rain",
+      "label": "Observations"
+    },
+    {
+      "path": "index.html#settle",
+      "label": "Index result"
+    },
+    {
+      "path": "index.html#basis",
+      "label": "Basis risk"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Weather cover",
+  "industry": "Weather cover",
+  "audience": "Agricultural educators",
+  "style": "Sky blue rain gauge",
+  "goal": "Trigger lab",
+  "strengths": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Explain objective triggers and the possibility that index and actual loss diverge.",
+  "intent": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+  "visual": "Sky blue rain gauge / e4f6ff 053465 054d8b ffffff bbe5ff Arial",
+  "layout": "A vertical gauge anchors a weather station and contract archive",
+  "interaction": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+  "task": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.swissre.com/dam/jcr%3A0cd24f12-ebfb-425a-ab42-0187c241bf4a/parametric-insurance-guide.pdf",
+      "takeaway": "Explain objective triggers and the possibility that index and actual loss diverge."
+    }
+  ],
+  "references": [
+    "https://www.swissre.com/dam/jcr%3A0cd24f12-ebfb-425a-ab42-0187c241bf4a/parametric-insurance-guide.pdf"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A vertical gauge anchors a weather station and contract archive",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Sky blue rain gauge"
+}

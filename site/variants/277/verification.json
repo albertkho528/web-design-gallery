@@ -1,0 +1,107 @@
+{
+  "id": "277",
+  "features": [
+    "Allotment",
+    "Grant deeds",
+    "Invoice bench",
+    "Fund ledger",
+    "Stewardship note"
+  ],
+  "flow": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#funds",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#stamp",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#accounts",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#report",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#funds",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stamp",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#accounts",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#report",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#funds",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stamp",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#accounts",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#report",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,72 @@
+{
+  "id": "275",
+  "title": "Layerstone",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Tower"
+    },
+    {
+      "path": "index.html#loss",
+      "label": "Event size"
+    },
+    {
+      "path": "index.html#layers",
+      "label": "Layer desk"
+    },
+    {
+      "path": "index.html#treaty",
+      "label": "Treaty terms"
+    },
+    {
+      "path": "index.html#share",
+      "label": "Loss shares"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Reinsurance",
+  "industry": "Reinsurance",
+  "audience": "Insurance students",
+  "style": "Stratified stone tower",
+  "goal": "Layer desk",
+  "strengths": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Visualize an excess layer above a retained amount.",
+  "intent": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+  "visual": "Stratified stone tower / ece7dc 323336 783524 ffffff d6cdc1 Georgia",
+  "layout": "A vertical loss tower opens retention and excess layers with a waterfall",
+  "interaction": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+  "task": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.swissre.com/reinsurance/our-capabilities/property-casualty-re/property-casualty-structured-solutions.html",
+      "takeaway": "Visualize an excess layer above a retained amount."
+    }
+  ],
+  "references": [
+    "https://www.swissre.com/reinsurance/our-capabilities/property-casualty-re/property-casualty-structured-solutions.html"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A vertical loss tower opens retention and excess layers with a waterfall",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Stratified stone tower"
+}

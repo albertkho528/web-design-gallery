@@ -1,0 +1,107 @@
+{
+  "id": "276",
+  "features": [
+    "Case 17",
+    "Report",
+    "Evidence",
+    "Draft note",
+    "Review guide"
+  ],
+  "flow": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#file",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#draft",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#file",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#draft",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#file",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#draft",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#guide",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

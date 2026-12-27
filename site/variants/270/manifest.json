@@ -1,0 +1,72 @@
+{
+  "id": "270",
+  "title": "Table Fourth",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "At the cafe"
+    },
+    {
+      "path": "index.html#bill",
+      "label": "Receipt"
+    },
+    {
+      "path": "index.html#plates",
+      "label": "Place settings"
+    },
+    {
+      "path": "index.html#settle",
+      "label": "Split note"
+    },
+    {
+      "path": "index.html#house",
+      "label": "House method"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Shared expenses",
+  "industry": "Shared expenses",
+  "audience": "Dining groups",
+  "style": "Cafe chalkboard",
+  "goal": "Place settings",
+  "strengths": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Split a bill by individual item participation.",
+  "intent": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+  "visual": "Cafe chalkboard / 143b3a fff5d7 ffda77 163632 20504c Georgia",
+  "layout": "Round place settings open an itemized receipt and settlement sketch",
+  "interaction": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+  "task": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.splitwise.com/press/splitwise-launches-new-feature-that-takes-the-awkwardness-out-of-splitting-the-check",
+      "takeaway": "Split a bill by individual item participation."
+    }
+  ],
+  "references": [
+    "https://www.splitwise.com/press/splitwise-launches-new-feature-that-takes-the-awkwardness-out-of-splitting-the-check"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Round place settings open an itemized receipt and settlement sketch",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Cafe chalkboard"
+}

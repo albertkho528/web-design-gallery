@@ -1,0 +1,72 @@
+{
+  "id": "273",
+  "title": "Presswear",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Equipment"
+    },
+    {
+      "path": "index.html#asset",
+      "label": "Asset plate"
+    },
+    {
+      "path": "index.html#schedule",
+      "label": "Life settings"
+    },
+    {
+      "path": "index.html#run",
+      "label": "Annual charges"
+    },
+    {
+      "path": "index.html#book",
+      "label": "Book value"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Asset accounting",
+  "industry": "Asset accounting",
+  "audience": "Studio bookkeepers",
+  "style": "Industrial press manual",
+  "goal": "Life settings",
+  "strengths": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Distinguish depreciable amount from residual value.",
+  "intent": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+  "visual": "Industrial press manual / 252626 fdf6e7 fbae40 1b1b19 42413f monospace",
+  "layout": "A machine plate links to useful life settings and a depreciation strip",
+  "interaction": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+  "task": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/",
+      "takeaway": "Distinguish depreciable amount from residual value."
+    }
+  ],
+  "references": [
+    "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A machine plate links to useful life settings and a depreciation strip",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Industrial press manual"
+}

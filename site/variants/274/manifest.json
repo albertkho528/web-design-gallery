@@ -1,0 +1,72 @@
+{
+  "id": "274",
+  "title": "Clockfold",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Pay period"
+    },
+    {
+      "path": "index.html#cards",
+      "label": "Timecards"
+    },
+    {
+      "path": "index.html#split",
+      "label": "Weekly split"
+    },
+    {
+      "path": "index.html#stub",
+      "label": "Pay stub"
+    },
+    {
+      "path": "index.html#method",
+      "label": "Classroom rule"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Payroll literacy",
+  "industry": "Payroll literacy",
+  "audience": "Hourly work learners",
+  "style": "Yellow punch cards",
+  "goal": "Weekly split",
+  "strengths": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Demonstrate a weekly threshold on a simplified non-exempt example.",
+  "intent": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+  "visual": "Yellow punch cards / ffde73 342413 352516 ffffff fff4cd Arial",
+  "layout": "Two stacked timecards lead to workweek totals and separate pay stubs",
+  "interaction": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+  "task": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.dol.gov/agencies/whd/overtime",
+      "takeaway": "Demonstrate a weekly threshold on a simplified non-exempt example."
+    }
+  ],
+  "references": [
+    "https://www.dol.gov/agencies/whd/overtime"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Two stacked timecards lead to workweek totals and separate pay stubs",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Yellow punch cards"
+}

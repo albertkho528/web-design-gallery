@@ -1,0 +1,76 @@
+{
+  "id": "265",
+  "title": "Block Ballot",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "The square"
+    },
+    {
+      "path": "index.html#projects",
+      "label": "Proposals"
+    },
+    {
+      "path": "index.html#ballot",
+      "label": "Rank projects"
+    },
+    {
+      "path": "index.html#count",
+      "label": "Counting floor"
+    },
+    {
+      "path": "index.html#result",
+      "label": "Funded work"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "Budget rules"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Community finance",
+  "industry": "Community finance",
+  "audience": "Neighbourhood assemblies",
+  "style": "Graphic civic placards",
+  "goal": "Rank projects",
+  "strengths": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Show the connection between local projects and a participatory budget.",
+  "intent": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+  "visual": "Graphic civic placards / fff8ed 22252c 22252c ffffff f6d742 Arial",
+  "layout": "Project posters lead to a ranked ballot and public counting floor",
+  "interaction": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+  "task": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.participate.nyc.gov/processes/Citywidepb2026",
+      "takeaway": "Show the connection between local projects and a participatory budget."
+    }
+  ],
+  "references": [
+    "https://www.participate.nyc.gov/processes/Citywidepb2026"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Project posters lead to a ranked ballot and public counting floor",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Graphic civic placards"
+}

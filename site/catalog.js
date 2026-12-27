@@ -20497,5 +20497,1473 @@ const catalog = [
       "interior": "thumb-interior.webp"
     },
     "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "261",
+    "title": "Dayfloat",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Studio week"
+      },
+      {
+        "path": "index.html#move",
+        "label": "Move a bill"
+      },
+      {
+        "path": "index.html#ledger",
+        "label": "Daily closes"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Invoice file"
+      },
+      {
+        "path": "index.html#forecast",
+        "label": "Forecast"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Cash planning",
+    "industry": "Cash planning",
+    "audience": "Freelance studios",
+    "style": "Apricot calendar",
+    "goal": "Move a bill",
+    "strengths": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Place obligations on a calendar alongside income dates.",
+    "intent": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+    "visual": "Apricot calendar / fff7ef 4c241c 943413 ffffff ffd8bb Arial",
+    "layout": "A week strip opens a day editor and running balance ledger",
+    "interaction": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+    "task": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf",
+        "takeaway": "Place obligations on a calendar alongside income dates."
+      }
+    ],
+    "references": [
+      "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A week strip opens a day editor and running balance ledger",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Apricot calendar",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "262",
+    "title": "Roomprint",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Rooms"
+      },
+      {
+        "path": "index.html#object",
+        "label": "Object file"
+      },
+      {
+        "path": "index.html#archive",
+        "label": "Record drawer"
+      },
+      {
+        "path": "index.html#album",
+        "label": "Inventory album"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Keeping records"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Contents insurance",
+    "industry": "Contents insurance",
+    "audience": "Renters",
+    "style": "Blue cutaway house",
+    "goal": "Object file",
+    "strengths": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Associate each possession with a description and visual evidence.",
+    "intent": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+    "visual": "Blue cutaway house / e1effc 0c2c51 11497d ffffff ffffff Georgia",
+    "layout": "An illustrated room index opens object files and an inventory album",
+    "interaction": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+    "task": "Pair room contents with matching photos and purchase records. Mismatched evidence leaves an item unverified.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://content.naic.org/consumer/home-inventory",
+        "takeaway": "Associate each possession with a description and visual evidence."
+      }
+    ],
+    "references": [
+      "https://content.naic.org/consumer/home-inventory"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "An illustrated room index opens object files and an inventory album",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Blue cutaway house",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "263",
+    "title": "Plusleaf",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Front page"
+      },
+      {
+        "path": "index.html#journal",
+        "label": "Posting desk"
+      },
+      {
+        "path": "index.html#refund",
+        "label": "Refund entry"
+      },
+      {
+        "path": "index.html#balance",
+        "label": "Credit note"
+      },
+      {
+        "path": "index.html#glossary",
+        "label": "Terms"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Card education",
+    "industry": "Card education",
+    "audience": "Statement readers",
+    "style": "Green financial broadsheet",
+    "goal": "Posting desk",
+    "strengths": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Explain how a credit can arise after a refund.",
+    "intent": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+    "visual": "Green financial broadsheet / f9f8eb 163e2e 13533d ffffff d8eac4 Georgia",
+    "layout": "A large signed balance leads to a sequenced statement reader and credit note",
+    "interaction": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+    "task": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-balance-on-my-credit-card-bill-en-42/",
+        "takeaway": "Explain how a credit can arise after a refund."
+      }
+    ],
+    "references": [
+      "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-balance-on-my-credit-card-bill-en-42/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A large signed balance leads to a sequenced statement reader and credit note",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Green financial broadsheet",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "264",
+    "title": "Counterfox",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Exchange"
+      },
+      {
+        "path": "index.html#drawer",
+        "label": "Note drawer"
+      },
+      {
+        "path": "index.html#tray",
+        "label": "Count tray"
+      },
+      {
+        "path": "index.html#receipt",
+        "label": "Exchange slip"
+      },
+      {
+        "path": "index.html#rate",
+        "label": "Rate board"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Travel cash",
+    "industry": "Travel cash",
+    "audience": "Language students",
+    "style": "Violet exchange booth",
+    "goal": "Note drawer",
+    "strengths": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Present face values individually to teach denominations.",
+    "intent": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+    "visual": "Violet exchange booth / 251742 fdf4ff f6cf58 251742 442778 Arial",
+    "layout": "A currency marquee sits above a denomination drawer and cash tray",
+    "interaction": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+    "task": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.ecb.europa.eu/euro/banknotes/current/html/index.en.html",
+        "takeaway": "Present face values individually to teach denominations."
+      }
+    ],
+    "references": [
+      "https://www.ecb.europa.eu/euro/banknotes/current/html/index.en.html"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A currency marquee sits above a denomination drawer and cash tray",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Violet exchange booth",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "265",
+    "title": "Block Ballot",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "The square"
+      },
+      {
+        "path": "index.html#projects",
+        "label": "Proposals"
+      },
+      {
+        "path": "index.html#ballot",
+        "label": "Rank projects"
+      },
+      {
+        "path": "index.html#count",
+        "label": "Counting floor"
+      },
+      {
+        "path": "index.html#result",
+        "label": "Funded work"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "Budget rules"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Community finance",
+    "industry": "Community finance",
+    "audience": "Neighbourhood assemblies",
+    "style": "Graphic civic placards",
+    "goal": "Rank projects",
+    "strengths": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Show the connection between local projects and a participatory budget.",
+    "intent": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+    "visual": "Graphic civic placards / fff8ed 22252c 22252c ffffff f6d742 Arial",
+    "layout": "Project posters lead to a ranked ballot and public counting floor",
+    "interaction": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+    "task": "Rank three projects without duplicate ranks, then apply a mock grant pool in preference order, skipping unfundable proposals.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.participate.nyc.gov/processes/Citywidepb2026",
+        "takeaway": "Show the connection between local projects and a participatory budget."
+      }
+    ],
+    "references": [
+      "https://www.participate.nyc.gov/processes/Citywidepb2026"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Project posters lead to a ranked ballot and public counting floor",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Graphic civic placards",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "266",
+    "title": "Tandem Quay",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Queue"
+      },
+      {
+        "path": "index.html#draft",
+        "label": "Preparation"
+      },
+      {
+        "path": "index.html#check",
+        "label": "Review station"
+      },
+      {
+        "path": "index.html#audit",
+        "label": "Activity trail"
+      },
+      {
+        "path": "index.html#roles",
+        "label": "Role policy"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Treasury operations",
+    "industry": "Treasury operations",
+    "audience": "Payments trainees",
+    "style": "Midnight control desk",
+    "goal": "Preparation",
+    "strengths": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Separate preparation from authorization.",
+    "intent": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+    "visual": "Midnight control desk / 101e38 e0f4ff 8edcec 101e38 1b3559 monospace",
+    "layout": "A two-role console links a batch queue, instruction and independent review",
+    "interaction": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+    "task": "Draft a sample batch, hand it to a second role and reject self-approval before creating an audit trail.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.oracle.com/en/industries/financial-services/banking-payments/14.8.1.0.0/obpsg/maker-checker.html",
+        "takeaway": "Separate preparation from authorization."
+      }
+    ],
+    "references": [
+      "https://docs.oracle.com/en/industries/financial-services/banking-payments/14.8.1.0.0/obpsg/maker-checker.html"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A two-role console links a batch queue, instruction and independent review",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Midnight control desk",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "267",
+    "title": "Rainline Mutual",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Station 04"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Trigger lab"
+      },
+      {
+        "path": "index.html#rain",
+        "label": "Observations"
+      },
+      {
+        "path": "index.html#settle",
+        "label": "Index result"
+      },
+      {
+        "path": "index.html#basis",
+        "label": "Basis risk"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Weather cover",
+    "industry": "Weather cover",
+    "audience": "Agricultural educators",
+    "style": "Sky blue rain gauge",
+    "goal": "Trigger lab",
+    "strengths": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Explain objective triggers and the possibility that index and actual loss diverge.",
+    "intent": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+    "visual": "Sky blue rain gauge / e4f6ff 053465 054d8b ffffff bbe5ff Arial",
+    "layout": "A vertical gauge anchors a weather station and contract archive",
+    "interaction": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+    "task": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.swissre.com/dam/jcr%3A0cd24f12-ebfb-425a-ab42-0187c241bf4a/parametric-insurance-guide.pdf",
+        "takeaway": "Explain objective triggers and the possibility that index and actual loss diverge."
+      }
+    ],
+    "references": [
+      "https://www.swissre.com/dam/jcr%3A0cd24f12-ebfb-425a-ab42-0187c241bf4a/parametric-insurance-guide.pdf"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A vertical gauge anchors a weather station and contract archive",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Sky blue rain gauge",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "268",
+    "title": "Carry Atlas",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Departure"
+      },
+      {
+        "path": "index.html#case",
+        "label": "Lost bag"
+      },
+      {
+        "path": "index.html#wording",
+        "label": "Plan wording"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Loss table"
+      },
+      {
+        "path": "index.html#explain",
+        "label": "Cap notes"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Travel insurance",
+    "industry": "Travel insurance",
+    "audience": "Travel clubs",
+    "style": "Boarding pass collage",
+    "goal": "Lost bag",
+    "strengths": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Surface baggage sublimits alongside total cover.",
+    "intent": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+    "visual": "Boarding pass collage / fff1d7 342b24 763212 ffffff ffcd91 Georgia",
+    "layout": "A luggage tag opens two wording cards and a side-by-side loss table",
+    "interaction": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+    "task": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.abi.org.uk/policy-and-guidance/insurance/personal-insurance/travel-insurance",
+        "takeaway": "Surface baggage sublimits alongside total cover."
+      }
+    ],
+    "references": [
+      "https://www.abi.org.uk/policy-and-guidance/insurance/personal-insurance/travel-insurance"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A luggage tag opens two wording cards and a side-by-side loss table",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Boarding pass collage",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "269",
+    "title": "Card Orchard",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Card garden"
+      },
+      {
+        "path": "index.html#controls",
+        "label": "Controls"
+      },
+      {
+        "path": "index.html#terminal",
+        "label": "Test terminal"
+      },
+      {
+        "path": "index.html#events",
+        "label": "Decision trace"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Spending rules"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Spend controls",
+    "industry": "Spend controls",
+    "audience": "Finance administrators",
+    "style": "Green virtual card",
+    "goal": "Test terminal",
+    "strengths": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Separate merchant restrictions from amount ceilings.",
+    "intent": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+    "visual": "Green virtual card / ecf6d8 133929 12422b ffffff cceaa2 Arial",
+    "layout": "Card face and control drawer link to a simulated merchant terminal and decision history",
+    "interaction": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+    "task": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://docs.stripe.com/api/issuing/cardholders/create",
+        "takeaway": "Separate merchant restrictions from amount ceilings."
+      }
+    ],
+    "references": [
+      "https://docs.stripe.com/api/issuing/cardholders/create"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Card face and control drawer link to a simulated merchant terminal and decision history",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Green virtual card",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "270",
+    "title": "Table Fourth",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "At the cafe"
+      },
+      {
+        "path": "index.html#bill",
+        "label": "Receipt"
+      },
+      {
+        "path": "index.html#plates",
+        "label": "Place settings"
+      },
+      {
+        "path": "index.html#settle",
+        "label": "Split note"
+      },
+      {
+        "path": "index.html#house",
+        "label": "House method"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Shared expenses",
+    "industry": "Shared expenses",
+    "audience": "Dining groups",
+    "style": "Cafe chalkboard",
+    "goal": "Place settings",
+    "strengths": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Split a bill by individual item participation.",
+    "intent": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+    "visual": "Cafe chalkboard / 143b3a fff5d7 ffda77 163632 20504c Georgia",
+    "layout": "Round place settings open an itemized receipt and settlement sketch",
+    "interaction": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+    "task": "Assign personal plates and split shared dessert equally. Unowned lines prevent a balanced table.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.splitwise.com/press/splitwise-launches-new-feature-that-takes-the-awkwardness-out-of-splitting-the-check",
+        "takeaway": "Split a bill by individual item participation."
+      }
+    ],
+    "references": [
+      "https://www.splitwise.com/press/splitwise-launches-new-feature-that-takes-the-awkwardness-out-of-splitting-the-check"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Round place settings open an itemized receipt and settlement sketch",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Cafe chalkboard",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "271",
+    "title": "Term Pier",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Harbour"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Certificates"
+      },
+      {
+        "path": "index.html#jetty",
+        "label": "Maturity pier"
+      },
+      {
+        "path": "index.html#calls",
+        "label": "Cash calls"
+      },
+      {
+        "path": "index.html#log",
+        "label": "Release log"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Maturity education",
+    "industry": "Maturity education",
+    "audience": "Treasury students",
+    "style": "Nautical timeline",
+    "goal": "Maturity pier",
+    "strengths": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Teach differing term lengths with explicit maturity dates.",
+    "intent": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+    "visual": "Nautical timeline / f3fbff 093451 005978 ffffff c8eff6 Georgia",
+    "layout": "Horizontal buoy timeline links release dates to a maturity workshop",
+    "interaction": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+    "task": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+        "takeaway": "Teach differing term lengths with explicit maturity dates."
+      }
+    ],
+    "references": [
+      "https://www.treasurydirect.gov/marketable-securities/treasury-bills/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Horizontal buoy timeline links release dates to a maturity workshop",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Nautical timeline",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "272",
+    "title": "Roofpot",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "The reserve"
+      },
+      {
+        "path": "index.html#year",
+        "label": "Quarter desk"
+      },
+      {
+        "path": "index.html#charges",
+        "label": "Due dates"
+      },
+      {
+        "path": "index.html#gap",
+        "label": "Shortfall"
+      },
+      {
+        "path": "index.html#closing",
+        "label": "Annual record"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Escrow education",
+    "industry": "Escrow education",
+    "audience": "Homebuyer classes",
+    "style": "Terracotta house section",
+    "goal": "Quarter desk",
+    "strengths": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Separate recurring deposits from irregular property bills.",
+    "intent": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+    "visual": "Terracotta house section / f9e9e2 542923 8c3224 ffffff f7b49b Arial",
+    "layout": "A house cross-section leads into a quarterly simulation and reserve history",
+    "interaction": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+    "task": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/",
+        "takeaway": "Separate recurring deposits from irregular property bills."
+      }
+    ],
+    "references": [
+      "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A house cross-section leads into a quarterly simulation and reserve history",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Terracotta house section",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "273",
+    "title": "Presswear",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Equipment"
+      },
+      {
+        "path": "index.html#asset",
+        "label": "Asset plate"
+      },
+      {
+        "path": "index.html#schedule",
+        "label": "Life settings"
+      },
+      {
+        "path": "index.html#run",
+        "label": "Annual charges"
+      },
+      {
+        "path": "index.html#book",
+        "label": "Book value"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Asset accounting",
+    "industry": "Asset accounting",
+    "audience": "Studio bookkeepers",
+    "style": "Industrial press manual",
+    "goal": "Life settings",
+    "strengths": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Distinguish depreciable amount from residual value.",
+    "intent": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+    "visual": "Industrial press manual / 252626 fdf6e7 fbae40 1b1b19 42413f monospace",
+    "layout": "A machine plate links to useful life settings and a depreciation strip",
+    "interaction": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+    "task": "Choose a residual value and service life, then step through annual charges. Prevent depreciation below residual.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/",
+        "takeaway": "Distinguish depreciable amount from residual value."
+      }
+    ],
+    "references": [
+      "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A machine plate links to useful life settings and a depreciation strip",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Industrial press manual",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "274",
+    "title": "Clockfold",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Pay period"
+      },
+      {
+        "path": "index.html#cards",
+        "label": "Timecards"
+      },
+      {
+        "path": "index.html#split",
+        "label": "Weekly split"
+      },
+      {
+        "path": "index.html#stub",
+        "label": "Pay stub"
+      },
+      {
+        "path": "index.html#method",
+        "label": "Classroom rule"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Payroll literacy",
+    "industry": "Payroll literacy",
+    "audience": "Hourly work learners",
+    "style": "Yellow punch cards",
+    "goal": "Weekly split",
+    "strengths": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Demonstrate a weekly threshold on a simplified non-exempt example.",
+    "intent": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+    "visual": "Yellow punch cards / ffde73 342413 352516 ffffff fff4cd Arial",
+    "layout": "Two stacked timecards lead to workweek totals and separate pay stubs",
+    "interaction": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+    "task": "Fold two unequal weeks into a pay period and classify hours above a weekly boundary. Averaging weeks undercounts overtime.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.dol.gov/agencies/whd/overtime",
+        "takeaway": "Demonstrate a weekly threshold on a simplified non-exempt example."
+      }
+    ],
+    "references": [
+      "https://www.dol.gov/agencies/whd/overtime"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Two stacked timecards lead to workweek totals and separate pay stubs",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Yellow punch cards",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "275",
+    "title": "Layerstone",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Tower"
+      },
+      {
+        "path": "index.html#loss",
+        "label": "Event size"
+      },
+      {
+        "path": "index.html#layers",
+        "label": "Layer desk"
+      },
+      {
+        "path": "index.html#treaty",
+        "label": "Treaty terms"
+      },
+      {
+        "path": "index.html#share",
+        "label": "Loss shares"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Reinsurance",
+    "industry": "Reinsurance",
+    "audience": "Insurance students",
+    "style": "Stratified stone tower",
+    "goal": "Layer desk",
+    "strengths": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Visualize an excess layer above a retained amount.",
+    "intent": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+    "visual": "Stratified stone tower / ece7dc 323336 783524 ffffff d6cdc1 Georgia",
+    "layout": "A vertical loss tower opens retention and excess layers with a waterfall",
+    "interaction": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+    "task": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.swissre.com/reinsurance/our-capabilities/property-casualty-re/property-casualty-structured-solutions.html",
+        "takeaway": "Visualize an excess layer above a retained amount."
+      }
+    ],
+    "references": [
+      "https://www.swissre.com/reinsurance/our-capabilities/property-casualty-re/property-casualty-structured-solutions.html"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A vertical loss tower opens retention and excess layers with a waterfall",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Stratified stone tower",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "276",
+    "title": "Margin Query",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Case 17"
+      },
+      {
+        "path": "index.html#file",
+        "label": "Report"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Evidence"
+      },
+      {
+        "path": "index.html#draft",
+        "label": "Draft note"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Review guide"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Credit report literacy",
+    "industry": "Credit report literacy",
+    "audience": "Financial literacy tutors",
+    "style": "Red pencil casefile",
+    "goal": "Report",
+    "strengths": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Tie a correction request to a particular report line and document.",
+    "intent": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+    "visual": "Red pencil casefile / f8f7f2 252427 9d1e23 ffffff ede9dc Georgia",
+    "layout": "An annotated sample report opens an evidence drawer and correction draft",
+    "interaction": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+    "task": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/",
+        "takeaway": "Tie a correction request to a particular report line and document."
+      }
+    ],
+    "references": [
+      "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "An annotated sample report opens an evidence drawer and correction draft",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Red pencil casefile",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "277",
+    "title": "Purpose Grove",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Allotment"
+      },
+      {
+        "path": "index.html#funds",
+        "label": "Grant deeds"
+      },
+      {
+        "path": "index.html#stamp",
+        "label": "Invoice bench"
+      },
+      {
+        "path": "index.html#accounts",
+        "label": "Fund ledger"
+      },
+      {
+        "path": "index.html#report",
+        "label": "Stewardship note"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Charity funds",
+    "industry": "Charity funds",
+    "audience": "Volunteer treasurers",
+    "style": "Botanical grant tabs",
+    "goal": "Invoice bench",
+    "strengths": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Show restricted gifts separately from discretionary reserves.",
+    "intent": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+    "visual": "Botanical grant tabs / f0f1d6 1f432d 225137 ffffff dce8ad Georgia",
+    "layout": "Two grant folders and invoice stamps lead to separate fund accounts",
+    "interaction": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+    "task": "Charge eligible costs to the restricted award and use general funds for overhead. A purpose mismatch blocks posting.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves",
+        "takeaway": "Show restricted gifts separately from discretionary reserves."
+      }
+    ],
+    "references": [
+      "https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Two grant folders and invoice stamps lead to separate fund accounts",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Botanical grant tabs",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "278",
+    "title": "Yearmark Works",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Service clock"
+      },
+      {
+        "path": "index.html#dial",
+        "label": "Anniversaries"
+      },
+      {
+        "path": "index.html#sources",
+        "label": "Plan rules"
+      },
+      {
+        "path": "index.html#compare",
+        "label": "Departure snapshots"
+      },
+      {
+        "path": "index.html#note",
+        "label": "Ownership record"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Benefits literacy",
+    "industry": "Benefits literacy",
+    "audience": "Workplace educators",
+    "style": "Indigo anniversary rings",
+    "goal": "Anniversaries",
+    "strengths": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Separate immediately owned contributions from employer vesting.",
+    "intent": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+    "visual": "Indigo anniversary rings / 211843 f2edff dfbcff 211843 44327f Arial",
+    "layout": "Anniversary dial opens an employment timeline and two benefit sources",
+    "interaction": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+    "task": "Advance a fictional service clock across a vesting cliff. Compare departure snapshots before and after eligibility.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan",
+        "takeaway": "Separate immediately owned contributions from employer vesting."
+      }
+    ],
+    "references": [
+      "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "Anniversary dial opens an employment timeline and two benefit sources",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 1,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Indigo anniversary rings",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "279",
+    "title": "Lantern Pause",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Shopfront"
+      },
+      {
+        "path": "index.html#log",
+        "label": "Closure log"
+      },
+      {
+        "path": "index.html#clock",
+        "label": "Policy clock"
+      },
+      {
+        "path": "index.html#days",
+        "label": "Eligible days"
+      },
+      {
+        "path": "index.html#record",
+        "label": "Interruption file"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Business interruption",
+    "industry": "Business interruption",
+    "audience": "Shop managers",
+    "style": "Night shopfront",
+    "goal": "Policy clock",
+    "strengths": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Distinguish waiting time from the eligible interruption period.",
+    "intent": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+    "visual": "Night shopfront / 17273b fff3cb ffc36a 17273b 2c4059 Georgia",
+    "layout": "A shuttered storefront opens a closure log, policy clock and interruption file",
+    "interaction": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+    "task": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.iii.org/article/do-i-need-business-interruption-insurance",
+        "takeaway": "Distinguish waiting time from the eligible interruption period."
+      }
+    ],
+    "references": [
+      "https://www.iii.org/article/do-i-need-business-interruption-insurance"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "A shuttered storefront opens a closure log, policy clock and interruption file",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Night shopfront",
+    "keywords": "finance banking investment insurance"
+  },
+  {
+    "id": "280",
+    "title": "Basket Bureau",
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Market issue"
+      },
+      {
+        "path": "index.html#basket",
+        "label": "Fixed basket"
+      },
+      {
+        "path": "index.html#survey",
+        "label": "Shelf survey"
+      },
+      {
+        "path": "index.html#index",
+        "label": "Index desk"
+      },
+      {
+        "path": "index.html#bulletin",
+        "label": "Price bulletin"
+      },
+      {
+        "path": "index.html#method",
+        "label": "Method"
+      }
+    ],
+    "schemaVersion": 2,
+    "sector": "Finance & insurance",
+    "subsector": "Price literacy",
+    "industry": "Price literacy",
+    "audience": "Economics clubs",
+    "style": "Vermilion market circular",
+    "goal": "Shelf survey",
+    "strengths": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+    "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+    "rationale": "Compare a consistent basket through time.",
+    "intent": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+    "visual": "Vermilion market circular / fff9ef 492215 b93718 ffffff ffe2c1 Arial",
+    "layout": "An illustrated market stall opens a two-period price survey and index bulletin",
+    "interaction": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+    "task": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+    "motion": "Reduced-motion aware hover",
+    "research": [
+      {
+        "url": "https://www.bls.gov/cpi/",
+        "takeaway": "Compare a consistent basket through time."
+      }
+    ],
+    "references": [
+      "https://www.bls.gov/cpi/"
+    ],
+    "accessibility": "Keyboard controls, skip link, reduced motion",
+    "desktopNotes": "An illustrated market stall opens a two-period price survey and index bulletin",
+    "mobileNotes": "Responsive controls at 320px",
+    "interiorRoute": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "interior": "thumb-interior.webp",
+      "mobile": "thumb-mobile.webp"
+    },
+    "purpose": "Explore scenarios",
+    "collection": "Business collections",
+    "scope": "Full website",
+    "density": "Medium",
+    "visualLanguage": "Vermilion market circular",
+    "keywords": "finance banking investment insurance"
   }
 ];

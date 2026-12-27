@@ -1,0 +1,72 @@
+{
+  "id": "263",
+  "title": "Plusleaf",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Front page"
+    },
+    {
+      "path": "index.html#journal",
+      "label": "Posting desk"
+    },
+    {
+      "path": "index.html#refund",
+      "label": "Refund entry"
+    },
+    {
+      "path": "index.html#balance",
+      "label": "Credit note"
+    },
+    {
+      "path": "index.html#glossary",
+      "label": "Terms"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Card education",
+  "industry": "Card education",
+  "audience": "Statement readers",
+  "style": "Green financial broadsheet",
+  "goal": "Posting desk",
+  "strengths": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Explain how a credit can arise after a refund.",
+  "intent": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+  "visual": "Green financial broadsheet / f9f8eb 163e2e 13533d ffffff d8eac4 Georgia",
+  "layout": "A large signed balance leads to a sequenced statement reader and credit note",
+  "interaction": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+  "task": "Post a payment and a later refund to a sample card. Reversing the refund sign blocks the credit explanation.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-balance-on-my-credit-card-bill-en-42/",
+      "takeaway": "Explain how a credit can arise after a refund."
+    }
+  ],
+  "references": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-balance-on-my-credit-card-bill-en-42/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A large signed balance leads to a sequenced statement reader and credit note",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Green financial broadsheet"
+}

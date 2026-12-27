@@ -1,0 +1,72 @@
+{
+  "id": "261",
+  "title": "Dayfloat",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Studio week"
+    },
+    {
+      "path": "index.html#move",
+      "label": "Move a bill"
+    },
+    {
+      "path": "index.html#ledger",
+      "label": "Daily closes"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Invoice file"
+    },
+    {
+      "path": "index.html#forecast",
+      "label": "Forecast"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Cash planning",
+  "industry": "Cash planning",
+  "audience": "Freelance studios",
+  "style": "Apricot calendar",
+  "goal": "Move a bill",
+  "strengths": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Place obligations on a calendar alongside income dates.",
+  "intent": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+  "visual": "Apricot calendar / fff7ef 4c241c 943413 ffffff ffd8bb Arial",
+  "layout": "A week strip opens a day editor and running balance ledger",
+  "interaction": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+  "task": "Move a flexible debit past an incoming fee. A negative daily close blocks the weekly forecast.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf",
+      "takeaway": "Place obligations on a calendar alongside income dates."
+    }
+  ],
+  "references": [
+    "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_bill_calendar_tool_2018-11_ADA.pdf"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A week strip opens a day editor and running balance ledger",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Apricot calendar"
+}

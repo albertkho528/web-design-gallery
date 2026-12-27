@@ -1,0 +1,76 @@
+{
+  "id": "280",
+  "title": "Basket Bureau",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Market issue"
+    },
+    {
+      "path": "index.html#basket",
+      "label": "Fixed basket"
+    },
+    {
+      "path": "index.html#survey",
+      "label": "Shelf survey"
+    },
+    {
+      "path": "index.html#index",
+      "label": "Index desk"
+    },
+    {
+      "path": "index.html#bulletin",
+      "label": "Price bulletin"
+    },
+    {
+      "path": "index.html#method",
+      "label": "Method"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Price literacy",
+  "industry": "Price literacy",
+  "audience": "Economics clubs",
+  "style": "Vermilion market circular",
+  "goal": "Shelf survey",
+  "strengths": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Compare a consistent basket through time.",
+  "intent": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+  "visual": "Vermilion market circular / fff9ef 492215 b93718 ffffff ffe2c1 Arial",
+  "layout": "An illustrated market stall opens a two-period price survey and index bulletin",
+  "interaction": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+  "task": "Hold quantities constant, replace an incompatible pack with a unit-equivalent price and publish a fixed basket index.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.bls.gov/cpi/",
+      "takeaway": "Compare a consistent basket through time."
+    }
+  ],
+  "references": [
+    "https://www.bls.gov/cpi/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "An illustrated market stall opens a two-period price survey and index bulletin",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Vermilion market circular"
+}

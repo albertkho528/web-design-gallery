@@ -1,0 +1,72 @@
+{
+  "id": "279",
+  "title": "Lantern Pause",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Shopfront"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Closure log"
+    },
+    {
+      "path": "index.html#clock",
+      "label": "Policy clock"
+    },
+    {
+      "path": "index.html#days",
+      "label": "Eligible days"
+    },
+    {
+      "path": "index.html#record",
+      "label": "Interruption file"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Business interruption",
+  "industry": "Business interruption",
+  "audience": "Shop managers",
+  "style": "Night shopfront",
+  "goal": "Policy clock",
+  "strengths": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Distinguish waiting time from the eligible interruption period.",
+  "intent": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+  "visual": "Night shopfront / 17273b fff3cb ffc36a 17273b 2c4059 Georgia",
+  "layout": "A shuttered storefront opens a closure log, policy clock and interruption file",
+  "interaction": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+  "task": "Mark restoration on a closure timeline. Exclude the waiting period and days after reopening from the illustration.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.iii.org/article/do-i-need-business-interruption-insurance",
+      "takeaway": "Distinguish waiting time from the eligible interruption period."
+    }
+  ],
+  "references": [
+    "https://www.iii.org/article/do-i-need-business-interruption-insurance"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A shuttered storefront opens a closure log, policy clock and interruption file",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Night shopfront"
+}

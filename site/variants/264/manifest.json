@@ -1,0 +1,72 @@
+{
+  "id": "264",
+  "title": "Counterfox",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Exchange"
+    },
+    {
+      "path": "index.html#drawer",
+      "label": "Note drawer"
+    },
+    {
+      "path": "index.html#tray",
+      "label": "Count tray"
+    },
+    {
+      "path": "index.html#receipt",
+      "label": "Exchange slip"
+    },
+    {
+      "path": "index.html#rate",
+      "label": "Rate board"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Travel cash",
+  "industry": "Travel cash",
+  "audience": "Language students",
+  "style": "Violet exchange booth",
+  "goal": "Note drawer",
+  "strengths": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Present face values individually to teach denominations.",
+  "intent": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+  "visual": "Violet exchange booth / 251742 fdf4ff f6cf58 251742 442778 Arial",
+  "layout": "A currency marquee sits above a denomination drawer and cash tray",
+  "interaction": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+  "task": "Exchange fixed travel tokens into notes with limited stock. Exact amount and a note-count limit govern release.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.ecb.europa.eu/euro/banknotes/current/html/index.en.html",
+      "takeaway": "Present face values individually to teach denominations."
+    }
+  ],
+  "references": [
+    "https://www.ecb.europa.eu/euro/banknotes/current/html/index.en.html"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A currency marquee sits above a denomination drawer and cash tray",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Violet exchange booth"
+}

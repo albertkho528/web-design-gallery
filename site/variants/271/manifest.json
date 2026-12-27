@@ -1,0 +1,72 @@
+{
+  "id": "271",
+  "title": "Term Pier",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Harbour"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Certificates"
+    },
+    {
+      "path": "index.html#jetty",
+      "label": "Maturity pier"
+    },
+    {
+      "path": "index.html#calls",
+      "label": "Cash calls"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Release log"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Maturity education",
+  "industry": "Maturity education",
+  "audience": "Treasury students",
+  "style": "Nautical timeline",
+  "goal": "Maturity pier",
+  "strengths": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Teach differing term lengths with explicit maturity dates.",
+  "intent": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+  "visual": "Nautical timeline / f3fbff 093451 005978 ffffff c8eff6 Georgia",
+  "layout": "Horizontal buoy timeline links release dates to a maturity workshop",
+  "interaction": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+  "task": "Stagger fixed-term practice certificates to meet two cash calls. Missed releases strand the second call.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+      "takeaway": "Teach differing term lengths with explicit maturity dates."
+    }
+  ],
+  "references": [
+    "https://www.treasurydirect.gov/marketable-securities/treasury-bills/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Horizontal buoy timeline links release dates to a maturity workshop",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Nautical timeline"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "276",
+  "title": "Margin Query",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Case 17"
+    },
+    {
+      "path": "index.html#file",
+      "label": "Report"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Evidence"
+    },
+    {
+      "path": "index.html#draft",
+      "label": "Draft note"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Review guide"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Credit report literacy",
+  "industry": "Credit report literacy",
+  "audience": "Financial literacy tutors",
+  "style": "Red pencil casefile",
+  "goal": "Report",
+  "strengths": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Tie a correction request to a particular report line and document.",
+  "intent": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+  "visual": "Red pencil casefile / f8f7f2 252427 9d1e23 ffffff ede9dc Georgia",
+  "layout": "An annotated sample report opens an evidence drawer and correction draft",
+  "interaction": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+  "task": "Locate an inaccurate balance, cite the dated matching statement and assemble a local dispute paragraph.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/",
+      "takeaway": "Tie a correction request to a particular report line and document."
+    }
+  ],
+  "references": [
+    "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/sample-letters-dispute-credit-report-information/"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "An annotated sample report opens an evidence drawer and correction draft",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Red pencil casefile"
+}

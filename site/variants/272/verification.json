@@ -1,0 +1,107 @@
+{
+  "id": "272",
+  "features": [
+    "The reserve",
+    "Quarter desk",
+    "Due dates",
+    "Shortfall",
+    "Annual record"
+  ],
+  "flow": "Advance a year of tax and insurance debits, interrupt at a shortage and replenish the pot before continuing.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#year",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#charges",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#gap",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#closing",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#year",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#charges",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#gap",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#closing",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#year",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#charges",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#gap",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#closing",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

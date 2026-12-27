@@ -1,0 +1,72 @@
+{
+  "id": "268",
+  "title": "Carry Atlas",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Departure"
+    },
+    {
+      "path": "index.html#case",
+      "label": "Lost bag"
+    },
+    {
+      "path": "index.html#wording",
+      "label": "Plan wording"
+    },
+    {
+      "path": "index.html#compare",
+      "label": "Loss table"
+    },
+    {
+      "path": "index.html#explain",
+      "label": "Cap notes"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Travel insurance",
+  "industry": "Travel insurance",
+  "audience": "Travel clubs",
+  "style": "Boarding pass collage",
+  "goal": "Lost bag",
+  "strengths": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Surface baggage sublimits alongside total cover.",
+  "intent": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+  "visual": "Boarding pass collage / fff1d7 342b24 763212 ffffff ffcd91 Georgia",
+  "layout": "A luggage tag opens two wording cards and a side-by-side loss table",
+  "interaction": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+  "task": "Allocate camera and clothing losses to policy limits, then compare two sample single-item caps against a common overall ceiling.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://www.abi.org.uk/policy-and-guidance/insurance/personal-insurance/travel-insurance",
+      "takeaway": "Surface baggage sublimits alongside total cover."
+    }
+  ],
+  "references": [
+    "https://www.abi.org.uk/policy-and-guidance/insurance/personal-insurance/travel-insurance"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "A luggage tag opens two wording cards and a side-by-side loss table",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Boarding pass collage"
+}

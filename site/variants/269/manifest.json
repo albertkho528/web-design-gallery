@@ -1,0 +1,72 @@
+{
+  "id": "269",
+  "title": "Card Orchard",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Card garden"
+    },
+    {
+      "path": "index.html#controls",
+      "label": "Controls"
+    },
+    {
+      "path": "index.html#terminal",
+      "label": "Test terminal"
+    },
+    {
+      "path": "index.html#events",
+      "label": "Decision trace"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Spending rules"
+    }
+  ],
+  "schemaVersion": 2,
+  "sector": "Finance and insurance",
+  "subsector": "Spend controls",
+  "industry": "Spend controls",
+  "audience": "Finance administrators",
+  "style": "Green virtual card",
+  "goal": "Test terminal",
+  "strengths": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+  "tradeoffs": "Self-contained sample dataset. Reload clears work.",
+  "rationale": "Separate merchant restrictions from amount ceilings.",
+  "intent": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+  "visual": "Green virtual card / ecf6d8 133929 12422b ffffff cceaa2 Arial",
+  "layout": "Card face and control drawer link to a simulated merchant terminal and decision history",
+  "interaction": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+  "task": "Toggle a category block, run approved and declined purchases and verify both outcomes in a local trace.",
+  "motion": "Reduced-motion aware hover",
+  "research": [
+    {
+      "url": "https://docs.stripe.com/api/issuing/cardholders/create",
+      "takeaway": "Separate merchant restrictions from amount ceilings."
+    }
+  ],
+  "references": [
+    "https://docs.stripe.com/api/issuing/cardholders/create"
+  ],
+  "accessibility": "Keyboard controls, skip link, reduced motion",
+  "desktopNotes": "Card face and control drawer link to a simulated merchant terminal and decision history",
+  "mobileNotes": "Responsive controls at 320px",
+  "interiorRoute": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "interior": "thumb-interior.webp",
+    "mobile": "thumb-mobile.webp"
+  },
+  "purpose": "Explore scenarios",
+  "collection": "Business collections",
+  "scope": "Full website",
+  "density": "Medium",
+  "visualLanguage": "Green virtual card"
+}

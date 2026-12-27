@@ -1,0 +1,107 @@
+{
+  "id": "267",
+  "features": [
+    "Station 04",
+    "Trigger lab",
+    "Observations",
+    "Index result",
+    "Basis risk"
+  ],
+  "flow": "Commit a rainfall threshold before opening the station record. Observe a payout or a near miss without retroactive changes.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#terms",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#settle",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#basis",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#terms",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#settle",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#basis",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#terms",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rain",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#settle",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#basis",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

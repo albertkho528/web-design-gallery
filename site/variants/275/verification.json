@@ -1,0 +1,107 @@
+{
+  "id": "275",
+  "features": [
+    "Tower",
+    "Event size",
+    "Layer desk",
+    "Treaty terms",
+    "Loss shares"
+  ],
+  "flow": "Route one loss through retention and capped excess layers. Skipping the lower layer leaves an unallocated share.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#loss",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#layers",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#treaty",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#share",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#loss",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#layers",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#treaty",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#share",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#loss",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#layers",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#treaty",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#share",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}
