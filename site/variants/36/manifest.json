@@ -1,0 +1,75 @@
+{
+  "id": "36",
+  "title": "Metric Stock",
+  "industry": "Industrial supply",
+  "audience": "Procurement staff",
+  "style": "Technical tables and dimension marks",
+  "visualLanguage": "Technical tables and dimension marks",
+  "layout": "Parametric SKU table with filter rail",
+  "interaction": "Filter stock and calculate bulk packs",
+  "goal": "Draft a supply request",
+  "intent": "Draft a supply request",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Units beside specifications",
+  "tradeoffs": "Small fictional SKU set",
+  "rationale": "Parametric narrowing by diameter and finish lets buyers compare only relevant SKUs before checking pack multiples.",
+  "research": [
+    {
+      "url": "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745",
+      "application": "Parametric narrowing by diameter and finish lets buyers compare only relevant SKUs before checking pack multiples."
+    }
+  ],
+  "researchRefs": [
+    "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Parts"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Specification"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Supply terms"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Request"
+    }
+  ],
+  "features": [
+    "Filter stock and calculate bulk packs",
+    "Specification",
+    "Supply terms",
+    "Request"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://forum.digikey.com/t/parametric-search-what-is-it-or-what-does-it-do/27745"
+  ],
+  "density": "High",
+  "desktopNotes": "Parametric SKU table with filter rail · Filter stock and calculate bulk packs",
+  "mobileNotes": "Check the specification view and the parts controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Small fictional SKU set.",
+  "task": "Filter stock and calculate bulk packs → Specification → Supply terms → Request",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "37",
+  "title": "Type Shelf",
+  "industry": "Subscription",
+  "audience": "Independent publishers",
+  "style": "Retro software labels",
+  "visualLanguage": "Retro software labels",
+  "layout": "Billing switch above comparative feature matrix",
+  "interaction": "Change billing cycle and compare plan limits",
+  "goal": "Review a sample subscription",
+  "intent": "Review a sample subscription",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Annual totals transparent",
+  "tradeoffs": "Only two plans",
+  "rationale": "Showing billing period beside full-year cost makes the difference between monthly and annual plans explicit.",
+  "research": [
+    {
+      "url": "https://stripe.com/billing/subscriptions/pricing",
+      "application": "Showing billing period beside full-year cost makes the difference between monthly and annual plans explicit."
+    }
+  ],
+  "researchRefs": [
+    "https://stripe.com/billing/subscriptions/pricing"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Compare"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Plan details"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Billing FAQ"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Preview"
+    }
+  ],
+  "features": [
+    "Change billing cycle and compare plan limits",
+    "Plan details",
+    "Billing FAQ",
+    "Preview"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://stripe.com/billing/subscriptions/pricing"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Billing switch above comparative feature matrix · Change billing cycle and compare plan limits",
+  "mobileNotes": "Check the plan details view and the compare controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Only two plans.",
+  "task": "Change billing cycle and compare plan limits → Plan details → Billing FAQ → Preview",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

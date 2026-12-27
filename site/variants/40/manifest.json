@@ -1,0 +1,75 @@
+{
+  "id": "40",
+  "title": "Common Copy",
+  "industry": "Local print services",
+  "audience": "Neighborhood customers",
+  "style": "Bright printshop signage",
+  "visualLanguage": "Bright printshop signage",
+  "layout": "Opening-hours directory with service switches",
+  "interaction": "Match service and visit time to branches",
+  "goal": "Choose a pickup counter",
+  "intent": "Choose a pickup counter",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Hours and services visible together",
+  "tradeoffs": "No real location data",
+  "rationale": "Location details combine services and operating hours to help someone choose a branch without relying on a map.",
+  "research": [
+    {
+      "url": "https://developers.google.com/maps/architecture/store-locator",
+      "application": "Location details combine services and operating hours to help someone choose a branch without relying on a map."
+    }
+  ],
+  "researchRefs": [
+    "https://developers.google.com/maps/architecture/store-locator"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Directory"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Branch"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Print guide"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Visit slip"
+    }
+  ],
+  "features": [
+    "Match service and visit time to branches",
+    "Branch",
+    "Print guide",
+    "Visit slip"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://developers.google.com/maps/architecture/store-locator"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Opening-hours directory with service switches · Match service and visit time to branches",
+  "mobileNotes": "Check the branch view and the directory controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No real location data.",
+  "task": "Match service and visit time to branches → Branch → Print guide → Visit slip",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

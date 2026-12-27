@@ -1,0 +1,75 @@
+{
+  "id": "39",
+  "title": "Little Detour",
+  "industry": "Travel",
+  "audience": "Independent day trippers",
+  "style": "Postcard map and dotted route",
+  "visualLanguage": "Postcard map and dotted route",
+  "layout": "Illustrated island and stop picker",
+  "interaction": "Add stops and reorder timed itinerary",
+  "goal": "Organize a day trip",
+  "intent": "Organize a day trip",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Reordering without dragging",
+  "tradeoffs": "No transport estimates",
+  "rationale": "Multiple stops can be rearranged by keyboard so visitors can make their own sequence instead of following a fixed tour.",
+  "research": [
+    {
+      "url": "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en",
+      "application": "Multiple stops can be rearranged by keyboard so visitors can make their own sequence instead of following a fixed tour."
+    }
+  ],
+  "researchRefs": [
+    "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Island"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Route order"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Field notes"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Day plan"
+    }
+  ],
+  "features": [
+    "Add stops and reorder timed itinerary",
+    "Route order",
+    "Field notes",
+    "Day plan"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a visit",
+  "references": [
+    "https://support.google.com/maps/answer/144339/get-directions-amp-show-routes-android?co=GENIE_PLATFORM%3DAndroid&hl=en"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Illustrated island and stop picker · Add stops and reorder timed itinerary",
+  "mobileNotes": "Check the route order view and the island controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No transport estimates.",
+  "task": "Add stops and reorder timed itinerary → Route order → Field notes → Day plan",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

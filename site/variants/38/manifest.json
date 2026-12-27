@@ -1,0 +1,75 @@
+{
+  "id": "38",
+  "title": "Arc Theatre",
+  "industry": "Live events",
+  "audience": "Theater audiences",
+  "style": "Deco stage poster and perforated tickets",
+  "visualLanguage": "Deco stage poster and perforated tickets",
+  "layout": "Show poster and seat map",
+  "interaction": "Choose performance and toggle priced seats",
+  "goal": "Plan a theater visit",
+  "intent": "Plan a theater visit",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Seat IDs and prices announced",
+  "tradeoffs": "No live availability",
+  "rationale": "A stage-oriented seat map makes distance and availability visible before the local ticket summary.",
+  "research": [
+    {
+      "url": "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map",
+      "application": "A stage-oriented seat map makes distance and availability visible before the local ticket summary."
+    }
+  ],
+  "researchRefs": [
+    "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Show"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Seats"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Program"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Ticket plan"
+    }
+  ],
+  "features": [
+    "Choose performance and toggle priced seats",
+    "Seats",
+    "Program",
+    "Ticket plan"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://help.ticketmaster.com/hc/en-us/articles/9663268097681-Where-can-I-find-my-event-s-seat-map"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Show poster and seat map · Choose performance and toggle priced seats",
+  "mobileNotes": "Check the seats view and the show controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No live availability.",
+  "task": "Choose performance and toggle priced seats → Seats → Program → Ticket plan",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
