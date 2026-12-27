@@ -1,0 +1,100 @@
+{
+  "id": "107",
+  "title": "Moss Parade",
+  "audience": "Courtyard committees",
+  "style": "Botanical collage",
+  "goal": "Draft a grounds calendar",
+  "strengths": "Connects appearance to ongoing care",
+  "tradeoffs": "Does not model local climate",
+  "rationale": "Changing the garden in place lets a committee compare the character of each care plan.",
+  "sector": "Construction and property",
+  "subsector": "Landscaping",
+  "intent": "Draft a grounds calendar",
+  "visual": "Botanical collage / f4f6de 153d2b 18573b ffffee dbe9bf",
+  "layout": "Seasonal garden switcher with a maintenance journal",
+  "interaction": "Preview planting treatments and convert visits into crew hours",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.brightview.com/",
+      "takeaway": "Present landscaping as ongoing property care with visible site examples."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Landscaping",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Keep a courtyard growing."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Gardens"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Care journal"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Fern court"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Orchard walk"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Seed terrace"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Plan a season"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Season calendar",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.brightview.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Botanical collage",
+  "density": "Medium",
+  "desktopNotes": "Seasonal garden switcher with a maintenance journal · Preview planting treatments and convert visits into crew hours",
+  "mobileNotes": "Check the fern court view and the keep a courtyard growing. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Preview planting treatments and convert visits into crew hours",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

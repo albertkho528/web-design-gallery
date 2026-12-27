@@ -1,0 +1,100 @@
+{
+  "id": "106",
+  "title": "Flux Lane",
+  "audience": "Small shop operators",
+  "style": "Night circuit diagram",
+  "goal": "Map a lighting visit",
+  "strengths": "Gives operators a handoff checklist",
+  "tradeoffs": "No wiring or load design",
+  "rationale": "A routing diagram echoes the floor walk a shop manager would make.",
+  "sector": "Construction and property",
+  "subsector": "Electrical",
+  "intent": "Map a lighting visit",
+  "visual": "Night circuit diagram / 11172d f6f6ff d8ff3b 151634 242d4c",
+  "layout": "Circuit board service rail with numbered nodes",
+  "interaction": "Count fixture groups and build a lighting audit agenda",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.mrelectric.com/",
+      "takeaway": "Put local service selection directly before visit planning."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Electrical",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Light the late shift."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Spaces"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Walkthrough"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Window bay"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Sales aisle"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Stock room"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Map a visit"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Lighting audit sheet",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.mrelectric.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Night circuit diagram",
+  "density": "Medium",
+  "desktopNotes": "Circuit board service rail with numbered nodes · Count fixture groups and build a lighting audit agenda",
+  "mobileNotes": "Check the window bay view and the light the late shift. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Count fixture groups and build a lighting audit agenda",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

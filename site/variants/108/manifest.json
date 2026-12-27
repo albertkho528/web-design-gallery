@@ -1,0 +1,100 @@
+{
+  "id": "108",
+  "title": "Hinge House",
+  "audience": "Owners staying in place",
+  "style": "Graph paper workshop",
+  "goal": "Phase a remodel",
+  "strengths": "Makes disruption explicit",
+  "tradeoffs": "Sequential blocks assume no overlap",
+  "rationale": "An illustrated room scope lets households weigh access before talking finishes.",
+  "sector": "Construction and property",
+  "subsector": "Renovation",
+  "intent": "Phase a remodel",
+  "visual": "Graph paper workshop / faf5ed 37231d b73319 ffffff f1d6c2",
+  "layout": "Room sketchbook over a sequence of work cards",
+  "interaction": "Set room count and occupancy to model work blocks",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.neilkelly.com/",
+      "takeaway": "Link a specific room story to the remodeling process."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Renovation",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "One room at a time."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Room studies"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Work sequence"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Galley reset"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Bath edit"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Entry bench"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Phase the work"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Occupancy sketch",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.neilkelly.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Graph paper workshop",
+  "density": "Medium",
+  "desktopNotes": "Room sketchbook over a sequence of work cards · Set room count and occupancy to model work blocks",
+  "mobileNotes": "Check the galley reset view and the one room at a time. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Set room count and occupancy to model work blocks",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

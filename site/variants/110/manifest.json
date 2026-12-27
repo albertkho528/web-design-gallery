@@ -1,0 +1,100 @@
+{
+  "id": "110",
+  "title": "Line / Common",
+  "audience": "Cultural organizations",
+  "style": "Monochrome monograph",
+  "goal": "Prepare a cultural programme",
+  "strengths": "Puts spatial requirements beside a precedent",
+  "tradeoffs": "Abstract for residential buyers",
+  "rationale": "The archive presents three different ways a public room can be shared.",
+  "sector": "Construction and property",
+  "subsector": "Architecture",
+  "intent": "Prepare a cultural programme",
+  "visual": "Monochrome monograph / f8f8f6 191919 171717 ffffff e6e6e3",
+  "layout": "Asymmetric drawing archive with typographic project index",
+  "interaction": "Translate visitor groups into a concept programme",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.snohetta.com/",
+      "takeaway": "Give projects and design process separate paths."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Architecture",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Rooms for public life."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Archive"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Method"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Lantern hall"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Fold library"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Clay school"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Write programme"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Programme study",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.snohetta.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Monochrome monograph",
+  "density": "Medium",
+  "desktopNotes": "Asymmetric drawing archive with typographic project index · Translate visitor groups into a concept programme",
+  "mobileNotes": "Check the lantern hall view and the rooms for public life. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Translate visitor groups into a concept programme",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

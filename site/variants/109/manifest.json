@@ -1,0 +1,100 @@
+{
+  "id": "109",
+  "title": "Soft Index",
+  "audience": "Apartment dwellers",
+  "style": "Modernist color study",
+  "goal": "Compose a room palette",
+  "strengths": "A visual way to describe taste",
+  "tradeoffs": "No furniture sourcing",
+  "rationale": "An illustrated palette gives clients a concrete starting point for a remote room discussion.",
+  "sector": "Construction and property",
+  "subsector": "Interior design",
+  "intent": "Compose a room palette",
+  "visual": "Modernist color study / fff2e7 462133 792c55 ffffff f3d9de",
+  "layout": "Gallery wall with interactive fabric studies",
+  "interaction": "Mix a palette with daylight and room size for a styling card",
+  "motion": "Subtle",
+  "research": [
+    {
+      "url": "https://www.havenly.com/",
+      "takeaway": "Adapt the style quiz into a small palette experiment."
+    },
+    {
+      "url": "https://webflow.com/templates/search/business",
+      "takeaway": "Group business designs by client need and visual approach."
+    },
+    {
+      "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+      "takeaway": "Use industry as an organizing principle. This grouping combines adjacent trades and services and is not an official NAICS category."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Business collections",
+  "industry": "Interior design",
+  "mobile": "mobile.png",
+  "interior": "detail.png",
+  "interiorRoute": 3,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Color, in good company."
+    },
+    {
+      "path": "index.html#browse",
+      "label": "Palettes"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Studio notes"
+    },
+    {
+      "path": "index.html#view-1",
+      "label": "Apricot"
+    },
+    {
+      "path": "index.html#view-2",
+      "label": "Tide pool"
+    },
+    {
+      "path": "index.html#view-3",
+      "label": "Fig leaf"
+    },
+    {
+      "path": "index.html#plan",
+      "label": "Mix a room"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Edit or accept local selections",
+      "requiresDraft": true
+    },
+    {
+      "path": "index.html#result",
+      "label": "Room recipe",
+      "requiresDraft": true
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.havenly.com/",
+    "https://webflow.com/templates/search/business",
+    "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html"
+  ],
+  "visualLanguage": "Modernist color study",
+  "density": "Medium",
+  "desktopNotes": "Gallery wall with interactive fabric studies · Mix a palette with daylight and room size for a styling card",
+  "mobileNotes": "Check the apricot view and the color, in good company. controls at phone width.",
+  "accessibility": "The final summary needs a completed plan. Reopening a summary without choices leads back to the planner.",
+  "task": "Mix a palette with daylight and room size for a styling card",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
