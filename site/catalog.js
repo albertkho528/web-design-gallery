@@ -25719,6 +25719,74 @@ const catalog = [
     "keywords": "agriculture farming energy environment sustainability"
   },
   {
+    "id": "332",
+    "title": "Quiet Flow",
+    "sector": "Agriculture, energy & environment",
+    "subsector": "Water education",
+    "industry": "Water education",
+    "audience": "Learners",
+    "style": "Lilac illustrated field book",
+    "visualLanguage": "Isometric hall drawing, peach source slips and ink blue annotations",
+    "layout": "Illustrated station / visit ledger / evidence inquiry / revision archive",
+    "goal": "Explain water use from visit notes",
+    "intent": "Reconcile",
+    "interaction": "Cross-check six editable counts against signed slips, then match a follow-up record to its custodian.",
+    "task": "Correct copied attendance and cart fills, identify the unexplained visit and revise its evidence request.",
+    "strengths": "Preserves each inquiry revision and separates model discrepancies from proof of a cause.",
+    "tradeoffs": "Fixed fictional sample and rates. Tab storage falls back to memory in restricted embeds.",
+    "rationale": "Keep the field notes beside editable rows. The measured volume stays fixed while documentary evidence changes the model.",
+    "motion": "Static",
+    "research": [
+      {
+        "url": "https://www.epa.gov/watersense/",
+        "takeaway": "Use water awareness as an educational starting point. Counts, rates and the hall are fictional."
+      }
+    ],
+    "references": [
+      "https://www.epa.gov/watersense/"
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Field station"
+      },
+      {
+        "path": "index.html#isolate",
+        "label": "Visit ledger"
+      },
+      {
+        "path": "index.html#replay",
+        "label": "Inquiry"
+      },
+      {
+        "path": "index.html#cases",
+        "label": "Case files"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Facing source slips and editable counts with live remainders.",
+    "mobileNotes": "Source slips precede stacked day rows with paired numeric controls.",
+    "accessibility": "Keyboard skip, visible outlines, inline alerts and labelled counts. Static artwork.",
+    "density": "Medium",
+    "purpose": "Understand impact",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "agriculture farming energy environment sustainability"
+  },
+  {
     "id": "333",
     "title": "Hush Atlas",
     "sector": "Agriculture, energy & environment",
