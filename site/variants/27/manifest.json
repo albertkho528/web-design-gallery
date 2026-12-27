@@ -1,0 +1,75 @@
+{
+  "id": "27",
+  "title": "Void / Span",
+  "industry": "Architecture",
+  "audience": "Prospective commissioners",
+  "style": "Restrained architectural monograph",
+  "visualLanguage": "Restrained architectural monograph",
+  "layout": "Wide elevation with switchable plan",
+  "interaction": "Drawing switch and project brief",
+  "goal": "Prepare a project conversation",
+  "intent": "Prepare a project conversation",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Spatial reasoning",
+  "tradeoffs": "Single featured commission",
+  "rationale": "Pairing an elevation with a plan translates technical drawings into a legible walkthrough for non-specialists.",
+  "research": [
+    {
+      "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections",
+      "application": "Pairing an elevation with a plan translates technical drawings into a legible walkthrough for non-specialists."
+    }
+  ],
+  "researchRefs": [
+    "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Project"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Design notes"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Practice"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Brief"
+    }
+  ],
+  "features": [
+    "Drawing switch and project brief",
+    "Design notes",
+    "Practice",
+    "Brief"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Wide elevation with switchable plan · Drawing switch and project brief",
+  "mobileNotes": "Check the design notes view and the project controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Single featured commission.",
+  "task": "Drawing switch and project brief → Design notes → Practice → Brief",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

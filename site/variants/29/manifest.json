@@ -1,0 +1,75 @@
+{
+  "id": "29",
+  "title": "Mallow Salon",
+  "industry": "Beauty",
+  "audience": "Salon visitors",
+  "style": "Blush linework and calligraphic serif",
+  "visualLanguage": "Blush linework and calligraphic serif",
+  "layout": "Service ledger with portrait vignette",
+  "interaction": "Combine treatments and select stylist availability",
+  "goal": "Schedule a salon visit",
+  "intent": "Schedule a salon visit",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Total duration visible",
+  "tradeoffs": "Fictional calendar",
+  "rationale": "Combining services before showing a stylist schedule keeps appointment duration and availability connected.",
+  "research": [
+    {
+      "url": "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling",
+      "application": "Combining services before showing a stylist schedule keeps appointment duration and availability connected."
+    }
+  ],
+  "researchRefs": [
+    "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Services"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Stylist & time"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Studio"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Visit plan"
+    }
+  ],
+  "features": [
+    "Combine treatments and select stylist availability",
+    "Stylist & time",
+    "Studio",
+    "Visit plan"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://squareup.com/help/us/en/article/7238-multi-staff-appointment-staff-scheduling"
+  ],
+  "density": "High",
+  "desktopNotes": "Service ledger with portrait vignette · Combine treatments and select stylist availability",
+  "mobileNotes": "Check the stylist & time view and the services controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Fictional calendar.",
+  "task": "Combine treatments and select stylist availability → Stylist & time → Studio → Visit plan",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

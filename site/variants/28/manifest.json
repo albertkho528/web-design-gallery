@@ -1,0 +1,75 @@
+{
+  "id": "28",
+  "title": "FOLD 08",
+  "industry": "Fashion",
+  "audience": "Wardrobe planners",
+  "style": "Editorial color blocking",
+  "visualLanguage": "Editorial color blocking",
+  "layout": "Triptych runway with numbered garments",
+  "interaction": "Open a look and coordinate layers",
+  "goal": "Compose an outfit",
+  "intent": "Compose an outfit",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Side-by-side silhouettes",
+  "tradeoffs": "Limited capsule",
+  "rationale": "Complementary-item recommendations become a styling room where a visitor pairs a coat with another piece.",
+  "research": [
+    {
+      "url": "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations",
+      "application": "Complementary-item recommendations become a styling room where a visitor pairs a coat with another piece."
+    }
+  ],
+  "researchRefs": [
+    "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Collection"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Styling room"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Fit notes"
+    },
+    {
+      "path": "index.html#review",
+      "label": "My look"
+    }
+  ],
+  "features": [
+    "Open a look and coordinate layers",
+    "Styling room",
+    "Fit notes",
+    "My look"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Shop",
+  "references": [
+    "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Triptych runway with numbered garments · Open a look and coordinate layers",
+  "mobileNotes": "Check the styling room view and the collection controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Limited capsule.",
+  "task": "Open a look and coordinate layers → Styling room → Fit notes → My look",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

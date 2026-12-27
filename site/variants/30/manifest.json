@@ -1,0 +1,75 @@
+{
+  "id": "30",
+  "title": "Offset Movement",
+  "industry": "Wellness",
+  "audience": "Studio members",
+  "style": "Lime typography and orbit drawing",
+  "visualLanguage": "Lime typography and orbit drawing",
+  "layout": "Day tabs over timetable",
+  "interaction": "Choose a day and join a class or waitlist preview",
+  "goal": "Plan a class",
+  "intent": "Plan a class",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Full classes explicitly identified",
+  "tradeoffs": "Three-day sample",
+  "rationale": "Day and time browsing lead to a class detail check before the reservation preview.",
+  "research": [
+    {
+      "url": "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation",
+      "application": "Day and time browsing lead to a class detail check before the reservation preview."
+    }
+  ],
+  "researchRefs": [
+    "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Timetable"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Class details"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "First visit"
+    },
+    {
+      "path": "index.html#review",
+      "label": "My session"
+    }
+  ],
+  "features": [
+    "Choose a day and join a class or waitlist preview",
+    "Class details",
+    "First visit",
+    "My session"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Book a visit",
+  "references": [
+    "https://help.classpass.com/hc/en-us/articles/204335689-How-do-I-make-a-reservation"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Day tabs over timetable · Choose a day and join a class or waitlist preview",
+  "mobileNotes": "Check the class details view and the timetable controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Three-day sample.",
+  "task": "Choose a day and join a class or waitlist preview → Class details → First visit → My session",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

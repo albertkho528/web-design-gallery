@@ -1,0 +1,75 @@
+{
+  "id": "26",
+  "title": "Parcel Lane",
+  "industry": "Real estate",
+  "audience": "Renters",
+  "style": "Soft urban cartography",
+  "visualLanguage": "Soft urban cartography",
+  "layout": "Interactive neighborhood map and listing rail",
+  "interaction": "Linked map pins and rent list",
+  "goal": "Plan a property tour",
+  "intent": "Plan a property tour",
+  "motion": "Static",
+  "complexity": "Multi-view",
+  "strengths": "Geographic context · Keyboard alternatives",
+  "tradeoffs": "Illustrative blocks only",
+  "rationale": "Pairing map search with a matching list lets renters explore a neighborhood without relying on spatial controls.",
+  "research": [
+    {
+      "url": "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties",
+      "application": "Pairing map search with a matching list lets renters explore a neighborhood without relying on spatial controls."
+    }
+  ],
+  "researchRefs": [
+    "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties"
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Map"
+    },
+    {
+      "path": "index.html#explore",
+      "label": "Home details"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Area guide"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Tour"
+    }
+  ],
+  "features": [
+    "Linked map pins and rent list",
+    "Home details",
+    "Area guide",
+    "Tour"
+  ],
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Commerce & services",
+  "interior": "interior.png",
+  "interiorRoute": 1,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://zillow.zendesk.com/hc/en-us/articles/227953268-How-do-I-search-for-properties"
+  ],
+  "density": "Medium",
+  "desktopNotes": "Interactive neighborhood map and listing rail · Linked map pins and rent list",
+  "mobileNotes": "Check the home details view and the map controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Illustrative blocks only.",
+  "task": "Linked map pins and rent list → Home details → Area guide → Tour",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
