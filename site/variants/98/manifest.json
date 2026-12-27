@@ -1,0 +1,67 @@
+{
+  "id": "98",
+  "title": "Frame Shop",
+  "audience": "Independent creatives",
+  "industry": "Design tools",
+  "layout": "Live portfolio and inspector",
+  "style": "Swiss poster studio",
+  "visual_language": "Swiss poster studio",
+  "interaction": "Change type and composition",
+  "goal": "Configure a portfolio",
+  "intent": "Configure a portfolio",
+  "strengths": "Live styling",
+  "tradeoffs": "One sample project",
+  "rationale": "A scaled page shows how type and art direction combine.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://wordpress.org/documentation/article/styles-overview/",
+      "influence": "Apply site-wide styling choices to the full preview."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "copy-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Style"
+    },
+    {
+      "path": "index.html#copy",
+      "label": "Copy"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Proof"
+    },
+    {
+      "path": "index.html#handoff",
+      "label": "Handoff"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://wordpress.org/documentation/article/styles-overview/"
+  ],
+  "visualLanguage": "Swiss poster studio",
+  "density": "Medium",
+  "desktopNotes": "Live portfolio and inspector · Change type and composition",
+  "mobileNotes": "Check the copy view and the style controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One sample project.",
+  "task": "Set typography and composition, enter project copy, approve a proof and produce a local handoff sheet.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "100",
+  "title": "Sketch Table",
+  "audience": "Workshop facilitators",
+  "industry": "Whiteboarding",
+  "layout": "Dotted canvas and toolbox",
+  "style": "Sticky-note workshop",
+  "visual_language": "Sticky-note workshop",
+  "interaction": "Move and vote on notes",
+  "goal": "Run a local workshop",
+  "intent": "Run a local workshop",
+  "strengths": "Keyboard positioning",
+  "tradeoffs": "Pass-and-play only",
+  "rationale": "A shared canvas supports several local roles without a network.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://github.com/excalidraw/excalidraw",
+      "influence": "Make diagram elements directly manipulable on a local canvas."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "add-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Board"
+    },
+    {
+      "path": "index.html#add",
+      "label": "Add"
+    },
+    {
+      "path": "index.html#vote",
+      "label": "Vote"
+    },
+    {
+      "path": "index.html#results",
+      "label": "Results"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Plan a project",
+  "references": [
+    "https://github.com/excalidraw/excalidraw"
+  ],
+  "visualLanguage": "Sticky-note workshop",
+  "density": "Medium",
+  "desktopNotes": "Dotted canvas and toolbox · Move and vote on notes",
+  "mobileNotes": "Check the add view and the board controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Pass-and-play only.",
+  "task": "Add an idea, cast a vote as the current local role and review the ranked workshop shortlist.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

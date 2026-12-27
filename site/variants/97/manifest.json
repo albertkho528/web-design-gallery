@@ -1,0 +1,67 @@
+{
+  "id": "97",
+  "title": "Parcel Desk",
+  "audience": "Support agents",
+  "industry": "Customer service",
+  "layout": "Queue and ticket inspector",
+  "style": "Verdigris service desk",
+  "visual_language": "Verdigris service desk",
+  "interaction": "Filter and triage",
+  "goal": "Resolve a ticket",
+  "intent": "Resolve a ticket",
+  "strengths": "Status and context together",
+  "tradeoffs": "Simulated delivery cases",
+  "rationale": "A narrow queue keeps the selected conversation in view.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://support.freshdesk.com/support/solutions/articles/37588-understand-the-ticket-details-view",
+      "influence": "Keep ticket state, conversation and action together."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "triage-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Queue"
+    },
+    {
+      "path": "index.html#triage",
+      "label": "Triage"
+    },
+    {
+      "path": "index.html#response",
+      "label": "Response"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Log"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://support.freshdesk.com/support/solutions/articles/37588-understand-the-ticket-details-view"
+  ],
+  "visualLanguage": "Verdigris service desk",
+  "density": "High",
+  "desktopNotes": "Queue and ticket inspector · Filter and triage",
+  "mobileNotes": "Check the triage view and the queue controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. Simulated delivery cases.",
+  "task": "Triage a sample support ticket, draft an answer and resolve it in the local queue.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

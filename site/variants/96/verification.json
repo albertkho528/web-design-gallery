@@ -1,0 +1,93 @@
+{
+  "id": "96",
+  "features": [
+    "Threaded replies",
+    "Thread",
+    "Decision",
+    "Minutes"
+  ],
+  "flow": "Open a conversation, reply locally, then record an agreed action in the minutes.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#thread",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#thread",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#decision",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#decision",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#minutes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#minutes",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      "article button"
+    ],
+    [
+      "#entry",
+      "",
+      "Check opening times"
+    ],
+    [
+      "#save",
+      "Check opening times"
+    ],
+    [
+      2
+    ],
+    [
+      "#entry",
+      "",
+      "Open at noon"
+    ],
+    [
+      "#save",
+      "Open at noon"
+    ]
+  ]
+}

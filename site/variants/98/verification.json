@@ -1,0 +1,85 @@
+{
+  "id": "98",
+  "features": [
+    "Change type and composition",
+    "Copy",
+    "Proof",
+    "Handoff"
+  ],
+  "flow": "Set typography and composition, enter project copy, approve a proof and produce a local handoff sheet.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#copy",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#copy",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#handoff",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#handoff",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      "#entry",
+      "",
+      "Tide Studio"
+    ],
+    [
+      "#save",
+      "Tide Studio"
+    ],
+    [
+      "#save",
+      "Approved version"
+    ]
+  ]
+}

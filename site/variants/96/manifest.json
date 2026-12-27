@@ -1,0 +1,67 @@
+{
+  "id": "96",
+  "title": "Room Eight",
+  "audience": "Project teams",
+  "industry": "Collaboration",
+  "layout": "Channel rail and message stream",
+  "style": "Quiet office pastels",
+  "visual_language": "Quiet office pastels",
+  "interaction": "Threaded replies",
+  "goal": "Document decisions",
+  "intent": "Document decisions",
+  "strengths": "Topic-specific context",
+  "tradeoffs": "No live teammates",
+  "rationale": "A small channel list keeps design discussions grouped by topic.",
+  "motion": "Static",
+  "complexity": "Moderate",
+  "research": [
+    {
+      "url": "https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-",
+      "influence": "Keep replies attached to the original message."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "thread-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Channels"
+    },
+    {
+      "path": "index.html#thread",
+      "label": "Thread"
+    },
+    {
+      "path": "index.html#decision",
+      "label": "Decision"
+    },
+    {
+      "path": "index.html#minutes",
+      "label": "Minutes"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-"
+  ],
+  "visualLanguage": "Quiet office pastels",
+  "density": "High",
+  "desktopNotes": "Channel rail and message stream · Threaded replies",
+  "mobileNotes": "Check the thread view and the channels controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. No live teammates.",
+  "task": "Open a conversation, reply locally, then record an agreed action in the minutes.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "99",
+  "title": "Little Steps",
+  "audience": "Habit builders",
+  "industry": "Personal productivity",
+  "layout": "Seven-day check matrix",
+  "style": "Garden stamp book",
+  "visual_language": "Garden stamp book",
+  "interaction": "Toggle daily habits",
+  "goal": "Track a routine",
+  "intent": "Track a routine",
+  "strengths": "Local persistence",
+  "tradeoffs": "One week at a time",
+  "rationale": "A check matrix makes it easy to correct a missed entry.",
+  "motion": "Static",
+  "complexity": "Low",
+  "research": [
+    {
+      "url": "https://github.com/iSoron/uhabits",
+      "influence": "Track simple repeated actions with a visible history."
+    }
+  ],
+  "desktop": "desktop.png",
+  "schemaVersion": 2,
+  "scope": "Full website",
+  "collection": "Software & apps",
+  "mobile": "mobile.png",
+  "interior": "routines-desktop.png",
+  "interiorRoute": 1,
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Week"
+    },
+    {
+      "path": "index.html#routines",
+      "label": "Routines"
+    },
+    {
+      "path": "index.html#review",
+      "label": "Review"
+    },
+    {
+      "path": "index.html#history",
+      "label": "History"
+    }
+  ],
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "purpose": "Manage work",
+  "references": [
+    "https://github.com/iSoron/uhabits"
+  ],
+  "visualLanguage": "Garden stamp book",
+  "density": "High",
+  "desktopNotes": "Seven-day check matrix · Toggle daily habits",
+  "mobileNotes": "Check the routines view and the week controls at phone width.",
+  "accessibility": "Use the page selector for direct navigation. One week at a time.",
+  "task": "Add a routine, record a daily check, review weekly totals and revisit saved weeks.",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

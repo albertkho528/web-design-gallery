@@ -1,0 +1,91 @@
+{
+  "id": "99",
+  "features": [
+    "Toggle daily habits",
+    "Routines",
+    "Review",
+    "History"
+  ],
+  "flow": "Add a routine, record a daily check, review weekly totals and revisit saved weeks.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#routines",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#routines",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#review",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#history",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#history",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true,
+  "steps": [
+    [
+      1
+    ],
+    [
+      "#entry",
+      "",
+      "Walk"
+    ],
+    [
+      "#save",
+      "Walk"
+    ],
+    [
+      "section .habit:last-child button",
+      "1 of 28"
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ]
+}
