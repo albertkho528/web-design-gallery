@@ -51,7 +51,8 @@
     },
     {
       "path": "index.html#box",
-      "label": "Presentation"
+      "label": "Presentation",
+      "requiresDraft": true
     }
   ],
   "features": [
@@ -70,5 +71,6 @@
   "density": "Medium",
   "desktopNotes": "Radial jeweler case and suspended scale drawing",
   "mobileNotes": "Use the pairing tray view at phone width. Choices clear on reload.",
-  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+  "draftStart": "#home"
 }

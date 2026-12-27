@@ -33,7 +33,7 @@ function page(r){
  if(r==='assign')return `<h1>${asks[month]}</h1><p>${names[month]} · The source stays unchanged while the owner investigates.</p><label>Owner <select id="owner"><option>Records desk</option><option>Site manager</option></select></label><label>Follow-up note<input id="note" maxlength="140" placeholder="What should the owner verify?"></label>${b('assignNow','Assign action')}`
  return `<h1>Owner queue</h1>${owners.some(Boolean)?names.map((s,i)=>owners[i]?`<details open><summary>${owners[i]} · ${s}</summary><b>${asks[i]}</b><p>${escapeText(questions[i])}</p><small>Open · awaiting source confirmation</small></details>`:'').join(''):'<p>No action assigned. Inspect the missing February period or March versions.</p>'}${a('home','Return to register')}`
 }
-function connect(){names.forEach((s,i)=>on('m'+i,()=>{month=i;go('gap')}));on('assignNow',()=>{let q=$('#note').value.trim();if(q.length<6)return warn('Describe the follow-up action.');owners[month]=$('#owner').value;questions[month]=q;go('queue')})}
+function connect(){if($('#owner')){$('#owner').value=owners[month]||'Records desk';$('#note').value=questions[month]}names.forEach((s,i)=>on('m'+i,()=>{month=i;go('gap')}));on('assignNow',()=>{let q=$('#note').value.trim();if(q.length<6)return warn('Describe the follow-up action.');owners[month]=$('#owner').value;questions[month]=q;go('queue')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

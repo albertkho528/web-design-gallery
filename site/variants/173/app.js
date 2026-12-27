@@ -31,7 +31,7 @@ function page(r){
  const j=['home','stair','landing'].indexOf(r)
  return `<small>STOP ${j+1} / 3</small><h1>${labels[j]}</h1><figure><div>${['↗','↑','●'][j]}<strong>${signs[j]}</strong></div></figure><p>${['The exhibition poster says Print Gallery. The directory uses another name.','A visitor reaches a stair sign without a destination.','Does the room title match both earlier signs?'][j]}</p><nav>${b('change','Use Print Gallery')} ${a(['stair','landing','schedule'][j],['Walk to stairs','Visit landing','Review signs'][j])}</nav>`
 }
-function connect(){on('change',()=>{signs[['home','stair','landing'].indexOf(route)]='Print Gallery';draw('change')});on('audit',()=>{if(new Set(signs).size>1)return warn('Room names differ. Visit each sign and match the poster.');$('#done').textContent='All three signs match the poster.'})}
+function connect(){on('change',()=>{signs[['home','stair','landing'].indexOf(route)]='Print Gallery';draw('change');$('#msg').textContent='Confirmed · Print Gallery'});on('audit',()=>{if(new Set(signs).size>1)return warn('Room names differ. Visit each sign and match the poster.');$('#done').textContent='All three signs match the poster.'})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

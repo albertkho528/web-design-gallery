@@ -8,12 +8,29 @@ let r='home',item=0;
 
 let date=0,q=[1,0,0,0],e=[0,0,0,0],s=[0,0,0,0],mode=0;
 function visit(day){date=day;jump('load')}
-function reason(){if(!date)return 'Choose a Saturday on the calendar.';if(!sum(q)+!sum(s)===2||!sum(q)&&!sum(s))return 'Add at least one bottle.';if([...q,...s,...e].some(n=>n<0||n>9||!Number.isInteger(n)))return 'Use counts from 0 to 9.';if(mode&&e.some((v,i)=>v>q[i]))return 'Return no more empties than matching refills.';return ''}
-function draw(){let total=sum(all.map(i=>cost(i)*q[i]+cost(i,1)*s[i])),field=(i,n,k,v)=>`<label>${n}<input id="${k}${i}" min="0" max="9" type="number" value="${v[i]}" onchange="${k}[${i}]=+this.value;again()"></label>`;return `<header><strong>${N} / demo</strong>${A('library','Bottle register')} ${A('home','Counter dates')}</header>`+({
+function reason(){if(!date)return 'Choose a Saturday on the calendar.';if(!sum(q)+!sum(s)===2||!sum(q)&&!sum(s))return 'Add at least one bottle.';if([...q,...s,...(mode?e:[])].some(n=>n<0||n>9||!Number.isInteger(n)))return 'Use counts from 0 to 9.';if(mode&&e.some((v,i)=>v>q[i]))return 'Return no more empties than matching refills.';return ''}
+function draw(){let total=sum(all.map(i=>cost(i)*q[i]+cost(i,1)*s[i])),field=(i,n,k,v)=>`<label>${n}<input id="${k}${i}" min="0" max="9" type="number" value="${v[i]}" oninput="${k}[${i}]=+this.value;refreshTotals()"></label>`;return `<header><strong>${N} / demo</strong>${A('library','Bottle register')} ${A('home','Counter dates')}</header>`+({
 home:`<section class="month stack pad"><small>Refill Saturdays · June 2026</small><h1>Bring it back.</h1><p style="margin:auto">Choose a blue date to plan a counter visit.</p><div class="calendar">${map(t=>'<small>'+t+'</small>',['M','T','W','T','F','S','S'])}${map(i=>i%7===6?B(i,'visit('+i+')','d'+i):'<span>'+i+'</span>',Array.from({length:30},(_,j)=>j+1))}</div></section><div class="bottles">${map(img)}</div><div class="pad stack"><h2>Keep or exchange</h2><p>Starter packs include a new dispenser. An empty matches one refill of the same type. Counter returns are optional.</p>${A('library','Compare dispenser volumes')}</div>`,
 library:`<section class="pad"><h1>Bottle register</h1>${map(i=>`<article class="entry">${img(i)}<strong>${label(i)}</strong><p>${P[i][3]} · ${P[i][4]}</p><b>Refill $${cost(i)} / Starter $${cost(i,1)}</b></article>`)}${A('home','Pick a Saturday')}</section>`,
 load:`<section class="pad stack"><h1>${date?'June '+date:'Select a date'}</h1><label>Empties ${S('mode',D.methods,mode,'mode=this.selectedIndex;again()')}</label>${map(i=>`<div class="entry">${img(i)}<strong>${label(i)}</strong>${field(i,'Refills','q',q)}${field(i,'Starters','s',s)}${mode?field(i,'Returns','e',e):''}</div>`)}<b>Sample total $${total}</b>${note}${B('Balance bottles','reason()?warn(reason()):jump(&quot;round&quot;)','balance')} ${A('home','Change day')}</section>`,
 round:`<div class="receipt stack"><h1>Counter docket</h1>${reason()||`<p>June ${date} · ${sum(q)} refill(s) · ${sum(s)} starter(s)</p>${map(i=>q[i]+s[i]?'<p>'+label(i)+' × '+(q[i]+s[i])+'</p>':'')}<h2>${mode?sum(e):0} returned · $${total}</h2>`}${A('load','Adjust counts')}</div>`})[r]}
 
+// Preserve field selection and button identity as totals change.
+function refreshTotals(){
+ const next=$('content').cloneNode(false);next.innerHTML=draw()
+ function update(a,b){
+  if(a.isEqualNode(b)||a===document.activeElement)return
+  if(a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));return}
+  if(a.nodeType===3){a.data=b.data;return}
+  if(a.nodeType===1){
+   for(const k of a.getAttributeNames())if(!b.hasAttribute(k))a.removeAttribute(k)
+   for(const k of b.getAttributeNames())if(a.getAttribute(k)!==b.getAttribute(k))a.setAttribute(k,b.getAttribute(k))
+  }
+  const nodes=Array.from(b.childNodes)
+  nodes.forEach((v,i)=>a.childNodes[i]?update(a.childNodes[i],v):a.append(v.cloneNode(true)))
+  while(a.childNodes.length>nodes.length)a.lastChild.remove()
+ }
+ update($('content'),next)
+}
 function render(top=true){let raw=location.hash.slice(1)||'home';r=aliases[raw]||raw;if(!Object.hasOwn(routes,r))r='home';if(/^item-[1-4]$/.test(raw))item=+raw.at(-1)-1;document.title=N+' · '+routes[r];$('content').innerHTML=draw();document.body.dataset.page=r;if(top){$('content').focus({preventScroll:true});window.scrollTo(0,0)}}window.addEventListener('hashchange',()=>render());render()
 </script></body></html>

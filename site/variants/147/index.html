@@ -11,9 +11,26 @@ function start(i){trip=i;q=i?[2,1,1,1]:[1,1,1,0];jump('load')}
 function save(i){if(!vol()||vol()>L[i]||q.some(x=>x<0||!Number.isInteger(x)))return warn('Load does not fit. Edit your equipment or pick a larger pack.');kits.push([i,q.slice(),trip,panel,post]);jump('kits')}
 function draw(){let total=vol();return `<header><b>△ ${N} / demo</b>${A('load','Gear')} ${A('rack','Packs')} ${A('kits','Saved '+kits.length)}</header>`+({
 home:`<section class="terrain stack"><small>Field issue 07</small><h1>What goes uphill?</h1><p>Start with a sample kit and adjust what you carry.</p><div class="row">${B('Short loop ↗','start(0)','short')}${B('Photo ridge ↗','start(1)','ridge')}</div></section><section class="pad stack"><h2>From 8 to 30 litres</h2><p>${D.tip}</p><div class="grid">${map(i=>A('rack',img(i)+label(i)))}</div></section>`,
-load:`<div class="panel stack"><h1>${trip?'Photo ridge':'Short loop'}</h1>${map(i=>`<div class="gear">${mats[i]} · ${mass[i]} g · ${volume[i]} L<label>Count <input type="number" min="0" id="q${i}" value="${q[i]}" onchange="q[${i}]=+this.value;again()"></label></div>`)}<h2>${total} L / ${weight()} g before bag</h2>${G('rack','Check capacity')}</div>`,
+load:`<div class="panel stack"><h1>${trip?'Photo ridge':'Short loop'}</h1>${map(i=>`<div class="gear">${mats[i]} · ${mass[i]} g · ${volume[i]} L<label>Count <input type="number" min="0" id="q${i}" value="${q[i]}" oninput="q[${i}]=+this.value;refreshTotals()"></label></div>`)}<h2>${total} L / ${weight()} g before bag</h2>${G('rack','Check capacity')}</div>`,
 rack:`<div class="panel stack"><h1>Bag gauge</h1>${A('load','Change '+total+' L load')}<div class="row"><label>Panel ${S('pad',P[0][5],panel,'panel=this.selectedIndex')}</label><label>Collect ${S('post',D.methods,post,'post=this.selectedIndex')}</label></div>${note}${map(i=>`<div class="gear">${img(i)}<b>${label(i)} · $${cost(i)}</b> ${P[i][3]} · ${L[i]-total} L spare ${B('Save kit','save('+i+')','bag'+i)}<div class="meter"><b style="width:${Math.max(0,Math.min(100,total/L[i]*100))}%"></b></div></div>`)}</div>`,
 kits:`<div class="panel stack"><h1>Kit log</h1>${map(([i,a,t,p,f],j)=>`<div class="gear">${img(i)}<b>${t?'Photo ridge':'Loop'} · ${label(i)}</b><p>${a.map((v,k)=>v+' '+mats[k]).join(', ')} · ${sum(a.map((v,k)=>v*mass[k]))+grams[i]} g total</p>${P[i][5][p]} / ${D.methods[f]} · $${cost(i)+f*8} ${B('Remove','kits.splice('+j+',1);again()','r'+j)}</div>`,kits)||'No kits recorded.'}${A('home','Compare a second route')}</div>`})[r]}
 
+// Preserve field selection and button identity as totals change.
+function refreshTotals(){
+ const next=$('content').cloneNode(false);next.innerHTML=draw()
+ function update(a,b){
+  if(a.isEqualNode(b)||a===document.activeElement)return
+  if(a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));return}
+  if(a.nodeType===3){a.data=b.data;return}
+  if(a.nodeType===1){
+   for(const k of a.getAttributeNames())if(!b.hasAttribute(k))a.removeAttribute(k)
+   for(const k of b.getAttributeNames())if(a.getAttribute(k)!==b.getAttribute(k))a.setAttribute(k,b.getAttribute(k))
+  }
+  const nodes=Array.from(b.childNodes)
+  nodes.forEach((v,i)=>a.childNodes[i]?update(a.childNodes[i],v):a.append(v.cloneNode(true)))
+  while(a.childNodes.length>nodes.length)a.lastChild.remove()
+ }
+ update($('content'),next)
+}
 function render(top=true){let raw=location.hash.slice(1)||'home';r=aliases[raw]||raw;if(!Object.hasOwn(routes,r))r='home';if(/^item-[1-4]$/.test(raw))item=+raw.at(-1)-1;document.title=N+' · '+routes[r];$('content').innerHTML=draw();document.body.dataset.page=r;if(top){$('content').focus({preventScroll:true});window.scrollTo(0,0)}}window.addEventListener('hashchange',()=>render());render()
 </script></body></html>

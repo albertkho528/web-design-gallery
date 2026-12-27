@@ -392,6 +392,7 @@ viewer.onclose=()=>{
   frame.removeAttribute('src');updateHash('');
   if(fromCompare){compare();byId('closeCompare').focus();fromCompare=false}
   else if(only){render();favorites.focus()}
+  else if(document.activeElement===document.body||viewer.contains(document.activeElement))favorites.focus();
 };
 box.onclose=()=>{if(only){render();favorites.focus()}};
 function size(m){phone=m;press(byId('desktop'),!m);press(byId('mobile'),m);fit()}

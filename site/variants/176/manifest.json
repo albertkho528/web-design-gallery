@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#journal",
-      "label": "Session journal"
+      "label": "Session journal",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -75,5 +76,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#home"
 }

@@ -6,16 +6,34 @@ const $=id=>document.getElementById(id),P=D.P,N=D.name,all=[0,1,2,3],sum=a=>a.re
 let r='home',item=0;
 
 
-let dish=0,serves=4,stock=[0,0,0,0],jar=[0,0,0,0],day=0;
-function recipe(i){dish=i;jump('toast')}
+let checked=false,dish=0,serves=4,stock=[0,0,0,0],jar=[0,0,0,0],day=0;
+function recipe(i){checked=false;dish=i;jump('toast')}
 const dishes=['Orchard ricotta toast','Sunset crostini'],need=i=>[35,20,45,25][i]*serves,left=i=>Math.max(0,need(i)-stock[i]),qty=i=>Math.ceil(left(i)/(jar[i]?300:150));
 function draw(){if(location.hash.startsWith('#item-'))dish=Math.floor(item/2);let ids=dish?[2,3]:[0,1],total=sum(ids.map(i=>qty(i)*cost(i,jar[i])));return `<header>${A('home',N)} <small>Market demo</small>${A('pantry','My pantry')}</header>`+({
 home:`<div class="still">${map(img)}</div><div class="contents stack"><small>The Saturday kitchen / issue 01</small><h1>Toast for a crowd</h1><p>${D.intro}</p>${B('I. Orchard ricotta toast <span>Sweet →</span>','recipe(0)','sweet')}${B('II. Sunset crostini <span>Savory →</span>','recipe(1)','savory')}<details><summary>From the preserve shelf</summary>${map(i=>'<p>'+label(i)+' · '+P[i][3]+'</p>')}</details></div>`,
-toast:`<article class="stack"><h1>${dishes[dish]}</h1><label>Servings <input id="portions" type="number" min="1" max="12" value="${serves}" onchange="serves=+this.value;again()"></label>${map(i=>`<div class="ingredient">${img(i)} ${label(i)} · ${need(i)} g</div>`,ids)}<p>${dish?'Brush sliced baguette with oil and toast. Spoon over tomato spread, dot with olive paste and finish with basil.':'Toast thick sourdough slices. Spread with ricotta and layer alternating spoonfuls of quince and fig. Finish with lemon zest.'}</p><p>Allow one slice per guest. Bread and garnishes come from your kitchen.</p>${note}${B('Check my kitchen','valid()?jump(&quot;pantry&quot;):warn(&quot;Choose 1 to 12 whole servings.&quot;)','kitchen')}</article>`,
-pantry:`<article class="stack"><h1>Already on hand</h1><p>Enter the grams left in each open jar. Choose the size for any extra jars.</p>${map(i=>`<div class="ingredient"><b>${label(i)}</b><label>Have (g) <input id="s${i}" type="number" value="${stock[i]}" onchange="stock[${i}]=+this.value;again()"></label><label>Buy ${S('j'+i,P[i][5],jar[i],'jar['+i+']=this.selectedIndex;again()')}</label><small>${left(i)} g missing</small></div>`,ids)}<label>Stall ${S('day',D.methods,day,'day=this.selectedIndex')}</label>${note}${B('List missing ingredients','basket()','list')} ${A('toast','Change portions')}</article>`,
-stall:`<article class="stack"><h1>Market list</h1>${valid()?`<p>${dishes[dish]} / ${serves} servings · ${D.methods[day]}</p>${map(i=>qty(i)?'<p>'+qty(i)+' × '+label(i)+' '+P[i][5][jar[i]]+'</p>':'',ids)||'All ingredients covered.'}<h2>Jar total $${total}</h2>`:'Choose servings first.'}${A('pantry','Recount jars')}</article>`})[r]}
+toast:`<article class="stack"><h1>${dishes[dish]}</h1><label>Servings <input id="portions" type="number" min="1" max="12" value="${serves}" oninput="serves=+this.value;refreshTotals()"></label>${map(i=>`<div class="ingredient">${img(i)} ${label(i)} · ${need(i)} g</div>`,ids)}<p>${dish?'Brush sliced baguette with oil and toast. Spoon over tomato spread, dot with olive paste and finish with basil.':'Toast thick sourdough slices. Spread with ricotta and layer alternating spoonfuls of quince and fig. Finish with lemon zest.'}</p><p>Allow one slice per guest. Bread and garnishes come from your kitchen.</p>${note}${B('Check my kitchen','valid()?jump(&quot;pantry&quot;):warn(&quot;Choose 1 to 12 whole servings.&quot;)','kitchen')}</article>`,
+pantry:`<article class="stack"><h1>Already on hand</h1><p>Enter the grams left in each open jar. Choose the size for any extra jars.</p>${map(i=>`<div class="ingredient"><b>${label(i)}</b><label>Have (g) <input id="s${i}" type="number" value="${stock[i]}" oninput="stock[${i}]=+this.value;refreshTotals()"></label><label>Buy ${S('j'+i,P[i][5],jar[i],'jar['+i+']=this.selectedIndex;again()')}</label><small>${left(i)} g missing</small></div>`,ids)}<label>Stall ${S('day',D.methods,day,'day=this.selectedIndex')}</label>${note}${B('List missing ingredients','basket()','list')} ${A('toast','Change portions')}</article>`,
+stall:`<article class="stack"><h1>Market list</h1>${checked&&stocked()?`<p>${dishes[dish]} / ${serves} servings · ${D.methods[day]}</p>${map(i=>qty(i)?'<p>'+qty(i)+' × '+label(i)+' '+P[i][5][jar[i]]+'</p>':'',ids)||'All ingredients covered.'}<h2>Jar total $${total}</h2>`:'Review the pantry and prepare the list first.'}${A('pantry','Recount jars')}</article>`})[r]}
 function valid(){return Number.isInteger(serves)&&serves>=1&&serves<=12}
-function basket(){if(!valid()||stock.some(v=>v<0))return warn('Check servings and use nonnegative pantry amounts.');jump('stall')}
+function stocked(){return valid()&&(dish?[2,3]:[0,1]).every(i=>Number.isFinite(stock[i])&&stock[i]>=0)}
+function basket(){if(!stocked())return warn('Check servings and use nonnegative pantry amounts.');checked=true;jump('stall')}
 
+// Preserve field selection and button identity as totals change.
+function refreshTotals(){
+ const next=$('content').cloneNode(false);next.innerHTML=draw()
+ function update(a,b){
+  if(a.isEqualNode(b)||a===document.activeElement)return
+  if(a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));return}
+  if(a.nodeType===3){a.data=b.data;return}
+  if(a.nodeType===1){
+   for(const k of a.getAttributeNames())if(!b.hasAttribute(k))a.removeAttribute(k)
+   for(const k of b.getAttributeNames())if(a.getAttribute(k)!==b.getAttribute(k))a.setAttribute(k,b.getAttribute(k))
+  }
+  const nodes=Array.from(b.childNodes)
+  nodes.forEach((v,i)=>a.childNodes[i]?update(a.childNodes[i],v):a.append(v.cloneNode(true)))
+  while(a.childNodes.length>nodes.length)a.lastChild.remove()
+ }
+ update($('content'),next)
+}
 function render(top=true){let raw=location.hash.slice(1)||'home';r=aliases[raw]||raw;if(!Object.hasOwn(routes,r))r='home';if(/^item-[1-4]$/.test(raw))item=+raw.at(-1)-1;document.title=N+' · '+routes[r];$('content').innerHTML=draw();document.body.dataset.page=r;if(top){$('content').focus({preventScroll:true});window.scrollTo(0,0)}}window.addEventListener('hashchange',()=>render());render()
 </script></body></html>

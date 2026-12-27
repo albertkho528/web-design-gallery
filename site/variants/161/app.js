@@ -34,7 +34,7 @@ function page(r){
  if(r==='exceptions')return `<h1>Exception register</h1><section><h2>${cleared?'Resolved · $44':'Open · Saturday'}</h2><p>${cleared?'Return slip RS14 and fee note PF14 explain the full difference. The register now matches the $756 deposit.':'Check both source records and match the adjusted payout before closing.'}</p>${a('payout','Check source records')}</section>${a('close','Prepare checklist','cta')}`
  return `<h1>Shop close</h1><article><h2>${cleared?'Ready to archive':'Awaiting match'}</h2><p>Statement total $1,536 · three batches</p><ol><li>Keep the two matched weekday slips.</li><li>Saturday · ${cleared?'archive RS14 and PF14':'resolve outstanding match'}.</li><li>Save a copy of the deposit register.</li></ol>${cleared?b('export','Download checklist'):a('payout')}</article>`
 }
-function connect(){on('refund',()=>{refund=!refund;cleared=false;draw('refund')});on('fee',()=>{fee=!fee;cleared=false;draw('fee')});on('match',()=>{if(!fee||!refund)return warn('Unmatched balance. Apply both source adjustments.');cleared=true;go('exceptions')});on('export',()=>download($('article').innerText))}
+function connect(){on('refund',()=>{refund=!refund;cleared=false;draw('refund')});on('fee',()=>{fee=!fee;cleared=false;draw('fee')});on('match',()=>{if(!fee||!refund)return warn('Unmatched balance. Apply both source adjustments.');cleared=true;go('exceptions')});on('export',()=>download(Array.from($('article').querySelectorAll('h2,p,li'),e=>e.textContent).join('\n')))}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

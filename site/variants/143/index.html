@@ -12,10 +12,27 @@ function pin(i){pins=pins.includes(i)?pins.filter(j=>j!==i):[...pins,i];again()}
 function decide(i){if(pins.length<2||!fits(i))return warn('Pin two models and choose one within both limits.');selected=i;jump('kit')}
 function draw(){return `<header><b>◉ ${N}</b>${A('home','Channels')} ${A('matrix','Pinned ['+pins.length+']')} ${A('spec','Listening notes')} <small>Demo</small></header>`+({
 home:`<section class="pad stack"><h1>Choose your channels.</h1><p>Pin at least two pairs to compare sample runtime and weight. Models stay visible when a limit rules them out.</p><div class="grid rack">${map(i=>`<article><small>CH 0${i+1}</small>${img(i)}<h3>${label(i)}</h3><p>${P[i][3]}</p>${B(pins.includes(i)?'Unpin':'Pin','pin('+i+')','pin'+i,pins.includes(i))}</article>`)}</div>${G('matrix','Open pinboard →')}<details><summary>What do the numbers mean?</summary>${D.tip}</details></section>`,
-matrix:`<section class="pad stack"><h1>Compatibility</h1><div class="row"><label>Max g <input type="number" id="weight" value="${ceiling}" onchange="ceiling=+this.value;again()"></label><label>Min hours <input type="number" id="hours" value="${floorTime}" onchange="floorTime=+this.value;again()"></label></div><div class="spec">${map(i=>`<article data-outside-limits="${!fits(i)}"><h2>${label(i)}</h2><p>${grams[i]} g / ${hours[i]} h</p><strong>${fits(i)?'Eligible':grams[i]>ceiling?'Too heavy':'Short runtime'}</strong><br>${B('Check '+label(i),'decide('+i+')','c'+i)}</article>`,pins)||'No pins. Return to Channels.'}</div>${note}${A('home','Edit channel pins')}</section>`,
+matrix:`<section class="pad stack"><h1>Compatibility</h1><div class="row"><label>Max g <input type="number" id="weight" value="${ceiling}" oninput="ceiling=+this.value;refreshTotals()"></label><label>Min hours <input type="number" id="hours" value="${floorTime}" oninput="floorTime=+this.value;refreshTotals()"></label></div><div class="spec">${map(i=>`<article data-outside-limits="${!fits(i)}"><h2>${label(i)}</h2><p>${grams[i]} g / ${hours[i]} h</p><strong>${fits(i)?'Eligible':grams[i]>ceiling?'Too heavy':'Short runtime'}</strong><br>${B('Check '+label(i),'decide('+i+')','c'+i)}</article>`,pins)||'No pins. Return to Channels.'}</div>${note}${A('home','Edit channel pins')}</section>`,
 spec:`<section class="pad stack"><h1>Runtime spectrum</h1><div id="bar">${map(i=>`<span style="height:${hours[i]*2.4}px">${hours[i]} h</span>`)}</div>${map(i=>`<details ${i===item?'open':''}><summary>${label(i)} / ${P[i][1]}</summary>${P[i][4]} ${B('Pin toggle','pin('+i+')','toggle'+i,pins.includes(i))}</details>`)}</section>`,
-kit:`<article class="slip stack"><h1>Case fit</h1>${fits(selected)?`<p>${label(selected)} · ${P[selected][4]}</p><label>Kit ${S('case',['Base','Travel case +$19'],kit,'kit=this.selectedIndex')}</label><br><label>Handoff ${S('ship',['Pickup','Tracked +$9'],ship,'ship=this.selectedIndex')}</label><br>${G('match','Print on screen')}</article>`:A('matrix','Check a compatible pair first')}</article>`,
-match:`<div class="slip stack"><h1>Listening ticket</h1>${fits(selected)?label(selected)+' · '+P[selected][5][kit]+' · '+D.methods[ship]+' · $'+(cost(selected,kit)+ship*9):A('matrix','No compatible selection')}<p>Model choices remain in this tab only.</p></div>`})[r]}
+kit:`<article class="slip stack"><h1>Case fit</h1>${pins.length>=2&&fits(selected)?`<p>${label(selected)} · ${P[selected][4]}</p><label>Kit ${S('case',['Base','Travel case +$19'],kit,'kit=this.selectedIndex')}</label><br><label>Handoff ${S('ship',['Pickup','Tracked +$9'],ship,'ship=this.selectedIndex')}</label><br>${G('match','Print on screen')}</article>`:A('matrix','Check a compatible pair first')}</article>`,
+match:`<div class="slip stack"><h1>Listening ticket</h1>${pins.length>=2&&fits(selected)?label(selected)+' · '+P[selected][5][kit]+' · '+D.methods[ship]+' · $'+(cost(selected,kit)+ship*9):A('matrix','No compatible selection')}<p>Model choices remain in this tab only.</p></div>`})[r]}
 
+// Preserve field selection and button identity as totals change.
+function refreshTotals(){
+ const next=$('content').cloneNode(false);next.innerHTML=draw()
+ function update(a,b){
+  if(a.isEqualNode(b)||a===document.activeElement)return
+  if(a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));return}
+  if(a.nodeType===3){a.data=b.data;return}
+  if(a.nodeType===1){
+   for(const k of a.getAttributeNames())if(!b.hasAttribute(k))a.removeAttribute(k)
+   for(const k of b.getAttributeNames())if(a.getAttribute(k)!==b.getAttribute(k))a.setAttribute(k,b.getAttribute(k))
+  }
+  const nodes=Array.from(b.childNodes)
+  nodes.forEach((v,i)=>a.childNodes[i]?update(a.childNodes[i],v):a.append(v.cloneNode(true)))
+  while(a.childNodes.length>nodes.length)a.lastChild.remove()
+ }
+ update($('content'),next)
+}
 function render(top=true){let raw=location.hash.slice(1)||'home';r=aliases[raw]||raw;if(!Object.hasOwn(routes,r))r='home';if(/^item-[1-4]$/.test(raw))item=+raw.at(-1)-1;document.title=N+' · '+routes[r];$('content').innerHTML=draw();document.body.dataset.page=r;if(top){$('content').focus({preventScroll:true});window.scrollTo(0,0)}}window.addEventListener('hashchange',()=>render());render()
 </script></body></html>

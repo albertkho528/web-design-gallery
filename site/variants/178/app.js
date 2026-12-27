@@ -31,10 +31,10 @@ function mast(){return `<header>${a('home',brand)} ${a('votes','Ballots '+votes.
 function page(r){
  if(r==='home')return `<h1>Open rehearsal</h1><section>${names.map((x,i)=>b('pick'+i,symbol(i)+x)).join('')}</section><p>Compare two identities for a public rehearsal. Check legibility at three sizes, then record the venue and studio perspectives on this device.</p>`
  if(r==='applications')return `<h1>${names[option]}</h1><figure>${['Ticket / 18','Poster / 80','Banner / 160'].map((s,i)=>`<div>${symbol(option)}<b>OPEN<br>REHEARSAL</b><small>${s}</small></div>`).join('')}</figure>${a('feedback','Review as '+reviewer[round],'cta')} ${a('home','Compare option')}`
- if(r==='feedback')return `<small>PASS THE DEVICE / ROUND ${round+1}</small><h1>${reviewer[round]}</h1><p>Vote for ${names[option]}. What stayed clear or became difficult to read at the smallest size?</p><label>Observation<textarea id="note" rows="3" maxlength="140"></textarea></label>${b('vote','Record this vote')} ${a('home','Switch specimen')}`
+ if(r==='feedback')return `<small>PASS THE DEVICE / ROUND ${round+1}</small><h1>${reviewer[round]}</h1><p>Vote for ${names[option]}. What stayed clear or became difficult to read at the smallest size?</p><label>Observation<textarea id="note" rows="3" maxlength="140">${votes[round]===option?escapeText(notes[round]):""}</textarea></label>${b('vote','Record this vote')} ${a('home','Switch specimen')}`
  return `<h1>${votes.some(x=>x===null)?'Review in progress':votes[0]===votes[1]?'Shared preference':'Split vote'}</h1>${reviewer.map((s,i)=>`<article><b>${s}</b><div>${names[votes[i]]||'Awaiting ballot'}<p>${escapeText(notes[i])}</p></div>${b('rev'+i,'Review option')}</article>`).join('')}<p>Reviewers share this device. Results are visible to both.</p>`
 }
-function connect(){names.forEach((s,i)=>{on('pick'+i,()=>{option=i;go('applications')});on('rev'+i,()=>{round=i;go('home')})});on('vote',()=>{let t=$('#note').value.trim();if(t.length<6)return warn('Add a short observation first.');votes[round]=option;notes[round]=t;round=1-round;go('votes')})}
+function connect(){names.forEach((s,i)=>{on('pick'+i,()=>{option=i;go('applications')});on('rev'+i,()=>{round=i;go('home')})});on('vote',()=>{let t=$('#note').value.trim();if(t.length<6)return warn('Add a short observation first.');votes[round]=option;notes[round]=t;go('votes')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

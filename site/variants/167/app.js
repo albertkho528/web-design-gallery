@@ -35,7 +35,7 @@ function page(r){
  return `<h1>Release rehearsal</h1>${valid()&&cap>=total()?'<ol>'+modules.map((x,i)=>selected[i]?'<li>'+x+' · '+cost[i]+' d — '+spec[i]+'</li>':'').join('')+'</ol><p>Buffer · '+(cap-total())+(cap-total()===1?' day':' days')+'. Acceptance check: open a saved note without a connection.</p>':a('scopeLab','Complete the dependency check')}`
 }
 function valid(){return selected[2]&&selected.every((x,i)=>!x||needs[i].every(n=>selected[n]))}
-function connect(){modules.forEach((m,i)=>on('m'+i,()=>{selected[i]=!selected[i];cap=0;draw('m'+i)}));on('resolve',()=>valid()?go('milestones'):warn('Include Offline trial, Local store and Note viewer.'));on('commit',()=>{const v=+$('#days').value;if(!valid()||!Number.isInteger(v)||v<total()||v>12)return warn('Validate scope and allow enough time, up to 12 days.');cap=v;go('release')})}
+function connect(){if($('#days'))$('#days').oninput=()=>{cap=0};modules.forEach((m,i)=>on('m'+i,()=>{selected[i]=!selected[i];cap=0;draw('m'+i)}));on('resolve',()=>valid()?go('milestones'):warn('Include Offline trial, Local store and Note viewer.'));on('commit',()=>{const v=+$('#days').value;if(!valid()||!Number.isInteger(v)||v<total()||v>12)return warn('Validate scope and allow enough time, up to 12 days.');cap=v;go('release')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

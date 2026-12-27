@@ -32,7 +32,8 @@ function page(r){
  if(r==='terms')return `<h1>Terminology</h1><dl><dt>tiles</dt><dd>carreaux</dd><dt>courtyard</dt><dd>cour</dd></dl><p lang="fr">${escapeText(fr.join(' '))}</p>${b('check','Check both terms')} ${a('home','Edit lines')}`
  return `<h1>Object 27</h1>${ok?`<article><p>${en.join(' ')}</p><hr><p lang="fr">${escapeText(fr.join(' '))}</p></article><small>Both glossary terms present · editorial proof only</small>`:a('terms','Run terminology check first')}`
 }
-function connect(){en.forEach((x,i)=>on('e'+i,()=>{sel=i;go('edit')}));on('save',()=>{let t=$('#line').value.trim();if(t.length<3)return warn('Enter a French line.');fr[sel]=t;ok=false;go('terms')});on('check',()=>{if(!fr[1].includes('carreaux')||!fr[2].replaceAll('.','').split(' ').includes('cour'))return warn('Restore carreaux in line 2 and cour in line 3.');ok=true;go('proof')})}
+const words=t=>t.normalize('NFC').toLocaleLowerCase('fr').match(/[\p{L}\p{M}\p{N}_]+/gu)||[]
+function connect(){if($('#line'))$('#line').oninput=()=>{ok=false;$('#msg').textContent=''};en.forEach((x,i)=>on('e'+i,()=>{sel=i;go('edit')}));on('save',()=>{let t=$('#line').value.trim();if(t.length<3)return warn('Enter a French line.');fr[sel]=t;ok=false;go('terms')});on('check',()=>{if(!words(fr[1]).includes('carreaux')||!words(fr[2]).includes('cour'))return warn('Restore carreaux in line 2 and cour in line 3.');ok=true;go('proof')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

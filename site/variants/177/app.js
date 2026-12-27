@@ -24,19 +24,20 @@ function draw(focus){
  else{$('main').focus({preventScroll:true});window.scrollTo(0,0)}
 }
 
-let values=[2,5,6,4],plans=[]
+let values=[2,5,6,4],plans=[],draft=values.map(String),valid=true
 const gross=()=>values[0]*values[1]*values[2],net=()=>gross()-values[3]
 function mast(){return `<header>${brand} <small>DEMO / HOURS ONLY</small></header>`}
 function page(r){
  let content=''
- if(r==='home')content=`<table><thead><tr><th>Cell</th><th>Driver</th><th>Value</th></tr></thead><tbody>${['Rooms','Days','Hours per day','Closure hours'].map((x,i)=>`<tr><th>B${i+1}</th><td><label for="v${i}">${x}</label></td><td><input type="number" id="v${i}" value="${values[i]}"></td></tr>`).join('')}<tr><th>B5</th><td>Net room hours</td><td><output>${net()}</output></td></tr></tbody></table><p>fx　B1 × B2 × B3 − B4</p>${b('run','Recalculate and inspect')}`
- if(r==='sensitivity')content=`<p>Change only the closure assumption. Gross capacity stays at ${gross()} room hours.</p><figure>${[0,2,4,6,8].filter(x=>x<=gross()).map(x=>`<div>${x} h closed <span style="width:${(gross()-x)/gross()*68}%"></span> ${gross()-x}</div>`).join('')}</figure><h2>Current case · ${net()} hours</h2>${b('save','Keep scenario')}`
- if(r==='compare')content=`<p>Baseline · 60 gross hours, 4 closed, 56 available.</p>${plans.map((v,i)=>`<article>Case ${i+1} / ${v.join(' × ').split(' × ').slice(0,3).join(' × ')} − ${v[3]}<h2>${v[0]*v[1]*v[2]-v[3]} h available</h2>Difference from baseline · ${v[0]*v[1]*v[2]-v[3]-56} h</article>`).join('')||'<p>No scenarios saved yet.</p>'}${a('home','Change drivers')}`
+ if(r==='home')content=`<table><thead><tr><th>Cell</th><th>Driver</th><th>Value</th></tr></thead><tbody>${['Rooms','Days','Hours per day','Closure hours'].map((x,i)=>`<tr><th>B${i+1}</th><td><label for="v${i}">${x}</label></td><td><input type="number" id="v${i}" value="${escapeText(draft[i])}"></td></tr>`).join('')}<tr><th>B5</th><td>Net room hours</td><td><output>${valid?net():"Check"}</output></td></tr></tbody></table><p>fx　B1 × B2 × B3 − B4</p>${b('run','Recalculate and inspect')}`
+ if(r==='sensitivity'&&!valid)content='<p>Use whole numbers within the Assumptions limits before inspecting or saving.</p>'+a('home','Check inputs')
+ else if(r==='sensitivity')content=`<p>Change only the closure assumption. Gross capacity stays at ${gross()} room hours.</p><figure>${[...new Set([0,2,4,6,8,values[3]].filter(x=>x<=gross()))].sort((a,b)=>a-b).map(x=>`<div><b>${x} h closed</b> <span style="width:${(gross()-x)/gross()*100}%"></span> <b>${gross()-x}</b></div>`).join('')}</figure><h2>Current case · ${net()} hours</h2>${b('save','Keep scenario')}`
+ if(r==='compare')content=`<p>Baseline · 60 gross hours, 4 closed, 56 available.</p>${plans.map((v,i)=>`<article>Case ${i+1} / ${v.join(' × ').split(' × ').slice(0,3).join(' × ')} − ${v[3]}<h2>${v[0]*v[1]*v[2]-v[3]} h available</h2><p>${v[0]*v[1]*v[2]} gross hours · ${v[3]} closed</p>Difference from baseline · ${v[0]*v[1]*v[2]-v[3]>56?"+":""}${v[0]*v[1]*v[2]-v[3]-56} h</article>`).join('')||'<p>No scenarios saved yet.</p>'}${a('home','Change drivers')}`
  if(r==='assumptions')content=`<dl><dt>B1 · Rooms</dt><dd>Count identical rooms from 1 to 12.</dd><dt>B2 and B3 · Opening hours</dt><dd>Use one to seven days, and one to twelve hours per day for each room.</dd><dt>B4 · Closure</dt><dd>Subtract total unavailable room hours once. The chart tests alternative closures independently.</dd></dl>${a('home','Open inputs')}`
  return `<h1>${routes[r]}</h1>${content}<nav>${Object.keys(routes).map(x=>a(x)).join('')}</nav>`
 }
 function read(){let v=all('input').map(e=>e.value===''?-1:+e.value);return v.every((x,i)=>Number.isInteger(x)&&x>=(i===3?0:1)&&x<=[12,7,12,v[0]*v[1]*v[2]][i])?v:null}
-function connect(){all('input').forEach(e=>e.oninput=()=>{let v=read();$('output').textContent=v?v[0]*v[1]*v[2]-v[3]:'Check'});on('run',()=>{if(!read())return warn('Use whole numbers within the Assumptions limits.');values=read();go('sensitivity')});on('save',()=>{plans.push([...values]);go('compare')})}
+function connect(){all('input').forEach(e=>e.oninput=()=>{draft=all('input').map(x=>x.value);let v=read();valid=!!v;if(valid)values=v;$('output').textContent=v?v[0]*v[1]*v[2]-v[3]:'Check'});on('run',()=>{if(!read())return warn('Use whole numbers within the Assumptions limits.');values=read();go('sensitivity')});on('save',()=>{if(!valid)return warn('Check inputs first.');plans.push([...values]);go('compare')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

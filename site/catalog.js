@@ -11811,7 +11811,8 @@ const catalog = [
       },
       {
         "path": "index.html#parcel",
-        "label": "Outfit card"
+        "label": "Outfit card",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -11831,6 +11832,7 @@ const catalog = [
     "desktopNotes": "Wardrobe collage and sticky hem rail",
     "mobileNotes": "Use the flat measurements view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -11965,7 +11967,8 @@ const catalog = [
       },
       {
         "path": "index.html#match",
-        "label": "Listening ticket"
+        "label": "Listening ticket",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -11986,6 +11989,7 @@ const catalog = [
     "desktopNotes": "Single rack of selectable headphone channels",
     "mobileNotes": "Use the pinboard view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12116,7 +12120,8 @@ const catalog = [
       },
       {
         "path": "index.html#round",
-        "label": "Counter docket"
+        "label": "Counter docket",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12136,6 +12141,7 @@ const catalog = [
     "desktopNotes": "Circular service calendar above a bottle register",
     "mobileNotes": "Use the refill counts view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12341,7 +12347,8 @@ const catalog = [
       },
       {
         "path": "index.html#party",
-        "label": "Party project"
+        "label": "Party project",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12361,6 +12368,7 @@ const catalog = [
     "desktopNotes": "Toy town with illustrated scene prompts",
     "mobileNotes": "Use the discovery board view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12416,7 +12424,8 @@ const catalog = [
       },
       {
         "path": "index.html#palette",
-        "label": "Palette strip"
+        "label": "Palette strip",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12436,6 +12445,7 @@ const catalog = [
     "desktopNotes": "Oversized paint strips with split paper simulation",
     "mobileNotes": "Use the paper proof view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12491,7 +12501,8 @@ const catalog = [
       },
       {
         "path": "index.html#box",
-        "label": "Presentation"
+        "label": "Presentation",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12511,6 +12522,7 @@ const catalog = [
     "desktopNotes": "Radial jeweler case and suspended scale drawing",
     "mobileNotes": "Use the pairing tray view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12566,7 +12578,8 @@ const catalog = [
       },
       {
         "path": "index.html#record",
-        "label": "Annotated extract"
+        "label": "Annotated extract",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12586,6 +12599,7 @@ const catalog = [
     "desktopNotes": "Stepped chronology and illustrated accession sheets",
     "mobileNotes": "Use the condition lens view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12720,7 +12734,8 @@ const catalog = [
       },
       {
         "path": "index.html#ticket",
-        "label": "Reading pass"
+        "label": "Reading pass",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12741,6 +12756,7 @@ const catalog = [
     "desktopNotes": "Rail departure board with linked reading room",
     "mobileNotes": "Use the opening pages view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12871,7 +12887,8 @@ const catalog = [
       },
       {
         "path": "index.html#ticket",
-        "label": "Cutting ticket"
+        "label": "Cutting ticket",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12891,6 +12908,7 @@ const catalog = [
     "desktopNotes": "Fabric selvages and annotated pattern drawing",
     "mobileNotes": "Use the pattern table view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -12946,7 +12964,8 @@ const catalog = [
       },
       {
         "path": "index.html#invoice",
-        "label": "Pro forma"
+        "label": "Pro forma",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -12966,6 +12985,7 @@ const catalog = [
     "desktopNotes": "Tea buyer spreadsheet with parallel loose and carton inputs",
     "mobileNotes": "Use the case comparison view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -13021,7 +13041,8 @@ const catalog = [
       },
       {
         "path": "index.html#hold",
-        "label": "Collection claim"
+        "label": "Collection claim",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -13041,6 +13062,7 @@ const catalog = [
     "desktopNotes": "Stall floor map and torn condition tags",
     "mobileNotes": "Use the wear comparison view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -13171,7 +13193,8 @@ const catalog = [
       },
       {
         "path": "index.html#pase",
-        "label": "Pase / Pass"
+        "label": "Pase / Pass",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -13191,6 +13214,7 @@ const catalog = [
     "desktopNotes": "Bilingual street signs and district timetable",
     "mobileNotes": "Use the ruta / route view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -13246,7 +13270,8 @@ const catalog = [
       },
       {
         "path": "index.html#gift",
-        "label": "Open parcel"
+        "label": "Open parcel",
+        "requiresDraft": true
       }
     ],
     "features": [
@@ -13266,6 +13291,7 @@ const catalog = [
     "desktopNotes": "Six-cell box with detachable product stamps",
     "mobileNotes": "Use the editions view at phone width. Choices clear on reload.",
     "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+    "draftStart": "#home",
     "keywords": "retail shopping e-commerce ecommerce shops stores"
   },
   {
@@ -13385,7 +13411,8 @@ const catalog = [
       },
       {
         "path": "index.html#meeting",
-        "label": "Meeting notes"
+        "label": "Meeting notes",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -13426,6 +13453,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -13465,7 +13493,8 @@ const catalog = [
       },
       {
         "path": "index.html#docket",
-        "label": "Reading order"
+        "label": "Reading order",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -13506,6 +13535,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -13545,7 +13575,8 @@ const catalog = [
       },
       {
         "path": "index.html#actions",
-        "label": "Action register"
+        "label": "Action register",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -13586,6 +13617,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -13705,7 +13737,8 @@ const catalog = [
       },
       {
         "path": "index.html#brief",
-        "label": "Creative brief"
+        "label": "Creative brief",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -13746,6 +13779,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -13785,7 +13819,8 @@ const catalog = [
       },
       {
         "path": "index.html#release",
-        "label": "Test plan"
+        "label": "Test plan",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -13826,6 +13861,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -13945,7 +13981,8 @@ const catalog = [
       },
       {
         "path": "index.html#proof",
-        "label": "Gallery proof"
+        "label": "Gallery proof",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -13986,6 +14023,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14025,7 +14063,8 @@ const catalog = [
       },
       {
         "path": "index.html#delivery",
-        "label": "Selection file"
+        "label": "Selection file",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14066,6 +14105,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14105,7 +14145,8 @@ const catalog = [
       },
       {
         "path": "index.html#memo",
-        "label": "Study memo"
+        "label": "Study memo",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14146,6 +14187,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14185,7 +14227,8 @@ const catalog = [
       },
       {
         "path": "index.html#handoff",
-        "label": "Handoff sheet"
+        "label": "Handoff sheet",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14226,6 +14269,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14345,7 +14389,8 @@ const catalog = [
       },
       {
         "path": "index.html#show",
-        "label": "Running order"
+        "label": "Running order",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14386,6 +14431,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14425,7 +14471,8 @@ const catalog = [
       },
       {
         "path": "index.html#manifest",
-        "label": "Manifest"
+        "label": "Manifest",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14466,6 +14513,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14505,7 +14553,8 @@ const catalog = [
       },
       {
         "path": "index.html#journal",
-        "label": "Session journal"
+        "label": "Session journal",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14546,6 +14595,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14745,7 +14795,8 @@ const catalog = [
       },
       {
         "path": "index.html#queue",
-        "label": "Open actions"
+        "label": "Open actions",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14786,6 +14837,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {
@@ -14825,7 +14877,8 @@ const catalog = [
       },
       {
         "path": "index.html#crew",
-        "label": "Call sheet"
+        "label": "Call sheet",
+        "requiresDraft": true
       }
     ],
     "desktop": "desktop.png",
@@ -14866,6 +14919,7 @@ const catalog = [
       "mobile": "thumb-mobile.webp",
       "interior": "thumb-interior.webp"
     },
+    "draftStart": "#home",
     "keywords": "consultancy services advisers accounting legal agencies"
   },
   {

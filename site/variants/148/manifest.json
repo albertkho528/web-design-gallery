@@ -51,7 +51,8 @@
     },
     {
       "path": "index.html#party",
-      "label": "Party project"
+      "label": "Party project",
+      "requiresDraft": true
     }
   ],
   "features": [
@@ -70,5 +71,6 @@
   "density": "Medium",
   "desktopNotes": "Toy town with illustrated scene prompts",
   "mobileNotes": "Use the discovery board view at phone width. Choices clear on reload.",
-  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+  "draftStart": "#home"
 }

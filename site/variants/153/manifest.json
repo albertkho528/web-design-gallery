@@ -55,7 +55,8 @@
     },
     {
       "path": "index.html#ticket",
-      "label": "Reading pass"
+      "label": "Reading pass",
+      "requiresDraft": true
     }
   ],
   "features": [
@@ -75,5 +76,6 @@
   "density": "Medium",
   "desktopNotes": "Rail departure board with linked reading room",
   "mobileNotes": "Use the opening pages view at phone width. Choices clear on reload.",
-  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+  "draftStart": "#home"
 }

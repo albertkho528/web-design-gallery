@@ -25,6 +25,7 @@ function draw(focus){
 }
 
 let k=0,list=[]
+const readyPair=()=>list.includes(1)&&list.some(i=>i!==1)
 const titles=['Front','Fold detail','Overhead','Profile','Base','Lit study']
 function frame(i){return `<svg viewBox="0 0 300 220" aria-hidden="true"><rect width="300" height="220" fill="${['#deae82','#d1baad','#b2836c','#958e87','#ccb995','#332842'][i]}"/><ellipse cx="153" cy="184" rx="99" ry="11" fill="#321d261f"/><g transform="translate(150 110) scale(${[1,2.4,.83,.75,1.6,1][i]}) translate(-150 -110)"><path d="M150 10V67" stroke="#292228" stroke-width="3"/>${i===2?Array.from({length:36},(_,j)=>`<path transform="rotate(${j*10} 150 110)" fill="${j%2?'#fff2c4':'#ead5b3'}" d="M150 110L150 8L168 9Z"/>`).join(''):Array.from({length:16},(_,j)=>`<path fill="${j%2?'#fff2c4':'#e4c18f'}" d="M${110+j*5} 58h5L${54+j*14} 165h-14Z"/>`).join('')}<ellipse cx="150" cy="110" rx="${i===2?22:0}" ry="22" fill="#644440"/></g></svg>`}
 function mast(){return `<header>${a('home',brand)} <small>TABLETOP / DRAWN STUDIES</small> ${a('sequence','Picks · '+list.length)}</header>`}
@@ -32,10 +33,10 @@ function page(r){
  if(r==='home')return `<h1>Folded paper lamp</h1><section>${titles.map((x,i)=>b('frame'+i,frame(i)+'0'+(i+1)+' / '+x+(list.includes(i)?' ✓':''))).join('')}</section><p>Inspect a frame, then collect at least two views for a product sequence. Choose an establishing shot and a detail.</p>`
  if(r==='lightbox')return `<figure>${frame(k)}<figcaption><h1>${titles[k]}</h1>${b('pick',list.includes(k)?'Remove frame':'Pick frame')} ${a('home','Back to sheet')}</figcaption></figure>`
  if(r==='sequence')return `<h1>Shot order</h1><p>The first frame opens the listing. Move a later frame to the front.</p><ol>${list.map((i,j)=>`<li>${frame(i)} ${titles[i]} ${j?b('move'+j,'Make first'):'Lead frame'}</li>`).join('')}</ol>${a('home','Choose more')} ${b('lock','Prepare selection')}`
- return `<h1>Delivery list</h1>${list.length<2?a('sequence','Finish shot order'):`<pre>${contents()}</pre>${b('file','Export selection list')}`}<p>Text only. The illustrations are studies, not client photographs.</p>`
+ return `<h1>Delivery list</h1>${!readyPair()?a('sequence','Finish shot order'):`<pre>${contents()}</pre>${b('file','Export selection list')}`}<p>Text only. The illustrations are studies, not client photographs.</p>`
 }
 const contents=()=>list.map((v,i)=>(i+1)+' / Frame 0'+(v+1)+' · '+titles[v]).join(String.fromCharCode(10))
-function connect(){titles.forEach((s,i)=>on('frame'+i,()=>{k=i;go('lightbox')}));on('pick',()=>{if(list.includes(k))list=list.filter(x=>x!==k);else list.push(k);go('sequence')});list.forEach((s,i)=>on('move'+i,()=>{list.unshift(...list.splice(i,1));draw()}));on('lock',()=>list.length<2?warn('Pick at least two frames.'):go('delivery'));on('file',()=>download(contents()))}
+function connect(){titles.forEach((s,i)=>on('frame'+i,()=>{k=i;go('lightbox')}));on('pick',()=>{if(list.includes(k))list=list.filter(x=>x!==k);else list.push(k);go('sequence')});list.forEach((s,i)=>on('move'+i,()=>{list.unshift(...list.splice(i,1));draw()}));on('lock',()=>!readyPair()?warn('Choose Fold detail and one overall view.'):go('delivery'));on('file',()=>download(contents()))}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

@@ -34,7 +34,7 @@ function page(r){
  let n=r==='outage'
  return `<article><time>${n?'09.00':'09.20'}</time><small>${roles[role]} · facilitator card</small><h1>${n?'The board goes quiet':'Two sites ask for news'}</h1><p>${n?'Shift leads cannot see their rota. Name a coordinator for the next update.':'One site heard the rota was restored. The other is still waiting. Restoration has not been confirmed.'}</p>${b('bad',n?'Wait without assigning a role':'Report recovery without confirmation')}${b('correct',n?duties[role]:follow[role])}</article>`
 }
-function connect(){roles.forEach((x,i)=>on('role'+i,()=>{role=i;first=second=false;go('outage')}));on('bad',()=>warn('Pause the drill. Clarify ownership and use confirmed information.'));on('correct',()=>{if(route==='outage'){first=true;go('update')}else{second=true;go('debrief')}})}
+function connect(){roles.forEach((x,i)=>on('role'+i,()=>{role=i;first=second=false;go('outage')}));on('bad',()=>{second=false;if(route==='outage')first=false;warn('Pause the drill. Clarify ownership and use confirmed information.')});on('correct',()=>{if(route==='outage'){first=true;go('update')}else if(first){second=true;go('debrief')}else warn('Complete the outage card first.')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

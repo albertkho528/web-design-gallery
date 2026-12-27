@@ -51,7 +51,8 @@
     },
     {
       "path": "index.html#round",
-      "label": "Counter docket"
+      "label": "Counter docket",
+      "requiresDraft": true
     }
   ],
   "features": [
@@ -70,5 +71,6 @@
   "density": "Medium",
   "desktopNotes": "Circular service calendar above a bottle register",
   "mobileNotes": "Use the refill counts view at phone width. Choices clear on reload.",
-  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+  "draftStart": "#home"
 }

@@ -55,7 +55,8 @@
     },
     {
       "path": "index.html#match",
-      "label": "Listening ticket"
+      "label": "Listening ticket",
+      "requiresDraft": true
     }
   ],
   "features": [
@@ -75,5 +76,6 @@
   "density": "Medium",
   "desktopNotes": "Single rack of selectable headphone channels",
   "mobileNotes": "Use the pinboard view at phone width. Choices clear on reload.",
-  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+  "draftStart": "#home"
 }

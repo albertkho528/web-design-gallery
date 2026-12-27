@@ -7,13 +7,30 @@ let r='home',item=0;
 
 
 let loose=[0,0,0,0],cases=[0,0,0,0],freight=0;const units=[6,4,8,6],qty=i=>loose[i]+units[i]*cases[i],price=i=>loose[i]*cost(i)+cases[i]*cost(i,1),invalid=()=>[...loose,...cases].some(v=>v<0||v>999||!Number.isInteger(v))||!sum(all.map(qty));
-function split(i){let n=qty(i);cases[i]=Math.floor(n/units[i]);loose[i]=n%units[i];again()}
-function draw(){let total=sum(all.map(price)),field=(i,k,t,v)=>`<label>${t}<input id="${k}${i}" type="number" min="0" value="${v[i]}" onchange="${k}[${i}]=+this.value;again()"></label>`;
+function split(i){let n=qty(i);cases[i]=Math.min(999,Math.floor(n/units[i]));loose[i]=n%units[i];again()}
+function draw(){let total=sum(all.map(price)),field=(i,k,t,v)=>`<label>${t}<input id="${k}${i}" type="number" min="0" value="${v[i]}" oninput="${k}[${i}]=+this.value;refreshTotals()"></label>`;
 return `<header><b>${N} / trade</b>${A('home','Order grid')} ${A('range','Tin notes')}<small>Demo</small></header><section class="ledger stack">`+({
 home:`<h1>Wholesale tea</h1><p>Enter individual tins and whole cases side by side. Each row shows both unit prices.</p><div>${map(i=>`<div class="line"><div class="row">${img(i)}<b>${label(i)}<br>$${cost(i)} / $${cost(i,1)}</b></div>${field(i,'loose','Singles',loose)}${field(i,'cases',P[i][5][1],cases)}<span>${qty(i)} tins</span><strong>$${price(i)}</strong></div>`)}<div class="total">${sum(all.map(qty))} tins · $${total}</div></div>${note}${B('Check case breaks','invalid()?warn(&quot;Use whole counts 0–999 and include at least one tin.&quot;):jump(&quot;breaks&quot;)','calc')}<details><summary>How case prices work</summary>${D.tip}</details>`,
 range:`<h1>Display notes</h1><div class="grid">${map(i=>`<article class="stack">${img(i)}<h2>${label(i)}</h2><b>${P[i][3]}</b><p>${P[i][4]}</p></article>`)}</div>${A('home','Return to order grid')}`,
-breaks:`<h1>Case breaks</h1><p>Split keeps the exact count. Case-only rounds up and may add surplus. Your entered quantities remain until you apply a split.</p>${map(i=>`<div class="line"><b>${label(i)} · ${qty(i)} tins</b><span>Loose $${qty(i)*cost(i)}</span><span>Split $${Math.floor(qty(i)/units[i])*cost(i,1)+qty(i)%units[i]*cost(i)}</span><span>Cases $${Math.ceil(qty(i)/units[i])*cost(i,1)} (+${Math.ceil(qty(i)/units[i])*units[i]-qty(i)})</span>${B('Apply split','split('+i+')','split'+i)}</div>`,all.filter(qty))||'No lines.'}<div class="total">Active $${total}</div><label>Dispatch ${S('ship',['Pickup','Freight +$24'],freight,'freight=this.selectedIndex')}</label> ${invalid()?A('home','Edit quantities'):G('invoice','Draft invoice')}`,
+breaks:`<h1>Case breaks</h1><p>Split keeps the exact count. Case-only rounds up and may add surplus. Your entered quantities remain until you apply a split.</p>${map(i=>`<div class="line"><b>${label(i)} · ${qty(i)} tins</b><span>Loose $${qty(i)*cost(i)}</span><span>Split $${Math.floor(qty(i)/units[i])*cost(i,1)+qty(i)%units[i]*cost(i)}</span><span>Cases $${Math.ceil(qty(i)/units[i])*cost(i,1)} (+${Math.ceil(qty(i)/units[i])*units[i]-qty(i)})</span>${B('Apply split','split('+i+')','split'+i)}</div>`,all.filter(qty))||'For example, 13 Sunrise tins split into two cases of six and one single. Enter your own quantities to compare costs.'}<div class="total">Active $${total}</div><label>Dispatch ${S('ship',['Pickup','Freight +$24'],freight,'freight=this.selectedIndex')}</label> ${invalid()?A('home','Edit quantities'):G('invoice','Draft invoice')}`,
 invoice:`<div id="invoice" class="stack"><h1>Pro forma · sample</h1>${invalid()?A('home','Enter quantities first'):map(i=>`<div class="line"><b>${label(i)}</b><span>${cases[i]} cases</span><span>${loose[i]} loose</span><span>${qty(i)} tins</span><b>$${price(i)}</b></div>`,all.filter(qty))+'<p>'+D.methods[freight]+' · $'+freight*24+'</p><h2>Estimate $'+(total+24*freight)+'</h2>'}<p>No payment due. Tax excluded.</p></div>`})[r]+'</section>'}
 
+// Preserve field selection and button identity as totals change.
+function refreshTotals(){
+ const next=$('content').cloneNode(false);next.innerHTML=draw()
+ function update(a,b){
+  if(a.isEqualNode(b)||a===document.activeElement)return
+  if(a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));return}
+  if(a.nodeType===3){a.data=b.data;return}
+  if(a.nodeType===1){
+   for(const k of a.getAttributeNames())if(!b.hasAttribute(k))a.removeAttribute(k)
+   for(const k of b.getAttributeNames())if(a.getAttribute(k)!==b.getAttribute(k))a.setAttribute(k,b.getAttribute(k))
+  }
+  const nodes=Array.from(b.childNodes)
+  nodes.forEach((v,i)=>a.childNodes[i]?update(a.childNodes[i],v):a.append(v.cloneNode(true)))
+  while(a.childNodes.length>nodes.length)a.lastChild.remove()
+ }
+ update($('content'),next)
+}
 function render(top=true){let raw=location.hash.slice(1)||'home';r=aliases[raw]||raw;if(!Object.hasOwn(routes,r))r='home';if(/^item-[1-4]$/.test(raw))item=+raw.at(-1)-1;document.title=N+' · '+routes[r];$('content').innerHTML=draw();document.body.dataset.page=r;if(top){$('content').focus({preventScroll:true});window.scrollTo(0,0)}}window.addEventListener('hashchange',()=>render());render()
 </script></body></html>

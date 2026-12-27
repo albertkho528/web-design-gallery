@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#delivery",
-      "label": "Selection file"
+      "label": "Selection file",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -75,5 +76,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#home"
 }

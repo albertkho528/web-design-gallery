@@ -51,7 +51,8 @@
     },
     {
       "path": "index.html#record",
-      "label": "Annotated extract"
+      "label": "Annotated extract",
+      "requiresDraft": true
     }
   ],
   "features": [
@@ -70,5 +71,6 @@
   "density": "Medium",
   "desktopNotes": "Stepped chronology and illustrated accession sheets",
   "mobileNotes": "Use the condition lens view at phone width. Choices clear on reload.",
-  "accessibility": "Keyboard task and visible focus checks. In-memory session only."
+  "accessibility": "Keyboard task and visible focus checks. In-memory session only.",
+  "draftStart": "#home"
 }

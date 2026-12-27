@@ -33,8 +33,8 @@ function page(r){
  if(r==='revisions')return `<h1>Revision list</h1>${names.map((s,i)=>`<div class="rev">${b('part'+i,'D-0'+(i+1)+' '+s)}<strong>${records[i]||'Unresolved'}</strong></div>`).join('')}<label>Note to drawing owners<input id="note" maxlength="80" placeholder="Illustration update"></label>${b('send','Create handoff sheet')}`
  return `<h1>Drawing handoff</h1>${handoff?`<article>${handoff}</article>`:'<p>No drawing changes prepared.</p>'}${a('revisions','Inspect records')}`
 }
-let handoff=''
-function connect(){names.forEach((s,i)=>on('part'+i,()=>{part=i;go('decision')}));for(const [id,arr] of [['old',old],['new',names]])on(id,()=>{records[part]=arr[part];handoff='';go('revisions')});on('send',()=>{let n=$('#note').value.trim();if(!Object.keys(records).length||n.length<6)return warn('Resolve a label and enter a handoff note.');handoff=Object.keys(records).map(i=>'<h2>'+roles[i]+'</h2><p>Use “'+records[i]+'” in the illustration and list.</p>').join('')+'<hr>'+escapeText(n);go('handoff')})}
+let handoff='',draft=''
+function connect(){if($('#note')){$('#note').value=draft;$('#note').oninput=e=>{draft=e.target.value;handoff=''}};names.forEach((s,i)=>on('part'+i,()=>{part=i;go('decision')}));for(const [id,arr] of [['old',old],['new',names]])on(id,()=>{records[part]=arr[part];handoff='';go('revisions')});on('send',()=>{let n=$('#note').value.trim();if(!Object.keys(records).length||n.length<6)return warn('Resolve a label and enter a handoff note.');handoff=Object.keys(records).map(i=>'<h2>'+roles[i]+'</h2><p>Use “'+records[i]+'” in the illustration and list.</p>').join('')+'<hr>'+escapeText(n);go('handoff')})}
 
 window.addEventListener('hashchange',()=>draw())
 on('reset',()=>{history.replaceState(null,'','#home');location.reload()})

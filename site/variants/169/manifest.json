@@ -35,7 +35,8 @@
     },
     {
       "path": "index.html#proof",
-      "label": "Gallery proof"
+      "label": "Gallery proof",
+      "requiresDraft": true
     }
   ],
   "desktop": "desktop.png",
@@ -75,5 +76,6 @@
     "desktop": "thumb-desktop.webp",
     "mobile": "thumb-mobile.webp",
     "interior": "thumb-interior.webp"
-  }
+  },
+  "draftStart": "#home"
 }
