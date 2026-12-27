@@ -7,3 +7,11 @@
 - Use semantic controls, visible keyboard focus and adequate contrast. Respect reduced motion. Avoid scroll traps and horizontal page overflow.
 - Test at 320, 390, 820 and 1440 px. Open every preview through the gallery and directly. Try keyboard activation, Escape, project navigation and demo completion. Check console output, links and requests.
 - Refresh desktop.png and mobile.png after changes. Verify the preview toggle, filters, shortlist after reload and downloaded text. Confirm that removing a favorite updates the shortlist.
+
+## Reviewing a batch
+
+Run `node catalog.mjs --write` after editing manifests. Then run `node check.mjs` to validate the generated inventory and the verification ledger for each full site. The check requires four distinct routes, an interior image and recorded results for both widths.
+
+With Python Playwright and Chromium installed, run `python review.py 01 02` for selected IDs or `python review.py` for all. Use `--chromium /path/to/chromium` for a system browser. The script serves local files on loopback, blocks nonlocal requests, checks routes directly and through the preview, and reports empty or repeated pages, layout overflow, console errors and broken local loads. It does not evaluate the quality of the content or complete a site's business process.
+
+Separately follow each primary task from its entry point to its local result at both widths, including an invalid or empty state where applicable. Test the Back button, visible focus, error recovery, mobile navigation, reduced motion and a direct link to an interior. Record observations in the site ledger only after the task works. Original concepts remain labeled until they pass the complete review.
