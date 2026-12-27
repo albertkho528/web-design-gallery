@@ -1,0 +1,107 @@
+{
+  "id": "251",
+  "features": [
+    "Stock",
+    "Cut bench",
+    "Remnant bin",
+    "Saw ticket",
+    "Loss rules"
+  ],
+  "flow": "Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#bin",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#ticket",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#bin",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#ticket",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#bench",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#bin",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#ticket",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#rules",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -1,0 +1,107 @@
+{
+  "id": "254",
+  "features": [
+    "Harbour",
+    "Sailings",
+    "Documents",
+    "Transfer",
+    "Itinerary"
+  ],
+  "flow": "Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#board",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#papers",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#connect",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#route",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#board",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#papers",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#connect",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#route",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#board",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#papers",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#connect",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#route",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

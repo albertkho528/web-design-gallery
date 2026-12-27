@@ -1,0 +1,67 @@
+{
+  "id": "244",
+  "title": "Spine Supply",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Modular shelving",
+  "audience": "Stockroom buyers",
+  "style": "Squared blueprint",
+  "goal": "Elevation",
+  "strengths": "Start a connected run, extend bays within a wall span, undo overruns and derive shared upright counts.",
+  "tradeoffs": "Preset modular shelving scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Starter and extension frames share hardware. Start a connected run, extend bays within a wall span, undo overruns and derive shared upright counts.",
+  "intent": "Elevation",
+  "visual": "Squared blueprint • elevation toolbar / e4f2ff 102967 80b9ff",
+  "layout": "Squared blueprint • elevation toolbar",
+  "interaction": "Start a connected run, extend bays within a wall span, undo overruns and derive shared upright counts.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.uline.com/Product/Detail/H-2132-63A/Shelving-Racks/36-x-24-x-63-Black-Adjustable-Open-Wire-Shelving-Add-On-Unit",
+      "takeaway": "Starter and extension frames share hardware."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Overview"
+    },
+    {
+      "path": "index.html#run",
+      "label": "Elevation"
+    },
+    {
+      "path": "index.html#parts",
+      "label": "Parts schedule"
+    },
+    {
+      "path": "index.html#build",
+      "label": "System guide"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.uline.com/Product/Detail/H-2132-63A/Shelving-Racks/36-x-24-x-63-Black-Adjustable-Open-Wire-Shelving-Add-On-Unit"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Modular shelving",
+  "visualLanguage": "Squared blueprint",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Squared blueprint • elevation toolbar",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

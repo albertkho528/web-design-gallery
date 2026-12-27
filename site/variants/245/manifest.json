@@ -1,0 +1,71 @@
+{
+  "id": "245",
+  "title": "Folio Batch",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Printed paper QA",
+  "audience": "Receiving inspectors",
+  "style": "Formal paper register",
+  "goal": "Lot register",
+  "strengths": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "tradeoffs": "Preset printed paper qa scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Link visible lot identifiers to traceability. Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "intent": "Lot register",
+  "visual": "Formal paper register • docket tabs / faf7ee 371b26 e7b3b9",
+  "layout": "Formal paper register • docket tabs",
+  "interaction": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.thomassci.com/p/cell-culture-plate",
+      "takeaway": "Link visible lot identifiers to traceability."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Bulletin"
+    },
+    {
+      "path": "index.html#lots",
+      "label": "Lot register"
+    },
+    {
+      "path": "index.html#isolate",
+      "label": "Ticket desk"
+    },
+    {
+      "path": "index.html#log",
+      "label": "Release log"
+    },
+    {
+      "path": "index.html#method",
+      "label": "QA method"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.thomassci.com/p/cell-culture-plate"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Printed paper QA",
+  "visualLanguage": "Formal paper register",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Formal paper register • docket tabs",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

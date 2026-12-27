@@ -1,0 +1,71 @@
+{
+  "id": "247",
+  "title": "Crosshair Press",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Sheet labels",
+  "audience": "Print technicians",
+  "style": "Registration marks",
+  "goal": "Proof bench",
+  "strengths": "Align a drifted proof in two axes, inspect far edge pitch and stamp a local calibration slip.",
+  "tradeoffs": "Preset sheet labels scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Distinguish pitch from the first label margin. Align a drifted proof in two axes, inspect far edge pitch and stamp a local calibration slip.",
+  "intent": "Proof bench",
+  "visual": "Registration marks • proof strip / f4f6ee 151b17 a5f98b",
+  "layout": "Registration marks • proof strip",
+  "interaction": "Align a drifted proof in two axes, inspect far edge pitch and stamp a local calibration slip.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.avery.com/help/article/margin-settings-word-template",
+      "takeaway": "Distinguish pitch from the first label margin."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Press"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Proof bench"
+    },
+    {
+      "path": "index.html#pitch",
+      "label": "Pitch check"
+    },
+    {
+      "path": "index.html#slip",
+      "label": "Settings"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Stock"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.avery.com/help/article/margin-settings-word-template"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Sheet labels",
+  "visualLanguage": "Registration marks",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Registration marks • proof strip",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

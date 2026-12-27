@@ -1,0 +1,71 @@
+{
+  "id": "255",
+  "title": "Pinwheel Spares",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Display stand components",
+  "audience": "Repair counters",
+  "style": "Exploded view",
+  "goal": "Exploded view",
+  "strengths": "Locate a component by drawing hotspot, trace superseded stock numbers and include required adapter parts.",
+  "tradeoffs": "Preset display stand components scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Support model and part number discovery. Locate a component by drawing hotspot, trace superseded stock numbers and include required adapter parts.",
+  "intent": "Exploded view",
+  "visual": "Exploded view • numbered parts key / f7f4ea 242424 ff6154",
+  "layout": "Exploded view • numbered parts key",
+  "interaction": "Locate a component by drawing hotspot, trace superseded stock numbers and include required adapter parts.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.grainger.com/videos/oms/pdf/userguide.pdf#page=25",
+      "takeaway": "Support model and part number discovery."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "P–7"
+    },
+    {
+      "path": "index.html#map",
+      "label": "Exploded view"
+    },
+    {
+      "path": "index.html#chain",
+      "label": "Revisions"
+    },
+    {
+      "path": "index.html#kit",
+      "label": "Service kit"
+    },
+    {
+      "path": "index.html#history",
+      "label": "Model guide"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.grainger.com/videos/oms/pdf/userguide.pdf#page=25"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Display stand components",
+  "visualLanguage": "Exploded view",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Exploded view • numbered parts key",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

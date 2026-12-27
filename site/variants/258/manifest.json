@@ -1,0 +1,71 @@
+{
+  "id": "258",
+  "title": "Cap Parade",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Bottle components",
+  "audience": "Packaging teams",
+  "style": "Bottle silhouettes",
+  "goal": "Mix tops",
+  "strengths": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "tradeoffs": "Preset bottle components scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Differentiate closure mechanisms in a packaging catalog. Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "intent": "Mix tops",
+  "visual": "Bottle silhouettes • carousel worktop / ffebcd 492c14 7cdbc5",
+  "layout": "Bottle silhouettes • carousel worktop",
+  "interaction": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.berryglobal.com/en/product/caps-closures",
+      "takeaway": "Differentiate closure mechanisms in a packaging catalog."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Range"
+    },
+    {
+      "path": "index.html#match",
+      "label": "Mix tops"
+    },
+    {
+      "path": "index.html#gauge",
+      "label": "Gauge"
+    },
+    {
+      "path": "index.html#sample",
+      "label": "Sample"
+    },
+    {
+      "path": "index.html#guide",
+      "label": "Interfaces"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.berryglobal.com/en/product/caps-closures"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Bottle components",
+  "visualLanguage": "Bottle silhouettes",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Bottle silhouettes • carousel worktop",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

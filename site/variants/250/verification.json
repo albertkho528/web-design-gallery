@@ -1,0 +1,107 @@
+{
+  "id": "250",
+  "features": [
+    "Atelier",
+    "Door studies",
+    "Cross section",
+    "Swing test",
+    "Fittings"
+  ],
+  "flow": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#doors",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#section",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#swing",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#family",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#doors",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#section",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#swing",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#family",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#doors",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#section",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#swing",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#family",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

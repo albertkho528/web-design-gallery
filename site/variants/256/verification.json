@@ -1,0 +1,107 @@
+{
+  "id": "256",
+  "features": [
+    "Atlas",
+    "Start district",
+    "Find service",
+    "Pickup route",
+    "Branch directory"
+  ],
+  "flow": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#zone",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#hop",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#pass",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#teams",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#zone",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#hop",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#pass",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#teams",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#zone",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#hop",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#pass",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#teams",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

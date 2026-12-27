@@ -1,0 +1,107 @@
+{
+  "id": "249",
+  "features": [
+    "Arc series",
+    "Bend studio",
+    "Travel test",
+    "Profile",
+    "Dimensions"
+  ],
+  "flow": "Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#bend",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#sweep",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#plot",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#bend",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#sweep",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#plot",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#bend",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#sweep",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#plot",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#notes",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

@@ -19065,5 +19065,1437 @@ const catalog = [
     "visualLanguage": "Pink descending ribbons",
     "id": "240",
     "keywords": "technology software apps SaaS platforms"
+  },
+  {
+    "id": "241",
+    "title": "Tuckfield",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Carton converting",
+    "audience": "Subscription packers",
+    "style": "Orange folded net",
+    "goal": "Measure",
+    "strengths": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+    "tradeoffs": "Preset carton converting scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Use internal dimensions when checking the object. Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+    "intent": "Measure",
+    "visual": "Orange folded net • measurement tabs / fff4de 30251f ff752e",
+    "layout": "Orange folded net • measurement tabs",
+    "interaction": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://packlane.com/support/sizing-and-dimensions",
+        "takeaway": "Use internal dimensions when checking the object."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Box shop"
+      },
+      {
+        "path": "index.html#size",
+        "label": "Measure"
+      },
+      {
+        "path": "index.html#stock",
+        "label": "Stock cuts"
+      },
+      {
+        "path": "index.html#spec",
+        "label": "Fold sheet"
+      },
+      {
+        "path": "index.html#liner",
+        "label": "Inserts"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://packlane.com/support/sizing-and-dimensions"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Carton converting",
+    "visualLanguage": "Orange folded net",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Orange folded net • measurement tabs",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "242",
+    "title": "Mallow Surface",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Laminate mill",
+    "audience": "Store designers",
+    "style": "Tall gallery rail",
+    "goal": "Material library",
+    "strengths": "Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+    "tradeoffs": "Preset laminate mill scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Connect room photography and the sample shelf. Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+    "intent": "Material library",
+    "visual": "Tall gallery rail • room diptych / edeae3 302931 c7aea3",
+    "layout": "Tall gallery rail • room diptych",
+    "interaction": "Collect two different finishes, exchange counter and wall placement in a mock room and save the placement legend.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.formica.com/products/lamhome/gallery",
+        "takeaway": "Connect room photography and the sample shelf."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Showroom"
+      },
+      {
+        "path": "index.html#library",
+        "label": "Material library"
+      },
+      {
+        "path": "index.html#room",
+        "label": "Counter study"
+      },
+      {
+        "path": "index.html#card",
+        "label": "Sample card"
+      },
+      {
+        "path": "index.html#care",
+        "label": "Care notes"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.formica.com/products/lamhome/gallery"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Laminate mill",
+    "visualLanguage": "Tall gallery rail",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Tall gallery rail • room diptych",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "243",
+    "title": "Axis Yard",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Small batch machining",
+    "audience": "Prototype buyers",
+    "style": "Black factory marquee",
+    "goal": "Part index",
+    "strengths": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+    "tradeoffs": "Preset small batch machining scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Expose turning capability constraints before quoting. Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+    "intent": "Part index",
+    "visual": "Black factory marquee • process index / 14191a f3f6ee b7ff48",
+    "layout": "Black factory marquee • process index",
+    "interaction": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.protolabs.com/services/cnc-machining/cnc-turning/",
+        "takeaway": "Expose turning capability constraints before quoting."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Plant"
+      },
+      {
+        "path": "index.html#jobs",
+        "label": "Part index"
+      },
+      {
+        "path": "index.html#floor",
+        "label": "Machine status"
+      },
+      {
+        "path": "index.html#traveler",
+        "label": "Route card"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.protolabs.com/services/cnc-machining/cnc-turning/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Small batch machining",
+    "visualLanguage": "Black factory marquee",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Black factory marquee • process index",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "244",
+    "title": "Spine Supply",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Modular shelving",
+    "audience": "Stockroom buyers",
+    "style": "Squared blueprint",
+    "goal": "Elevation",
+    "strengths": "Start a connected run, extend bays within a wall span, undo overruns and derive shared upright counts.",
+    "tradeoffs": "Preset modular shelving scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Starter and extension frames share hardware. Start a connected run, extend bays within a wall span, undo overruns and derive shared upright counts.",
+    "intent": "Elevation",
+    "visual": "Squared blueprint • elevation toolbar / e4f2ff 102967 80b9ff",
+    "layout": "Squared blueprint • elevation toolbar",
+    "interaction": "Start a connected run, extend bays within a wall span, undo overruns and derive shared upright counts.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.uline.com/Product/Detail/H-2132-63A/Shelving-Racks/36-x-24-x-63-Black-Adjustable-Open-Wire-Shelving-Add-On-Unit",
+        "takeaway": "Starter and extension frames share hardware."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Overview"
+      },
+      {
+        "path": "index.html#run",
+        "label": "Elevation"
+      },
+      {
+        "path": "index.html#parts",
+        "label": "Parts schedule"
+      },
+      {
+        "path": "index.html#build",
+        "label": "System guide"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.uline.com/Product/Detail/H-2132-63A/Shelving-Racks/36-x-24-x-63-Black-Adjustable-Open-Wire-Shelving-Add-On-Unit"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Modular shelving",
+    "visualLanguage": "Squared blueprint",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Squared blueprint • elevation toolbar",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "245",
+    "title": "Folio Batch",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Printed paper QA",
+    "audience": "Receiving inspectors",
+    "style": "Formal paper register",
+    "goal": "Lot register",
+    "strengths": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+    "tradeoffs": "Preset printed paper qa scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Link visible lot identifiers to traceability. Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+    "intent": "Lot register",
+    "visual": "Formal paper register • docket tabs / faf7ee 371b26 e7b3b9",
+    "layout": "Formal paper register • docket tabs",
+    "interaction": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.thomassci.com/p/cell-culture-plate",
+        "takeaway": "Link visible lot identifiers to traceability."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Bulletin"
+      },
+      {
+        "path": "index.html#lots",
+        "label": "Lot register"
+      },
+      {
+        "path": "index.html#isolate",
+        "label": "Ticket desk"
+      },
+      {
+        "path": "index.html#log",
+        "label": "Release log"
+      },
+      {
+        "path": "index.html#method",
+        "label": "QA method"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.thomassci.com/p/cell-culture-plate"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Printed paper QA",
+    "visualLanguage": "Formal paper register",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Formal paper register • docket tabs",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "246",
+    "title": "Jolly Margin",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Wholesale stationery",
+    "audience": "Independent retailers",
+    "style": "Bubble gum shopfront",
+    "goal": "Line sheet",
+    "strengths": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+    "tradeoffs": "Preset wholesale stationery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Differentiate the first retailer order. Build an opening display across product families under a shelf budget and inspect projected margin.",
+    "intent": "Line sheet",
+    "visual": "Bubble gum shopfront • illustrated rack / ffdce8 491336 ffb328",
+    "layout": "Bubble gum shopfront • illustrated rack",
+    "interaction": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.faire.com/brands/pricing",
+        "takeaway": "Differentiate the first retailer order."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Shop"
+      },
+      {
+        "path": "index.html#rack",
+        "label": "Line sheet"
+      },
+      {
+        "path": "index.html#mix",
+        "label": "My display"
+      },
+      {
+        "path": "index.html#margin",
+        "label": "Retail math"
+      },
+      {
+        "path": "index.html#terms",
+        "label": "Opening terms"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.faire.com/brands/pricing"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Wholesale stationery",
+    "visualLanguage": "Bubble gum shopfront",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Bubble gum shopfront • illustrated rack",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "247",
+    "title": "Crosshair Press",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Sheet labels",
+    "audience": "Print technicians",
+    "style": "Registration marks",
+    "goal": "Proof bench",
+    "strengths": "Align a drifted proof in two axes, inspect far edge pitch and stamp a local calibration slip.",
+    "tradeoffs": "Preset sheet labels scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Distinguish pitch from the first label margin. Align a drifted proof in two axes, inspect far edge pitch and stamp a local calibration slip.",
+    "intent": "Proof bench",
+    "visual": "Registration marks • proof strip / f4f6ee 151b17 a5f98b",
+    "layout": "Registration marks • proof strip",
+    "interaction": "Align a drifted proof in two axes, inspect far edge pitch and stamp a local calibration slip.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.avery.com/help/article/margin-settings-word-template",
+        "takeaway": "Distinguish pitch from the first label margin."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Press"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Proof bench"
+      },
+      {
+        "path": "index.html#pitch",
+        "label": "Pitch check"
+      },
+      {
+        "path": "index.html#slip",
+        "label": "Settings"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Stock"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.avery.com/help/article/margin-settings-word-template"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Sheet labels",
+    "visualLanguage": "Registration marks",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Registration marks • proof strip",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "248",
+    "title": "Loop Crate",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Returnable containers",
+    "audience": "Pool operators",
+    "style": "Green return circuit",
+    "goal": "Depot map",
+    "strengths": "Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+    "tradeoffs": "Preset returnable containers scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Separate nested empties from full transit loads. Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+    "intent": "Depot map",
+    "visual": "Green return circuit • depot map / 11392c effde9 f1c338",
+    "layout": "Green return circuit • depot map",
+    "interaction": "Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.orbiscorporation.com/en-us/products/hand-held-containers/nesting-containers/",
+        "takeaway": "Separate nested empties from full transit loads."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Pool"
+      },
+      {
+        "path": "index.html#depots",
+        "label": "Depot map"
+      },
+      {
+        "path": "index.html#dock",
+        "label": "Check in"
+      },
+      {
+        "path": "index.html#book",
+        "label": "Pool balance"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.orbiscorporation.com/en-us/products/hand-held-containers/nesting-containers/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Returnable containers",
+    "visualLanguage": "Green return circuit",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Green return circuit • depot map",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "249",
+    "title": "Bowline Motion",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Cable guides",
+    "audience": "Display fabricators",
+    "style": "Curve portrait",
+    "goal": "Bend studio",
+    "strengths": "Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+    "tradeoffs": "Preset cable guides scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Show the carrier’s occupied height as a constraint. Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+    "intent": "Bend studio",
+    "visual": "Curve portrait • engineering notebook / f1ecff 2b1b64 b8a0ff",
+    "layout": "Curve portrait • engineering notebook",
+    "interaction": "Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://toolbox.igus.com/wp-content/uploads/2023/08/caring-for-cables.pdf#page=2",
+        "takeaway": "Show the carrier’s occupied height as a constraint."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Arc series"
+      },
+      {
+        "path": "index.html#bend",
+        "label": "Bend studio"
+      },
+      {
+        "path": "index.html#sweep",
+        "label": "Travel test"
+      },
+      {
+        "path": "index.html#plot",
+        "label": "Profile"
+      },
+      {
+        "path": "index.html#notes",
+        "label": "Dimensions"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://toolbox.igus.com/wp-content/uploads/2023/08/caring-for-cables.pdf#page=2"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Cable guides",
+    "visualLanguage": "Curve portrait",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Curve portrait • engineering notebook",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "250",
+    "title": "Reveal Joinery",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Cabinet hardware",
+    "audience": "Millwork designers",
+    "style": "Walnut cabinet front",
+    "goal": "Door studies",
+    "strengths": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+    "tradeoffs": "Preset cabinet hardware scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Use overlay and inset relationships to explain hinge choice. Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+    "intent": "Door studies",
+    "visual": "Walnut cabinet front • hinged folio / 3a2016 fff1d9 ebbb87",
+    "layout": "Walnut cabinet front • hinged folio",
+    "interaction": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7",
+        "takeaway": "Use overlay and inset relationships to explain hinge choice."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Atelier"
+      },
+      {
+        "path": "index.html#doors",
+        "label": "Door studies"
+      },
+      {
+        "path": "index.html#section",
+        "label": "Cross section"
+      },
+      {
+        "path": "index.html#swing",
+        "label": "Swing test"
+      },
+      {
+        "path": "index.html#family",
+        "label": "Fittings"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Cabinet hardware",
+    "visualLanguage": "Walnut cabinet front",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Walnut cabinet front • hinged folio",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "251",
+    "title": "Slice Works",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Linear stock cutting",
+    "audience": "Trim shops",
+    "style": "Ruler masthead",
+    "goal": "Cut bench",
+    "strengths": "Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+    "tradeoffs": "Preset linear stock cutting scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Include kerf in cut feasibility. Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+    "intent": "Cut bench",
+    "visual": "Ruler masthead • offcut bin / fff8be 292416 f59c54",
+    "layout": "Ruler masthead • offcut bin",
+    "interaction": "Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.cutlistoptimizer.com/",
+        "takeaway": "Include kerf in cut feasibility."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Stock"
+      },
+      {
+        "path": "index.html#bench",
+        "label": "Cut bench"
+      },
+      {
+        "path": "index.html#bin",
+        "label": "Remnant bin"
+      },
+      {
+        "path": "index.html#ticket",
+        "label": "Saw ticket"
+      },
+      {
+        "path": "index.html#rules",
+        "label": "Loss rules"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.cutlistoptimizer.com/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Linear stock cutting",
+    "visualLanguage": "Ruler masthead",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Ruler masthead • offcut bin",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "252",
+    "title": "Soft Assembly",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Contract seating",
+    "audience": "Lobby planners",
+    "style": "Sculptural seating stage",
+    "goal": "Room planner",
+    "strengths": "Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+    "tradeoffs": "Preset contract seating scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Relate lounge tables and seats to circulation. Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+    "intent": "Room planner",
+    "visual": "Sculptural seating stage • floor palette / eee5ff 39213f e6917c",
+    "layout": "Sculptural seating stage • floor palette",
+    "interaction": "Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.steelcase.com/content/uploads/2024/08/steelcasehealth_volume1_seating.pdf#page=171",
+        "takeaway": "Relate lounge tables and seats to circulation."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Collection"
+      },
+      {
+        "path": "index.html#floor",
+        "label": "Room planner"
+      },
+      {
+        "path": "index.html#path",
+        "label": "Walkthrough"
+      },
+      {
+        "path": "index.html#bill",
+        "label": "Module list"
+      },
+      {
+        "path": "index.html#palette",
+        "label": "Shapes"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.steelcase.com/content/uploads/2024/08/steelcasehealth_volume1_seating.pdf#page=171"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Contract seating",
+    "visualLanguage": "Sculptural seating stage",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Sculptural seating stage • floor palette",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "253",
+    "title": "Flick Tag",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Retail identification",
+    "audience": "Private label managers",
+    "style": "Barcode mast",
+    "goal": "Reader",
+    "strengths": "Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+    "tradeoffs": "Preset retail identification scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Verify product identity separately from reading digits. Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+    "intent": "Reader",
+    "visual": "Barcode mast • scanner terminal / 121e36 f5f7ff 5ee4de",
+    "layout": "Barcode mast • scanner terminal",
+    "interaction": "Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www2.gs1.org/services/verified-by-gs1",
+        "takeaway": "Verify product identity separately from reading digits."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Console"
+      },
+      {
+        "path": "index.html#scan",
+        "label": "Reader"
+      },
+      {
+        "path": "index.html#resolve",
+        "label": "Conflicts"
+      },
+      {
+        "path": "index.html#ticket",
+        "label": "Shelf label"
+      },
+      {
+        "path": "index.html#codes",
+        "label": "Index"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www2.gs1.org/services/verified-by-gs1"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Retail identification",
+    "visualLanguage": "Barcode mast",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Barcode mast • scanner terminal",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "254",
+    "title": "Tidelist",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Export consolidation",
+    "audience": "Export coordinators",
+    "style": "Horizon panorama",
+    "goal": "Sailings",
+    "strengths": "Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+    "tradeoffs": "Preset export consolidation scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Surface document deadlines alongside sail dates. Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+    "intent": "Sailings",
+    "visual": "Horizon panorama • departure board / d9f4fb 123453 ffba68",
+    "layout": "Horizon panorama • departure board",
+    "interaction": "Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.maersk.com/it-it/support/faqs/how-can-i-find-out-the-vessel-cut-off-time",
+        "takeaway": "Surface document deadlines alongside sail dates."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Harbour"
+      },
+      {
+        "path": "index.html#board",
+        "label": "Sailings"
+      },
+      {
+        "path": "index.html#papers",
+        "label": "Documents"
+      },
+      {
+        "path": "index.html#connect",
+        "label": "Transfer"
+      },
+      {
+        "path": "index.html#route",
+        "label": "Itinerary"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.maersk.com/it-it/support/faqs/how-can-i-find-out-the-vessel-cut-off-time"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Export consolidation",
+    "visualLanguage": "Horizon panorama",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Horizon panorama • departure board",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "255",
+    "title": "Pinwheel Spares",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Display stand components",
+    "audience": "Repair counters",
+    "style": "Exploded view",
+    "goal": "Exploded view",
+    "strengths": "Locate a component by drawing hotspot, trace superseded stock numbers and include required adapter parts.",
+    "tradeoffs": "Preset display stand components scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Support model and part number discovery. Locate a component by drawing hotspot, trace superseded stock numbers and include required adapter parts.",
+    "intent": "Exploded view",
+    "visual": "Exploded view • numbered parts key / f7f4ea 242424 ff6154",
+    "layout": "Exploded view • numbered parts key",
+    "interaction": "Locate a component by drawing hotspot, trace superseded stock numbers and include required adapter parts.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.grainger.com/videos/oms/pdf/userguide.pdf#page=25",
+        "takeaway": "Support model and part number discovery."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "P–7"
+      },
+      {
+        "path": "index.html#map",
+        "label": "Exploded view"
+      },
+      {
+        "path": "index.html#chain",
+        "label": "Revisions"
+      },
+      {
+        "path": "index.html#kit",
+        "label": "Service kit"
+      },
+      {
+        "path": "index.html#history",
+        "label": "Model guide"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.grainger.com/videos/oms/pdf/userguide.pdf#page=25"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Display stand components",
+    "visualLanguage": "Exploded view",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Exploded view • numbered parts key",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "256",
+    "title": "District Ink",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Distributor network",
+    "audience": "Print resellers",
+    "style": "Territorial atlas",
+    "goal": "Start district",
+    "strengths": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+    "tradeoffs": "Preset distributor network scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Combine geography with product specialization. Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+    "intent": "Start district",
+    "visual": "Territorial atlas • region legend / f1f2d7 19372d c3d86b",
+    "layout": "Territorial atlas • region legend",
+    "interaction": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.3m.com/3M/en_US/s/sales-rep-locator/",
+        "takeaway": "Combine geography with product specialization."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Atlas"
+      },
+      {
+        "path": "index.html#zone",
+        "label": "Start district"
+      },
+      {
+        "path": "index.html#hop",
+        "label": "Find service"
+      },
+      {
+        "path": "index.html#pass",
+        "label": "Pickup route"
+      },
+      {
+        "path": "index.html#teams",
+        "label": "Branch directory"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.3m.com/3M/en_US/s/sales-rep-locator/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Distributor network",
+    "visualLanguage": "Territorial atlas",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Territorial atlas • region legend",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "257",
+    "title": "Second Desk",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Office equipment service",
+    "audience": "Facilities leads",
+    "style": "Split ticket",
+    "goal": "Proof drawer",
+    "strengths": "Recreate a service incident from receipt stubs, resolve mismatched references and route coverage by elapsed period.",
+    "tradeoffs": "Preset office equipment service scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Start service with purchase channel and coverage. Recreate a service incident from receipt stubs, resolve mismatched references and route coverage by elapsed period.",
+    "intent": "Proof drawer",
+    "visual": "Split ticket • service desk / e4e7fc 231c46 f6add7",
+    "layout": "Split ticket • service desk",
+    "interaction": "Recreate a service incident from receipt stubs, resolve mismatched references and route coverage by elapsed period.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.hermanmiller.com/en_us/customer-service/warranty-and-service/",
+        "takeaway": "Start service with purchase channel and coverage."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Help desk"
+      },
+      {
+        "path": "index.html#receipt",
+        "label": "Proof drawer"
+      },
+      {
+        "path": "index.html#fault",
+        "label": "Case record"
+      },
+      {
+        "path": "index.html#route",
+        "label": "Service lane"
+      },
+      {
+        "path": "index.html#queue",
+        "label": "Queue"
+      },
+      {
+        "path": "index.html#policy",
+        "label": "Policy"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.hermanmiller.com/en_us/customer-service/warranty-and-service/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Office equipment service",
+    "visualLanguage": "Split ticket",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Split ticket • service desk",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "258",
+    "title": "Cap Parade",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Bottle components",
+    "audience": "Packaging teams",
+    "style": "Bottle silhouettes",
+    "goal": "Mix tops",
+    "strengths": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+    "tradeoffs": "Preset bottle components scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Differentiate closure mechanisms in a packaging catalog. Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+    "intent": "Mix tops",
+    "visual": "Bottle silhouettes • carousel worktop / ffebcd 492c14 7cdbc5",
+    "layout": "Bottle silhouettes • carousel worktop",
+    "interaction": "Mix tops and bodies independently, test neck interface and cap height and freeze a matched pair as an illustrated sample.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.berryglobal.com/en/product/caps-closures",
+        "takeaway": "Differentiate closure mechanisms in a packaging catalog."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Range"
+      },
+      {
+        "path": "index.html#match",
+        "label": "Mix tops"
+      },
+      {
+        "path": "index.html#gauge",
+        "label": "Gauge"
+      },
+      {
+        "path": "index.html#sample",
+        "label": "Sample"
+      },
+      {
+        "path": "index.html#guide",
+        "label": "Interfaces"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.berryglobal.com/en/product/caps-closures"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Bottle components",
+    "visualLanguage": "Bottle silhouettes",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Bottle silhouettes • carousel worktop",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "259",
+    "title": "Patch Reserve",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Workwear recovery",
+    "audience": "Uniform fleet coordinators",
+    "style": "Stitched textile field",
+    "goal": "Inspection",
+    "strengths": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+    "tradeoffs": "Preset workwear recovery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Inspection precedes return to circulation. Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+    "intent": "Inspection",
+    "visual": "Stitched textile field • sorting bins / 172f47 fff6e5 f99069",
+    "layout": "Stitched textile field • sorting bins",
+    "interaction": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://www.patagonia.com/worn-wear/",
+        "takeaway": "Inspection precedes return to circulation."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Workshop"
+      },
+      {
+        "path": "index.html#inspect",
+        "label": "Inspection"
+      },
+      {
+        "path": "index.html#cut",
+        "label": "Salvage bench"
+      },
+      {
+        "path": "index.html#bins",
+        "label": "Material bins"
+      },
+      {
+        "path": "index.html#balance",
+        "label": "Mass record"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://www.patagonia.com/worn-wear/"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Workwear recovery",
+    "visualLanguage": "Stitched textile field",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Stitched textile field • sorting bins",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
+  },
+  {
+    "id": "260",
+    "title": "Prism Quarry",
+    "sector": "Manufacturing & wholesale",
+    "subsector": "Coatings samples",
+    "audience": "Sign shops",
+    "style": "Fan deck",
+    "goal": "Color fan",
+    "strengths": "Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+    "tradeoffs": "Preset coatings samples scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+    "rationale": "Make fan deck browsing visual and sequential. Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+    "intent": "Color fan",
+    "visual": "Fan deck • full bleed color panels / f7f3fa 2b1837 d2a7f4",
+    "layout": "Fan deck • full bleed color panels",
+    "interaction": "Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+    "motion": "Static scenes and immediate control feedback",
+    "research": [
+      {
+        "url": "https://shop.ral-farben.de/en/colours-for-mind-body-soul-colour-fan.html",
+        "takeaway": "Make fan deck browsing visual and sequential."
+      }
+    ],
+    "routes": [
+      {
+        "path": "index.html#home",
+        "label": "Swatch book"
+      },
+      {
+        "path": "index.html#fan",
+        "label": "Color fan"
+      },
+      {
+        "path": "index.html#proof",
+        "label": "Contrast lab"
+      },
+      {
+        "path": "index.html#palette",
+        "label": "Palette file"
+      },
+      {
+        "path": "index.html#note",
+        "label": "Digital limits"
+      }
+    ],
+    "desktop": "desktop.png",
+    "mobile": "mobile.png",
+    "interior": "interior.png",
+    "references": [
+      "https://shop.ral-farben.de/en/colours-for-mind-body-soul-colour-fan.html"
+    ],
+    "interiorRoute": 1,
+    "scope": "Full website",
+    "industry": "Coatings samples",
+    "visualLanguage": "Fan deck",
+    "schemaVersion": 2,
+    "devices": [
+      "Desktop",
+      "Mobile"
+    ],
+    "collection": "Business collections",
+    "desktopNotes": "Fan deck • full bleed color panels",
+    "mobileNotes": "Controls wrap and respect the reading order.",
+    "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+    "density": "High",
+    "purpose": "Manage work",
+    "thumbs": {
+      "desktop": "thumb-desktop.webp",
+      "mobile": "thumb-mobile.webp",
+      "interior": "thumb-interior.webp"
+    },
+    "keywords": "manufacturing wholesale industrial suppliers factory"
   }
 ];

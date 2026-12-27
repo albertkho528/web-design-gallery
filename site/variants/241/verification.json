@@ -1,0 +1,107 @@
+{
+  "id": "241",
+  "features": [
+    "Box shop",
+    "Measure",
+    "Stock cuts",
+    "Fold sheet",
+    "Inserts"
+  ],
+  "flow": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#size",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#stock",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#liner",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#size",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#stock",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#liner",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#size",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#stock",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#spec",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#liner",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

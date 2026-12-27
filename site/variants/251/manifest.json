@@ -1,0 +1,71 @@
+{
+  "id": "251",
+  "title": "Slice Works",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Linear stock cutting",
+  "audience": "Trim shops",
+  "style": "Ruler masthead",
+  "goal": "Cut bench",
+  "strengths": "Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+  "tradeoffs": "Preset linear stock cutting scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Include kerf in cut feasibility. Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+  "intent": "Cut bench",
+  "visual": "Ruler masthead • offcut bin / fff8be 292416 f59c54",
+  "layout": "Ruler masthead • offcut bin",
+  "interaction": "Nest named lengths on stock strips with cut loss, rescue waste by moving a piece and classify remnants.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.cutlistoptimizer.com/",
+      "takeaway": "Include kerf in cut feasibility."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Stock"
+    },
+    {
+      "path": "index.html#bench",
+      "label": "Cut bench"
+    },
+    {
+      "path": "index.html#bin",
+      "label": "Remnant bin"
+    },
+    {
+      "path": "index.html#ticket",
+      "label": "Saw ticket"
+    },
+    {
+      "path": "index.html#rules",
+      "label": "Loss rules"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.cutlistoptimizer.com/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Linear stock cutting",
+  "visualLanguage": "Ruler masthead",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Ruler masthead • offcut bin",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

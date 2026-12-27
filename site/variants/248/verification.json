@@ -1,0 +1,91 @@
+{
+  "id": "248",
+  "features": [
+    "Pool",
+    "Depot map",
+    "Check in",
+    "Pool balance"
+  ],
+  "flow": "Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#depots",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#dock",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#book",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#depots",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#dock",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#book",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#depots",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#dock",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#book",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

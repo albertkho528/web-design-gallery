@@ -1,0 +1,71 @@
+{
+  "id": "252",
+  "title": "Soft Assembly",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Contract seating",
+  "audience": "Lobby planners",
+  "style": "Sculptural seating stage",
+  "goal": "Room planner",
+  "strengths": "Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+  "tradeoffs": "Preset contract seating scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Relate lounge tables and seats to circulation. Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+  "intent": "Room planner",
+  "visual": "Sculptural seating stage • floor palette / eee5ff 39213f e6917c",
+  "layout": "Sculptural seating stage • floor palette",
+  "interaction": "Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.steelcase.com/content/uploads/2024/08/steelcasehealth_volume1_seating.pdf#page=171",
+      "takeaway": "Relate lounge tables and seats to circulation."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Collection"
+    },
+    {
+      "path": "index.html#floor",
+      "label": "Room planner"
+    },
+    {
+      "path": "index.html#path",
+      "label": "Walkthrough"
+    },
+    {
+      "path": "index.html#bill",
+      "label": "Module list"
+    },
+    {
+      "path": "index.html#palette",
+      "label": "Shapes"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.steelcase.com/content/uploads/2024/08/steelcasehealth_volume1_seating.pdf#page=171"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Contract seating",
+  "visualLanguage": "Sculptural seating stage",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Sculptural seating stage • floor palette",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

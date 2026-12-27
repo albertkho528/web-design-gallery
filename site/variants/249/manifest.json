@@ -1,0 +1,71 @@
+{
+  "id": "249",
+  "title": "Bowline Motion",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Cable guides",
+  "audience": "Display fabricators",
+  "style": "Curve portrait",
+  "goal": "Bend studio",
+  "strengths": "Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+  "tradeoffs": "Preset cable guides scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Show the carrier’s occupied height as a constraint. Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+  "intent": "Bend studio",
+  "visual": "Curve portrait • engineering notebook / f1ecff 2b1b64 b8a0ff",
+  "layout": "Curve portrait • engineering notebook",
+  "interaction": "Adjust a guide bend against clearance and minimum arc, then sweep a mock travel cycle to test obstruction.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://toolbox.igus.com/wp-content/uploads/2023/08/caring-for-cables.pdf#page=2",
+      "takeaway": "Show the carrier’s occupied height as a constraint."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Arc series"
+    },
+    {
+      "path": "index.html#bend",
+      "label": "Bend studio"
+    },
+    {
+      "path": "index.html#sweep",
+      "label": "Travel test"
+    },
+    {
+      "path": "index.html#plot",
+      "label": "Profile"
+    },
+    {
+      "path": "index.html#notes",
+      "label": "Dimensions"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://toolbox.igus.com/wp-content/uploads/2023/08/caring-for-cables.pdf#page=2"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Cable guides",
+  "visualLanguage": "Curve portrait",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Curve portrait • engineering notebook",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

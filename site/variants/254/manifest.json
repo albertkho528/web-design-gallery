@@ -1,0 +1,71 @@
+{
+  "id": "254",
+  "title": "Tidelist",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Export consolidation",
+  "audience": "Export coordinators",
+  "style": "Horizon panorama",
+  "goal": "Sailings",
+  "strengths": "Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+  "tradeoffs": "Preset export consolidation scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Surface document deadlines alongside sail dates. Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+  "intent": "Sailings",
+  "visual": "Horizon panorama • departure board / d9f4fb 123453 ffba68",
+  "layout": "Horizon panorama • departure board",
+  "interaction": "Race paperwork milestones against sailing cutoffs and roll late freight to a connecting departure.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.maersk.com/it-it/support/faqs/how-can-i-find-out-the-vessel-cut-off-time",
+      "takeaway": "Surface document deadlines alongside sail dates."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Harbour"
+    },
+    {
+      "path": "index.html#board",
+      "label": "Sailings"
+    },
+    {
+      "path": "index.html#papers",
+      "label": "Documents"
+    },
+    {
+      "path": "index.html#connect",
+      "label": "Transfer"
+    },
+    {
+      "path": "index.html#route",
+      "label": "Itinerary"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.maersk.com/it-it/support/faqs/how-can-i-find-out-the-vessel-cut-off-time"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Export consolidation",
+  "visualLanguage": "Horizon panorama",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Horizon panorama • departure board",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

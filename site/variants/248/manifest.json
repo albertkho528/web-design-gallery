@@ -1,0 +1,67 @@
+{
+  "id": "248",
+  "title": "Loop Crate",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Returnable containers",
+  "audience": "Pool operators",
+  "style": "Green return circuit",
+  "goal": "Depot map",
+  "strengths": "Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+  "tradeoffs": "Preset returnable containers scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Separate nested empties from full transit loads. Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+  "intent": "Depot map",
+  "visual": "Green return circuit • depot map / 11392c effde9 f1c338",
+  "layout": "Green return circuit • depot map",
+  "interaction": "Reconcile outgoing crates with nested returns and damage holds across depots, close the loop with a balance report.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.orbiscorporation.com/en-us/products/hand-held-containers/nesting-containers/",
+      "takeaway": "Separate nested empties from full transit loads."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Pool"
+    },
+    {
+      "path": "index.html#depots",
+      "label": "Depot map"
+    },
+    {
+      "path": "index.html#dock",
+      "label": "Check in"
+    },
+    {
+      "path": "index.html#book",
+      "label": "Pool balance"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.orbiscorporation.com/en-us/products/hand-held-containers/nesting-containers/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Returnable containers",
+  "visualLanguage": "Green return circuit",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Green return circuit • depot map",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

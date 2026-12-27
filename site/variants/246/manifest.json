@@ -1,0 +1,71 @@
+{
+  "id": "246",
+  "title": "Jolly Margin",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Wholesale stationery",
+  "audience": "Independent retailers",
+  "style": "Bubble gum shopfront",
+  "goal": "Line sheet",
+  "strengths": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "tradeoffs": "Preset wholesale stationery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Differentiate the first retailer order. Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "intent": "Line sheet",
+  "visual": "Bubble gum shopfront • illustrated rack / ffdce8 491336 ffb328",
+  "layout": "Bubble gum shopfront • illustrated rack",
+  "interaction": "Build an opening display across product families under a shelf budget and inspect projected margin.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.faire.com/brands/pricing",
+      "takeaway": "Differentiate the first retailer order."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Shop"
+    },
+    {
+      "path": "index.html#rack",
+      "label": "Line sheet"
+    },
+    {
+      "path": "index.html#mix",
+      "label": "My display"
+    },
+    {
+      "path": "index.html#margin",
+      "label": "Retail math"
+    },
+    {
+      "path": "index.html#terms",
+      "label": "Opening terms"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.faire.com/brands/pricing"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Wholesale stationery",
+  "visualLanguage": "Bubble gum shopfront",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Bubble gum shopfront • illustrated rack",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

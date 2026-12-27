@@ -1,0 +1,75 @@
+{
+  "id": "257",
+  "title": "Second Desk",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Office equipment service",
+  "audience": "Facilities leads",
+  "style": "Split ticket",
+  "goal": "Proof drawer",
+  "strengths": "Recreate a service incident from receipt stubs, resolve mismatched references and route coverage by elapsed period.",
+  "tradeoffs": "Preset office equipment service scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Start service with purchase channel and coverage. Recreate a service incident from receipt stubs, resolve mismatched references and route coverage by elapsed period.",
+  "intent": "Proof drawer",
+  "visual": "Split ticket • service desk / e4e7fc 231c46 f6add7",
+  "layout": "Split ticket • service desk",
+  "interaction": "Recreate a service incident from receipt stubs, resolve mismatched references and route coverage by elapsed period.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.hermanmiller.com/en_us/customer-service/warranty-and-service/",
+      "takeaway": "Start service with purchase channel and coverage."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Help desk"
+    },
+    {
+      "path": "index.html#receipt",
+      "label": "Proof drawer"
+    },
+    {
+      "path": "index.html#fault",
+      "label": "Case record"
+    },
+    {
+      "path": "index.html#route",
+      "label": "Service lane"
+    },
+    {
+      "path": "index.html#queue",
+      "label": "Queue"
+    },
+    {
+      "path": "index.html#policy",
+      "label": "Policy"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.hermanmiller.com/en_us/customer-service/warranty-and-service/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Office equipment service",
+  "visualLanguage": "Split ticket",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Split ticket • service desk",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

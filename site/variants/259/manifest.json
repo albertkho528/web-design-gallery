@@ -1,0 +1,71 @@
+{
+  "id": "259",
+  "title": "Patch Reserve",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Workwear recovery",
+  "audience": "Uniform fleet coordinators",
+  "style": "Stitched textile field",
+  "goal": "Inspection",
+  "strengths": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+  "tradeoffs": "Preset workwear recovery scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Inspection precedes return to circulation. Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+  "intent": "Inspection",
+  "visual": "Stitched textile field • sorting bins / 172f47 fff6e5 f99069",
+  "layout": "Stitched textile field • sorting bins",
+  "interaction": "Inspect garment faults, redirect rejected grades, and reconcile recovered textile destinations by mass.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.patagonia.com/worn-wear/",
+      "takeaway": "Inspection precedes return to circulation."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Workshop"
+    },
+    {
+      "path": "index.html#inspect",
+      "label": "Inspection"
+    },
+    {
+      "path": "index.html#cut",
+      "label": "Salvage bench"
+    },
+    {
+      "path": "index.html#bins",
+      "label": "Material bins"
+    },
+    {
+      "path": "index.html#balance",
+      "label": "Mass record"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.patagonia.com/worn-wear/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Workwear recovery",
+  "visualLanguage": "Stitched textile field",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Stitched textile field • sorting bins",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

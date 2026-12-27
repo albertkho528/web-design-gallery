@@ -1,0 +1,71 @@
+{
+  "id": "250",
+  "title": "Reveal Joinery",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Cabinet hardware",
+  "audience": "Millwork designers",
+  "style": "Walnut cabinet front",
+  "goal": "Door studies",
+  "strengths": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "tradeoffs": "Preset cabinet hardware scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Use overlay and inset relationships to explain hinge choice. Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "intent": "Door studies",
+  "visual": "Walnut cabinet front • hinged folio / 3a2016 fff1d9 ebbb87",
+  "layout": "Walnut cabinet front • hinged folio",
+  "interaction": "Visually register door offset on a section view and swing a mock door to find the correct hinge family.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7",
+      "takeaway": "Use overlay and inset relationships to explain hinge choice."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Atelier"
+    },
+    {
+      "path": "index.html#doors",
+      "label": "Door studies"
+    },
+    {
+      "path": "index.html#section",
+      "label": "Cross section"
+    },
+    {
+      "path": "index.html#swing",
+      "label": "Swing test"
+    },
+    {
+      "path": "index.html#family",
+      "label": "Fittings"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Cabinet hardware",
+  "visualLanguage": "Walnut cabinet front",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Walnut cabinet front • hinged folio",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

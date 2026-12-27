@@ -1,0 +1,107 @@
+{
+  "id": "260",
+  "features": [
+    "Swatch book",
+    "Color fan",
+    "Contrast lab",
+    "Palette file",
+    "Digital limits"
+  ],
+  "flow": "Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#fan",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#palette",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#fan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#palette",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#fan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#proof",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#palette",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#note",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

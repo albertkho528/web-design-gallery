@@ -1,0 +1,107 @@
+{
+  "id": "252",
+  "features": [
+    "Collection",
+    "Room planner",
+    "Walkthrough",
+    "Module list",
+    "Shapes"
+  ],
+  "flow": "Place seat modules on a floor grid and verify an unbroken path between doors before counting seats.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#floor",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#bill",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#palette",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#floor",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#bill",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#palette",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#floor",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#path",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#bill",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#palette",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

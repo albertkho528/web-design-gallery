@@ -1,0 +1,67 @@
+{
+  "id": "243",
+  "title": "Axis Yard",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Small batch machining",
+  "audience": "Prototype buyers",
+  "style": "Black factory marquee",
+  "goal": "Part index",
+  "strengths": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "tradeoffs": "Preset small batch machining scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Expose turning capability constraints before quoting. Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "intent": "Part index",
+  "visual": "Black factory marquee • process index / 14191a f3f6ee b7ff48",
+  "layout": "Black factory marquee • process index",
+  "interaction": "Trace a part through eligible machines and bypass a shutdown with a second operation to produce a route card.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.protolabs.com/services/cnc-machining/cnc-turning/",
+      "takeaway": "Expose turning capability constraints before quoting."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Plant"
+    },
+    {
+      "path": "index.html#jobs",
+      "label": "Part index"
+    },
+    {
+      "path": "index.html#floor",
+      "label": "Machine status"
+    },
+    {
+      "path": "index.html#traveler",
+      "label": "Route card"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.protolabs.com/services/cnc-machining/cnc-turning/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Small batch machining",
+  "visualLanguage": "Black factory marquee",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Black factory marquee • process index",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

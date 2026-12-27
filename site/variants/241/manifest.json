@@ -1,0 +1,71 @@
+{
+  "id": "241",
+  "title": "Tuckfield",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Carton converting",
+  "audience": "Subscription packers",
+  "style": "Orange folded net",
+  "goal": "Measure",
+  "strengths": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "tradeoffs": "Preset carton converting scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Use internal dimensions when checking the object. Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "intent": "Measure",
+  "visual": "Orange folded net • measurement tabs / fff4de 30251f ff752e",
+  "layout": "Orange folded net • measurement tabs",
+  "interaction": "Measure an insert, rotate its footprint within stock cartons and lock a padded fold sheet after fit checks.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://packlane.com/support/sizing-and-dimensions",
+      "takeaway": "Use internal dimensions when checking the object."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Box shop"
+    },
+    {
+      "path": "index.html#size",
+      "label": "Measure"
+    },
+    {
+      "path": "index.html#stock",
+      "label": "Stock cuts"
+    },
+    {
+      "path": "index.html#spec",
+      "label": "Fold sheet"
+    },
+    {
+      "path": "index.html#liner",
+      "label": "Inserts"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://packlane.com/support/sizing-and-dimensions"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Carton converting",
+  "visualLanguage": "Orange folded net",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Orange folded net • measurement tabs",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

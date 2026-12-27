@@ -1,0 +1,107 @@
+{
+  "id": "253",
+  "features": [
+    "Console",
+    "Reader",
+    "Conflicts",
+    "Shelf label",
+    "Index"
+  ],
+  "flow": "Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#scan",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#resolve",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#ticket",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#codes",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#scan",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#resolve",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#ticket",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#codes",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#scan",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#resolve",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#ticket",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#codes",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

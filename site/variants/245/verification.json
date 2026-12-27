@@ -1,0 +1,107 @@
+{
+  "id": "245",
+  "features": [
+    "Bulletin",
+    "Lot register",
+    "Ticket desk",
+    "Release log",
+    "QA method"
+  ],
+  "flow": "Trace a roll lot to its child reels, isolate affected tickets and release a corrected exception record.",
+  "views": [
+    {
+      "path": "index.html#home",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#lots",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#isolate",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#method",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#lots",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#isolate",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#method",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "path": "index.html#home",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#lots",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#isolate",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#log",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "path": "index.html#method",
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "width": 320,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "pass": true
+    }
+  ],
+  "keyboard": true,
+  "reducedMotion": true,
+  "offline": true,
+  "consoleClean": true,
+  "localOnly": true
+}

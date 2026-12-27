@@ -1,0 +1,71 @@
+{
+  "id": "256",
+  "title": "District Ink",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Distributor network",
+  "audience": "Print resellers",
+  "style": "Territorial atlas",
+  "goal": "Start district",
+  "strengths": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "tradeoffs": "Preset distributor network scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Combine geography with product specialization. Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "intent": "Start district",
+  "visual": "Territorial atlas • region legend / f1f2d7 19372d c3d86b",
+  "layout": "Territorial atlas • region legend",
+  "interaction": "Trace coverage via adjacent districts when the local branch lacks a service and compile a pickup route.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www.3m.com/3M/en_US/s/sales-rep-locator/",
+      "takeaway": "Combine geography with product specialization."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Atlas"
+    },
+    {
+      "path": "index.html#zone",
+      "label": "Start district"
+    },
+    {
+      "path": "index.html#hop",
+      "label": "Find service"
+    },
+    {
+      "path": "index.html#pass",
+      "label": "Pickup route"
+    },
+    {
+      "path": "index.html#teams",
+      "label": "Branch directory"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www.3m.com/3M/en_US/s/sales-rep-locator/"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Distributor network",
+  "visualLanguage": "Territorial atlas",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Territorial atlas • region legend",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

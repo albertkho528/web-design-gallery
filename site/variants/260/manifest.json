@@ -1,0 +1,71 @@
+{
+  "id": "260",
+  "title": "Prism Quarry",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Coatings samples",
+  "audience": "Sign shops",
+  "style": "Fan deck",
+  "goal": "Color fan",
+  "strengths": "Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+  "tradeoffs": "Preset coatings samples scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Make fan deck browsing visual and sequential. Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+  "intent": "Color fan",
+  "visual": "Fan deck • full bleed color panels / f7f3fa 2b1837 d2a7f4",
+  "layout": "Fan deck • full bleed color panels",
+  "interaction": "Sample two coatings with an active foreground tool, test actual text contrast, reverse polarity and export a digital palette.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://shop.ral-farben.de/en/colours-for-mind-body-soul-colour-fan.html",
+      "takeaway": "Make fan deck browsing visual and sequential."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Swatch book"
+    },
+    {
+      "path": "index.html#fan",
+      "label": "Color fan"
+    },
+    {
+      "path": "index.html#proof",
+      "label": "Contrast lab"
+    },
+    {
+      "path": "index.html#palette",
+      "label": "Palette file"
+    },
+    {
+      "path": "index.html#note",
+      "label": "Digital limits"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://shop.ral-farben.de/en/colours-for-mind-body-soul-colour-fan.html"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Coatings samples",
+  "visualLanguage": "Fan deck",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Fan deck • full bleed color panels",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}

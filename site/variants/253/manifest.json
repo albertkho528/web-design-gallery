@@ -1,0 +1,71 @@
+{
+  "id": "253",
+  "title": "Flick Tag",
+  "sector": "Manufacturing and wholesale",
+  "subsector": "Retail identification",
+  "audience": "Private label managers",
+  "style": "Barcode mast",
+  "goal": "Reader",
+  "strengths": "Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+  "tradeoffs": "Preset retail identification scenarios only. Calculations illustrate a workflow and cannot specify real production.",
+  "rationale": "Verify product identity separately from reading digits. Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+  "intent": "Reader",
+  "visual": "Barcode mast • scanner terminal / 121e36 f5f7ff 5ee4de",
+  "layout": "Barcode mast • scanner terminal",
+  "interaction": "Scan a fictional internal identifier, resolve a conflicting product record and inspect an updated shelf ticket.",
+  "motion": "Static scenes and immediate control feedback",
+  "research": [
+    {
+      "url": "https://www2.gs1.org/services/verified-by-gs1",
+      "takeaway": "Verify product identity separately from reading digits."
+    }
+  ],
+  "routes": [
+    {
+      "path": "index.html#home",
+      "label": "Console"
+    },
+    {
+      "path": "index.html#scan",
+      "label": "Reader"
+    },
+    {
+      "path": "index.html#resolve",
+      "label": "Conflicts"
+    },
+    {
+      "path": "index.html#ticket",
+      "label": "Shelf label"
+    },
+    {
+      "path": "index.html#codes",
+      "label": "Index"
+    }
+  ],
+  "desktop": "desktop.png",
+  "mobile": "mobile.png",
+  "interior": "interior.png",
+  "references": [
+    "https://www2.gs1.org/services/verified-by-gs1"
+  ],
+  "interiorRoute": 1,
+  "scope": "Full website",
+  "industry": "Retail identification",
+  "visualLanguage": "Barcode mast",
+  "schemaVersion": 2,
+  "devices": [
+    "Desktop",
+    "Mobile"
+  ],
+  "collection": "Business collections",
+  "desktopNotes": "Barcode mast • scanner terminal",
+  "mobileNotes": "Controls wrap and respect the reading order.",
+  "accessibility": "Skip link, keyboard activation, no animation and local reset.",
+  "density": "High",
+  "purpose": "Manage work",
+  "thumbs": {
+    "desktop": "thumb-desktop.webp",
+    "mobile": "thumb-mobile.webp",
+    "interior": "thumb-interior.webp"
+  }
+}
